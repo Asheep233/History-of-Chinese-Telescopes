@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [S01-T，热胀与焦移](review/calculations/S01-T.md)分列轴向、单侧间隙和相对焦移，追到厂方 2025 年设备更新说明。 / Separate thermal effects, reconcile two S-FPL53 editions. Refs [#3](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/3).
+
 2026-12-26 · [S-A 复算](review/calculations/S-A.md)核合 142 项，追到 6 处先舍入再相减的差值，复查第 100–101、131、141 页。 / 142 calculations reproduced, 21 spectral values checked. Specialist sign-off pending.
 
 2026-12-26 · [H01，观测日、广告与镜筒报价](research/cases/H01-ed80.md) · [独立查源](review/independent/forum.md)追回 70SA 调节原帖、核对 59 项及 AT 两种调焦座。 / August 2003 use and dealer log, September ad lead, seven [source fingerprints](research/cases/history-sources.csv). Sales dates unconfirmed.
