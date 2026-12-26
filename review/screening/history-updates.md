@@ -1,6 +1,6 @@
 # 哪些史实建议需要换掉
 
-[33 条修订候选](history-updates.csv)涉及 29 个位置。25 条接替旧建议，8 条补遗漏。另有[三条撤回](withdrawn.csv)。原[史实表](../decisions/history-changes.csv)、[合同和 APM 增补](history-extra.csv)、[科学表](../decisions/science-changes.csv)与[逐段意见](../decisions/second-pass.md)保留。接替关系只供审读，条件、金额和引据仍须编辑确认。
+[48 条修订候选](history-updates.csv)涉及 44 个位置。25 条接替旧建议，23 条补遗漏。另有两行建议插入表格。另有[三条撤回](withdrawn.csv)。原[史实表](../decisions/history-changes.csv)、[合同和 APM 增补](history-extra.csv)、[科学表](../decisions/science-changes.csv)与[逐段意见](../decisions/second-pass.md)保留。接替关系只供审读，条件、金额和引据仍须编辑确认。
 
 ## 合同里的四种日期
 
@@ -32,5 +32,23 @@
 |DAT-001、002|FRA400 商家公告、答价和询问有别。另一组的昴星团样片说明共 600＋300＋300＝1,200 秒|[61.5、68.6 两条补查](batches.md)及 [T04-E14](../../research/editorial/F-101426e4f440.csv)。拍摄器材取自收录图说，未据原始影像验证|
 |DAT-003、004|162010 两个发言日期各归第 19 楼和第 14 楼，4 月 7 日与 6 日不能并为同日|据[光机复核更正](../independent/pass2.md)保留编辑痕迹和原单位争议。发帖日期不代替操作日|
 |DAT-005、006|第 115 页最外场像高 27.5 mm 按对称场折合直径。第 141 页 180SAW 的 M48 初装距离按图记 55 mm，较大口径接口另查|[点列图读数](../independent/pass2-first.csv)与[I355a、I355b 装配图](../independent/pass1.md)。像圈直径和后工作距离方向不同，图上有点不表示角落照明已合格|
+
+## 同一型号前后多了几个字
+
+第 92 页到第 93 页的六个日期依[初读来源](../independent/pass2-first.csv)的 m804515、m814183、m817126、m818109、m819203、m819760 回查。SER-001、002 连在一起。原始行序在 9 月 3 日后换行，合行时日期与 80 黏在一起。故首日只重排断句。真正需要补字的是 [2022 年 12 月 7 日的限定款](https://bbs.imufu.cn/thread-817126-1-1.html)，帖题有 ED APO。第 137 页 SER-007 同改。次年 8 月[发售帖](https://bbs.imufu.cn/thread-819203-1-1.html)有 PRO，10 月[预售帖](https://bbs.imufu.cn/thread-819760-1-1.html)没有。型号不能按口径补全。
+
+- [130 GPS v2023](http://www.sky-rover.com/showproject.asp?ProdNum=315)正文末段自称 130 APO PRO，写 450 mm Losmandy 宽板。[货号 98639 参数图](http://www.sky-rover.com/kindeditor/attached/image/20260626/20260626100799949994.jpg)在抱箍行列 Vixen，另谈兼容两种接口的提手。既未核准两份资料的适用批次，也未取得实物装箱单。SER-001 不替厂方消除异文。机械问题仍按 SC-080 处理。
+- [155 GPS 中文说明](http://www.sky-rover.com/showproject.asp?ProdNum=314)同时提到两种板，[参数图](http://www.sky-rover.com/kindeditor/attached/image/20260626/20260626101162476247.jpg)的标配行只点名 Vixen。[英文商品页](https://skyroveroptics.com/products/155mm-f-8-gps-telescope)标题和说明分别用了 GPS 与 APO PRO，[英文参数图](../independent/catalog-result.md) EN155 的型号行将两者并列。[系列调整通知](http://www.sky-rover.com/kindeditor/attached/image/20250801/20250801113272687268.jpg)写从 2024 年起陆续使用新系列标识。款年和系列名启用年未必一致。SER-004、006 据此修正 93.7、114.3 对更名文件的说法。
+- [2020 年公告](https://bbs.imufu.cn/thread-798939-1-1.html)的 13.25 kg、参数图上的 11.8＋2.6＋0.4＝14.8 kg 与[开光视频简介](https://www.bilibili.com/video/BV16A411M7pn/)的 17.1 kg 称量项目不齐。没有证据把 1.55 kg 写成产品改款增重，或把 3.85 kg 写成相机重量。SER-003、005 用可读的发布页收录文字，区分发布于 2021-02-25、年初出行与回忆。GPY 的月面评价是镜主转述。未通看全片，不推断整片没有对照。
+
+## 保留两条 8×42，补回一条 70SA V4
+
+DIR-001 至 008 取 [K 表](../independent/catalog-input.csv)的可核部分，出处见[锁定来源](../independent/catalog-lock.md)和[后续对读](../independent/catalog-result.md)。
+
+1. [2010 年目录](https://bbs.imufu.cn/thread-134782-1-1.html)的刀锋系列有两处 8×42，保罗和屋脊各一，均有中调说明。折射镜有四个口径六种配置。70 毫米两种镜管都列 L 架。80 毫米仅碳管明列。第 111 页先讲 2022 年价格，下一节须点明回到 2010 年。不要据厂站后来参数图上的包装规格替换旧目录。
+2. [2022 年报价帖](https://bbs.imufu.cn/thread-815103-1-1.html)首发于 7 月 22 日，24 日 15:52 编辑。按裕众段从 70SA V4 到 125 ED APO 复点十二项，附录 07 有十一项。差集 K058 的 4,980 元不能关联到 [2016 年二代开售](../../research/cases/L07-offers.csv)的同额标价。80 ED APO 单列 3,680 元，套装 4,100 元，差 420 元也不能分拆成各附件零售价。
+3. [早期旧目录链接](https://www.cloudynights.com/forums/topic/147556-eclipse-asterra-1027ed-refractor/)只能核到网址中的口径和焦比。[50SAW 用户图](https://istarshooter.com/zh/gallery/55656)于 2025-05-02 发布，器材栏和 10 张各 300 秒的记录早于二稿的 2026 年 2 月例子。不能据此定首售日期。
+
+两条[插入建议](insertions.csv)的定位均指原有的下一行。ROW-001 在正文 68SAW 之前另列 [60SA](http://www.sky-rover.com/showproject.asp?ProdNum=331)，与第 140 页配件记录互查。ROW-002 在 70 APO PRO 之前补 70SA V4。保持三列、六列各自的表头。插入只作用于试读，不另造 S00 编号。增行后的跨页、表头、目录及引用仍须排版回归。
 
 **English** · Proposed amendments to contract, seller, catalog and forum passages. The three withdrawals concern an apparent missing space caused by joining printed lines. The two files retain their links to the superseded proposals. No decisions or manuscript changes are recorded here.
