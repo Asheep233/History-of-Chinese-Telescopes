@@ -78,8 +78,8 @@
 - [ ] S-C-02　依赖 S-C-01。若找到成果，核路径、摘要、责任范围及验收记录；若无从确认，由编辑决定是否重新分派，不推断已完成。
 - [x] PDF-01　从 #10 的 592 条文献中提取同名多网址候选，按 PDF 实际链接交差异表，不重建书目。 · [PDF 首址实核](../review/screening/pdf.md) · [18 条差异](../review/screening/pdf-links.csv)
 - [x] PDF-02　按 annex.csv 核第 119 页起年表的 49 处栏界，交定位、栏名和更正值。已有逐段任务只引用结果。 · [逐栏核对](../review/screening/pdf-columns.csv) · [复核方法](../review/screening/pdf.md)
-- [ ] H01-01　在 [#1](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/1) 核 H01-ed80.md 所引会刊刊期和页码，区分广告、评测与上市日。
-- [ ] H02-01　在 [#2](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2) 核 H02-115.csv 两支 115/805 镜尾规格及手册版本，勿重复 L02 楼层整理。
+- [x] H01-01　在 [#1](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/1) 核 H01-ed80.md 所引会刊刊期和页码，区分广告、评测与上市日。 · [两刊两评与商品编号](../research/cases/H01-issues.md)
+- [x] H02-01　在 [#2](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2) 核 H02-115.csv 两支 115/805 镜尾规格及手册版本，勿重复 L02 楼层整理。 · [逐版对读](../research/cases/H02-editions.md) · [连接位置与差异](../research/cases/H02-editions.csv)
 - [x] S01-T-01　在 [#3](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/3) 独立复算 161 μm 示例，列参考面与温差。结论回填 B2-P080-L010，勿另开同段审查。 · [同段回填计算条件及参考面](../review/decisions/second-pass.md#b2-p080-l010)
 
 ## 逐图核对

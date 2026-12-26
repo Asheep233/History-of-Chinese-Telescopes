@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [H01-01 刊期与页码](research/cases/H01-issues.md)区分 9 月广告、11–12 月号评测和 1 月下旬的调价转述。[H02-01 镜尾与说明书](research/cases/H02-editions.md)区别转角器与整座旋转、旧款和 V3 的安装参照。 / Two newsletters and two ED80 reviews are distinguished. The 115 mm comparison keeps travel, mounting and spacing conflicts explicit.
+
 2026-12-26 · [PR-10 交接](review/handoff.md)记录固定版本、进度去重和两份分支的试合结果。#9 案例与进度能原样保留，未执行合并。草稿的线上检查及验收待维护者。 / A local merge simulation preserves both contributions. The draft still needs workflow clearance and maintainer review.
 
 2026-12-26 · PR-09　[七楼重读](research/cases/L07-review.md)追到三条引用目标。厂方答重、用户问题与厂方减片说明分列。保留 #9 的原始检索和声明，未合入其分支。 / Rechecked the seven posts unique to the earlier selection. The earlier author's search log and attribution remain in #9.
