@@ -1,6 +1,6 @@
 # 图版待定时，正文怎样保留证据
 
-[110 个使用位置](uses.csv) · [43 处撤图备选](dependencies.csv) · [30 种只留一幅的读法](partial.csv) · [图版比对](plates.md) · [分图来源与版本](components.md) · [逐图台账](rights.csv) · [正文对读基线](../decisions/reading.md)
+[保留图件时另查图注](retained.md) · [110 个使用位置](uses.csv) · [43 处撤图备选](dependencies.csv) · [30 种只留一幅的读法](partial.csv) · [图版比对](plates.md) · [分图来源与版本](components.md) · [逐图台账](rights.csv) · [正文对读基线](../decisions/reading.md)
 
 **每个备选只在对应选片撤出时讨论。** 二稿仍保留全部图版。编辑可先查一幅图，再决定是否需要改动邻文。备选没有加入正文试读的 289 个定位，没有计入审定或回归，也没有取代独立意见。
 

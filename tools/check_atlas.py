@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 import check_reader
+from check_captions import captions
 from check_components import DOCS, F, INDEX
 from check_panels import PHOTOS, bibliography
 from check_permissions import evidence
@@ -112,6 +113,8 @@ def build(reader, dest):
     charts = table(F / "charts.csv", "图号")
     jpeg = table(F / "jpeg-versions.csv", "图号")
     raw = table(S00, "定位ID")
+    active = {k for k in current if raw[k]["原文合行"] != current[k]}
+    choices = captions(uses, pieces, raw, active)
     urls = defaultdict(list)
     credits = defaultdict(list)
     for item in read(F / "credit-links.csv"):
@@ -166,7 +169,7 @@ def build(reader, dest):
             status=plate["署名链接"], fix=credits[f], urls=urls[f], by=source["credit_lead"],
             caution=u["核对要点"], keep=u["撤图后保留的内容"], warning=u["另核书面许可分项"],
             inside=inner, links=links, trial=tokens(u["关联试读号"]), ids=tokens(u["撤图备选号"]),
-            review=review, parts=parts[f], groups=groups_here, chart=chart))
+            review=review, parts=parts[f], groups=groups_here, chart=chart, captions=choices.get(f, [])))
     marks = [[a["项目"], a["量取对象"], a["图值"], int(a["左端像素"]), int(a["右开端像素"])]
              for a in read(F / "marks.csv") if a["图号"] == "87"]
     reverse = [(k, href) for k, rec in records.items() for name, href in rec["links"]
@@ -186,6 +189,10 @@ def validate(data):
             "caption readings")
     require(sum(r["status"] not in ("单址", "另核封面") for r in rows) == 37 and
             sum(bool(r["version"]) for r in rows) == 12, "links and versions")
+    require(sum(bool(r["captions"]) for r in rows) == 52 and
+            sum(len(r["captions"]) for r in rows) == 57 and
+            all(not r["captions"] or refs[r["loc"]]["reading"] == refs[r["loc"]]["original"]
+                for r in rows), "caption options are separate")
     require(len(data["terms"]) == 26 and len(plans) == 43 and
             sum(len(p["single"]) for p in plans.values()) == 30, "groups and options")
     for code, p in plans.items():

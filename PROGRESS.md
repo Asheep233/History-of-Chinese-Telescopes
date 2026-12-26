@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [52 个图号的留图备选](review/figures/retained.md)另列 5 个单侧方案，与已有图注试读分开。图 14 补查 2022 年论坛第 18 帖和存档目录，仍缺单幅原件。 / Caption alternatives cover 52 figures and five partial cuts. The forum and archive references for figure 14 do not establish a pixel match.
+
 2026-12-27 · [图 102 右和图 27 左](review/figures/redcat.md)分别对回 Jones 的 RedCat 71 评测、Explore Scientific 菜单内的 Sidara 宣传照。81 个分幅已对回 79 个，余图 14 左右。 / Identified two misleading panels from different contexts. Both panels of figure 14 remain unresolved. No reproduction rights inferred.
 
 2026-12-27 · [本地图版核对与撤图预演](review/figures/atlas.md)将 110 处用图与二稿 430 个定位对读，其中 162 个定位可回到正文审校页。图权与改稿仍待裁定。 / The offline plate companion connects 110 placements to 430 passages, including 162 shared with the review reader. No image clearance or manuscript changes.

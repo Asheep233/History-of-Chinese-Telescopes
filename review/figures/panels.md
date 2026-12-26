@@ -33,7 +33,7 @@
 
 ## 仍缺图 14 的两幅原件
 
-- **图 14 左右 · B2-P015-L005。** [100ED 页](https://www.company7.com/orion/telescopes/orion100EDf9.html)列整镜小图、大图 61,288 与 99,351 字节。调焦座图列 52,574 与 88,227 字节，和 [80ED 页](https://www.company7.com/orion/telescopes/orion80EDf7.5.html)所标的两个数相同。可读的 80ED 页源将后两图记作 `Orion80EDFocuser300300.jpg`、`Orion80EDFocuser500476.jpg`。本次能读到 100ED 图说，未取得可交叉核验的该页图片路径和两个分幅的原文件。不要把站方标示大小当实测摘要。建议改为“Company Seven 的 Orion 100ED 资料。80ED 页与 100ED 页给调焦座配图标注的文件大小相同，不能据此认定两款调焦机构相同。” 同查 VIS-067。
+- **图 14 左右 · B2-P015-L005。** [100ED 页](https://www.company7.com/orion/telescopes/orion100EDf9.html)列整镜小图、大图 61,288 与 99,351 字节。调焦座图列 52,574 与 88,227 字节，和 [80ED 页](https://www.company7.com/orion/telescopes/orion80EDf7.5.html)所标的两个数相同。可读的 80ED 页源将后两图记作 `Orion80EDFocuser300300.jpg`、`Orion80EDFocuser500476.jpg`。本次能读到 100ED 图说，未取得可交叉核验的该页图片路径和两个分幅的原文件。不要把站方标示大小当实测摘要。建议改为“Company Seven 的 Orion 100ED 资料。80ED 页与 100ED 页给调焦座配图标注的文件大小相同，不能据此认定两款调焦机构相同。” [另查第 18 帖和四个存档入口](company-seven.md)，同查 VIS-067。
 
 图 27 左已对到菜单内 Sidara 宣传图，图 102 右对到另一篇 RedCat 71 评测。见[图文与署名复查](redcat.md)。
 

@@ -232,6 +232,9 @@ const flags={
   fix:['图源链接待修',r=>!['单址','另核封面'].includes(r.status)],
   written:['另核书面许可',r=>!!r.warning],
   charts:['图内读数',r=>!!r.chart.range],
+  correct:['图注优先复看',r=>r.captions[0]?.issue==='纠正'],
+  whole:['留图另有备选',r=>!!r.captions.length],
+  one:['只留一侧备选',r=>r.captions.length>1],
   edits:['图注已有试读',changed],
   plans:['正文有撤图备选',r=>!!r.ids.length],
   versions:['另有图像版本',r=>!!r.version]
@@ -239,7 +242,7 @@ const flags={
 const index=rows.map(r=>[
   nameOf(r.f),r.file,r.batch,r.archive,r.loc,r.credit,r.by,r.title,refs[r.loc].original,
   refs[r.loc].reading,r.caution,r.keep,...r.links,...r.ids,...r.trial,...r.groups,
-  ...r.parts.flatMap(p=>[p.note,p.ref,terms[p.code].name]),r.chart.range
+  ...r.captions.flatMap(c=>[c.id,c.text,c.basis]),...r.parts.flatMap(p=>[p.note,p.ref,terms[p.code].name]),r.chart.range
 ].join(' ').toLowerCase());
 let current=10,tab=0,part=-1,subset=rows;
 const omitted=new Set();
@@ -517,6 +520,31 @@ function reading(r,root){
   }
   root.append(para('试读和备选均待编辑确认。其余关联见各定位的对读条目。','explain'));
 }
+function captionChoices(r,root){
+  const hasCut=r.captions.length>1;
+  root.append(para(omitted.has(r.f)?'撤图清单已选本图。以下仅供比较保留图片的另一种处理，不会带入本次撤图清单。':
+    '按选片范围比较原图注和备选。图文未写回，许可、署名和版式仍须另核。','explain'));
+  const choices=div('line'),detail=div('section');
+  function pick(i){
+    const c=r.captions[i];
+    part=c.scope==='整幅'?-1:r.parts.findIndex(p=>p.side===c.scope[2]);
+    bounds(r);
+    Array.from(choices.children).forEach((b,j)=>toggle(b,i===j));
+    detail.replaceChildren();
+    detail.append(compare(refs[r.loc].original,c.text,'二稿 · '+r.loc,'备选 · '+c.scope+' · '+c.issue),
+      para(c.note,'facts'),resources([[c.id+'　'+c.basis,c.proof]]));
+    if(c.sources.length)detail.append(para('保留范围　'+c.sources.join('　'),'quiet'));
+    if(r.credit){
+      detail.append(para('二稿原署名　'+refs[r.credit].original),locBar(r.credit));
+    }
+  }
+  if(hasCut){
+    for(const [i,c] of r.captions.entries())choices.append(button(c.scope,()=>pick(i),'partbtn'));
+    root.append(choices);
+  }
+  root.append(detail);
+  pick(0);
+}
 function draw(r){
   const page=el('article'),header=div('line between headrow'),nav=div('jump');
   const info=div('line tool'),where=subset.indexOf(r);
@@ -532,13 +560,14 @@ function draw(r){
     if(omitted.has(r.f))omitted.delete(r.f);
     else omitted.add(r.f);
     updateButtons();
-    if(tab===1)changeTab(1);
+    if(tab===1||tab===3)changeTab(tab);
   },'slim');
   omit.id='omit';
   info.append(create('span','quiet',r.title),link('翻到二稿',pdf(r.page)),omit);
   const note=div('advice'),segment=div('segment'),content=div('');
   note.append(create('b','','核对要点'),r.caution);
   const labels=[r.chart.range?'图内读数':'分幅与出处','正文联读','使用条件'];
+  if(r.captions.length)labels.push('留图备选');
   function changeTab(i){
     if(tab!==i)part=-1;
     tab=i;
@@ -550,7 +579,8 @@ function draw(r){
       else inspectParts(r,content);
       credit(r,content);
     }else if(i===1)reading(r,content);
-    else useTerms(r,content);
+    else if(i===2)useTerms(r,content);
+    else captionChoices(r,content);
   }
   labels.forEach((label,i)=>segment.append(button(label,()=>changeTab(i))));
   page.replaceChildren(header,info,stage(r),note,segment,content);
