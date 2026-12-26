@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [L02 → M01，140 毫米样镜](research/cases/M01-140.md)分辨后焦目标、配对玻璃、具体报价和库存复检。补[四张文字备选表](review/figures/APM-tables.md)，不改变图权。 / Traced the 140 mm prototype and later advertised specifications. Four data tables proposed in lieu of unlicensed figures.
+
 2026-12-26 · [附录一至三](review/screening/annex.md)重建 170 条年表、12 行企业与 18 组版本的出处。81 条 T05 归入 80 个事件，49 处栏界待对图版。 / Reconciled the chronology, entity pointers and product groups. Verify transcription boundaries against the missing PDF.
 
 2026-12-26 · [M01 补例](research/cases/M01-395.md)对读两版合同及 395 零售回忆。区分供设计、工装和属地销售条件，补核博冠七份合同年份、金额与币种。[史实提案](review/screening/history-extra.csv)待审。 / A Model 395 contract comparison and seven Bosma orders, with dated amendments proposed.
