@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [对回 11 幅原图](review/figures/readings.md)。核图 85 和 88 的 28 格、155 毫米同号三图、图 96 尺寸及六幅拼图版位。图 80 和 94 分别有固定量和行次歧义。 / Matched 28 cells, three reports for one serial number, field geometry and six panels. Permissions remain open.
+
 2026-12-26 · ED-02 [联读 29 处，逐项列出替代、撤回与未决项](review/decisions/remaining.md)。可按旧号或新号试读。六段 P1 已列取舍理由，ED-01 仍待跨组和编辑裁定。 / Joined proposals at 515 locations, checked 43 table blocks and kept editorial decisions open.
 
 2026-12-26 · [报价表交叉核对](review/screening/history-updates.md)将 70.9 的两行型号补为 80 ED APO，区分同帖 80 APO 和 80 APO PRO。保留未列随件的限制。 / Resolved the model name across three readings of the same 2022 price post.
