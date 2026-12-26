@@ -2,7 +2,7 @@
 
 [592 条反查表](bibliography.csv) · [来源映射](../../research/editorial/F-9975883fea32.csv) · [旧稿全书号](../../research/editorial/F-868cd35d8e9a.csv) · [图件台账](../figures/rights.csv)
 
-**问题**　第二稿第 142 页说明可以点击题名。现存 [S00 文本](../../research/science/F-bddb7fee13b6.csv)保留题名和域名，未保留点击目标。能否从原表找回查阅入口？以 2026-12-26 公开材料为准。下列结果是供编辑对原 PDF 的候选链接。原 PDF 注释指向不同版本或同页其他位置，均以复核后的记录另行更正。
+**问题**　第二稿第 142 页说明可以点击题名。现存 [S00 文本](../../research/science/F-bddb7fee13b6.csv)保留题名和域名，未保留点击目标。能否从原表找回查阅入口？以 2026-12-26 公开材料为准。取得原件后，已逐一核对 592 个首址及三处续行。见[原页对照](pdf.md)和[18 条重点差异](pdf-links.csv)。
 
 ## 先试一次
 
@@ -18,7 +18,7 @@
 | 151-017、019 | 按 T03 记录分别指 2013-05-17 和 07-16 的交易公告。拟议合并、原协议终止和新协议须区分。 |
 | 152-002、003 | 同名 Meade 8-K。依序按 2009 年 Item 1.01 和 2013 年 Item 2.01 查，不能只引用公司名。 |
 | 153-017 至 019 | 三条锐星中文新闻按页 `p-18-6`、`p-12-6`、`p-24-6` 排列。列表会翻页，须补文章名及发布日期。 |
-| 149-026、151-020、153-001 | 一行各列两址。分别是天虎与光博会、博冠介绍与新闻、锐星中英文介绍。两址都留在表中，待核实际链接。 |
+| 149-026、151-020、153-001 | 一行各列两址。分别是天虎与光博会、博冠介绍与新闻、锐星中英文介绍。两址都留在表中，PDF 均只链首址。 |
 | 154-029 | A/N38 只给天虎首页。核 2023 年随镜报告政策时增引[具体公告](http://www.sky-rover.com/shownew.asp?hqId=819)，[原件比对](../../research/cases/SR-70.md)区分落款日和网页日期。 |
 
 ## 复算与边界
@@ -27,6 +27,6 @@
 2. 若第 `i` 条（从 0 起）能匹配原表第 `n` 行，则所在连续区间起行只可能是 `n−i`。在整节取交集，若调换、漏行或出现不同的可行区间就应停查。表头算第一行。早期评测同时吻合 481–600 和 720–839，120 对网址相同，两套键均留。其后八节依次为 1067–1137、926–956、957–1005、1006–1028、1029–1066、2–66、124–234、397–480。
 3. 574 条单址、14 条靠顺序消歧、3 条并列、1 条首页。每行保留所有同题同域候选行号。仅在比地址时忽略 `#page=` 页锚，原地址照存。406 种地址中仍可能有镜像、同帖异页和检索参数异序，不能当作 406 个独立证人。311 条在别处也有同址。不能按出现次数给证据加权。
 4. 用同一规则反查 [T07 文献](../../research/images/F-d47d957d3b1c.csv)及图源，多址图源按全角分号拆分。294 条涉及 150 个旧稿全书号，45 条涉及 27 份 T07 文献，149 条涉及 86 个图号。只证明网址重合。另 13 幅有独立来源页、10 幅暂无可直接比对的网页。旧稿和第二稿所用材料不同，未匹配项不自动补入书目。
-5. `python -B tools/check_bibliography.py` 离线重算整表。`--csv` 输出重新生成的 CSV。核回原 PDF 时，还要逐项对照链接矩形、页内位置、重定向和实际阅读版本。这里没有批量访问书目中的网址，也没有据书目认定授权。
+5. `python -B tools/check_bibliography.py` 离线重算整表。`--csv` 输出重新生成的 CSV。`python -B tools/check_pdf.py --pdf` 核对原 PDF 链接矩形和页内位置。重定向和实际阅读版本需另查。这里没有批量访问书目中的网址，也没有据书目认定授权。
 
-**English** · Nine uninterrupted source sequences account for all 592 entries at 595 locations. The index preserves both matches for the opening section and flags ambiguous titles, multi-address entries and a homepage. The inferred destinations still need comparison against the annotated PDF.
+**English** · Nine uninterrupted source sequences account for all 592 entries at 595 locations. The index preserves both matches for the opening section and flags ambiguous titles, multi-address entries and a homepage. The first targets match the PDF. Three alternate URLs are present only in the source table.

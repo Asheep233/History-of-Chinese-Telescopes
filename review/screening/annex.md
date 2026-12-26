@@ -2,7 +2,7 @@
 
 [200 行索引](annex.csv) · [离线复核](../../tools/check_annex.py) · [S00](../../research/science/F-bddb7fee13b6.csv) · [第 26、34 页委制协议](../../research/cases/M01-395.md)
 
-2026-12-26。问题是二稿第 119–128 页每行能否回到原表，转成四栏或三栏时有没有把事实放错位置。以下“行”从第一条数据算 1，不含表头。位置号仍按 S00。原 PDF 未随附，**所有栏界问题只在现有合行文本中确认**，请先核图版，勿据此改认定稿印错。清单记录建议，未写回正文或原表。
+2026-12-26。问题是二稿第 119–128 页每行能否回到原表，转成四栏或三栏时有没有把事实放错位置。以下“行”从第一条数据算 1，不含表头。位置号仍按 S00。[原 PDF 逐栏复查](pdf.md)确认 49 处均属合行提取问题，实际页面栏位正确。清单记录建议，未写回正文或原表。
 
 ## 附录一
 
@@ -31,10 +31,10 @@
 
 将[原对照](../../research/editorial/F-7c871b1569af.csv)与 [A 表](../../research/topics/F-2fc90f83c605.csv)的同名字段逐一相核，再逐栏对读 [T07 图像覆盖](../../research/images/F-253f32c79507.csv)。18 组的 27 个子项均可在 [C 表](../../research/topics/F-067de73b32e0.csv)唯一定位。只校验这 27 个键，不能把范围扩大到 C 表另收的同号行。
 
-- K02 在合行文本中仍是四栏。国内线索末尾粘入 Orion ED100 和 Sky-，后半截 Watcher 留在海外版本栏。以三表相同的字段为依据，移回栏界。运行 `python -B tools/check_annex.py --show K02` 验看。另有若干行仅空白不同，保留原书写，待对图版。
+- K02 在合行文本中仍是四栏。国内线索末尾粘入 Orion ED100 和 Sky-，后半截 Watcher 留在海外版本栏。以三表相同的字段为依据，移回栏界。运行 `python -B tools/check_annex.py --show K02` 验看。另有若干行仅空白不同，保留原书写，已按字形起点核过。
 - K11 的原行限 2019 套装。[分项表](../../research/chapters/F-c597807e00cf.csv)还含 2009、2013 年的相关记录。保留两种范围，分开 11a 的早期 107/700 和 11b 的 SST 套装。
 - 分项表按组重算有 15 个已证栏品牌条目和 26 个候选栏条目，组内无交集。它们是旧表原分类下的出现次数，品牌跨组重复。不能当作 41 家厂、全球商标总数或本轮重新确认的代工关系。
 
-`python -B tools/check_annex.py --csv` 仅向标准输出重建索引。无参数运行则与入库文件比较。结构预览独立于史实改句，二者合并时应先核原片段，再调整栏界。若 PDF 提供不同的表头或栏位证据，撤回相应的结构建议。
+`python -B tools/check_annex.py --csv` 仅向标准输出重建索引。无参数运行则与入库文件比较。结构预览独立于史实改句，二者合并时应先核原片段，再调整栏界。保留原件符号的结构化数据见[逐栏对照](pdf-columns.csv)。
 
 **English** · The index traces 170 events, twelve names and eighteen product groups. All 81 rows from T05 map to 80 ledger events. The 49 proposed boundary repairs apply to the transcription only. Product history, corporate control and OEM status need separate evidence.

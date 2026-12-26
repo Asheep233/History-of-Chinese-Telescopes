@@ -147,7 +147,7 @@ def main():
                 print("*" if n in row[4].split("|") else "-", n, s["模块内键"], s["题名"],
                       s["原址"], s["核验记录与限制"])
     count = len({address(u) for row in rows for u in row[6:8] if u})
-    print(f"PASS 595 S00 rows, {len(rows)} references, {count} addresses. PDF targets unverified.")
+    print(f"PASS 595 S00 rows, {len(rows)} references, {count} addresses. See check_pdf.py --pdf for annotation checks.")
 
 
 if __name__ == "__main__":
