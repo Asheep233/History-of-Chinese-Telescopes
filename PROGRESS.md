@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [PR-10 交接](review/handoff.md)记录固定版本、进度去重和两份分支的试合结果。#9 案例与进度能原样保留，未执行合并。草稿的线上检查及验收待维护者。 / A local merge simulation preserves both contributions. The draft still needs workflow clearance and maintainer review.
+
 2026-12-26 · PR-09　[七楼重读](research/cases/L07-review.md)追到三条引用目标。厂方答重、用户问题与厂方减片说明分列。保留 #9 的原始检索和声明，未合入其分支。 / Rechecked the seven posts unique to the earlier selection. The earlier author's search log and attribution remain in #9.
 
 2026-12-26 · [CHECK 逐章补漏](review/screening/batches.md)按 82 批查余下 1,941 处。跨页合读后有 173 条候选，68 处补限制或续文，1,296 处沿用专项，404 处未另立命题。候选待查证。 / 82 batches cover the remaining 1,941 locations. The 173 candidate claims include twelve specification rows and await review.
