@@ -4,6 +4,8 @@
 
 **先看原问题，再决定是否采用新措辞。** 2026-12-26 的 177 条建议分布在 153 处，全部未决。原稿、原问题、独立意见及后补证据各留原位。`SC-` 和 `HI-` 仅标识候选编辑。科学审校交专业人员，版本取舍与最终写回交编辑。[二稿 PDF](../../originals/draft-2.pdf) 与 S00 底本摘要相同。定位以 S00 为准，版面以原件核。
 
+**后续对读**　[未决清单和优先六段](remaining.md)汇入逐段意见、报价与后补改句。下表保留最初的建议号，查现行试读时以[替代表](conflicts.csv)为准。例如 SC-016 已由 OPT-002 更正两款镜子的配对顺序。
+
 ## 八个 P1 编号落在六段
 
 | 第二稿段落 | 问题号 → 建议号 | 改前和改后的关键区别 | 核对入口 |
@@ -13,7 +15,7 @@
 | 080-010 | REV-0022、0143 → SC-044，兼 0089 | 删掉热胀和光焦度变化的固定先后次序。保留铝管缩短 161 μm 算例。感光面相对光学焦点的位移另算 | [温度与参考面](../calculations/S01-T.md) · [间隔项](gaps.md) |
 | 092-014 | REV-0052、0127 → SC-080 | 将“调焦器移动焦面”限定为常规结构移动相机。内对焦、随动光学后组另说 | [Baader BDS-RT，PDF 4](https://www.baader-planetarium.com/en/downloads/dl/file/id/175/product/2859/instruction_manual_for_all_baader_diamond_steeltrack_bds.pdf#page=4) |
 | 093-008 | REV-0053 → SC-081，兼 0054 | 双目和天顶改变光路占用、合焦余量和重心。保留裸镜固定基准的后焦标称 | [MaxBright II，PDF 22](https://www.baader-planetarium.com/media/mageworx/downloads/attachment/file/1614/EN_MaxBright-II-manual_0324.pdf#page=22) |
-| 095-002 | REV-0129 → SC-085，另看 0136、0149 | 去掉“拿尺子”量版面。180 APO PRO 配 0.8 倍减焦镜，取图中最大像高 27.5 mm 加倍。55 mm 只给出场的几何直径 | [点列图与参考点](../../research/cases/SR-180.md) · [图 95 待核](../figures/README.md) |
+| 095-002 | REV-0129 → SC-085，另看 0136、0149 | 去掉“拿尺子”量版面。180 APO PRO 配 0.8 倍减焦镜，取图中最大像高 27.5 mm 加倍。55 mm 只给出场的几何直径 | [点列图与参考点](../../research/cases/SR-180.md) · [图 95 核对](../figures/README.md) |
 
 这里的 017-003 对应 `B2-P017-L003`，依此类推。前两列保留原优先级。部分问题的复核者对严重程度有保留。两对跨专项编号宜各做一次正文改动和一次回归检查。
 

@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · ED-02 [联读 29 处，逐项列出替代、撤回与未决项](review/decisions/remaining.md)。可按旧号或新号试读。六段 P1 已列取舍理由，ED-01 仍待跨组和编辑裁定。 / Joined proposals at 515 locations, checked 43 table blocks and kept editorial decisions open.
+
 2026-12-26 · [报价表交叉核对](review/screening/history-updates.md)将 70.9 的两行型号补为 80 ED APO，区分同帖 80 APO 和 80 APO PRO。保留未列随件的限制。 / Resolved the model name across three readings of the same 2022 price post.
 
 2026-12-26 · [科学增补](review/calculations/addenda.md)核 6D 和 QHY8L 的像元、画幅与厂站原尺寸图。图 107 联动图注、前后群及次页正文，另排只示片数的校样。 / Checked camera sampling against the gallery metadata. The revised reading proof for figure 107 shows element counts without inferred surface shapes.
