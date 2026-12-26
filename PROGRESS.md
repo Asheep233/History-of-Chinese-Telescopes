@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [折射镜复核导读](review/README.md)汇总 L02、L07、M01 的阶段成果，以 70SA 示范从楼号到原句的复查，补[单项研究模板](CONTRIBUTING.md)。公开 Wiki 已能访问，见 [S-C 记录](review/S-C.md)。待专业与编辑审定，未启动第三稿。 / Review guide and template update. The public Wiki is now accessible. All pilots remain open for review.
+
 2026-12-26 · [二稿改文索引](review/decisions/README.md)联查 153 处原段和 177 条候选。新增 `python -B tools/check_roadmap.py`，15 项离线检查均运行成功。 / Exact excerpt previews and separate reviewer inputs. No changes to manuscript or approval records.
 
 2026-12-26 · [42 条史实建议](review/decisions/history-changes.csv)另附[证据键](review/decisions/sources.md)。恢复 2004 年 8 月 10 日第 28 楼的记载，分开 2021 年 4 月 6、7 日两次发帖。 / Historical edits stay separate. Proposed dates still await editorial review.

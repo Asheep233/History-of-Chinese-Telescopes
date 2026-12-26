@@ -25,6 +25,8 @@
 
 **查证据**　[产品记录](data/products.csv) · [海外型号对照](data/models.csv) · [图像出处](data/images.csv) · [149 条审校意见与原文](review/issue-register/scientific-issues.csv)
 
+**跟着查一次**　[从 70SA 原帖追到第 139 页的两处建议](review/README.md) · [二稿六处优先复核段落](review/decisions/README.md)
+
 ### [查看成果总目录，分清主稿、旧版和待核问题 →](docs/library.md)
 
 1,479 份去重资料中，有 719 份可在线阅读。其余 760 份提供索引。专题稿保留当时的判断，审校建议仍需复核。请按[使用条件](research/README.md)引用。
@@ -46,6 +48,8 @@
 <a id="en"></a>
 
 ## English
+
+[Follow an original forum post to two proposed edits in draft two](review/README.md#english) · [Review the priority passages](review/decisions/README.md)
 
 [Claim a task, see a worked example or share the project](docs/participate.md)
 
