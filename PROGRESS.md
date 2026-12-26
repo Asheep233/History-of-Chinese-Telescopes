@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [图证与权利核对](review/figures/README.md)关联 109 对图注和署名，104 个候选及 5 幅绘图。专利图 19 是三幅图、两个角度。 / Matched all caption-credit rows, no image cleared for publication.
+
 2026-12-26 · [S-A 独立比对](review/independent/A-review.md)澄清 S-FPL51 的取整方法，[S01-T 逐面复算](review/independent/T-review.md)核对 27 个值并补充 25 °C 基准。 / Added independent checks, including a 25 °C sensitivity test. No editorial decision.
 
 2026-12-26 · [S01-T，热胀与焦移](review/calculations/S01-T.md)分列轴向、单侧间隙和相对焦移，追到厂方 2025 年设备更新说明。 / Separate thermal effects, reconcile two S-FPL53 editions. Refs [#3](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/3).
