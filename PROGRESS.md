@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [36 幅合成图追到 81 个分幅](review/figures/panels.md)。31 个图库对照、46 个网页对照、4 个待核。图 69 和 70 的内外分幅分别标注。 / Matched 77 panels, kept four unresolved and distinguished repeated photographs from similar views.
+
 2026-12-27 · [七处分图追到三份 PDF](review/figures/manuals.md)。图 97 另标量距图所在页，分列 34 与 36 mm 的原文出处。 / Located seven manual and data-sheet panels, including separate reference planes for the two Esprit accessories.
 
 2026-12-27 · FIG 补证。[31 幅数据图与示意图](review/figures/charts.md)含 56 个图录引文，顺序对回 40 条书目。图 87 零字偏左，八个点的位置与报告相合。以九份原始响应[复核图 30、32 的标称值](review/calculations/addenda.md)。 / Compared the original citations and measurements. Label placement and source values are checked separately.
