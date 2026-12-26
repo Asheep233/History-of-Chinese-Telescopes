@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-02 [两条科学改句及复算](review/calculations/candidate-limits.md)。注明薄正透镜与材料表的适用范围，待独立复核。 / Two proposed changes specify the lens model and the provenance of glass data.
+
 2026-12-26 · [派发记录的图像补查](review/S-C.md)用本地 OCR 读 1,110 个不同输入，复看 7 处宽松命中。未定位 S-C 任务原文，仍等原派发方确认。 / Seven loose OCR matches led to equipment pages and product images. The original assignment remains unresolved.
 
 2026-12-26 · [39 处保留或退回意见](review/decisions/claims.md)逐项补证。第 97 页先列 155、180，第 98 页重复表头后另列 185、203，建议更正此前跳过两行的退回理由。 / Followed up 79 claims, including a repeated table header. All decisions remain open.
