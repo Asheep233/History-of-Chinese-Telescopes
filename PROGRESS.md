@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [39 处保留或退回意见](review/decisions/claims.md)逐项补证。第 97 页先列 155、180，第 98 页重复表头后另列 185、203，建议更正此前跳过两行的退回理由。 / Followed up 79 claims, including a repeated table header. All decisions remain open.
+
 2026-12-26 · [八条史实补句](review/screening/claims-history.csv)分开两宗 61EDPH II 换件、EM31 误差窗口及两种把手，查回附录四条评测或样品入口。 / Traced four sample references and separated two replacement accounts, observation windows and handle functions.
 
 2026-12-26 · [七条科学补句](review/screening/claims-science.csv)处理两处残句、光锥和力臂条件、图 80 与 88 的限定及图 94 的行次。 / Proposed seven clarifications on optical scale, balance, chart labels and sentence endings.
