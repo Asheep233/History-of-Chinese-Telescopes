@@ -5254,7 +5254,7 @@ Ephémérides personnalisés</li>
 			matomoEnabled: false,
 			viewProfiles: true,
 			mapProvider: 'google',
-			mapApiKey: "AIzaSyCPPcDGzqvAcs-UksxolrD-KT1CEd34nIo",
+			mapApiKey: "[REDACTED]_____________________________",
 			pushPublicKey: "BH7jXERAFFXZ8AWnPfoCR7Tij72B4JCer_ptJH-_UO_InIsLpXgUnyX_anTMogtc7ET_7H-C-Ii7IY7pEU_Gg9E",
 			relativeDates: true
 		};
