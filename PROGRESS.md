@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [七条科学补句](review/screening/claims-science.csv)处理两处残句、光锥和力臂条件、图 80 与 88 的限定及图 94 的行次。 / Proposed seven clarifications on optical scale, balance, chart labels and sentence endings.
+
 2026-12-26 · [对回 11 幅原图](review/figures/readings.md)。核图 85 和 88 的 28 格、155 毫米同号三图、图 96 尺寸及六幅拼图版位。图 80 和 94 分别有固定量和行次歧义。 / Matched 28 cells, three reports for one serial number, field geometry and six panels. Permissions remain open.
 
 2026-12-26 · ED-02 [联读 29 处，逐项列出替代、撤回与未决项](review/decisions/remaining.md)。可按旧号或新号试读。六段 P1 已列取舍理由，ED-01 仍待跨组和编辑裁定。 / Joined proposals at 515 locations, checked 43 table blocks and kept editorial decisions open.
