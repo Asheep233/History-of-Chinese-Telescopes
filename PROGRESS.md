@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · M01-04 至 06　[395 条款对照](research/cases/M01-395.md)、[七份合同的差异](research/cases/M01-contract-delta.md)和 [140 版本表](research/cases/M01-140.md)。分清供设计、销售例外、合同和批次。 / Compared two agreements, joined a split PDF row to check seven contracts and distinguished the 140 mm prototype from catalog versions.
+
 2026-12-26 · BASE-02　[独立复核](review/independent/base02.md)逐版查看 fd90aa7 后三个增量。24 项中同意 16 项、保留 4 项、退回 4 项。保留意见原文，待编辑决定。 / Independent comparison of the three increments across 23 passages. Research acceptance and editorial clearance remain separate.
 
 2026-12-26 · L02-04、05　[AT130 测试与出货](research/cases/L02-batches.md)缺批号连接。[两套 140 的逐笔复算](review/figures/APM-tables.md)分别为 2,900 和 3,400 美元，均不含箱，运费、进口费用另记。 / Separated trial and delivery dates, compared the two 140 mm quotes and corrected case inclusion.

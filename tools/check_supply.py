@@ -1,4 +1,6 @@
 """Check the M01 contract references, worked example and seven Bosma orders."""
+import argparse
+from hashlib import sha256
 from decimal import Decimal
 from fractions import Fraction
 
@@ -32,7 +34,32 @@ def provenance():
     print(f"Example only: other sources <= {limit} / {current + limit} = {float(ratio):.2%}")
 
 
-def orders():
+def original_orders():
+    """Join the split row 5 across printed pp. 74 and 75, keeping the other rows separate."""
+    import pymupdf
+
+    path = ROOT / "originals/research/F-1b1eeade522d.pdf"
+    require(sha256(path.read_bytes()).hexdigest() ==
+            "1b1eeade522db91818a8b0e4c1d5da6a5f8139c955588bf58f36e732d0678b0b", "T07-C010")
+    with pymupdf.open(path) as doc:
+        pages = ["".join(doc[i].get_text().split()) for i in (74, 75)]
+    head = "广州博冠光电科技股份有限公司公开转让说明书"
+    require(all(s.startswith(head + str(i)) for i, s in enumerate(pages, 74)), "print pages")
+    require("250万元以上的成品采购合同" in pages[0], "domestic unit context")
+    # The page break splits every column, so a flat concatenation would
+    # attach 合同 to 履行 and put the rest of the name after the date.
+    top = ("5", "销售", "博冠", "Leupold&", "双筒望远", "美元477,040.00", "2012/5/28", "履行")
+    bottom = ("", "合同", "仪器", "Stevens,Inc.李帕德公司", "镜", "", "", "完毕")
+    second = pages[1].removeprefix(head + "75")
+    require(pages[0].endswith("".join(top)) and second.startswith("".join(bottom)), "row 5")
+    return "".join(a + b for a, b in zip(top, bottom)) + second.removeprefix("".join(bottom))
+
+
+def orders(check_pdf=False):
+    original = original_orders() if check_pdf else ""
+    parties = {5: "Leupold&Stevens,Inc.李帕德公司", 10: "昆明腾洋光学仪器有限公司"}
+    parties.update(dict.fromkeys((6, 7, 8), "FujifilmNorthAmericaCorporation富士北美公司"))
+    parties.update(dict.fromkeys((9, 11), "佛山市南海威宏模具制造有限公司"))
     # T07-C010 print pp.74–75, rows 5–11. No matching of purchases to sales.
     values = [(4, 8, "04-07", "USD", "974037.00", "观靶镜"),
               (5, 11, "04-07", "CNY", "3097425.00", "观靶镜"),
@@ -42,6 +69,13 @@ def orders():
               (10, 7, "09-07", "USD", "433245.50", "双筒望远镜"),
               (11, 10, "09-07", "CNY", "2507290.00", "双筒望远镜")]
     for i, (line, no, day, currency, amount, kind) in enumerate(values, 17):
+        if check_pdf:
+            month, date = map(int, day.split("-"))
+            category = "销售" if no < 9 else "采购"
+            unit = "美元" if currency == "USD" else ""
+            token = (f"{no}{category}合同博冠仪器{parties[no]}{kind}{unit}"
+                     f"{Decimal(amount):,.2f}2012/{month}/{date}履行完毕")
+            require(original.count(token) == 1, f"T07-C010 row {no}")
         event = EVENTS[f"T03-E{i}"]
         day = "2012-" + day
         summary = f"{currency} {amount} 已履行"
@@ -59,6 +93,11 @@ def orders():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--pdf", action="store_true", help="check the full original rows with PyMuPDF")
+    args = parser.parse_args()
     provenance()
-    orders()
+    orders(args.pdf)
+    if args.pdf:
+        print("Matched all seven entries in T07-C010 including the split sale.")
     print("PASS 13 references, Meade purchasing example, seven Bosma contracts.")
