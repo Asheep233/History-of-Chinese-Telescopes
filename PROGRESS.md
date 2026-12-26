@@ -23,7 +23,7 @@
 
 2026-12-26 · L02-04、05　[AT130 测试与出货](research/cases/L02-batches.md)缺批号连接。[两套 140 的逐笔复算](review/figures/APM-tables.md)分别为 2,900 和 3,400 美元，均不含箱，运费、进口费用另记。 / Separated trial and delivery dates, compared the two 140 mm quotes and corrected case inclusion.
 
-2026-12-26 · CI-02　[核对 6cf7033 下载和恢复](review/screening/download.md)，主分支工作流成功，2,218 个文件匹配 Git 树，110 个来源的 6,712 个位置复原后逐件核对通过。 / Verified the main-branch run, downloaded tree and every restored member at 6cf7033.
+2026-12-26 · CI-02　按主线更新[重跑公开副本检查](review/screening/download.md)。1539b7e 下载的 2,220 个文件与 Git 树逐一相符，110 份来源恢复后重核 6,712 个位置，仅 21、22、33 各一处使用指定脱敏副本。 / Re-ran all restore checks on the redacted public tree. The three affected members use the designated public digest.
 
 2026-12-26 · [#4 三处摘记及 #9 与 #10 的楼层差集](research/cases/pilot-delta.md)，[价签、批次、139 页六句及八项职责](research/cases/L07-batches.md)。共同 32 楼，只在 #9 有 7 楼，#10 另有 27 楼。未取得支付凭据。 / Compared both forum selections and the two generations without double-counting posts.
 
