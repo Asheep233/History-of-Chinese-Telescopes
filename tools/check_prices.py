@@ -52,7 +52,7 @@ def provenance():
         require(r["提案号"] == key and set(r["依据键"].split("|")) <= keys, key)
         require(TEXT[r["定位ID"]].count(r["原片段"]) == 1, key)
         require(r["提议文字"] and r["提议文字"].count("｜") == r["原片段"].count("｜"), key)
-    require(len(changes) == 30, "price proposals")
+    require(len(changes) == 34, "price proposals")
 
 
 def check_annex():

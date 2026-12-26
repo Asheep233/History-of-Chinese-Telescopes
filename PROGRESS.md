@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · 新增独立复核记录。[七处空档](review/independent/seven-comparison.md)中两处仍有定位偏移，另核[目视与采样](review/independent/visual-result.md)、[目录与图示](review/independent/catalog-result.md)和[价格表](review/independent/prices-first.md)。补入价单税费与广告原页。21 项离线检查通过，编辑裁定另计。 / Four follow-up reviews, two misaligned anchors still open. All 21 offline checks pass. No approval implied.
+
 2026-12-26 · [价格核查](review/screening/prices.md)对读附录 4，追到 Meade 招股书版本差、博冠同份说明书两个毛利率和被改正的 100ED 类比。30 条提案未写回。 / Historical prices, competing filings and rounding checks, pending review.
 
 2026-12-26 · [图件版本](review/figures/versions.md)比对 29 幅候选图片和一份专利原文，另核附录未列的 8 个来源页。12 幅同尺寸异字节，全部图件仍待核权。 / Image bytes and site terms reviewed separately from permission.
