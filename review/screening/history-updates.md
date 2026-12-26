@@ -1,6 +1,6 @@
 # 哪些史实建议需要换掉
 
-[48 条修订候选](history-updates.csv)涉及 44 个位置。25 条接替旧建议，23 条补遗漏。另有两行建议插入表格。另有[三条撤回](withdrawn.csv)。原[史实表](../decisions/history-changes.csv)、[合同和 APM 增补](history-extra.csv)、[科学表](../decisions/science-changes.csv)与[逐段意见](../decisions/second-pass.md)保留。接替关系只供审读，条件、金额和引据仍须编辑确认。
+[49 条修订候选](history-updates.csv)涉及 45 个位置。26 条接替旧建议，23 条补遗漏。另有两行建议插入表格。另有[三条撤回](withdrawn.csv)。原[史实表](../decisions/history-changes.csv)、[合同和 APM 增补](history-extra.csv)、[科学表](../decisions/science-changes.csv)与[逐段意见](../decisions/second-pass.md)保留。接替关系只供审读，条件、金额和引据仍须编辑确认。
 
 ## 合同里的四种日期
 
@@ -43,10 +43,10 @@
 
 ## 保留两条 8×42，补回一条 70SA V4
 
-DIR-001 至 008 取 [K 表](../independent/catalog-input.csv)的可核部分，出处见[锁定来源](../independent/catalog-lock.md)和[后续对读](../independent/catalog-result.md)。
+DIR-001 至 009 取 [K 表](../independent/catalog-input.csv)的可核部分，出处见[锁定来源](../independent/catalog-lock.md)和[后续对读](../independent/catalog-result.md)。
 
 1. [2010 年目录](https://bbs.imufu.cn/thread-134782-1-1.html)的刀锋系列有两处 8×42，保罗和屋脊各一，均有中调说明。折射镜有四个口径六种配置。70 毫米两种镜管都列 L 架。80 毫米仅碳管明列。第 111 页先讲 2022 年价格，下一节须点明回到 2010 年。不要据厂站后来参数图上的包装规格替换旧目录。
-2. [2022 年报价帖](https://bbs.imufu.cn/thread-815103-1-1.html)首发于 7 月 22 日，24 日 15:52 编辑。按裕众段从 70SA V4 到 125 ED APO 复点十二项，附录 07 有十一项。差集 K058 的 4,980 元不能关联到 [2016 年二代开售](../../research/cases/L07-offers.csv)的同额标价。80 ED APO 单列 3,680 元，套装 4,100 元，差 420 元也不能分拆成各附件零售价。
+2. [2022 年报价帖](https://bbs.imufu.cn/thread-815103-1-1.html)首发于 7 月 22 日，24 日 15:52 编辑。按裕众段从 70SA V4 到 125 ED APO 复点十二项，附录 07 有十一项。差集 K058 的 4,980 元不能关联到 [2016 年二代开售](../../research/cases/L07-offers.csv)的同额标价。80 ED APO 单列 3,680 元，套装 4,100 元，差 420 元也不能分拆成各附件零售价。第 70 页 DIR-009 据[同一帖 Q44](price-sources.csv)补全型号，接替 PRC-023，前半句 PRC-022 保留。
 3. [早期旧目录链接](https://www.cloudynights.com/forums/topic/147556-eclipse-asterra-1027ed-refractor/)只能核到网址中的口径和焦比。[50SAW 用户图](https://istarshooter.com/zh/gallery/55656)于 2025-05-02 发布，器材栏和 10 张各 300 秒的记录早于二稿的 2026 年 2 月例子。不能据此定首售日期。
 
 两条[插入建议](insertions.csv)的定位均指原有的下一行。ROW-001 在正文 68SAW 之前另列 [60SA](http://www.sky-rover.com/showproject.asp?ProdNum=331)，与第 140 页配件记录互查。ROW-002 在 70 APO PRO 之前补 70SA V4。保持三列、六列各自的表头。插入只作用于试读，不另造 S00 编号。增行后的跨页、表头、目录及引用仍须排版回归。
