@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [图 10 右侧调焦件及图 13 月面的出处](review/figures/components.md)分别在 C014 第 5、9 页。出版方书面许可提示另查封面、图 08 与 89 的复用。12 幅商品图完成网络、图库和嵌图对读，未放行。 / Verified 19 panel records, nine uses to check against the publication notices and three versions of each of 12 JPEGs. No image clearance.
+
 2026-12-27 · [20 处跨组保留意见](review/decisions/cross-addendum.md)逐项对到试读。第 97 页三段分开记录买方退镜、两种测试方法说法和目视比较。合计 285 处试读，S-C、专业审定及编辑取舍仍待处理。 / Reconciled 27 reservations at 20 locations with the proposed readings. Linked three passages on the Askar 185, keeping contradictory accounts and sample limits visible.
 
 2026-12-27 · [第 45、77、80 页的光学条件](review/calculations/defocus.md)与[三项补句](review/screening/paired-science.csv)。用圆瞳第一零点核对原审校系数。12.07 与 12.08 μm 均可重现，正文 12.1 μm 可留。打算比较同量波前离焦时，F5 移 50 μm 对应 F9 移 162 μm。 / Recomputed the first diffraction zero and matched defocus. Both rounding conventions support 12.1 μm. Three proposed clarifications await review.
