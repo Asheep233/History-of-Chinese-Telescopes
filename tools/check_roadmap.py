@@ -1,0 +1,35 @@
+"""Run the refractor pilot checks offline, without rewriting data or fetching sources."""
+import argparse
+from pathlib import Path
+import subprocess
+import sys
+
+TOOLS = Path(__file__).resolve().parent
+JOBS = (
+    "check", "review_map", "check_cases", "check_changes", "figure_rights",
+    "recompute_a", "verify_a_independent", "thermal_focus", "recompute_b",
+    "verify_b_extra", "recompute_d", "recompute_d_extra", "recompute_archive",
+    "verify_supplement", "locate_sc",
+)
+
+
+def main(verbose):
+    for name in JOBS:
+        # Isolate per-script number contexts and turn on asserts even when the
+        # invoking shell sets PYTHONOPTIMIZE. Only local modules and stdlib.
+        cmd = [sys.executable, "-E", "-B", "-X", "utf8", str(TOOLS / (name + ".py"))]
+        result = subprocess.run(cmd, cwd=TOOLS.parent, stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT, encoding="utf-8")
+        if verbose or result.returncode:
+            print(result.stdout, end="")
+        if result.returncode:
+            raise SystemExit(f"{name} failed ({result.returncode})")
+        summary = [s for s in result.stdout.splitlines() if s.startswith("PASS")]
+        print(name, " / ".join(summary) or "completed")
+    print(f"PASS {len(JOBS)} offline runs. Source readings and editorial approval are separate.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verbose", action="store_true", help="include calculations and search output")
+    main(parser.parse_args().verbose)
