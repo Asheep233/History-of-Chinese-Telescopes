@@ -6,9 +6,9 @@
 
 首次汇总共 309 项，含 8 项已交记录。178 个定位合并 201 条提案、149 条问题和 7 条独立重拆要求，各定位只占一个框。状态以行内勾选和关联讨论为准。尚未指定负责人的条目请先查认领记录。
 
-本次 [#10 增量](../review/README.md)从 9c7c15d 起对照 6cf7033 新基线。原件复核先交 PDF-01、PDF-02 和 FIG 系列。图件勾选指已逐版对照，未授予出版许可。后续补查与审定分别留痕。
+**2026-12-27 增量**　[复核导读](../review/README.md) · [交接与复查](../review/handoff.md)。主线 9ac9327 已勾 9 项，#10 在此基础上交 293 项，合计 302 项。七个空框见下方交接、二稿复核与编辑关口。图件勾选表示已逐版对照，未授予出版许可。
 
-**建议顺序**　维护者先处理 CI-02、BASE-02。研究者先做 L02-03、L07-03 或优先六段。图证与原件追溯可并行。独立复核和编辑批准分开登记。
+**建议顺序**　请原分派人先查 S-C-01，维护者按 PR-10 复核最新提交。编辑可先读[优先六段及图注联动](../review/decisions/priority.md)。后续裁定与勾选分开登记。
 
 **先查再领。** 勾选表示该行所述产物已有记录，不代表合并、科学裁定或出版许可。空框也可能正在做，最新认领以关联 Issue 或 PR 的留言为准。评论不会自动同步到 Markdown。
 
@@ -40,8 +40,8 @@
 
 [认领 #4](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/4) · [原任务](L02.md)
 
-- [x] L02-01　115 mm 三片镜三处楼层已在 #4 留档，来源键 L02-CN514014。
-- [x] L02-02　#10 已扩查 28 个楼层及 8 项报价，含 AT130 与 Meade。复用 L02-posts.csv、L02-prices.csv。
+- [x] L02-01　115 mm 三片镜三处楼层已在 #4 留档，来源键 L02-CN514014。 · [三处摘记](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/4#issuecomment-7695969025)
+- [x] L02-02　#10 已扩查 28 个楼层及 8 项报价，含 AT130 与 Meade。复用 L02-posts.csv、L02-prices.csv。 · [28 个楼层](../research/cases/L02-posts.csv) · [8 项报价](../research/cases/L02-prices.csv)
 - [x] L02-03　对照 #4 三处摘记与 #10 楼层号，交一张对应表，标明转引关系和差异。 · [楼层及转引](../research/cases/pilot-delta.md)
 - [x] L02-04　只查 2015 年 AT130 试镜与销售批次能否对应。交带日期的批次依据，缺证时记录检索边界。 · [2015 至 2016 批次线索](../research/cases/L02-batches.md)
 - [x] L02-05　按 #10 的 APM-prices.csv 复算 140 mm 套装报价，逐笔标币种、税费和附件。生产归属交 M01。 · [逐笔费用](../review/figures/APM-tables.md#l02-05-140-毫米的逐笔费用)
@@ -50,9 +50,9 @@
 
 [认领 #5](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/5) · [原任务](L07.md)
 
-- [x] L07-01　#5 与 #9 已交天虎 70SA（2014–2016）10 个主题及价格附件。
-- [x] L07-02　#10 的 L07-events.csv 已扩至 13 个主题、59 条楼层记录，含 305745、305961、305969。不要重抓全帖。
-- [x] L07-03　按主题号和楼层合并 #9 与 #10 对应关系，只报新增、冲突和未覆盖行。 · [34 处差集](../research/cases/L07-delta.csv) · [对照方法](../research/cases/pilot-delta.md)
+- [x] L07-01　#5 与 #9 已交天虎 70SA（2014–2016）10 个主题及价格附件。 · [交付记录](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/5#issuecomment-7723520479) · [合入稿](../research/cases/L07-70sa-2014-2016.md)
+- [x] L07-02　#10 的 L07-events.csv 已扩至 13 个主题、59 条楼层记录，含 305745、305961、305969。不要重抓全帖。 · [59 条楼层记录](../research/cases/L07-events.csv)
+- [x] L07-03　按主题号和楼层合并 #9 与 #10 对应关系，只报新增、冲突和未覆盖行。 · [合入后 32 处差集](../research/cases/L07-guides.md#分开保留两个版本的楼层统计) · [旧快照 34 处](../research/cases/L07-delta.csv) · [对照方法](../research/cases/pilot-delta.md)
 - [x] L07-04　核 2014 年 6 月预定海报的两档配置及标价；另列可核实付凭证，缺证留空。 · [附件和空留凭证](../research/cases/L07-offers.csv)
 - [x] L07-05　对照 11 月批次和 12 月补发记录，交一张批次关系表，不能关联的分列。 · [批次关系与反证](../research/cases/L07-batches.md)
 - [x] L07-06　将 2016 年 9 月 28 日公告与二稿第 139 页逐句对照。交出厂调校原话、承诺边界和页内位置。设计分工交 M01-03。 · [六句对照](../research/cases/L07-batches.md)
@@ -61,8 +61,8 @@
 
 [认领 #6](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/6) · [原任务](M01.md)
 
-- [x] M01-01　#6 已有六份工程史料摘记，未认领 70SA 主案。
-- [x] M01-02　#10 已交 70SA 八项分工、395 协议对读、博冠合同与 140 mm 样镜调查。
+- [x] M01-01　#6 已有六份工程史料摘记，未认领 70SA 主案。 · [六份摘记](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/6#issuecomment-7772339188)
+- [x] M01-02　#10 已交 70SA 八项分工、395 协议对读、博冠合同与 140 mm 样镜调查。 · [分工](../research/cases/M01-roles.csv) · [395](../research/cases/M01-395.md) · [合同](../research/cases/M01-contract-delta.md) · [样镜](../research/cases/M01-140.md)
 - [x] M01-03　复用 L07-06，按 M01-roles.csv 逐项标明装调、光学计算、设计批准的证据等级，不再抓论坛。 · [八项分工证据等级](../research/cases/L07-batches.md)
 - [x] M01-04　核两版 395 协议的供图与销售例外，交条款号和适用主体对照。 · [两版 395 条款与主体](../research/cases/M01-395.md#m01-04-谁供设计谁能在何处销售)
 - [x] M01-05　复查博冠七笔合同的日期、币种和金额，只交差异清单。 · [七份合同的差异](../research/cases/M01-contract-delta.md)
@@ -73,9 +73,9 @@
 在 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 认领下列子项。查 [#10 复核导读](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/README.md) 和[二稿原件](../originals/draft-2.pdf)。旧记录中的 PDF 缺失是当时状态。已完成[页内定位、栏位与书目](../review/screening/pdf.md)及[逐图对照](../review/figures/plates.md)。
 
 - [x] BASE-01　166 页 PDF 与[原件索引](../inventory/originals.csv)已在主分支。主分支已随 [#12](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/12) 去重 80 对文件，无需叠加备选方案 [#11](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/11)。
-- [x] BASE-02　复核 fd90aa7 之后的三次增量，分别记录合同、附录、样镜是否可接收。不得沿用旧版本审查结论。 · [三个增量的独立复核](../review/independent/base02.md) · [23 处意见](../review/independent/base02-rows.csv)
-- [ ] S-C-01　只向原分派记录追溯，取得任务原文或明确的无记录回复。S00 的 S01–S16、任务 C、SC 编辑号不可直接映射。
-- [ ] S-C-02　依赖 S-C-01。若找到成果，核路径、摘要、责任范围及验收记录；若无从确认，由编辑决定是否重新分派，不推断已完成。
+- [x] BASE-02　复核 fd90aa7 之后的三次增量，分别记录合同、附录、样镜是否可接收。不得沿用旧版本审查结论。 · [三个增量的独立复核](../review/independent/base02.md) · [24 条意见合为 23 处](../review/independent/base02-rows.csv)
+- [ ] S-C-01　只向原分派记录追溯，取得任务原文或明确的无记录回复。S00 的 S01–S16、任务 C、SC 编辑号不可直接映射。 · [追溯范围与待核信息](../review/S-C.md)
+- [ ] S-C-02　依赖 S-C-01。若找到成果，核路径、摘要、责任范围及验收记录；若无从确认，由编辑决定是否重新分派，不推断已完成。 · [查找记录](../review/S-C.md)
 - [x] PDF-01　从 #10 的 592 条文献中提取同名多网址候选，按 PDF 实际链接交差异表，不重建书目。 · [PDF 首址实核](../review/screening/pdf.md) · [18 条差异](../review/screening/pdf-links.csv)
 - [x] PDF-02　按 annex.csv 核第 119 页起年表的 49 处栏界，交定位、栏名和更正值。已有逐段任务只引用结果。 · [逐栏核对](../review/screening/pdf-columns.csv) · [复核方法](../review/screening/pdf.md)
 - [x] H01-01　在 [#1](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/1) 核 H01-ed80.md 所引会刊刊期和页码，区分广告、评测与上市日。 · [两刊两评与商品编号](../research/cases/H01-issues.md)
@@ -521,7 +521,7 @@ ED-01 可先收集意见，最终裁定依赖 BASE-06 和对应独立复核。
 
 先完成[逐段清单](#逐段复核)中的六段 P1，再按页分派。每段单独认领，勿整章占用。
 
-- [ ] ED-01　汇总六段 P1 的独立意见和证据，逐段标注采纳、改写、搁置或驳回及理由。 · [六段建议已列，待 BASE-06 与编辑裁定](../review/decisions/remaining.md)
+- [ ] ED-01　汇总六段 P1 的独立意见和证据，逐段标注采纳、改写、搁置或驳回及理由。 · [六段建议已列，待 BASE-06 与编辑裁定](../review/decisions/remaining.md) · [跨页与选片](../review/decisions/priority.md)
 - [x] ED-02　其余逐段复核返回后，查同段提案冲突、替代关系和未覆盖项，列未决清单。 · [515 处未决索引和 29 处联读](../review/decisions/remaining.md) · [173 条候选复读](../review/screening/assessment.md)
-- [ ] ED-03　按路线图确认 S-C 处置、史实与科学审定、拟用图权及编辑许可；明确可改范围后才启动写回。
-- [ ] ED-04　写回后按定位逐项复查数字、公式、图注和链接，留下前后版本及复核人。
+- [ ] ED-03　按路线图确认 S-C 处置、史实与科学审定、拟用图权及编辑许可；明确可改范围后才启动写回。 · [逐图用途](../review/figures/permissions.md) · [留图方案](../review/figures/retained.md)
+- [ ] ED-04　写回后按定位逐项复查数字、公式、图注和链接，留下前后版本及复核人。 · [写回前试读](../review/decisions/reading.md)

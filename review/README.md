@@ -2,6 +2,8 @@
 
 [路线图](../ROADMAP.md#scope) · [二稿章节](../manuscript/refractors/chapters/README.md) · [科学与史实改文](decisions/README.md) · [图证与授权](figures/README.md) · [English](#english)
 
+**2026 年 12 月 27 日交接**　按[七项待办](handoff.md)查需要补的证据或裁定，先对读[六段优先问题](decisions/priority.md)，再看[按选片范围区分的图注](figures/retained.md)。
+
 **2026 年 12 月 26 日，交编辑复核。** 三个优先问题各有一项有范围的调查。最容易复查的是 70SA 的调节器。2014 年的厂商回复和 2016 年的开售公告都谈到出厂调节。只读 2021 年的回顾，容易把 V3 当成首次。下面可以从原帖追到第 139 页的建议，再看哪些证据还缺。原书未改，第三稿未启动。
 
 [生成离线对读页](decisions/reading.md) · [六段优先意见与其余未决项](decisions/remaining.md) · [按页查建议替代和撤回](decisions/conflicts.csv) · [29 处联读](decisions/linked-edits.csv) · [39 处命题补核](decisions/claims.md) · [173 条候选复读](screening/assessment.md)

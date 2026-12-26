@@ -1,6 +1,29 @@
-# PR-10　两份 70SA 记录与二稿原件
+# PR-10　折射镜篇交接与验收
 
 [总表](../tasks/BOARD.md) · [#9](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/9) · [#10 草稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) · [后续进度](../PROGRESS.md)
+
+## 七项待办与复核入口
+
+**截至 2026-12-27**　[主线总表](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9ac9327b38ebd555bbc14b1bf4a7a2203637b105/tasks/BOARD.md)写的 8 项是初次统计。逐行数，主线已有 9 项。本草稿保留全部 309 个编号和 9 个勾，增加 293 条交付记录，其中 178 处逐段复读、82 批补漏、11 批图件、22 项其他工作。**共 302 项有记录，7 项待办**。勾选只表示有材料可查。二稿和原始档案未改，未启动第三稿。
+
+|编号|由谁接手|交接时核什么|
+|---|---|---|
+|PR-10|仓库维护者|核当前头提交、工作流和 [#9 合入后的楼层差异](../research/cases/L07-guides.md#分开保留两个版本的楼层统计)，登记实际验收版本。可与 S-C 追溯并行。|
+|S-C-01|原分派人或持有原始记录者|核[已检索范围](S-C.md)。补任务原文、日期及来源，或由原分派人明确回复查无记录。公开回复可略去身份、地址等无关信息。|
+|S-C-02|该项负责人及编辑|有交付包则登记路径、摘要、范围和验收依据。经上一步仍无法确认，由编辑记录是否重派。|
+|BASE-06|各组审定人|在 S-C 处置后，沿[72 处交集](decisions/cross-review.csv)逐条核涉及哪些组、各自依据、分歧去向和审定人。|
+|ED-01|编辑与独立复核者|前项完成后对[六段 P1](decisions/priority.md)逐段记录决定和理由。旧意见不覆盖新措辞。|
+|ED-03|编辑及图权负责人|核史实与科学审定、[逐图来源和许可](figures/permissions.md)、[按保留范围区分的图注](figures/retained.md)，明确可写回版本与范围。撤图也要复查文内指代。|
+|ED-04|实际写回者与复核人|在获准版本上改稿并登记前后版本、复核人和结果。按定位查数字、公式、跨页、图注与链接。[内存试读](decisions/reading.md)未覆盖实际改稿和重新分页。|
+
+### 哪个版本经过了什么检查
+
+- [已有的审阅](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10#pullrequestreview-6515393094)关联 fd90aa7。后续提交须另核。
+- [98fe5a0](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/98fe5a0d4c173a40bd789698ddfa96252cdf93ee)在干净检出中通过 51 项离线检查。[该版线上工作流](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52012982355)在 12 月 26 日 UTC 查询时为 `action_required`。请按 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 当前头提交重查，版本不同不可沿用。
+- 交接版另增[总表检查](../tools/check_handoff.py)。在含主线历史的检出中运行 `python -B tools/check_handoff.py --base`，核编号、保留勾选、增量与条目文字。BASE-01 已将去重待合并更新为 #12 合入。下载包可省略 `--base`，核表内 332 个本地目标及其标题或行范围。11 个外部链接仅统计引用，不联网判断可访问性。
+- 全套离线检查用 `python -B tools/check_roadmap.py`。按问题追证据可先读[第 139 页示例](README.md)。离线检查不验证在线权限、专业结论或编辑许可。
+
+**English**　The draft adds 293 delivery records to nine already marked upstream. Seven items remain open. The maintainer can review the current head while the original S-C assignment is traced. Editorial decisions, image permissions and checks on a revised manuscript are still pending.
 
 ## 主线合入 #9 后
 

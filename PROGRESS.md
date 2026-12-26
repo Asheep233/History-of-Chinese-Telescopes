@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [按 9ac9327 交接](review/handoff.md)。逐条比对 309 个编号，保留主线 9 项，补交 293 项，另列 7 项待办。补早期原帖入口，分开列示 #9 合入前后的差集。 / Verified all 309 board IDs. Nine records carried over, 293 added, seven open. Earlier source links and both #9 comparisons are indexed.
+
 2026-12-27 · [六段 P1 和相关选片](review/decisions/priority.md)复核八种组合。对 289 处试读的 328 项建议作 843 次内存顺序与还原检查，未写回，ED-01 和 ED-04 未验收。 / Reviewed six priority passages and eight plate selections. All 843 local trial sequences reversed cleanly. Editorial decisions and checks on a revised manuscript remain open.
 
 2026-12-27 · [52 个图号的留图备选](review/figures/retained.md)另列 5 个单侧方案，与已有图注试读分开。图 14 补查 2022 年论坛第 18 帖和存档目录，仍缺单幅原件。 / Caption alternatives cover 52 figures and five partial cuts. The forum and archive references for figure 14 do not establish a pixel match.
