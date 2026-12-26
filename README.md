@@ -1,5 +1,13 @@
 # 中国望远镜往事
 
+[开工前查任务与认领 · Task board](tasks/BOARD.md) · [逐段复核清单](tasks/REVIEW.md)
+
+**原件下载 · Source files**　[第二稿 PDF](originals/draft-2.pdf) · [全部 1,479 份原件索引](inventory/originals.csv) · [图像版权与授权状态](originals/research/F-ef53ac2209e9.csv) · [按来源查找](research/origins.csv)
+
+在索引中搜索原文件名或文件编号，按 repo_path 打开原件。相同内容只存一份，原归档路径和 SHA-256 见索引。整库下载可用 Code → Download ZIP。公开查阅不代表第三方图片已获转载授权。S-C 独立交付包仍待定位。
+
+[Draft two PDF](originals/draft-2.pdf) · Search the [source index](inventory/originals.csv) by filename or ID and follow repo_path. Third-party rights remain with their owners.
+
 [第一次来？从一支老望远镜查起 · Reader’s guide](docs/wiki/Home.md)
 **History of Chinese Telescopes** · [English](#en)
 

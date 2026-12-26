@@ -1,0 +1,11 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", label="2012年博冠公开披露的采购与出口合同（不是逐单配对）\n来源：2014年公开转让说明书 pp.74–76 / C-N64–65", labelloc=t, fontname="Noto Sans CJK SC", fontsize=16, nodesep=0.4, ranksep=1.1];
+node [shape=box, style=rounded, fontname="Noto Sans CJK SC", fontsize=12]; edge [fontname="Noto Sans CJK SC", fontsize=10];
+T [label="昆明腾洋"] W [label="佛山南海威宏"] B [label="广州博冠仪器\n国际贸易"] F [label="富士北美"] L [label="Leupold & Stevens"] N [label="南京博冠\n高端天文镜生产基地"] P [label="广州博冠股份\n产品设计、内销与品质管理"];
+T -> B [label="2012-09-07 双筒\n250.729万元"];
+W -> B [label="2012-05-28 双筒及观靶镜\n303.8774万元\n2012-04-07 观靶镜 309.7425万元"];
+B -> F [label="2012-09-07 双筒两份\n43.47755万与43.32455万美元\n2012-04-07 观靶镜 97.4037万美元"];
+B -> L [label="2012-05-28 双筒\n47.704万美元"];
+P -> N [style=dashed,label="2013全资化"];
+P -> B [style=dashed,label="2014披露全资、分工"];
+}

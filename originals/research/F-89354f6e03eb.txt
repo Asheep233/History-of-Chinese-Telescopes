@@ -1,0 +1,5564 @@
+<!DOCTYPE html>
+<html lang="fr-FR" dir="ltr">
+	<head>
+		<meta charset="utf-8">
+        
+		<title>Test de la lunette TS Individual ED APO 70/420mm - Les tests - Webastro</title>
+		
+			<!-- Global Site Tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-3274348-2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments)};
+  gtag('js', new Date());
+
+  gtag('config', 'UA-3274348-2',{'site_speed_sample_rate': 10});
+</script>
+
+		
+		
+		
+		
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+	
+	
+		<meta property="og:image" content="https://www.webastro.net/uploads/monthly_2019_02/logo_200.png.7bc328afd7f7d737fd3e6721793c1266.png">
+	
+
+
+	<meta name="twitter:card" content="summary_large_image" />
+
+
+
+
+	
+		
+			
+				<meta property="og:title" content="Test de la lunette TS Individual ED APO 70/420mm">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:type" content="website">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:url" content="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/">
+			
+		
+	
+
+	
+		
+			
+				<meta name="description" content="Test de la lunette TS Individual ED APO 70/420mm http://www.teleskop-express.de/shop/product_info.php/language/en/info/p1151_TS-Individual-ED-APO-70-420mm---2--Crayford---Carbon---Case.html Diamètre : 70 mm Focale : 420 mm f/D : 6 Formule optique : lunette doublet ED traitement multicouche Coulan...">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:description" content="Test de la lunette TS Individual ED APO 70/420mm http://www.teleskop-express.de/shop/product_info.php/language/en/info/p1151_TS-Individual-ED-APO-70-420mm---2--Crayford---Carbon---Case.html Diamètre : 70 mm Focale : 420 mm f/D : 6 Formule optique : lunette doublet ED traitement multicouche Coulan...">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:updated_time" content="2011-04-12T17:06:33Z">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:site_name" content="Webastro">
+			
+		
+	
+
+	
+		
+			
+				<meta property="og:locale" content="fr_FR">
+			
+		
+	
+
+
+	
+		<link rel="canonical" href="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" />
+	
+
+	
+		<link as="style" rel="preload" href="https://www.webastro.net/applications/core/interface/ckeditor/ckeditor/skins/ips/editor.css?t=P1PF" />
+	
+
+<link rel="alternate" type="application/rss+xml" title="Forums" href="https://www.webastro.net/rss/1-forums.xml/" /><link rel="alternate" type="application/rss+xml" title="Calendrier" href="https://www.webastro.net/rss/2-calendrier.xml/" /><link rel="alternate" type="application/rss+xml" title="Noctua" href="https://www.webastro.net/rss/3-noctua.xml/" />
+
+
+
+<link rel="manifest" href="https://www.webastro.net/manifest.webmanifest/">
+<meta name="msapplication-config" content="https://www.webastro.net/browserconfig.xml/">
+<meta name="msapplication-starturl" content="/">
+<meta name="application-name" content="Webastro">
+<meta name="apple-mobile-web-app-title" content="Webastro">
+
+	<meta name="theme-color" content="#000000">
+
+
+
+
+
+
+	
+
+	
+		
+			<link rel="icon" sizes="36x36" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-36x36.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="48x48" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-48x48.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="72x72" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-72x72.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="96x96" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-96x96.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="144x144" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-144x144.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="192x192" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-192x192.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="256x256" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-256x256.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="384x384" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-384x384.png?v=1710668066">
+		
+	
+
+	
+		
+			<link rel="icon" sizes="512x512" href="https://www.webastro.net/uploads/monthly_2019_10/android-chrome-512x512.png?v=1710668066">
+		
+	
+
+	
+		
+			<meta name="msapplication-square70x70logo" content="https://www.webastro.net/uploads/monthly_2019_10/msapplication-square70x70logo.png?v=1710668066"/>
+		
+	
+
+	
+		
+			<meta name="msapplication-TileImage" content="https://www.webastro.net/uploads/monthly_2019_10/msapplication-TileImage.png?v=1710668066"/>
+		
+	
+
+	
+		
+			<meta name="msapplication-square150x150logo" content="https://www.webastro.net/uploads/monthly_2019_10/msapplication-square150x150logo.png?v=1710668066"/>
+		
+	
+
+	
+		
+			<meta name="msapplication-wide310x150logo" content="https://www.webastro.net/uploads/monthly_2019_10/msapplication-wide310x150logo.png?v=1710668066"/>
+		
+	
+
+	
+		
+			<meta name="msapplication-square310x310logo" content="https://www.webastro.net/uploads/monthly_2019_10/msapplication-square310x310logo.png?v=1710668066"/>
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-57x57.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="60x60" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-60x60.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="72x72" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-72x72.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="76x76" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-76x76.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="114x114" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-114x114.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="120x120" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-120x120.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="144x144" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-144x144.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="152x152" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-152x152.png?v=1710668066">
+			
+		
+	
+
+	
+		
+			
+				<link rel="apple-touch-icon" sizes="180x180" href="https://www.webastro.net/uploads/monthly_2019_10/apple-touch-icon-180x180.png?v=1710668066">
+			
+		
+	
+
+
+
+
+
+<link rel="preload" href="//www.webastro.net/applications/core/interface/font/fontawesome-webfont.woff2?v=4.7.0" as="font" crossorigin="anonymous">
+		
+
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/341e4a57816af3ba440d891ca87450ff_framework.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/05e81b71abe4f22d6eb8d1a929494829_responsive.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/20446cf2d164adcc029377cb04d43d17_flags.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/90eb5adf50a8c640f633d47fd7eb1778_core.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/62e269ced0fdab7e30e026f1d30ae516_forums.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/76e62c573090645fb99a15a363d8620e_forums_responsive.css?v=0b9a0afeb61796341727' media='all'>
+
+	<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/ebdea0c6a7dab6d37900b9190d3ac77b_topics.css?v=0b9a0afeb61796341727' media='all'>
+
+
+
+
+
+<link rel='stylesheet' href='https://www.webastro.net/uploads/css_built_29/258adbb6e4f3e83cd3b355f84e3fa002_custom.css?v=0b9a0afeb61796341727' media='all'>
+
+
+
+
+		
+		
+
+	
+	<link rel='shortcut icon' href='https://www.webastro.net/uploads/monthly_2019_10/favicon.ico' type="image/x-icon">
+
+	</head>
+	<body class="ipsApp ipsApp_front ipsJS_none ipsClearfix" data-controller="core.front.core.app"  data-message=""  data-pageapp="forums" data-pagelocation="front" data-pagemodule="forums" data-pagecontroller="topic" data-pageid="78812"   >
+		
+        
+
+        
+
+		<a href="#ipsLayout_mainArea" class="ipsHide" title="Aller au contenu principal de cette page" accesskey="m">Aller au contenu</a>
+		
+		<div id="ipsLayout_header" class="ipsClearfix">
+			<header>
+				<!-- modifwa navigation en haut -->
+              
+<div class='navPosition'> <!-- modifwa -->
+
+	<nav data-controller='core.front.core.navBar' class=' ipsResponsive_showDesktop'>
+		<div class="wanavbar"> <!-- modifwa ajout div wanavbar -->
+      	<div class='ipsNavBar_primary ipsLayout_container '>
+			
+          <ul data-role="primaryNavBar" class='ipsClearfix'>
+				
+
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_104' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net"  data-navItem-id="104" >
+					 
+  <!-- modifwa -->
+                 	 Webastro<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+   
+	     						<li id='elNavSecondary_1051' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Webastro" class="menu_catwa">
+
+  <!-- Ressources --><img src="https://www.webastro.net/images/icones/Menu/webastro_b.png" align="left" class="icon-menu-custom"> 
+
+
+Webastro</li>	
+ <!-- modifwa -->
+		<li  id='elNavSecondary_105' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/webastro/apropos/"  data-navItem-id="105" >
+					 
+  <!-- modifwa -->
+                 	 A propos de Webastro<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_107' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/webastro/bannieres/"  data-navItem-id="107" >
+					 
+  <!-- modifwa -->
+                 	 Bannières et logos<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_108' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/webastro/estivales/"  data-navItem-id="108" >
+					 
+  <!-- modifwa -->
+                 	 Estivales Webastro<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_47' data-role="navBarItem" data-navApp="nexus" data-navExt="Store">
+			
+			
+				<a href="https://www.webastro.net/store/"  data-navItem-id="47" >
+					 
+  <!-- modifwa -->
+                 	 Boutique<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+	
+
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_104' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_104' id='elNavigationMore_104_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_104_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+			
+		
+		
+ <!-- modifwa -->
+		<li class='ipsNavBar_active' data-active id='elNavSecondary_10' data-role="navBarItem" data-navApp="forums" data-navExt="Forums">
+			
+			
+				<a href="https://www.webastro.net/forums/"  data-navItem-id="10" data-navDefault>
+					 
+  <!-- modifwa -->
+                 	 Forums<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_31' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/announcement/5-charte-dutilisation-du-site/"  data-navItem-id="31" >
+					 
+  <!-- modifwa -->
+                 	 Règles<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_32' data-role="navBarItem" data-navApp="core" data-navExt="StaffDirectory">
+			
+			
+				<a href="https://www.webastro.net/staff/"  data-navItem-id="32" >
+					 
+  <!-- modifwa -->
+                 	 Équipe<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_33' data-role="navBarItem" data-navApp="core" data-navExt="OnlineUsers">
+			
+			
+				<a href="https://www.webastro.net/online/"  data-navItem-id="33" >
+					 
+  <!-- modifwa -->
+                 	 Utilisateurs en ligne<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_34' data-role="navBarItem" data-navApp="core" data-navExt="Leaderboard">
+			
+			
+				<a href="https://www.webastro.net/leaderboard/"  data-navItem-id="34" >
+					 
+  <!-- modifwa -->
+                 	 Classement<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_95' data-role="navBarItem" data-navApp="core" data-navExt="Clubs">
+			
+			
+				<a href="https://www.webastro.net/clubs/"  data-navItem-id="95" >
+					 
+  <!-- modifwa -->
+                 	 Clubs<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_137' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/discover/"  data-navItem-id="137" >
+					 
+  <!-- modifwa -->
+                 	 Derniers messages<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+	
+
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_10' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_10' id='elNavigationMore_10_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_10_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_124' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/constellia/"  data-navItem-id="124" >
+					 
+  <!-- modifwa -->
+                 	 Constellia<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_127' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/constellia/mb/0_moi/"  data-navItem-id="127" >
+					 
+  <!-- modifwa -->
+                 	 Ma galerie<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+   
+	     							<li id='elNavSecondary_1281' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Catégories Constellia" class="menu_catwa">
+
+
+ <!-- Constellia --><img src="https://www.webastro.net/images/icones/Menu/constellia_cat.png" align="left" class="icon-menu-custom"> 
+
+  Catégories</li>
+ <!-- modifwa -->
+		<li  id='elNavSecondary_128' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/constellia/concours/"  data-navItem-id="128" >
+					 
+  <!-- modifwa -->
+                 	 Concours<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_130' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/constellia/ciel_profond/"  data-navItem-id="130" >
+					 
+  <!-- modifwa -->
+                 	 Ciel Profond<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_129' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/constellia/planetaire/"  data-navItem-id="129" >
+					 
+  <!-- modifwa -->
+                 	 Planétaire<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_131' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/constellia/paysages/"  data-navItem-id="131" >
+					 
+  <!-- modifwa -->
+                 	 Paysages<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_132' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/constellia/dessin/"  data-navItem-id="132" >
+					 
+  <!-- modifwa -->
+                 	 Astro-dessin<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_124' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_124' id='elNavigationMore_124_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_124_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_37' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/noctua/"  data-navItem-id="37" >
+					 
+  <!-- modifwa -->
+                 	 Noctua<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_125' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/Pages/debuter_astronomie_amateur/"  data-navItem-id="125" >
+					 
+  <!-- modifwa -->
+                 	 Débuter en astronomie<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_133' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/?show=categories"  data-navItem-id="133" >
+					 
+  <!-- modifwa -->
+                 	 Catégories<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+   
+	     							<li id='elNavSecondary_411' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Catégories Noctua" class="menu_catwa">
+Catégories</li>
+ <!-- modifwa -->
+		<li  id='elNavSecondary_41' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/astronomie-amateur/"  data-navItem-id="41" >
+					 
+  <!-- modifwa -->
+                 	 Astronomie amateur<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_42' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/astrophotographie/"  data-navItem-id="42" >
+					 
+  <!-- modifwa -->
+                 	 Astrophotographie<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_139' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/visuel_assiste/"  data-navItem-id="139" >
+					 
+  <!-- modifwa -->
+                 	 Visuel Assisté<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_67' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/observation/"  data-navItem-id="67" >
+					 
+  <!-- modifwa -->
+                 	 Observation<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_68' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/lastro-autrement/"  data-navItem-id="68" >
+					 
+  <!-- modifwa -->
+                 	 L'astro autrement<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_69' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/les-bricoleurs/"  data-navItem-id="69" >
+					 
+  <!-- modifwa -->
+                 	 Les bricoleurs<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_70' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/logiciels/"  data-navItem-id="70" >
+					 
+  <!-- modifwa -->
+                 	 Logiciels<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_71' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/les-diff%C3%A9rents-mat%C3%A9riels/"  data-navItem-id="71" >
+					 
+  <!-- modifwa -->
+                 	 Les différents matériels<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_72' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/tests-de-mat%C3%A9riel-astro/"  data-navItem-id="72" >
+					 
+  <!-- modifwa -->
+                 	 Tests de matériel astro<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_134' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/noctua/la-m%C3%A9diath%C3%A8que/"  data-navItem-id="134" >
+					 
+  <!-- modifwa -->
+                 	 La Médiathèque<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_37' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_37' id='elNavigationMore_37_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_37_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_94' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/communaute/"  data-navItem-id="94" >
+					 
+  <!-- modifwa -->
+                 	 Communauté<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+   
+	     		<li id='elNavSecondary_1001' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Clubs Associations" class="menu_catwa">
+
+  <!-- Associations --><img src="https://www.webastro.net/images/icones/Menu/associations.png" align="left" class="icon-menu-custom"> 
+
+
+Clubs & Associations</li>					
+ <!-- modifwa -->
+		<li  id='elNavSecondary_100' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/communaute/astro_carte/"  data-navItem-id="100" >
+					 
+  <!-- modifwa -->
+                 	 Astro Carte<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_96' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/communaute/clubs/"  data-navItem-id="96" >
+					 
+  <!-- modifwa -->
+                 	 Clubs Astro<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_98' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/communaute/observatoires/"  data-navItem-id="98" >
+					 
+  <!-- modifwa -->
+                 	 Observatoires<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_99' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/communaute/planetariums_musees/"  data-navItem-id="99" >
+					 
+  <!-- modifwa -->
+                 	 Planétariums & Musées<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_97' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/communaute/gites_astro/"  data-navItem-id="97" >
+					 
+  <!-- modifwa -->
+                 	 Gîtes astro<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_29' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/events/1-communaut%C3%A9/"  data-navItem-id="29" >
+					 
+  <!-- modifwa -->
+                 	 Calendrier<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+   
+	     			<li id='elNavSecondary_1011' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Ressources" class="menu_catwa">
+
+  <!-- Ressources --><img src="https://www.webastro.net/images/icones/Menu/ressources.png" align="left" class="icon-menu-custom"> 
+
+
+Ressources</li>				
+ <!-- modifwa -->
+		<li  id='elNavSecondary_101' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/communaute/annuaire/"  data-navItem-id="101" >
+					 
+  <!-- modifwa -->
+                 	 Annuaire de sites<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_11' data-role="navBarItem" data-navApp="downloads" data-navExt="Downloads">
+			
+			
+				<a href="https://www.webastro.net/files/"  data-navItem-id="11" >
+					 
+  <!-- modifwa -->
+                 	 Téléchargements<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_13' data-role="navBarItem" data-navApp="blog" data-navExt="Blogs">
+			
+			
+				<a href="https://www.webastro.net/blogs/"  data-navItem-id="13" >
+					 
+  <!-- modifwa -->
+                 	 Blogs<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_94' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_94' id='elNavigationMore_94_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_94_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_40' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/"  data-navItem-id="40" >
+					 
+  <!-- modifwa -->
+                 	 Grenier<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+   
+	     				<li id='elNavSecondary_1121' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Gestion" class="menu_catwa">
+
+
+
+  <!-- Ressources --><img src="https://www.webastro.net/images/icones/Menu/grenier_gestion_b.png" align="left" class="icon-menu-custom"> 
+Gestion </li>			
+ <!-- modifwa -->
+		<li  id='elNavSecondary_112' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/mes_annonces/"  data-navItem-id="112" >
+					 
+  <!-- modifwa -->
+                 	 Mes annonces<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+   
+	     						<li id='elNavSecondary_1141' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Types d'annonces" class="menu_catwa">
+
+  <!-- Ressources --><img src="https://www.webastro.net/images/icones/Menu/grenier_cat_b.png" align="left" class="icon-menu-custom"> 
+
+
+Types d'annonces</li>	
+ <!-- modifwa -->
+		<li  id='elNavSecondary_114' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/telescope/"  data-navItem-id="114" >
+					 
+  <!-- modifwa -->
+                 	 Tube / Télescope / Lunette<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_115' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/monture/"  data-navItem-id="115" >
+					 
+  <!-- modifwa -->
+                 	 Montures<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_116' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/chercheur/"  data-navItem-id="116" >
+					 
+  <!-- modifwa -->
+                 	 Chercheurs<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_117' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/oculaires/"  data-navItem-id="117" >
+					 
+  <!-- modifwa -->
+                 	 Oculaires / Renvois<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_118' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/filtres/"  data-navItem-id="118" >
+					 
+  <!-- modifwa -->
+                 	 Filtres & Accessoires<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_119' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/camera/"  data-navItem-id="119" >
+					 
+  <!-- modifwa -->
+                 	 Caméras / Appareils-photos<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_120' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/petites_annonces/materiel/autre/"  data-navItem-id="120" >
+					 
+  <!-- modifwa -->
+                 	 Autres<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_40' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_40' id='elNavigationMore_40_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_40_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_56' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/meteo/"  data-navItem-id="56" >
+					 
+  <!-- modifwa -->
+                 	 Météo<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_66' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/"  data-navItem-id="66" >
+					 
+  <!-- modifwa -->
+                 	 Ephémérides<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+   
+	     <li id='elNavSecondary_901' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Ephémérides" class="menu_catwa">
+
+  <!-- Météo infos --><img src="https://www.webastro.net/images/icones/menu_gauche/cccccc/ephes-evenements.png" align="left" class="icon-menu-custom"> 
+
+
+  Ephémérides généraux</li>							
+ <!-- modifwa -->
+		<li  id='elNavSecondary_86' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/soleil/"  data-navItem-id="86" >
+					 
+  <!-- modifwa -->
+                 	 Etat et Prévisions du Soleil<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_93' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/position_iss/"  data-navItem-id="93" >
+					 
+  <!-- modifwa -->
+                 	 Position de l'ISS<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_91' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/parcellaires/"  data-navItem-id="91" >
+					 
+  <!-- modifwa -->
+                 	 Parcellaires: informations sur les objets<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+   
+	     	 <li id='elNavSecondary_901' data-role="navBarItem" data-navApp="cms" data-navExt="Pages" data-navTitle="Ephémérides personnalisés" class="menu_catwa">
+
+  <!-- Météo infos --><img src="https://www.webastro.net/images/icones/menu_gauche/cccccc/ephes-lever.png" align="left" class="icon-menu-custom"> 
+
+
+Ephémérides personnalisés</li>						
+ <!-- modifwa -->
+		<li  id='elNavSecondary_90' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/preparateur_soiree/"  data-navItem-id="90" >
+					 
+  <!-- modifwa -->
+                 	 Préparateur de soirée<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_85' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/evenements/"  data-navItem-id="85" >
+					 
+  <!-- modifwa -->
+                 	 Evénements célestes                                        <span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_88' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/lever_objets/"  data-navItem-id="88" >
+					 
+  <!-- modifwa -->
+                 	 Lever d'objets<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_89' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/ephemerides/calculateurs/"  data-navItem-id="89" >
+					 
+  <!-- modifwa -->
+                 	 Calculateurs<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_66' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_66' id='elNavigationMore_66_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_66_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_103' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/actualites/"  data-navItem-id="103" >
+					 
+  <!-- modifwa -->
+                 	 Actualités<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_147' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/jeux_astronomie/"  data-navItem-id="147" >
+					 
+  <!-- modifwa -->
+                 	 Jeux<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_148' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/emploi_formation_astronomie_spatial/"  data-navItem-id="148" >
+					 
+  <!-- modifwa -->
+                 	 Emploi<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_2' data-role="navBarItem" data-navApp="core" data-navExt="CustomItem">
+			
+			
+				<a href="https://www.webastro.net/discover/"  data-navItem-id="2" >
+					 
+  <!-- modifwa -->
+                 	 Activité<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                   <i class="fa fa-caret-down"></i>
+
+				</a>
+			
+			
+				<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+					
+
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_4' data-role="navBarItem" data-navApp="core" data-navExt="AllActivity">
+			
+			
+				<a href="https://www.webastro.net/discover/"  data-navItem-id="4" >
+					 
+  <!-- modifwa -->
+                 	 Toute l’activité<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_142' data-role="navBarItem" data-navApp="cms" data-navExt="Pages">
+			
+			
+				<a href="https://www.webastro.net/actualites_astro_semaine/"  data-navItem-id="142" >
+					 
+  <!-- modifwa -->
+                 	 Actualités de la semaine<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_8' data-role="navBarItem" data-navApp="core" data-navExt="Search">
+			
+			
+				<a href="https://www.webastro.net/search/"  data-navItem-id="8" >
+					 
+  <!-- modifwa -->
+                 	 Rechercher<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+	
+		
+		
+		
+ <!-- modifwa -->
+		<li  id='elNavSecondary_9' data-role="navBarItem" data-navApp="core" data-navExt="Promoted">
+			
+			
+				<a href="https://www.webastro.net/ourpicks/"  data-navItem-id="9" >
+					 
+  <!-- modifwa -->
+                 	 Nos choix<span class='ipsNavBar_active__identifier'></span>
+                  <!-- modifwa ajout flèche bas sur menus déroulants -->
+                  
+
+				</a>
+			
+			
+		</li>
+	
+	
+
+					<li class='ipsHide' id='elNavigationMore_2' data-role='navMore'>
+						<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_2' id='elNavigationMore_2_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+						<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_2_dropdown_menu' data-role='moreDropdown'></ul>
+					</li>
+				</ul>
+			
+		</li>
+	
+	
+
+				<li class='ipsHide' id='elNavigationMore' data-role='navMore'>
+					<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore' id='elNavigationMore_dropdown'>Plus</a>
+					<ul class='ipsNavBar_secondary ipsHide' data-role='secondaryNavBar'>
+						<li class='ipsHide' id='elNavigationMore_more' data-role='navMore'>
+							<a href='#' data-ipsMenu data-ipsMenu-appendTo='#elNavigationMore_more' id='elNavigationMore_more_dropdown'>Plus <i class='fa fa-caret-down'></i></a>
+							<ul class='ipsHide ipsMenu ipsMenu_auto' id='elNavigationMore_more_dropdown_menu' data-role='moreDropdown'></ul>
+						</li>
+					</ul>
+				</li>
+			</ul>
+			
+		</div>
+       </div>
+	</nav>
+
+  </div>
+				
+                <div class="header-bg"></div>
+<!-- modifwa background -->
+              
+               <!-- modifwa header en colonnes-->
+              <div id="section-head" role="banner" class="logoBlock">
+				<div class="ipsLayout_container ipsClearfix">
+					<div class="grid-columns">
+						<div class="col-sm-4 header_contlogo">
+<div class="header_logowa">
+
+
+<a href='https://www.webastro.net/' id='elLogo' accesskey='1'><img src="https://www.webastro.net/uploads/monthly_2021_01/logo_200.png.8febabeab62207eed2a28bb21e59ab0c.png" alt='Webastro'></a>
+</div>
+                          <div class="header_titre">
+                          <span class="titre_wa">Webastro</span>
+                           <br><span class="titre_wa_desc">La communauté de l'astronomie</span>
+                          </div>
+                      </div>
+						<div class="col-sm-8" style="float:right;margin-top:-70px;">
+
+	<div id="elSearchWrapper">
+		<div id='elSearch' data-controller="core.front.core.quickSearch">
+			<form accept-charset='utf-8' action='//www.webastro.net/search/?do=quicksearch' method='post'>
+                <input type='search' id='elSearchField' placeholder='Rechercher…' name='q' autocomplete='off' aria-label='Rechercher'>
+                <details class='cSearchFilter'>
+                    <summary class='cSearchFilter__text'></summary>
+                    <ul class='cSearchFilter__menu'>
+                        
+                        <li><label><input type="radio" name="type" value="all" ><span class='cSearchFilter__menuText'>N’importe où</span></label></li>
+                        
+                            
+                                <li><label><input type="radio" name="type" value='contextual_{&quot;type&quot;:&quot;forums_topic&quot;,&quot;nodes&quot;:33}' checked><span class='cSearchFilter__menuText'>Ce forum</span></label></li>
+                            
+                                <li><label><input type="radio" name="type" value='contextual_{&quot;type&quot;:&quot;forums_topic&quot;,&quot;item&quot;:78812}' checked><span class='cSearchFilter__menuText'>Ce sujet</span></label></li>
+                            
+                        
+                        
+                            <li><label><input type="radio" name="type" value="forums_topic"><span class='cSearchFilter__menuText'>Sujets</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="downloads_file"><span class='cSearchFilter__menuText'>Fichiers</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="blog_entry"><span class='cSearchFilter__menuText'>Billets</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="nexus_package_item"><span class='cSearchFilter__menuText'>Products</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="calendar_event"><span class='cSearchFilter__menuText'>Évènements</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="cms_pages_pageitem"><span class='cSearchFilter__menuText'>Pages</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="cms_records2"><span class='cSearchFilter__menuText'>Articles</span></label></li>
+                        
+                            <li><label><input type="radio" name="type" value="core_members"><span class='cSearchFilter__menuText'>Membres</span></label></li>
+                        
+                    </ul>
+                </details>
+				<button class='cSearchSubmit' type="submit" aria-label='Rechercher'><i class="fa fa-search"></i></button>
+			</form>
+		</div>
+	</div>
+</div>
+					</div>
+				</div>
+</div>
+			</header>
+          
+          <!-- modifwa déplacement userbar en bas du header-->
+			<div class="ipsLayout_container">
+              
+							
+<div id="navuser_wa">
+
+	<ul id="elUserNav" class="ipsList_inline cSignedOut ipsResponsive_showDesktop">
+		
+        
+		
+        
+        
+            
+            
+	
+
+
+	<li class='cUserNav_icon ipsHide' id='elCart_container'></li>
+	<li class='elUserNav_sep ipsHide' id='elCart_sep'></li>
+
+<li id="elSignInLink">
+                <a href="https://www.webastro.net/login/" data-ipsmenu-closeonclick="false" data-ipsmenu id="elUserSignIn">
+                    Utilisateur existant ? Connexion  <i class="fa fa-caret-down"></i>
+                </a>
+                
+<div id='elUserSignIn_menu' class='ipsMenu ipsMenu_auto ipsHide'>
+	<form accept-charset='utf-8' method='post' action='https://www.webastro.net/login/'>
+		<input type="hidden" name="csrfKey" value="82684748213ce1e41451f0caf184b649">
+		<input type="hidden" name="ref" value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+		<div data-role="loginForm">
+			
+			
+			
+				
+<div class="ipsPad ipsForm ipsForm_vertical">
+	<h4 class="ipsType_sectionHead">Connexion</h4>
+	<br><br>
+	<ul class='ipsList_reset'>
+		<li class="ipsFieldRow ipsFieldRow_noLabel ipsFieldRow_fullWidth">
+			
+			
+          <b><span style="color:red">Par sécurité, vous ne pouvez plus vous connecter qu'avec votre adresse email:</span></b><br /><br />
+          <input type="email" placeholder="Adresse de courriel" name="auth" autocomplete="email">
+			
+		</li>
+		<li class="ipsFieldRow ipsFieldRow_noLabel ipsFieldRow_fullWidth">
+			<input type="password" placeholder="Mot de passe" name="password" autocomplete="current-password">
+		</li>
+		<li class="ipsFieldRow ipsFieldRow_checkbox ipsClearfix">
+			<span class="ipsCustomInput">
+				<input type="checkbox" name="remember_me" id="remember_me_checkbox" value="1" checked aria-checked="true">
+				<span></span>
+			</span>
+			<div class="ipsFieldRow_content">
+				<label class="ipsFieldRow_label" for="remember_me_checkbox">Se souvenir de moi</label>
+				<span class="ipsFieldRow_desc">Non recommandé sur les ordinateurs partagés</span>
+			</div>
+		</li>
+		<li class="ipsFieldRow ipsFieldRow_fullWidth">
+			<button type="submit" name="_processLogin" value="usernamepassword" class="ipsButton ipsButton_primary ipsButton_small" id="elSignIn_submit">Connexion</button>
+			
+				<p class="ipsType_right ipsType_small">
+					
+						<a href='https://www.webastro.net/lostpassword/' data-ipsDialog data-ipsDialog-title='Mot de passe oublié ?'>
+					
+					Mot de passe oublié ?</a>
+				</p>
+			
+		</li>
+	</ul>
+</div>
+			
+		</div>
+	</form>
+</div>
+            </li>
+            
+        
+		
+			<li>
+				
+					<a href="https://www.webastro.net/register/"  id="elRegisterButton" class="ipsButton ipsButton_normal ipsButton_primary">S’inscrire</a>
+				
+			</li>
+		
+	</ul>
+
+  </div>
+							
+<ul class='ipsMobileHamburger ipsList_reset ipsResponsive_hideDesktop'>
+	<li data-ipsDrawer data-ipsDrawer-drawerElem='#elMobileDrawer'>
+		<a href='#'>
+			
+			
+				
+			
+			
+			
+			<i class='fa fa-navicon'></i>
+		</a>
+	</li>
+</ul>
+						
+              
+				
+<ul id='elMobileNav' class='ipsResponsive_hideDesktop' data-controller='core.front.core.mobileNav'>
+	
+		
+			
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+					<li id='elMobileBreadcrumb'>
+						<a href='https://www.webastro.net/forums/forum/33-les-tests/'>
+							<span>Les tests</span>
+						</a>
+					</li>
+				
+				
+			
+				
+				
+			
+		
+	
+	
+  
+     <!-- modifwa ajout sélecteur de thème pour mobile -->
+      
+      <!-- / modifwa ajout sélecteur de thème pour mobile -->
+  
+  
+  
+	
+	<li >
+		<a data-action="defaultStream" href='https://www.webastro.net/discover/'><i class="fa fa-newspaper-o" aria-hidden="true"></i></a>
+	</li>
+
+	
+
+	
+		<li class='ipsJS_show'>
+			<a href='https://www.webastro.net/search/'><i class='fa fa-search'></i></a>
+		</li>
+	
+  <li>
+<ul class='ipsMobileHamburger ipsList_reset ipsResponsive_hideDesktop'>
+	<li data-ipsDrawer data-ipsDrawer-drawerElem='#elMobileDrawer'>
+		<a href='#'>
+			
+			
+				
+			
+			
+			
+			<i class='fa fa-navicon'></i>
+		</a>
+	</li>
+</ul></li>
+</ul>
+              </div>
+              <!-- modifwa déplacement userbar en bas-->
+          
+			
+		</div>
+		<main id="ipsLayout_body" class="ipsLayout_container">
+			<div id="ipsLayout_contentArea">
+				<div id="ipsLayout_contentWrapper">
+					
+<nav class='ipsBreadcrumb ipsBreadcrumb_top ipsFaded_withHover'>
+	
+
+	<ul class='ipsList_inline ipsPos_right'>
+		
+		<li >
+			<a data-action="defaultStream" class='ipsType_light '  href='https://www.webastro.net/discover/'><i class="fa fa-newspaper-o" aria-hidden="true"></i> <span>Toute l’activité</span></a>
+		</li>
+		
+	</ul>
+
+	<ul  id="bcwa" data-role="breadcrumbList">
+		<li>
+			<a title="Accueil" href='https://www.webastro.net/'>
+				<span>Accueil <i class='fa fa-angle-right'></i></span>
+			</a>
+		</li>
+		
+		
+			<li>
+				
+					<a href='https://www.webastro.net/forums/'>
+						<span>Forums <i class='fa fa-angle-right' aria-hidden="true"></i></span>
+					</a>
+				
+			</li>
+		
+			<li>
+				
+					<a href='https://www.webastro.net/forums/forum/5-le-coin-des-observateurs/'>
+						<span>Le coin des observateurs <i class='fa fa-angle-right' aria-hidden="true"></i></span>
+					</a>
+				
+			</li>
+		
+			<li>
+				
+					<a href='https://www.webastro.net/forums/forum/47-le-mat%C3%A9riel/'>
+						<span>Le matériel <i class='fa fa-angle-right' aria-hidden="true"></i></span>
+					</a>
+				
+			</li>
+		
+			<li>
+				
+					<a href='https://www.webastro.net/forums/forum/33-les-tests/'>
+						<span>Les tests <i class='fa fa-angle-right' aria-hidden="true"></i></span>
+					</a>
+				
+			</li>
+		
+			<li>
+				
+					Test de la lunette TS Individual ED APO 70/420mm
+				
+			</li>
+		
+	</ul>
+</nav>
+					
+					<div id="ipsLayout_mainArea">
+                       <!-- modifwa messages d'alerte en bas -->
+                      
+
+
+
+
+
+
+                      
+						
+						
+						
+						
+
+	
+
+
+
+
+						
+
+
+<div class="ipsPageHeader ipsResponsive_pull ipsBox ipsPadding sm:ipsPadding:half ipsMargin_bottom">
+		
+	
+	<div class="ipsFlex ipsFlex-ai:center ipsFlex-fw:wrap ipsGap:4">
+		<div class="ipsFlex-flex:11">
+			<h1 class="ipsType_pageTitle ipsContained_container">
+				
+
+				
+				
+					<span class="ipsType_break ipsContained">
+						<span>Test de la lunette TS Individual ED APO 70/420mm</span>
+					</span>
+				
+			</h1>
+			
+			
+		</div>
+		
+			<div class="ipsFlex-flex:00 ipsType_light">
+				
+				
+<div  class='ipsClearfix ipsRating  ipsRating_veryLarge'>
+	
+	<ul class='ipsRating_collective'>
+		
+			
+				<li class='ipsRating_off'>
+					<i class='fa fa-star'></i>
+				</li>
+			
+		
+			
+				<li class='ipsRating_off'>
+					<i class='fa fa-star'></i>
+				</li>
+			
+		
+			
+				<li class='ipsRating_off'>
+					<i class='fa fa-star'></i>
+				</li>
+			
+		
+			
+				<li class='ipsRating_off'>
+					<i class='fa fa-star'></i>
+				</li>
+			
+		
+			
+				<li class='ipsRating_off'>
+					<i class='fa fa-star'></i>
+				</li>
+			
+		
+	</ul>
+</div>
+			</div>
+		
+	</div>
+	<hr class="ipsHr">
+	<div class="ipsPageHeader__meta ipsFlex ipsFlex-jc:between ipsFlex-ai:center ipsFlex-fw:wrap ipsGap:3">
+		<div class="ipsFlex-flex:11">
+			<div class="ipsPhotoPanel ipsPhotoPanel_mini ipsPhotoPanel_notPhone ipsClearfix">
+				
+
+
+	<a href="https://www.webastro.net/profile/104567-astrotophe/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/104567-astrotophe/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_mini" title="Aller sur le profil de astrotophe">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif' alt='astrotophe' loading="lazy">
+	</a>
+
+				<div>
+					<p class="ipsType_reset ipsType_blendLinks">
+						<span class="ipsType_normal">
+						
+							<strong>Par 
+
+
+<a href='https://www.webastro.net/profile/104567-astrotophe/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/104567-astrotophe/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de astrotophe" class="ipsType_break">astrotophe</a></strong><br>
+							<span class="ipsType_light"><time datetime='2011-04-12T13:13:03Z' title='04/12/11 13:13' data-short='15 a'>12 avril 2011</time> dans <a href="https://www.webastro.net/forums/forum/33-les-tests/">Les tests</a></span>
+						
+						</span>
+					</p>
+				</div>
+			</div>
+		</div>
+		
+			<div class="ipsFlex-flex:01 ipsResponsive_hidePhone">
+				<div class="ipsShareLinks">
+					
+						
+
+
+    <a href='#elShareItem_297061385_menu' id='elShareItem_297061385' data-ipsMenu class='ipsShareButton ipsButton ipsButton_verySmall ipsButton_link ipsButton_link--light'>
+        <span><i class='fa fa-share-alt'></i></span> &nbsp;Partager
+    </a>
+
+    <div class='ipsPadding ipsMenu ipsMenu_normal ipsHide' id='elShareItem_297061385_menu' data-controller="core.front.core.sharelink">
+        
+        
+        <span data-ipsCopy data-ipsCopy-flashmessage>
+            <a href="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" class="ipsButton ipsButton_light ipsButton_small ipsButton_fullWidth" data-role="copyButton" data-clipboard-text="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" data-ipstooltip title='Copy Link to Clipboard'><i class="fa fa-clone"></i> https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/</a>
+        </span>
+        <ul class='ipsShareLinks ipsMargin_top:half'>
+            
+                <li>
+<a href="https://x.com/share?url=https%3A%2F%2Fwww.webastro.net%2Fforums%2Ftopic%2F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%2F" class="cShareLink cShareLink_x" target="_blank" data-role="shareLink" title='Share on X' data-ipsTooltip rel='nofollow noopener'>
+    <i class="fa fa-x"></i>
+</a></li>
+            
+                <li>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.webastro.net%2Fforums%2Ftopic%2F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%2F" class="cShareLink cShareLink_facebook" target="_blank" data-role="shareLink" title='Partager sur Facebook' data-ipsTooltip rel='noopener nofollow'>
+	<i class="fa fa-facebook"></i>
+</a></li>
+            
+                <li>
+<a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.webastro.net%2Fforums%2Ftopic%2F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%2F&amp;title=Test+de+la+lunette+TS+Individual+ED+APO+70%2F420mm" rel="nofollow noopener" class="cShareLink cShareLink_linkedin" target="_blank" data-role="shareLink" title='Partager sur LinkedIn' data-ipsTooltip>
+	<i class="fa fa-linkedin"></i>
+</a></li>
+            
+                <li>
+<a href="https://pinterest.com/pin/create/button/?url=https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/&amp;media=https://www.webastro.net/uploads/monthly_2019_02/logo_200.png.7bc328afd7f7d737fd3e6721793c1266.png" class="cShareLink cShareLink_pinterest" rel="nofollow noopener" target="_blank" data-role="shareLink" title='Partager sur Pinterest' data-ipsTooltip>
+	<i class="fa fa-pinterest"></i>
+</a></li>
+            
+        </ul>
+        
+            <hr class='ipsHr'>
+            <button class='ipsHide ipsButton ipsButton_verySmall ipsButton_light ipsButton_fullWidth ipsMargin_top:half' data-controller='core.front.core.webshare' data-role='webShare' data-webShareTitle='Test de la lunette TS Individual ED APO 70/420mm' data-webShareText='Test de la lunette TS Individual ED APO 70/420mm' data-webShareUrl='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/'>More sharing options...</button>
+        
+    </div>
+
+					
+					
+                    
+
+					
+
+
+
+					
+
+<div data-followApp='forums' data-followArea='topic' data-followID='78812' data-controller='core.front.core.followButton'>
+	
+
+	<a href='https://www.webastro.net/login/' rel="nofollow" class="ipsFollow ipsPos_middle ipsButton ipsButton_light ipsButton_verySmall " data-role="followButton" data-ipsTooltip title='Connectez-vous pour activer le suivi'>
+		<span>Abonnés</span>
+		<span class='ipsCommentCount'>1</span>
+	</a>
+
+</div>
+				</div>
+			</div>
+					
+	</div>
+	
+	
+</div>
+
+
+
+
+
+
+
+
+<div class="ipsClearfix">
+	<ul class="ipsToolList ipsToolList_horizontal ipsClearfix ipsSpacer_both ">
+		
+			<li class="ipsToolList_primaryAction">
+				<span data-controller="forums.front.topic.reply">
+					
+						<a href="#replyForm" rel="nofollow" class="ipsButton ipsButton_important ipsButton_medium ipsButton_fullWidth" data-action="replyToTopic">Répondre à ce sujet</a>
+					
+				</span>
+			</li>
+		
+		
+			<li class="ipsResponsive_hidePhone">
+				
+					<a href="https://www.webastro.net/forums/forum/33-les-tests/?do=add" rel="nofollow" class="ipsButton ipsButton_link ipsButton_medium ipsButton_fullWidth" title="Commencer un nouveau sujet dans ce forum">Commencer un nouveau sujet</a>
+				
+			</li>
+		
+		
+	</ul>
+</div>
+
+<div id="comments" data-controller="core.front.core.commentFeed,forums.front.topic.view, core.front.core.ignoredComments" data-autopoll data-baseurl="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" data-lastpage data-feedid="topic-78812" class="cTopic ipsClear ipsSpacer_top">
+	
+			
+	
+
+	
+
+<div data-controller='core.front.core.recommendedComments' data-url='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/?recommended=comments' class='ipsRecommendedComments ipsHide'>
+	<div data-role="recommendedComments">
+		<h2 class='ipsType_sectionHead ipsType_large ipsType_bold ipsMargin_bottom'>Messages recommandés</h2>
+		
+	</div>
+</div>
+	
+	<div id="elPostFeed" data-role="commentFeed" data-controller="core.front.core.moderation" >
+		<form action="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/?csrfKey=82684748213ce1e41451f0caf184b649&amp;do=multimodComment" method="post" data-ipspageaction data-role="moderationTools">
+			
+			
+				
+
+					
+
+					
+					
+
+
+
+<a id='findComment-1087897'></a>
+<a id='comment-1087897'></a>
+<article  id='elComment_1087897' class='cPost ipsBox ipsResponsive_pull  ipsComment  ipsComment_parent ipsClearfix ipsClear ipsColumns ipsColumns_noSpacing ipsColumns_collapsePhone    '>
+	
+
+	
+
+	<div class='cAuthorPane_mobile ipsResponsive_showPhone'>
+		<div class='cAuthorPane_photo'>
+			<div class='cAuthorPane_photoWrap'>
+				
+
+
+	<a href="https://www.webastro.net/profile/104567-astrotophe/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/104567-astrotophe/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de astrotophe">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif' alt='astrotophe' loading="lazy">
+	</a>
+
+				
+				
+			</div>
+		</div>
+		<div class='cAuthorPane_content'>
+			<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_break ipsType_blendLinks ipsFlex ipsFlex-ai:center'>
+				
+
+
+<a href='https://www.webastro.net/profile/104567-astrotophe/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/104567-astrotophe/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de astrotophe" class="ipsType_break"><span style='color:#a50000'>astrotophe</span></a>
+			</h3>
+			<div class='ipsType_light ipsType_reset'>
+			    <a href='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#findComment-1087897' rel="nofollow" class='ipsType_blendLinks'>Posté <time datetime='2011-04-12T13:13:03Z' title='04/12/11 13:13' data-short='15 a'>12 avril 2011</time></a>
+				
+			</div>
+		</div>
+	</div>
+	<aside class='ipsComment_author cAuthorPane ipsColumn ipsColumn_medium ipsResponsive_hidePhone'>
+		<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_blendLinks ipsType_break'><strong>
+
+
+<a href='https://www.webastro.net/profile/104567-astrotophe/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/104567-astrotophe/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de astrotophe" class="ipsType_break">astrotophe</a></strong>
+			
+		</h3>
+		<ul class='cAuthorPane_info ipsList_reset'>
+			<li data-role='photo' class='cAuthorPane_photo'>
+				<div class='cAuthorPane_photoWrap'>
+					
+
+
+	<a href="https://www.webastro.net/profile/104567-astrotophe/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/104567-astrotophe/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de astrotophe">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif' alt='astrotophe' loading="lazy">
+	</a>
+
+					
+					
+				</div>
+			</li>
+			
+				<li data-role='group'><span style='color:#a50000'>Administrateur</span></li>
+				
+			
+			
+				<li data-role='stats' class='ipsMargin_top'>
+					<ul class="ipsList_reset ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:center ipsGap_row:2 cAuthorPane_stats">
+						<li>
+							
+								<a href="https://www.webastro.net/profile/104567-astrotophe/content/" rel="nofollow" title="12008 messages " data-ipsTooltip class="ipsType_blendLinks">
+							
+								<i class="fa fa-comment"></i> 12k
+							
+								</a>
+							
+						</li>
+						
+					</ul>
+				</li>
+			
+			
+				
+
+	
+	<li data-role='custom-field' class='ipsResponsive_hidePhone ipsType_break'>
+		
+<strong>Résidence:</strong> Limite Allier-Puy de Dôme près de la Creuse
+	</li>
+	
+
+			
+		</ul>
+	</aside>
+	<div class='ipsColumn ipsColumn_fluid ipsMargin:none'>
+		
+
+<div id='comment-1087897_wrap' data-controller='core.front.core.comment' data-commentApp='forums' data-commentType='forums' data-commentID="1087897" data-quoteData='{&quot;userid&quot;:104567,&quot;username&quot;:&quot;astrotophe&quot;,&quot;timestamp&quot;:1302613983,&quot;contentapp&quot;:&quot;forums&quot;,&quot;contenttype&quot;:&quot;forums&quot;,&quot;contentid&quot;:78812,&quot;contentclass&quot;:&quot;forums_Topic&quot;,&quot;contentcommentid&quot;:1087897}' class='ipsComment_content ipsType_medium'>
+
+	<div class='ipsComment_meta ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:between ipsFlex-fd:row-reverse'>
+		<div class='ipsType_light ipsType_reset ipsType_blendLinks ipsComment_toolWrap'>
+			<div class='ipsResponsive_hidePhone ipsComment_badges'>
+				<ul class='ipsList_reset ipsFlex ipsFlex-jc:end ipsFlex-fw:wrap ipsGap:2 ipsGap_row:1'>
+					
+					
+					
+					
+					
+				</ul>
+			</div>
+			<ul class='ipsList_reset ipsComment_tools'>
+				<li>
+					<a href='#elControls_1087897_menu' class='ipsComment_ellipsis' id='elControls_1087897' title='Plus d’options…' data-ipsMenu data-ipsMenu-appendTo='#comment-1087897_wrap'><i class='fa fa-ellipsis-h'></i></a>
+					<ul id='elControls_1087897_menu' class='ipsMenu ipsMenu_narrow ipsHide'>
+						
+						
+                        
+						
+						
+						
+							
+								
+							
+							
+							
+							
+							
+							
+						
+					</ul>
+				</li>
+				
+			</ul>
+		</div>
+
+		<div class='ipsType_reset ipsResponsive_hidePhone'>
+		   
+		   Posté <time datetime='2011-04-12T13:13:03Z' title='04/12/11 13:13' data-short='15 a'>12 avril 2011</time>
+		   
+			
+			<span class='ipsResponsive_hidePhone'>
+				
+					(modifié)
+				
+				
+			</span>
+		</div>
+	</div>
+
+	
+
+    
+
+	<div class='cPost_contentWrap'>
+		
+		<div data-role='commentContent' class='ipsType_normal ipsType_richText ipsPadding_bottom ipsContained' data-controller='core.front.core.lightboxedImages'>
+			
+<div style="text-align:center;">
+<p><strong><span style="font-size:14px;"><span style="color:#FF0000;">Test de la lunette TS Individual ED APO 70/420mm</span></span></strong></p>
+<br><br>
+</div>
+<p></p>
+<p> </p>
+<p></p>
+<div style="text-align:center;"><img src="https://www.webastro.net/uploads/imageproxy/InED70c.jpg.1f7a0d6f0606104bf83ac5583acd6037.jpg" alt="InED70c.jpg"></div>
+<p></p>
+<p></p>
+<p> </p>
+<p><a href="http://www.teleskop-express.de/shop/product_info.php/language/en/info/p1151_TS-Individual-ED-APO-70-420mm---2--Crayford---Carbon---Case.html" rel="external nofollow">http://www.teleskop-express.de/shop/product_info.php/language/en/info/p1151_TS-Individual-ED-APO-70-420mm---2--Crayford---Carbon---Case.html</a></p>
+<p> </p>
+<p>Diamètre : 70 mm</p>
+<p>Focale : 420 mm</p>
+<p>f/D : 6</p>
+<p>Formule optique : lunette doublet ED traitement multicouche</p>
+<p>Coulant : 2"</p>
+<p>Porte oculaire : Crayford avec une plage de mise au point de 8,5 cm </p>
+<p>Poids : environ 2 kg</p>
+<p> </p>
+<p>Description :</p>
+<p>La lunette TS Individual ED APO 70/420 est livrée dans une belle mallette noire, souple mais suffisamment rigide. Le plus drôle, c’est la petite taille de la mallette : 28 x49 cm et 16 cm de hauteur. Il faut dire qu’à l’intérieur, la lunette repliée ne mesure que 31 cm, c’est compact. En plus, dans cette mallette, il y a la possibilité de ranger deux oculaires et un renvoi coudé de 2" sans difficulté.</p>
+<p> </p>
+<p>La lunette en elle-même est belle avec son tube en carbone et son pare-buée rétractable. Le plus impressionnant est le couvercle qui est en métal et qui se visse sur le pare-buée. Aucun risque de chute, il faut faire presque 1,5 tours pour le dévisser. Ce côté-là est bien solide. De l’autre côté (porte-oculaire), le Crayford est de belle facture. Il y a 3 vis de serrage pour le coulant 2", avec un serrage annulaire. La bague d’adaptation au coulant 1.25" est fournie et le serrage est annulaire également mais il ne se fait qu’avec une seule vis. Le porte-oculaire est rotatif, ce qui est bien agréable. Même si je ne l’ai pas testé, je suppose que le porte-oculaire doit être capable de porter une charge assez lourde.</p>
+<p> </p>
+<p></p>
+<div style="text-align:center;"><img src="https://www.webastro.net/uploads/imageproxy/InED70c_seite.jpg.b58e6d5f12a9dfa99f9c97a417c7d8e0.jpg" alt="InED70c_seite.jpg"></div>
+<p></p>
+<p></p>
+<p> </p>
+<p>La fixation de la lunette peut se faire sur un pied photo grâce à ces 2 trous au pas Kodak mais la platine de fixation est également une queue d’aronde au format Vixen. Besoin d’aucune pièce supplémentaire, tout est là pour la fixer.</p>
+<p> </p>
+<p>J’ai acheté en même temps un point rouge ( <a href="http://www.teleskop-express.de/shop/product_info.php/info/p3034_TS-LED-Red-Dot-Finder-Metal-Design-for-Crayford-focusers-with-Sh.html" rel="external nofollow">http://www.teleskop-express.de/shop/product_info.php/info/p3034_TS-LED-Red-Dot-Finder-Metal-Design-for-Crayford-focusers-with-Sh.html</a> ). Il y a 2 trous, bouchés par une vis, sur le porte-oculaire, ce qui permet de mettre le chercheur à droite ou à gauche suivant les préférences ou les disponibilités. Ce point rouge est complètement en métal avec des réglages précis qui se font à la clé 6 pans. Il y a également la possibilité de choisir sa mire. En tout, les différentes mires sont très fines. J’aime bien ce point rouge de part sa solidité et de la finesse de ses mires.</p>
+<p> </p>
+<p>Voici, les oculaires qui ont servi pour le test :</p>
+<p>-	TS WA Erfle 30mm, 68° soit un grossissement de 14x et un champ de 4,85°</p>
+<p>-	Pentax XW 20mm, 70° soit un grossissement de 21x et un champ de 3,33°</p>
+<p>-	Nagler 11mm, 82° soit un grossissement de 38x et un champ de 2,14°</p>
+<p>-	Nagler 5mm, 82° soit un grossissement de 84x et un champ de 0,97°</p>
+<p>-	TS HR Planetary, 60° soit un grossissement de 131x et un champ de 0,45°</p>
+<p> </p>
+<p>Pour commencer, la vision en observation terrestre, car c’est une lunette qui peut également servir à observer la terre et ses habitants. J’ai surtout utilisé le 30mm et le Nag11. L’image est très belle, lumineuse, piquée dans les 2 oculaires. Les différents plans se différencient bien. Le plus impressionnant, c’est la distance minimale qui est de seulement 5 m (cinq mètres, il n’y a pas d’erreur). J’ai pu observer une mouche se baladant sur un pissenlit sans difficulté.</p>
+<p> </p>
+<p>Passons à ce que l’on attend d’une lunette astronomique, l’observation des étoiles et des planètes.</p>
+<p> </p>
+<p>Commençons par l’observation grand champ car c’est le but premier de l’achat de cette lunette. Chaussons l’Erfle 30mm. C’est l’oculaire que j’ai le plus utilisé avec le Nag11. L’image est belle, piquée du centre jusqu’au 3/4 du champ, voir un peu plus. Après les étoiles se déforment à cause d’ un peu d’astigmatisme. Je ne peux pas dire si ce défaut vient de l’oculaire ou de la lunette car on approche des limites du matériel. La Lune ne présente pas de chromatisme sauf à l’extrême bord du champ. Ce n’est pas une zone qui pose des problèmes lors des observations habituelles. </p>
+<p> </p>
+<p>Voici une petite sélection d’objets visités : le double amas devient triple, voire quadruple avec Stock2 et NGC957. M42 se retrouve bien entourée par NGC1980 et NGC1981. Les grandes nébuleuses comme la Rosette n’ont pas pu être abordées car la Lune était bien trop présente lors des essais. La vision de M81 et M82 dans la lunette était tout de même belle : les 2 dans le même champ, certes toutes petites mais des détails commençaient à apparaître malgré la Lune et un ciel un peu voilé.</p>
+<p> </p>
+<p>Avec le Pentax 20mm, l’image est nette et piquée sur tout le champ et avec tous les oculaires de focale plus faible jusqu’au HR Planetary 3,2, l’image est restée belle et piquée. Beaucoup d’objets sont également passés dans ces oculaires, il n’y a pas de chromatisme gênant, à la rigueur visible sur l’extrême bord du champ.</p>
+<p> </p>
+<p>La lunette a également un excellent contraste qui a pu être éprouvé lors d’une occultation d’une étoile de magnitude 4. Avec le Nag11 et un ciel légèrement voilé, la disparition du côté sombre a été suivie sans difficulté et j’ai réussi à voir l’émersion très proche de la Lune du côté illuminé (je n’ai pas vu la sortie immédiate de l’étoile car je ne regardais pas au bon endroit).</p>
+<p> </p>
+<p>Saturne était assez fine dans le HR Planetary 3,2 malgré la turbulence mais elle est très petite. Cette vision est loin d’être désagréable surtout que 2 satellites étaient bien visible.</p>
+<p> </p>
+<p>Un comparatif entre la lunette et le C8 + réducteur de focale a été effectué. Pour le grand champ, il n’y a pas de surprise, la lunette est gagnante vu sa courte focale, les grands objets rentrent mieux. Sur la Lune, le C8 avec un Nag de 5 et la lunette un Nag de 11 pour avoir des grossissements similaires et pour que la Lune rentre entière dans le champ. L’image est belle dans la lunette mais dans le C8, l’image est plus fine et détaillée grâce à son diamètre supérieur. Pas de surprise, les instruments sont bien complémentaires.</p>
+<p> </p>
+<p>En conclusion, c’est une superbe lunette du point de vue esthétique. Elle est légère. Son montage sur une monture ou un pied photo est très facile grâce à sa petite queue d’aronde intégrée. L’image est piquée, contrastée. Son domaine de prédilection est le grand champ pour tous les objets qui ont en général du mal à rentrer dans un télescope. C’est une vue différente sur l’Univers qui nous entoure.</p>
+<p> </p>
+<p>Voici la fin du test en visuel. Je vous ferai part de mes impressions sur la photo quand le beau temps sera revenu.</p>
+
+
+			
+				
+
+<span class='ipsType_reset ipsType_medium ipsType_light' data-excludequote>
+	<strong>Modifié <time datetime='2011-04-12T16:31:17Z' title='04/12/11 16:31' data-short='15 a'>12 avril 2011</time> par astrotophe</strong>
+	
+	
+</span>
+			
+		</div>
+
+		
+			<div class='ipsItemControls'>
+				
+					
+						
+
+	<div data-controller='core.front.core.reaction' class='ipsItemControls_right ipsClearfix '>	
+		<div class='ipsReact ipsPos_right'>
+			
+				
+				<div class='ipsReact_blurb ipsHide' data-role='reactionBlurb'>
+					
+				</div>
+			
+			
+			
+		</div>
+	</div>
+
+					
+				
+				<ul class='ipsComment_controls ipsClearfix ipsItemControls_left' data-role="commentControls">
+					
+						
+						
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1087897' class='ipsJS_show'>
+								<button class='ipsButton ipsButton_light ipsButton_verySmall ipsButton_narrow cMultiQuote ipsHide' data-action='multiQuoteComment' data-ipsTooltip data-ipsQuote-multiQuote data-mqId='mq1087897' title='Multi-citations'><i class='fa fa-plus'></i></button>
+							</li>
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1087897' class='ipsJS_show'>
+								<a href='#' data-action='quoteComment' data-ipsQuote-singleQuote>Citer</a>
+							</li>
+						
+                  
+                  
+                  		<!-- modifwa - Ajout du bouton édition aussi en bas du message --> 
+                  		
+                  		<!-- modifwa -->
+                  
+                  
+						
+						
+												
+					
+					<li class='ipsHide' data-role='commentLoading'>
+						<span class='ipsLoading ipsLoading_tiny ipsLoading_noAnim'></span>
+					</li>
+				</ul>
+			</div>
+		
+
+		
+			
+
+		
+	</div>
+
+	
+    
+</div>
+	</div>
+</article>
+					
+					
+					
+				
+
+					
+
+					
+					
+
+
+
+<a id='findComment-1087904'></a>
+<a id='comment-1087904'></a>
+<article  id='elComment_1087904' class='cPost ipsBox ipsResponsive_pull  ipsComment  ipsComment_parent ipsClearfix ipsClear ipsColumns ipsColumns_noSpacing ipsColumns_collapsePhone    '>
+	
+
+	
+
+	<div class='cAuthorPane_mobile ipsResponsive_showPhone'>
+		<div class='cAuthorPane_photo'>
+			<div class='cAuthorPane_photoWrap'>
+				
+
+
+	<a href="https://www.webastro.net/profile/100466-franck34/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/100466-franck34/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de Franck34">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar2367_3.thumb.gif.d54bb6270500e6900524332e3d4f14cd.gif' alt='Franck34' loading="lazy">
+	</a>
+
+				
+				
+			</div>
+		</div>
+		<div class='cAuthorPane_content'>
+			<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_break ipsType_blendLinks ipsFlex ipsFlex-ai:center'>
+				
+
+
+<a href='https://www.webastro.net/profile/100466-franck34/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/100466-franck34/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de Franck34" class="ipsType_break">Franck34</a>
+			</h3>
+			<div class='ipsType_light ipsType_reset'>
+			    <a href='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#findComment-1087904' rel="nofollow" class='ipsType_blendLinks'>Posté <time datetime='2011-04-12T13:20:07Z' title='04/12/11 13:20' data-short='15 a'>12 avril 2011</time></a>
+				
+			</div>
+		</div>
+	</div>
+	<aside class='ipsComment_author cAuthorPane ipsColumn ipsColumn_medium ipsResponsive_hidePhone'>
+		<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_blendLinks ipsType_break'><strong>
+
+
+<a href='https://www.webastro.net/profile/100466-franck34/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/100466-franck34/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de Franck34" class="ipsType_break">Franck34</a></strong>
+			
+		</h3>
+		<ul class='cAuthorPane_info ipsList_reset'>
+			<li data-role='photo' class='cAuthorPane_photo'>
+				<div class='cAuthorPane_photoWrap'>
+					
+
+
+	<a href="https://www.webastro.net/profile/100466-franck34/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/100466-franck34/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de Franck34">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar2367_3.thumb.gif.d54bb6270500e6900524332e3d4f14cd.gif' alt='Franck34' loading="lazy">
+	</a>
+
+					
+					
+				</div>
+			</li>
+			
+				<li data-role='group'>Users Awaiting Email Confirmation</li>
+				
+			
+			
+				<li data-role='stats' class='ipsMargin_top'>
+					<ul class="ipsList_reset ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:center ipsGap_row:2 cAuthorPane_stats">
+						<li>
+							
+								<a href="https://www.webastro.net/profile/100466-franck34/content/" rel="nofollow" title="8515 messages " data-ipsTooltip class="ipsType_blendLinks">
+							
+								<i class="fa fa-comment"></i> 8.5k
+							
+								</a>
+							
+						</li>
+						
+					</ul>
+				</li>
+			
+			
+				
+
+	
+	<li data-role='custom-field' class='ipsResponsive_hidePhone ipsType_break'>
+		
+<strong>Résidence:</strong> Chili
+	</li>
+	
+
+			
+		</ul>
+	</aside>
+	<div class='ipsColumn ipsColumn_fluid ipsMargin:none'>
+		
+
+<div id='comment-1087904_wrap' data-controller='core.front.core.comment' data-commentApp='forums' data-commentType='forums' data-commentID="1087904" data-quoteData='{&quot;userid&quot;:100466,&quot;username&quot;:&quot;Franck34&quot;,&quot;timestamp&quot;:1302614407,&quot;contentapp&quot;:&quot;forums&quot;,&quot;contenttype&quot;:&quot;forums&quot;,&quot;contentid&quot;:78812,&quot;contentclass&quot;:&quot;forums_Topic&quot;,&quot;contentcommentid&quot;:1087904}' class='ipsComment_content ipsType_medium'>
+
+	<div class='ipsComment_meta ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:between ipsFlex-fd:row-reverse'>
+		<div class='ipsType_light ipsType_reset ipsType_blendLinks ipsComment_toolWrap'>
+			<div class='ipsResponsive_hidePhone ipsComment_badges'>
+				<ul class='ipsList_reset ipsFlex ipsFlex-jc:end ipsFlex-fw:wrap ipsGap:2 ipsGap_row:1'>
+					
+					
+					
+					
+					
+				</ul>
+			</div>
+			<ul class='ipsList_reset ipsComment_tools'>
+				<li>
+					<a href='#elControls_1087904_menu' class='ipsComment_ellipsis' id='elControls_1087904' title='Plus d’options…' data-ipsMenu data-ipsMenu-appendTo='#comment-1087904_wrap'><i class='fa fa-ellipsis-h'></i></a>
+					<ul id='elControls_1087904_menu' class='ipsMenu ipsMenu_narrow ipsHide'>
+						
+						
+                        
+						
+						
+						
+							
+								
+							
+							
+							
+							
+							
+							
+						
+					</ul>
+				</li>
+				
+			</ul>
+		</div>
+
+		<div class='ipsType_reset ipsResponsive_hidePhone'>
+		   
+		   Posté <time datetime='2011-04-12T13:20:07Z' title='04/12/11 13:20' data-short='15 a'>12 avril 2011</time>
+		   
+			
+			<span class='ipsResponsive_hidePhone'>
+				
+				
+			</span>
+		</div>
+	</div>
+
+	
+
+    
+
+	<div class='cPost_contentWrap'>
+		
+		<div data-role='commentContent' class='ipsType_normal ipsType_richText ipsPadding_bottom ipsContained' data-controller='core.front.core.lightboxedImages'>
+			
+<p>Sympa la revue.</p>
+<p>As-tu pris le flattener pour la photo ?</p>
+
+
+			
+		</div>
+
+		
+			<div class='ipsItemControls'>
+				
+					
+						
+
+	<div data-controller='core.front.core.reaction' class='ipsItemControls_right ipsClearfix '>	
+		<div class='ipsReact ipsPos_right'>
+			
+				
+				<div class='ipsReact_blurb ipsHide' data-role='reactionBlurb'>
+					
+				</div>
+			
+			
+			
+		</div>
+	</div>
+
+					
+				
+				<ul class='ipsComment_controls ipsClearfix ipsItemControls_left' data-role="commentControls">
+					
+						
+						
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1087904' class='ipsJS_show'>
+								<button class='ipsButton ipsButton_light ipsButton_verySmall ipsButton_narrow cMultiQuote ipsHide' data-action='multiQuoteComment' data-ipsTooltip data-ipsQuote-multiQuote data-mqId='mq1087904' title='Multi-citations'><i class='fa fa-plus'></i></button>
+							</li>
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1087904' class='ipsJS_show'>
+								<a href='#' data-action='quoteComment' data-ipsQuote-singleQuote>Citer</a>
+							</li>
+						
+                  
+                  
+                  		<!-- modifwa - Ajout du bouton édition aussi en bas du message --> 
+                  		
+                  		<!-- modifwa -->
+                  
+                  
+						
+						
+												
+					
+					<li class='ipsHide' data-role='commentLoading'>
+						<span class='ipsLoading ipsLoading_tiny ipsLoading_noAnim'></span>
+					</li>
+				</ul>
+			</div>
+		
+
+		
+			
+
+		
+	</div>
+
+	
+    
+</div>
+	</div>
+</article>
+					
+					
+					
+				
+
+					
+
+					
+					
+
+
+
+<a id='findComment-1088067'></a>
+<a id='comment-1088067'></a>
+<article  id='elComment_1088067' class='cPost ipsBox ipsResponsive_pull  ipsComment  ipsComment_parent ipsClearfix ipsClear ipsColumns ipsColumns_noSpacing ipsColumns_collapsePhone    '>
+	
+
+	
+
+	<div class='cAuthorPane_mobile ipsResponsive_showPhone'>
+		<div class='cAuthorPane_photo'>
+			<div class='cAuthorPane_photoWrap'>
+				
+
+
+	<a href="https://www.webastro.net/profile/104567-astrotophe/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/104567-astrotophe/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de astrotophe">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif' alt='astrotophe' loading="lazy">
+	</a>
+
+				
+				
+			</div>
+		</div>
+		<div class='cAuthorPane_content'>
+			<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_break ipsType_blendLinks ipsFlex ipsFlex-ai:center'>
+				
+
+
+<a href='https://www.webastro.net/profile/104567-astrotophe/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/104567-astrotophe/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de astrotophe" class="ipsType_break"><span style='color:#a50000'>astrotophe</span></a>
+			</h3>
+			<div class='ipsType_light ipsType_reset'>
+			    <a href='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#findComment-1088067' rel="nofollow" class='ipsType_blendLinks'>Posté <time datetime='2011-04-12T16:33:51Z' title='04/12/11 16:33' data-short='15 a'>12 avril 2011</time></a>
+				
+			</div>
+		</div>
+	</div>
+	<aside class='ipsComment_author cAuthorPane ipsColumn ipsColumn_medium ipsResponsive_hidePhone'>
+		<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_blendLinks ipsType_break'><strong>
+
+
+<a href='https://www.webastro.net/profile/104567-astrotophe/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/104567-astrotophe/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de astrotophe" class="ipsType_break">astrotophe</a></strong>
+			
+		</h3>
+		<ul class='cAuthorPane_info ipsList_reset'>
+			<li data-role='photo' class='cAuthorPane_photo'>
+				<div class='cAuthorPane_photoWrap'>
+					
+
+
+	<a href="https://www.webastro.net/profile/104567-astrotophe/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/104567-astrotophe/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de astrotophe">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif' alt='astrotophe' loading="lazy">
+	</a>
+
+					
+					
+				</div>
+			</li>
+			
+				<li data-role='group'><span style='color:#a50000'>Administrateur</span></li>
+				
+			
+			
+				<li data-role='stats' class='ipsMargin_top'>
+					<ul class="ipsList_reset ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:center ipsGap_row:2 cAuthorPane_stats">
+						<li>
+							
+								<a href="https://www.webastro.net/profile/104567-astrotophe/content/" rel="nofollow" title="12008 messages " data-ipsTooltip class="ipsType_blendLinks">
+							
+								<i class="fa fa-comment"></i> 12k
+							
+								</a>
+							
+						</li>
+						
+					</ul>
+				</li>
+			
+			
+				
+
+	
+	<li data-role='custom-field' class='ipsResponsive_hidePhone ipsType_break'>
+		
+<strong>Résidence:</strong> Limite Allier-Puy de Dôme près de la Creuse
+	</li>
+	
+
+			
+		</ul>
+	</aside>
+	<div class='ipsColumn ipsColumn_fluid ipsMargin:none'>
+		
+
+<div id='comment-1088067_wrap' data-controller='core.front.core.comment' data-commentApp='forums' data-commentType='forums' data-commentID="1088067" data-quoteData='{&quot;userid&quot;:104567,&quot;username&quot;:&quot;astrotophe&quot;,&quot;timestamp&quot;:1302626031,&quot;contentapp&quot;:&quot;forums&quot;,&quot;contenttype&quot;:&quot;forums&quot;,&quot;contentid&quot;:78812,&quot;contentclass&quot;:&quot;forums_Topic&quot;,&quot;contentcommentid&quot;:1088067}' class='ipsComment_content ipsType_medium'>
+
+	<div class='ipsComment_meta ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:between ipsFlex-fd:row-reverse'>
+		<div class='ipsType_light ipsType_reset ipsType_blendLinks ipsComment_toolWrap'>
+			<div class='ipsResponsive_hidePhone ipsComment_badges'>
+				<ul class='ipsList_reset ipsFlex ipsFlex-jc:end ipsFlex-fw:wrap ipsGap:2 ipsGap_row:1'>
+					
+						<li><strong class="ipsBadge ipsBadge_large ipsComment_authorBadge">Auteur</strong></li>
+					
+					
+					
+					
+					
+				</ul>
+			</div>
+			<ul class='ipsList_reset ipsComment_tools'>
+				<li>
+					<a href='#elControls_1088067_menu' class='ipsComment_ellipsis' id='elControls_1088067' title='Plus d’options…' data-ipsMenu data-ipsMenu-appendTo='#comment-1088067_wrap'><i class='fa fa-ellipsis-h'></i></a>
+					<ul id='elControls_1088067_menu' class='ipsMenu ipsMenu_narrow ipsHide'>
+						
+						
+                        
+						
+						
+						
+							
+								
+							
+							
+							
+							
+							
+							
+						
+					</ul>
+				</li>
+				
+			</ul>
+		</div>
+
+		<div class='ipsType_reset ipsResponsive_hidePhone'>
+		   
+		   Posté <time datetime='2011-04-12T16:33:51Z' title='04/12/11 16:33' data-short='15 a'>12 avril 2011</time>
+		   
+			
+			<span class='ipsResponsive_hidePhone'>
+				
+				
+			</span>
+		</div>
+	</div>
+
+	
+
+    
+
+	<div class='cPost_contentWrap'>
+		
+		<div data-role='commentContent' class='ipsType_normal ipsType_richText ipsPadding_bottom ipsContained' data-controller='core.front.core.lightboxedImages'>
+			<p>Oui, j'ai pris le flattener mais je n'ai malheureusement pas encore pu le tester. <img src="https://www.webastro.net/uploads/emoticons/emoticons/confused.gif.9f1b7c182f2f2ce286a87a1c2cbba658.gif" alt=":confused:" data-emoticon="" /></p>
+
+			
+		</div>
+
+		
+			<div class='ipsItemControls'>
+				
+					
+						
+
+	<div data-controller='core.front.core.reaction' class='ipsItemControls_right ipsClearfix '>	
+		<div class='ipsReact ipsPos_right'>
+			
+				
+				<div class='ipsReact_blurb ipsHide' data-role='reactionBlurb'>
+					
+				</div>
+			
+			
+			
+		</div>
+	</div>
+
+					
+				
+				<ul class='ipsComment_controls ipsClearfix ipsItemControls_left' data-role="commentControls">
+					
+						
+						
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1088067' class='ipsJS_show'>
+								<button class='ipsButton ipsButton_light ipsButton_verySmall ipsButton_narrow cMultiQuote ipsHide' data-action='multiQuoteComment' data-ipsTooltip data-ipsQuote-multiQuote data-mqId='mq1088067' title='Multi-citations'><i class='fa fa-plus'></i></button>
+							</li>
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1088067' class='ipsJS_show'>
+								<a href='#' data-action='quoteComment' data-ipsQuote-singleQuote>Citer</a>
+							</li>
+						
+                  
+                  
+                  		<!-- modifwa - Ajout du bouton édition aussi en bas du message --> 
+                  		
+                  		<!-- modifwa -->
+                  
+                  
+						
+						
+												
+					
+					<li class='ipsHide' data-role='commentLoading'>
+						<span class='ipsLoading ipsLoading_tiny ipsLoading_noAnim'></span>
+					</li>
+				</ul>
+			</div>
+		
+
+		
+			
+
+		
+	</div>
+
+	
+    
+</div>
+	</div>
+</article>
+					
+					
+					
+				
+
+					
+
+					
+					
+
+
+
+<a id='findComment-1088100'></a>
+<a id='comment-1088100'></a>
+<article  id='elComment_1088100' class='cPost ipsBox ipsResponsive_pull  ipsComment  ipsComment_parent ipsClearfix ipsClear ipsColumns ipsColumns_noSpacing ipsColumns_collapsePhone    '>
+	
+
+	
+
+	<div class='cAuthorPane_mobile ipsResponsive_showPhone'>
+		<div class='cAuthorPane_photo'>
+			<div class='cAuthorPane_photoWrap'>
+				
+
+
+	<a href="https://www.webastro.net/profile/103766-zaurel/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/103766-zaurel/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de zaurel">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6124_29.thumb.gif.0a37433535a2583903b6b74655096a79.gif' alt='zaurel' loading="lazy">
+	</a>
+
+				
+				
+			</div>
+		</div>
+		<div class='cAuthorPane_content'>
+			<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_break ipsType_blendLinks ipsFlex ipsFlex-ai:center'>
+				
+
+
+<a href='https://www.webastro.net/profile/103766-zaurel/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/103766-zaurel/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de zaurel" class="ipsType_break"><span style='color:#1a74c8'>zaurel</span></a>
+			</h3>
+			<div class='ipsType_light ipsType_reset'>
+			    <a href='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#findComment-1088100' rel="nofollow" class='ipsType_blendLinks'>Posté <time datetime='2011-04-12T17:06:33Z' title='04/12/11 17:06' data-short='15 a'>12 avril 2011</time></a>
+				
+			</div>
+		</div>
+	</div>
+	<aside class='ipsComment_author cAuthorPane ipsColumn ipsColumn_medium ipsResponsive_hidePhone'>
+		<h3 class='ipsType_sectionHead cAuthorPane_author ipsType_blendLinks ipsType_break'><strong>
+
+
+<a href='https://www.webastro.net/profile/103766-zaurel/' rel="nofollow" data-ipsHover data-ipsHover-width='370' data-ipsHover-target='https://www.webastro.net/profile/103766-zaurel/?do=hovercard&amp;referrer=https%253A%252F%252Fwww.webastro.net%252Fforums%252Ftopic%252F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%252F' title="Aller sur le profil de zaurel" class="ipsType_break">zaurel</a></strong>
+			
+		</h3>
+		<ul class='cAuthorPane_info ipsList_reset'>
+			<li data-role='photo' class='cAuthorPane_photo'>
+				<div class='cAuthorPane_photoWrap'>
+					
+
+
+	<a href="https://www.webastro.net/profile/103766-zaurel/" rel="nofollow" data-ipsHover data-ipsHover-width="370" data-ipsHover-target="https://www.webastro.net/profile/103766-zaurel/?do=hovercard" class="ipsUserPhoto ipsUserPhoto_large" title="Aller sur le profil de zaurel">
+		<img src='https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6124_29.thumb.gif.0a37433535a2583903b6b74655096a79.gif' alt='zaurel' loading="lazy">
+	</a>
+
+					
+					
+				</div>
+			</li>
+			
+				<li data-role='group'><span style='color:#1a74c8'>Membre association</span></li>
+				
+			
+			
+				<li data-role='stats' class='ipsMargin_top'>
+					<ul class="ipsList_reset ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:center ipsGap_row:2 cAuthorPane_stats">
+						<li>
+							
+								<a href="https://www.webastro.net/profile/103766-zaurel/content/" rel="nofollow" title="4984 messages " data-ipsTooltip class="ipsType_blendLinks">
+							
+								<i class="fa fa-comment"></i> 5k
+							
+								</a>
+							
+						</li>
+						
+					</ul>
+				</li>
+			
+			
+				
+
+	
+	<li data-role='custom-field' class='ipsResponsive_hidePhone ipsType_break'>
+		
+<strong>Résidence:</strong> Larequille, Allier
+	</li>
+	
+
+			
+		</ul>
+	</aside>
+	<div class='ipsColumn ipsColumn_fluid ipsMargin:none'>
+		
+
+<div id='comment-1088100_wrap' data-controller='core.front.core.comment' data-commentApp='forums' data-commentType='forums' data-commentID="1088100" data-quoteData='{&quot;userid&quot;:103766,&quot;username&quot;:&quot;zaurel&quot;,&quot;timestamp&quot;:1302627993,&quot;contentapp&quot;:&quot;forums&quot;,&quot;contenttype&quot;:&quot;forums&quot;,&quot;contentid&quot;:78812,&quot;contentclass&quot;:&quot;forums_Topic&quot;,&quot;contentcommentid&quot;:1088100}' class='ipsComment_content ipsType_medium'>
+
+	<div class='ipsComment_meta ipsType_light ipsFlex ipsFlex-ai:center ipsFlex-jc:between ipsFlex-fd:row-reverse'>
+		<div class='ipsType_light ipsType_reset ipsType_blendLinks ipsComment_toolWrap'>
+			<div class='ipsResponsive_hidePhone ipsComment_badges'>
+				<ul class='ipsList_reset ipsFlex ipsFlex-jc:end ipsFlex-fw:wrap ipsGap:2 ipsGap_row:1'>
+					
+					
+					
+					
+					
+				</ul>
+			</div>
+			<ul class='ipsList_reset ipsComment_tools'>
+				<li>
+					<a href='#elControls_1088100_menu' class='ipsComment_ellipsis' id='elControls_1088100' title='Plus d’options…' data-ipsMenu data-ipsMenu-appendTo='#comment-1088100_wrap'><i class='fa fa-ellipsis-h'></i></a>
+					<ul id='elControls_1088100_menu' class='ipsMenu ipsMenu_narrow ipsHide'>
+						
+						
+                        
+						
+						
+						
+							
+								
+							
+							
+							
+							
+							
+							
+						
+					</ul>
+				</li>
+				
+			</ul>
+		</div>
+
+		<div class='ipsType_reset ipsResponsive_hidePhone'>
+		   
+		   Posté <time datetime='2011-04-12T17:06:33Z' title='04/12/11 17:06' data-short='15 a'>12 avril 2011</time>
+		   
+			
+			<span class='ipsResponsive_hidePhone'>
+				
+				
+			</span>
+		</div>
+	</div>
+
+	
+
+    
+
+	<div class='cPost_contentWrap'>
+		
+		<div data-role='commentContent' class='ipsType_normal ipsType_richText ipsPadding_bottom ipsContained' data-controller='core.front.core.lightboxedImages'>
+			
+<p>Je confirme: excellent instrument, qui présente une image piquée et un contraste étonnant, aussi bien en observation terrestre qu'en astro.</p>
+<p>L'instrument idéal pour voyager léger (très léger!) et se faire plaisir sur le ciel et sur Terre!<img src="https://www.webastro.net/uploads/emoticons/emoticons/smile.gif.9e58e9c75992a4faae90c963aaa33ea5.gif" alt=":)" data-emoticon="" /></p>
+
+
+			
+		</div>
+
+		
+			<div class='ipsItemControls'>
+				
+					
+						
+
+	<div data-controller='core.front.core.reaction' class='ipsItemControls_right ipsClearfix '>	
+		<div class='ipsReact ipsPos_right'>
+			
+				
+				<div class='ipsReact_blurb ipsHide' data-role='reactionBlurb'>
+					
+				</div>
+			
+			
+			
+		</div>
+	</div>
+
+					
+				
+				<ul class='ipsComment_controls ipsClearfix ipsItemControls_left' data-role="commentControls">
+					
+						
+						
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1088100' class='ipsJS_show'>
+								<button class='ipsButton ipsButton_light ipsButton_verySmall ipsButton_narrow cMultiQuote ipsHide' data-action='multiQuoteComment' data-ipsTooltip data-ipsQuote-multiQuote data-mqId='mq1088100' title='Multi-citations'><i class='fa fa-plus'></i></button>
+							</li>
+							<li data-ipsQuote-editor='topic_comment' data-ipsQuote-target='#comment-1088100' class='ipsJS_show'>
+								<a href='#' data-action='quoteComment' data-ipsQuote-singleQuote>Citer</a>
+							</li>
+						
+                  
+                  
+                  		<!-- modifwa - Ajout du bouton édition aussi en bas du message --> 
+                  		
+                  		<!-- modifwa -->
+                  
+                  
+						
+						
+												
+					
+					<li class='ipsHide' data-role='commentLoading'>
+						<span class='ipsLoading ipsLoading_tiny ipsLoading_noAnim'></span>
+					</li>
+				</ul>
+			</div>
+		
+
+		
+	</div>
+
+	
+    
+</div>
+	</div>
+</article>
+					
+					
+					
+				
+			
+			
+<input type="hidden" name="csrfKey" value="82684748213ce1e41451f0caf184b649" />
+
+
+		</form>
+	</div>
+
+	
+	
+	
+	
+	
+		<a id="replyForm"></a>
+	<div data-role="replyArea" class="cTopicPostArea ipsBox ipsResponsive_pull ipsPadding  ipsSpacer_top" >
+			
+				
+				
+      
+      			<!-- modifwa controle de droit de poster -->
+                <div id="replywa">
+
+	
+		<div class='ipsPadding_bottom ipsBorder_bottom ipsMargin_bottom cGuestTeaser'>
+			<h2 class='ipsType_pageTitle'>Rejoignez la conversation !</h2>
+			<p class='ipsType_normal ipsType_reset'>
+	
+				
+					Vous pouvez répondre maintenant et vous inscrire plus tard.
+				
+				Si vous avez un compte, <a href='https://www.webastro.net/index.php?app=core&module=system&controller=login' data-ipsDialog data-ipsDialog-size='medium' data-ipsDialog-title='Sign In Now'>connectez-vous</a> pour poster avec votre compte.
+				
+			</p>
+	
+		</div>
+	
+
+
+<form accept-charset='utf-8' class="ipsForm ipsForm_vertical" action="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" method="post" enctype="multipart/form-data">
+	<input type="hidden" name="commentform_78812_submitted" value="1">
+	
+		<input type="hidden" name="csrfKey" value="82684748213ce1e41451f0caf184b649">
+	
+		<input type="hidden" name="_contentReply" value="1">
+	
+		<input type="hidden" name="captcha_field" value="1">
+	
+	
+		<input type="hidden" name="MAX_FILE_SIZE" value="7340032">
+		<input type="hidden" name="plupload" value="1d309ef196acab4afb10d565e9f4af50">
+	
+	<div class='ipsComposeArea ipsComposeArea_withPhoto ipsClearfix ipsContained'>
+		<div data-role='whosTyping' class='ipsHide ipsMargin_bottom'></div>
+		<div class='ipsPos_left ipsResponsive_hidePhone ipsResponsive_block'>
+
+	<span class='ipsUserPhoto ipsUserPhoto_small '>
+		<img src='https://www.webastro.net/uploads/set_resources_29/84c1e40ea0e759e3f1505eb1788ddf3c_default_photo.png' alt='Invité' loading="lazy">
+	</span>
+</div>
+		<div class='ipsComposeArea_editor'>
+			
+				
+					
+				
+					
+						<ul class='ipsForm ipsForm_horizontal ipsMargin_bottom:half' data-ipsEditor-toolList>
+							<li class='ipsFieldRow ipsFieldRow_fullWidth'>
+								
+
+
+	<input
+		type="email"
+		name="guest_email"
+        
+		id="elInput_guest_email"
+		aria-required='true'
+		
+		
+		
+		placeholder='Enter your email address (this is not shown to other users)'
+		
+		autocomplete="email"
+	>
+	
+	
+	
+
+								
+							</li>
+						</ul>
+					
+				
+					
+				
+			
+			
+				
+					
+						
+							
+						
+						
+
+<div class='ipsType_normal ipsType_richText ipsType_break' data-ipsEditor data-ipsEditor-controller="https://www.webastro.net/index.php?app=core&amp;module=system&amp;controller=editor" data-ipsEditor-minimized  data-ipsEditor-toolbars='{&quot;desktop&quot;:[{&quot;name&quot;:&quot;row1&quot;,&quot;items&quot;:[&quot;Bold&quot;,&quot;Italic&quot;,&quot;Underline&quot;,&quot;Strike&quot;,&quot;-&quot;,&quot;Subscript&quot;,&quot;Superscript&quot;,&quot;-&quot;,&quot;ipsLink&quot;,&quot;Ipsquote&quot;,&quot;ipsCode&quot;,&quot;ipsEmoticon&quot;,&quot;ipsgiphy&quot;,&quot;-&quot;,&quot;BulletedList&quot;,&quot;NumberedList&quot;,&quot;-&quot;,&quot;JustifyLeft&quot;,&quot;JustifyCenter&quot;,&quot;JustifyRight&quot;,&quot;JustifyBlock&quot;,&quot;-&quot;,&quot;Indent&quot;,&quot;Outdent&quot;,&quot;-&quot;,&quot;TextColor&quot;,&quot;FontSize&quot;,&quot;-&quot;,&quot;RemoveFormat&quot;,&quot;ipsPreview&quot;]},&quot;\/&quot;],&quot;tablet&quot;:[{&quot;name&quot;:&quot;row1&quot;,&quot;items&quot;:[&quot;Bold&quot;,&quot;Italic&quot;,&quot;Underline&quot;,&quot;TextColor&quot;,&quot;FontSize&quot;,&quot;-&quot;,&quot;ipsLink&quot;,&quot;Ipsquote&quot;,&quot;ipsEmoticon&quot;,&quot;ipsgiphy&quot;,&quot;-&quot;,&quot;BulletedList&quot;,&quot;NumberedList&quot;,&quot;-&quot;,&quot;ipsPreview&quot;]},&quot;\/&quot;],&quot;phone&quot;:[{&quot;name&quot;:&quot;row1&quot;,&quot;items&quot;:[&quot;Bold&quot;,&quot;Italic&quot;,&quot;Underline&quot;,&quot;Strike&quot;,&quot;TextColor&quot;,&quot;FontSize&quot;,&quot;-&quot;,&quot;ipsEmoticon&quot;,&quot;ipsgiphy&quot;,&quot;-&quot;,&quot;ipsLink&quot;,&quot;-&quot;,&quot;ipsPreview&quot;,&quot;RemoveFormat&quot;]},&quot;\/&quot;]}' data-ipsEditor-extraPlugins='' data-ipsEditor-postKey="f599ee10512650e222370fa89dfa3160" data-ipsEditor-autoSaveKey="reply-forums/forums-78812"  data-ipsEditor-skin="ips" data-ipsEditor-name="topic_comment_78812" data-ipsEditor-pasteBehaviour='rich'  data-ipsEditor-ipsPlugins="ipsautolink,ipsautosave,ipsctrlenter,ipscode,ipscontextmenu,ipsemoticon,ipsimage,ipslink,ipsmentions,ipspage,ipspaste,ipsquote,ipsspoiler,ipsautogrow,ipssource,removeformat,ipsgiphy,ipspreview" data-ipsEditor-contentClass='IPS\forums\Topic' data-ipsEditor-contentId='78812'>
+    <div data-role='editorComposer'>
+		<noscript>
+			<textarea name="topic_comment_78812_noscript" rows="15"></textarea>
+		</noscript>
+		<div class="ipsHide norewrite" data-role="mainEditorArea">
+			<textarea name="topic_comment_78812" data-role='contentEditor' class="ipsHide" tabindex='1'></textarea>
+		</div>
+		
+			<div class='ipsComposeArea_dummy ipsJS_show' tabindex='1'><i class='fa fa-comment-o'></i> Répondre à ce sujet…</div>
+		
+		<div class="ipsHide ipsComposeArea_editorPaste" data-role="pasteMessage">
+			<p class='ipsType_reset ipsPad_half'>
+				
+					<a class="ipsPos_right ipsType_normal ipsCursor_pointer ipsComposeArea_editorPasteSwitch" data-action="keepPasteFormatting" title='Conserver la mise en forme' data-ipsTooltip>&times;</a>
+					<i class="fa fa-info-circle"></i>&nbsp; Collé en tant que texte enrichi. &nbsp;&nbsp;<a class='ipsCursor_pointer' data-action="removePasteFormatting">Coller en tant que texte brut à la place</a>
+				
+			</p>
+		</div>
+		<div class="ipsHide ipsComposeArea_editorPaste" data-role="emoticonMessage">
+			<p class='ipsType_reset ipsPad_half'>
+				<i class="fa fa-info-circle"></i>&nbsp; Seulement 75 émoticônes maximum sont autorisées.
+			</p>
+		</div>
+		<div class="ipsHide ipsComposeArea_editorPaste" data-role="embedMessage">
+			<p class='ipsType_reset ipsPad_half'>
+				<a class="ipsPos_right ipsType_normal ipsCursor_pointer ipsComposeArea_editorPasteSwitch" data-action="keepEmbeddedMedia" title='Conserver le contenu intégré' data-ipsTooltip>&times;</a>
+				<i class="fa fa-info-circle"></i>&nbsp; Votre lien a été automatiquement intégré. &nbsp;&nbsp;<a class='ipsCursor_pointer' data-action="removeEmbeddedMedia">Afficher plutôt comme un lien</a>
+			</p>
+		</div>
+		<div class="ipsHide ipsComposeArea_editorPaste" data-role="embedFailMessage">
+			<p class='ipsType_reset ipsPad_half'>
+			</p>
+		</div>
+		<div class="ipsHide ipsComposeArea_editorPaste" data-role="autoSaveRestoreMessage">
+			<p class='ipsType_reset ipsPad_half'>
+				<a class="ipsPos_right ipsType_normal ipsCursor_pointer ipsComposeArea_editorPasteSwitch" data-action="keepRestoredContents" title='Conserver le contenu rétabli' data-ipsTooltip>&times;</a>
+				<i class="fa fa-info-circle"></i>&nbsp; Votre contenu précédent a été rétabli. &nbsp;&nbsp;<a class='ipsCursor_pointer' data-action="clearEditorContents">Vider l’éditeur</a>
+			</p>
+		</div>
+		<div class="ipsHide ipsComposeArea_editorPaste" data-role="imageMessage">
+			<p class='ipsType_reset ipsPad_half'>
+				<a class="ipsPos_right ipsType_normal ipsCursor_pointer ipsComposeArea_editorPasteSwitch" data-action="removeImageMessage">&times;</a>
+				<i class="fa fa-info-circle"></i>&nbsp; Vous ne pouvez pas directement coller des images. Envoyez-les depuis votre ordinateur ou insérez-les depuis une URL.
+			</p>
+		</div>
+		
+	<div data-ipsEditor-toolList class="ipsAreaBackground_light ipsClearfix">
+		<div data-role='attachmentArea'>
+			<div class="ipsComposeArea_dropZone ipsComposeArea_dropZoneSmall ipsClearfix ipsClearfix" id='elEditorDrop_topic_comment_78812'>
+				<div>
+					<ul class='ipsList_inline ipsClearfix'>
+						
+						
+						<div>
+							<ul class='ipsList_inline ipsClearfix'>
+								<li class='ipsPos_right'>
+									<a class="ipsButton ipsButton_veryLight ipsButton_verySmall" href='#' data-ipsDialog data-ipsDialog-forceReload data-ipsDialog-title='Insérer une image depuis une URL' data-ipsDialog-url="https://www.webastro.net/index.php?app=core&amp;module=system&amp;controller=editor&amp;do=link&amp;image=1&amp;postKey=f599ee10512650e222370fa89dfa3160&amp;editorId=topic_comment_78812&amp;csrfKey=82684748213ce1e41451f0caf184b649">Insérer une image depuis une URL</a>
+								</li>
+							</ul>
+						</div>
+						
+					</ul>
+				</div>
+			</div>		
+		</div>
+	</div>
+	</div>
+	<div data-role='editorPreview' class='ipsHide'>
+		<div class='ipsAreaBackground_light ipsPad_half' data-role='previewToolbar'>
+			<a href='#' class='ipsPos_right' data-action='closePreview' title='Retourner au mode édition' data-ipsTooltip>&times;</a>
+			<ul class='ipsButton_split'>
+				<li data-action='resizePreview' data-size='desktop'><a href='#' title='Voir à la taille approximative d’un bureau' data-ipsTooltip class='ipsButton ipsButton_verySmall ipsButton_primary'>Bureau</a></li>
+				<li data-action='resizePreview' data-size='tablet'><a href='#' title='Voir à la taille approximative d’une tablette' data-ipsTooltip class='ipsButton ipsButton_verySmall ipsButton_light'>Tablette</a></li>
+				<li data-action='resizePreview' data-size='phone'><a href='#' title='Voir à la taille approximative d’un téléphone' data-ipsTooltip class='ipsButton ipsButton_verySmall ipsButton_light'>Téléphone</a></li>
+			</ul>
+		</div>
+		<div data-role='previewContainer' class='ipsAreaBackground ipsType_center'></div>
+	</div>
+</div>
+						
+					
+				
+					
+				
+					
+				
+			
+			<ul class='ipsToolList ipsToolList_horizontal ipsClear ipsClearfix ipsJS_hide' data-ipsEditor-toolList>
+				
+					
+						
+					
+						
+					
+						
+							<li class='ipsPos_left ipsResponsive_noFloat  ipsType_medium ipsType_light'>
+								
+<div data-ipsCaptcha data-ipsCaptcha-service='recaptcha2' data-ipsCaptcha-key="6LcDnU4UAAAAAKAAsvwyREcLFFtVHZOzaHcjommN" data-ipsCaptcha-lang="fr_FR" data-ipsCaptcha-theme="light">
+	<noscript>
+	  <div style="width: 302px; height: 352px;">
+	    <div style="width: 302px; height: 352px; position: relative;">
+	      <div style="width: 302px; height: 352px; position: absolute;">
+	        <iframe src="https://www.google.com/recaptcha/api/fallback?k=6LcDnU4UAAAAAKAAsvwyREcLFFtVHZOzaHcjommN" style="width: 302px; height:352px; border-style: none;">
+	        </iframe>
+	      </div>
+	      <div style="width: 250px; height: 80px; position: absolute; border-style: none; bottom: 21px; left: 25px; margin: 0px; padding: 0px; right: 25px;">
+	        <textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 80px; border: 1px solid #c1c1c1; margin: 0px; padding: 0px; resize: none;"></textarea>
+	      </div>
+	    </div>
+	  </div>
+	</noscript>
+</div>
+								
+							</li>
+						
+					
+				
+				
+					<li>
+
+	<button type="submit" class="ipsButton ipsButton_primary" tabindex="2" accesskey="s"  role="button">Envoyer la réponse</button>
+</li>
+				
+			</ul>
+		</div>
+	</div>
+</form></div>
+                
+                <script type='text/javascript' src='https://www.webastro.net/scripts/forumscript/control_post.php?memberid=&topicid=78812' ></script>
+				<!-- modifwa controle de droit de poster -->
+      
+      
+      
+			
+		</div>
+	
+
+	
+		<div class="ipsBox ipsPadding ipsResponsive_pull ipsResponsive_showPhone ipsMargin_top">
+			<div class="ipsShareLinks">
+				
+					
+
+
+    <a href='#elShareItem_1317641109_menu' id='elShareItem_1317641109' data-ipsMenu class='ipsShareButton ipsButton ipsButton_verySmall ipsButton_light '>
+        <span><i class='fa fa-share-alt'></i></span> &nbsp;Partager
+    </a>
+
+    <div class='ipsPadding ipsMenu ipsMenu_normal ipsHide' id='elShareItem_1317641109_menu' data-controller="core.front.core.sharelink">
+        
+        
+        <span data-ipsCopy data-ipsCopy-flashmessage>
+            <a href="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" class="ipsButton ipsButton_light ipsButton_small ipsButton_fullWidth" data-role="copyButton" data-clipboard-text="https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/" data-ipstooltip title='Copy Link to Clipboard'><i class="fa fa-clone"></i> https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/</a>
+        </span>
+        <ul class='ipsShareLinks ipsMargin_top:half'>
+            
+                <li>
+<a href="https://x.com/share?url=https%3A%2F%2Fwww.webastro.net%2Fforums%2Ftopic%2F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%2F" class="cShareLink cShareLink_x" target="_blank" data-role="shareLink" title='Share on X' data-ipsTooltip rel='nofollow noopener'>
+    <i class="fa fa-x"></i>
+</a></li>
+            
+                <li>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.webastro.net%2Fforums%2Ftopic%2F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%2F" class="cShareLink cShareLink_facebook" target="_blank" data-role="shareLink" title='Partager sur Facebook' data-ipsTooltip rel='noopener nofollow'>
+	<i class="fa fa-facebook"></i>
+</a></li>
+            
+                <li>
+<a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.webastro.net%2Fforums%2Ftopic%2F78812-test-de-la-lunette-ts-individual-ed-apo-70420mm%2F&amp;title=Test+de+la+lunette+TS+Individual+ED+APO+70%2F420mm" rel="nofollow noopener" class="cShareLink cShareLink_linkedin" target="_blank" data-role="shareLink" title='Partager sur LinkedIn' data-ipsTooltip>
+	<i class="fa fa-linkedin"></i>
+</a></li>
+            
+                <li>
+<a href="https://pinterest.com/pin/create/button/?url=https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/&amp;media=https://www.webastro.net/uploads/monthly_2019_02/logo_200.png.7bc328afd7f7d737fd3e6721793c1266.png" class="cShareLink cShareLink_pinterest" rel="nofollow noopener" target="_blank" data-role="shareLink" title='Partager sur Pinterest' data-ipsTooltip>
+	<i class="fa fa-pinterest"></i>
+</a></li>
+            
+        </ul>
+        
+            <hr class='ipsHr'>
+            <button class='ipsHide ipsButton ipsButton_verySmall ipsButton_light ipsButton_fullWidth ipsMargin_top:half' data-controller='core.front.core.webshare' data-role='webShare' data-webShareTitle='Test de la lunette TS Individual ED APO 70/420mm' data-webShareText='Test de la lunette TS Individual ED APO 70/420mm' data-webShareUrl='https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/'>More sharing options...</button>
+        
+    </div>
+
+				
+				
+                
+
+                
+
+<div data-followApp='forums' data-followArea='topic' data-followID='78812' data-controller='core.front.core.followButton'>
+	
+
+	<a href='https://www.webastro.net/login/' rel="nofollow" class="ipsFollow ipsPos_middle ipsButton ipsButton_light ipsButton_verySmall " data-role="followButton" data-ipsTooltip title='Connectez-vous pour activer le suivi'>
+		<span>Abonnés</span>
+		<span class='ipsCommentCount'>1</span>
+	</a>
+
+</div>
+				
+			</div>
+		</div>
+	
+</div>
+
+
+
+<div class="ipsPager ipsSpacer_top">
+	<div class="ipsPager_prev">
+		
+			<a href="https://www.webastro.net/forums/forum/33-les-tests/" title="Aller sur Les tests" rel="parent">
+				<span class="ipsPager_type">Aller sur la liste des sujets</span>
+			</a>
+		
+	</div>
+	
+</div>
+
+
+						
+
+
+	<div class='cWidgetContainer '  data-role='widgetReceiver' data-orientation='horizontal' data-widgetArea='footer'>
+		<ul class='ipsList_reset'>
+			
+				
+					
+					<li class='ipsWidget ipsWidget_horizontal ipsBox  ' data-blockID='app_core_activeUsers_s28bf8h98' data-blockConfig="true" data-blockTitle="En ligne récemment" data-blockErrorMessage="Ce bloc ne peut pas être affiché. Cela peut provenir du fait qu’il nécessite d’être configuré, qu’il est incapable de s’afficher sur cette page, ou qu’il sera affiché après le rechargement de cette page."  data-controller='core.front.widgets.block'>
+<div data-controller='core.front.core.onlineUsersWidget'>
+    <h3 class='ipsType_reset ipsWidget_title'>
+        
+            En ligne récemment
+        
+        
+        &nbsp;&nbsp;<span class='ipsType_light ipsType_unbold ipsType_medium' data-memberCount="0">0 membre est en ligne</span>
+        
+    </h3>
+    <div class='ipsWidget_inner ipsPad'>
+        <ul class='ipsList_inline ipsList_csv ipsList_noSpacing ipsType_normal'>
+            
+                <li class='ipsType_reset ipsType_medium ipsType_light' data-noneOnline>Aucun utilisateur enregistré regarde cette page.</li>
+            
+        </ul>
+        
+    </div>
+</div></li>
+				
+			
+		</ul>
+	</div>
+
+					</div>
+					
+
+
+	<div id='ipsLayout_sidebar' class='ipsLayout_sidebarright ' data-controller='core.front.widgets.sidebar'>
+		
+			
+
+<div class='ipsBox ipsSpacer_bottom' id="cAnnouncementSidebar">
+	<span class="cAnnouncementIcon"><i class='fa fa-bullhorn fa-3x fa-fw'></i></span>
+	<h3 class='ipsType_minorHeading ipsType_center ipsType_medium ipsType_dark ipsSpacer_bottom'>Annonces</h3>
+	<ul class='ipsList_reset'>
+	
+		<li class="cAnnouncementSidebar ipsAnnouncement ipsMessage_success">
+            
+            <a href='https://www.webastro.net/announcement/21-soutenez-webastro/' data-ipsDialog data-ipsDialog-title="Soutenez Webastro !">Soutenez Webastro !</a>
+            
+        </li>
+	
+	</ul>
+</div>
+		
+		
+		
+		
+
+
+	<div class='cWidgetContainer '  data-role='widgetReceiver' data-orientation='vertical' data-widgetArea='sidebar'>
+		<ul class='ipsList_reset'>
+			
+				
+					
+					<li class='ipsWidget ipsWidget_vertical ipsBox  ipsResponsive_block' data-blockID='app_cms_Blocks_e0w5xwq8r' data-blockConfig="true" data-blockTitle="Blocs personnalisés" data-blockErrorMessage="Ce bloc ne peut pas être affiché. Cela peut provenir du fait qu’il nécessite d’être configuré, qu’il est incapable de s’afficher sur cette page, ou qu’il sera affiché après le rechargement de cette page."  data-controller='core.front.widgets.block'>
+<h3 class="ipsType_reset ipsWidget_title">Aider Webastro</h3>
+
+<div class='ipsWidget_inner'>
+	<ul class='ipsDataList'>
+			<li class="ipsDataItem">
+					<div class='ipsDataItem_main'>
+                      Webastro fonctionne grâce à vos dons.
+						
+							<div class="ipsType_center ipsSpacer_top">
+									<div class='ipsColumns  ipsColumns_halfSpacing '>
+                                      	
+                                       <a href="https://www.webastro.net/store/category/4-association-webastro/" class="ipsType_blendLinks" >
+                                   		 <div class='ipsColumn'><img width="55" src="https://www.webastro.net/images/icones/asso_adherer.png"></div>
+                                     
+                                          <div class='ipsColumn ' style="padding-top:5px;padding-left:0px;">Adhérer à <br />l'association<br />&nbsp;</div>
+                                     	 </a>
+                                      
+
+                                      
+                               		 </div>
+                                 	 
+							</div>
+                      <span class="ipsType_blendLinks ">
+										<img src="https://www.webastro.net/images/interface/puce_gris.gif"><a href="https://www.webastro.net/webastro/apropos/"> Plus d'informations sur l'association</a>
+									</span>
+					</div>
+			</li>
+	</ul>
+</div></li>
+				
+			
+		</ul>
+	</div>
+
+	</div>
+
+					
+				</div>
+			</div>
+			
+		</main>
+		<footer id="ipsLayout_footer" class="ipsClearfix">
+          
+<div class="footer_conteneur">
+  <div class="footer_flex_cont">
+    <div class="footerColumn footer_col1">
+      <h3><i class="fa fa-question-circle"></i> A propos de Webastro</h3>
+      <div class="footer_divide"></div>
+
+      <p>Dédié au partage de l'astronomie en général et l'astronomie amateur plus particulièrement, Webastro fonctionne sous le régime d'une association loi 1901 à but non lucratif. Pour plus d'informations, voir "à propos".
+      </p>
+      <p>
+
+      Publicité: pas de publicité
+      </p>
+
+      <p>Icons made by <a href="http://www.freepik.com" title="Freepik">Freepik</a>, <a rel="nofollow" href="http://www.flaticon.com/authors/alessio-atzeni" title="Alessio Atzeni">Alessio Atzeni</a>, <a rel="nofollow"  href="https://www.flaticon.com/authors/pixel-buddha" title="Pixel Buddha">Pixel Buddha</a>,  <a rel="nofollow" href="https://www.flaticon.com/authors/popcorns-arts" title="Icon Pond">Icon Pond</a> from <a href="http://www.flaticon.com" title="Flaticon">www.flaticon.com</a> is licensed by <a ref="nofollow" href="http://creativecommons.org/licenses/by/3.0/" title="Creative Commons BY 3.0" target="_blank">CC 3.0 BY</a></p>
+
+      <p>Design images: Courtesy NASA/JPL-Caltech / Webastro - Quercus</p>
+
+      <p>Pour plus d'informations sur la navigabilité du site, vous pouvez consulter la page suivante: <a href="https://www.webastro.net/webastro/navigateurs/">Infos Navigateurs</a>.</p>
+
+      <p>Si vous lisez ceci, c'est que vous explorez le site vraiment à fond. Personne ne scrolle jamais jusqu'en bas.</p>
+    </div>
+    <div class="footerColumn footer_col2">
+      <h3><i class="fa fa-address-card"></i> En savoir plus</h3>
+      <div class="footer_divide"></div>
+      <ul class="footer_liste">
+          <li><a href="https://www.webastro.net/webastro/mentionslegales/"><i class="fa fa-arrow-circle-right"></i> Mentions légales</a></li>
+          <li><a href="https://www.webastro.net/webastro/apropos/"><i class="fa fa-arrow-circle-right"></i>A propos de Webastro</a></li>
+          <li><a href="https://www.webastro.net/store/"><i class="fa fa-arrow-circle-right"></i> Magasin: goodies</a></li>
+          <li><a href="https://www.facebook.com/webastro.net/"><i class="fa fa-facebook"></i>Page Facebook</a></li>
+          <li><a href="https://www.facebook.com/groups/37802812758/"><i class="fa fa-facebook"></i>Groupe Facebook</a></li>
+      </ul>
+    </div>
+   
+  </div>
+</div>  <!-- modifwa footer-->
+			<div class="ipsLayout_container">
+				
+				
+
+
+<ul class='ipsList_inline ipsType_center ipsSpacer_top' id="elFooterLinks">
+	
+	
+		<li>
+			<a href='#elNavLang_menu' id='elNavLang' data-ipsMenu data-ipsMenu-above>Langue <i class='fa fa-caret-down'></i></a>
+			<ul id='elNavLang_menu' class='ipsMenu ipsMenu_selectable ipsHide'>
+			
+				<li class='ipsMenu_item ipsMenu_itemChecked'>
+					<form action="//www.webastro.net/language/?csrfKey=82684748213ce1e41451f0caf184b649" method="post">
+					<input type="hidden" name="ref" value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+					<button type='submit' name='id' value='2' class='ipsButton ipsButton_link ipsButton_link_secondary'><i class='ipsFlag ipsFlag-fr'></i> Français (Défaut)</button>
+					</form>
+				</li>
+			
+				<li class='ipsMenu_item'>
+					<form action="//www.webastro.net/language/?csrfKey=82684748213ce1e41451f0caf184b649" method="post">
+					<input type="hidden" name="ref" value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+					<button type='submit' name='id' value='1' class='ipsButton ipsButton_link ipsButton_link_secondary'><i class='ipsFlag ipsFlag-us'></i> English (USA) </button>
+					</form>
+				</li>
+			
+			</ul>
+		</li>
+	
+	
+	
+		<li>
+			<a href='#elNavTheme_menu' id='elNavTheme' data-ipsMenu data-ipsMenu-above>Thème <i class='fa fa-caret-down'></i></a>
+			<ul id='elNavTheme_menu' class='ipsMenu ipsMenu_selectable ipsHide'>
+			
+				<li class='ipsMenu_item ipsMenu_itemChecked'>
+					<form action="//www.webastro.net/theme/?csrfKey=82684748213ce1e41451f0caf184b649" method="post">
+					<input type="hidden" name="ref" value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+					<button type='submit' name='id' value='29' class='ipsButton ipsButton_link ipsButton_link_secondary'>Webastro 2021 - Mars (Défaut)</button>
+					</form>
+				</li>
+			
+				<li class='ipsMenu_item'>
+					<form action="//www.webastro.net/theme/?csrfKey=82684748213ce1e41451f0caf184b649" method="post">
+					<input type="hidden" name="ref" value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+					<button type='submit' name='id' value='28' class='ipsButton ipsButton_link ipsButton_link_secondary'>Webastro 2021 - Bleu nocturne </button>
+					</form>
+				</li>
+			
+				<li class='ipsMenu_item'>
+					<form action="//www.webastro.net/theme/?csrfKey=82684748213ce1e41451f0caf184b649" method="post">
+					<input type="hidden" name="ref" value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+					<button type='submit' name='id' value='26' class='ipsButton ipsButton_link ipsButton_link_secondary'>Webastro 2021 - Nuit </button>
+					</form>
+				</li>
+			
+			</ul>
+		</li>
+	
+	
+		<li><a href='https://www.webastro.net/privacy/'>Politique de confidentialité</a></li>
+	
+	
+		<li><a rel="nofollow" href='https://www.webastro.net/contact/' data-ipsdialog  data-ipsdialog-title="Nous contacter">Nous contacter</a></li>
+	
+	<li><a rel="nofollow" href='https://www.webastro.net/cookies/'>Cookies</a></li>
+
+</ul>	
+
+
+<p id='elCopyright'>
+	<span id='elCopyright_userLine'>Copyright © 2020 Webastro</span>
+	<a rel='nofollow' title='Invision Community' href='https://www.invisioncommunity.com/'>Powered by Invision Community</a>
+</p>
+			</div>
+		</footer>
+      <link href="https://fonts.googleapis.com/css?family=Ubuntu%7CComfortaa" rel="stylesheet" type="text/css"> 
+		
+
+<div id="elMobileDrawer" class="ipsDrawer ipsHide">
+	<div class="ipsDrawer_menu">
+		<a href="#" class="ipsDrawer_close" data-action="close"><span>×</span></a>
+		<div class="ipsDrawer_content ipsFlex ipsFlex-fd:column">
+<ul id="elUserNav_mobile" class="ipsList_inline signed_in ipsClearfix">
+	
+
+
+</ul>
+
+			
+				<div class="ipsPadding ipsBorder_bottom">
+					<ul class="ipsToolList ipsToolList_vertical">
+						<li>
+							<a href="https://www.webastro.net/login/" id="elSigninButton_mobile" class="ipsButton ipsButton_light ipsButton_small ipsButton_fullWidth">Utilisateur existant ? Connexion</a>
+						</li>
+						
+							<li>
+								
+									<a href="https://www.webastro.net/register/"  id="elRegisterButton_mobile" class="ipsButton ipsButton_small ipsButton_fullWidth ipsButton_important">S’inscrire</a>
+								
+							</li>
+						
+					</ul>
+				</div>
+			
+
+			
+
+			<ul class="ipsDrawer_list ipsFlex-flex:11">
+				
+
+				
+				
+				
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Webastro</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+										
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net">Webastro</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/webastro/apropos/' >
+					A propos de Webastro
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/webastro/bannieres/' >
+					Bannières et logos
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/webastro/estivales/' >
+					Estivales Webastro
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/store/' >
+					Boutique
+				</a>
+			</li>
+		
+	
+
+	
+
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Forums</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+										
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net/forums/">Forums</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/announcement/5-charte-dutilisation-du-site/' >
+					Règles
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/staff/' >
+					Équipe
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/online/' >
+					Utilisateurs en ligne
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/leaderboard/' >
+					Classement
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/clubs/' >
+					Clubs
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/discover/' >
+					Derniers messages
+				</a>
+			</li>
+		
+	
+
+	
+
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Constellia</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net/constellia/">Constellia</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/constellia/mb/0_moi/' >
+					Ma galerie
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/constellia/concours/' >
+					Concours
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/constellia/ciel_profond/' >
+					Ciel Profond
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/constellia/planetaire/' >
+					Planétaire
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/constellia/paysages/' >
+					Paysages
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/constellia/dessin/' >
+					Astro-dessin
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Noctua</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net/noctua/">Noctua</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/Pages/debuter_astronomie_amateur/' >
+					Débuter en astronomie
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/?show=categories' >
+					Catégories
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/astronomie-amateur/' >
+					Astronomie amateur
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/astrophotographie/' >
+					Astrophotographie
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/visuel_assiste/' >
+					Visuel Assisté
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/observation/' >
+					Observation
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/lastro-autrement/' >
+					L'astro autrement
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/les-bricoleurs/' >
+					Les bricoleurs
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/logiciels/' >
+					Logiciels
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/les-diff%C3%A9rents-mat%C3%A9riels/' >
+					Les différents matériels
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/tests-de-mat%C3%A9riel-astro/' >
+					Tests de matériel astro
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/noctua/la-m%C3%A9diath%C3%A8que/' >
+					La Médiathèque
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Communauté</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net/communaute/">Communauté</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/communaute/astro_carte/' >
+					Astro Carte
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/communaute/clubs/' >
+					Clubs Astro
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/communaute/observatoires/' >
+					Observatoires
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/communaute/planetariums_musees/' >
+					Planétariums & Musées
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/communaute/gites_astro/' >
+					Gîtes astro
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/events/1-communaut%C3%A9/' >
+					Calendrier
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/communaute/annuaire/' >
+					Annuaire de sites
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/files/' >
+					Téléchargements
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/blogs/' >
+					Blogs
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Grenier</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net/petites_annonces/">Grenier</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/mes_annonces/' >
+					Mes annonces
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/telescope/' >
+					Tube / Télescope / Lunette
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/monture/' >
+					Montures
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/chercheur/' >
+					Chercheurs
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/oculaires/' >
+					Oculaires / Renvois
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/filtres/' >
+					Filtres & Accessoires
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/camera/' >
+					Caméras / Appareils-photos
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/petites_annonces/materiel/autre/' >
+					Autres
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li><a href="https://www.webastro.net/meteo/" >Météo</a></li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Ephémérides</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+											
+												
+											
+										
+									
+													
+									
+										<li><a href="https://www.webastro.net/ephemerides/">Ephémérides</a></li>
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/soleil/' >
+					Etat et Prévisions du Soleil
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/position_iss/' >
+					Position de l'ISS
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/parcellaires/' >
+					Parcellaires: informations sur les objets
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/preparateur_soiree/' >
+					Préparateur de soirée
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/evenements/' >
+					Evénements célestes                                        
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/lever_objets/' >
+					Lever d'objets
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ephemerides/calculateurs/' >
+					Calculateurs
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+					
+						
+						
+							<li><a href="https://www.webastro.net/actualites/" >Actualités</a></li>
+						
+					
+				
+					
+						
+						
+							<li><a href="https://www.webastro.net/jeux_astronomie/" >Jeux</a></li>
+						
+					
+				
+					
+						
+						
+							<li><a href="https://www.webastro.net/emploi_formation_astronomie_spatial/" >Emploi</a></li>
+						
+					
+				
+					
+						
+						
+							<li class="ipsDrawer_itemParent">
+								<h4 class="ipsDrawer_title"><a href="#">Activité</a></h4>
+								<ul class="ipsDrawer_list">
+									<li data-action="back"><a href="#">Précédent</a></li>
+									
+									
+										
+										
+										
+											
+												
+													
+													
+									
+													
+									
+									
+									
+										
+
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/discover/' >
+					Toute l’activité
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/actualites_astro_semaine/' >
+					Actualités de la semaine
+				</a>
+			</li>
+		
+	
+
+	
+
+	
+
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/search/' >
+					Rechercher
+				</a>
+			</li>
+		
+	
+
+	
+		
+			<li>
+				<a href='https://www.webastro.net/ourpicks/' >
+					Nos choix
+				</a>
+			</li>
+		
+	
+
+										
+								</ul>
+							</li>
+						
+					
+				
+				
+			</ul>
+
+			
+		</div>
+	</div>
+</div>
+
+<div id="elMobileCreateMenuDrawer" class="ipsDrawer ipsHide">
+	<div class="ipsDrawer_menu">
+		<a href="#" class="ipsDrawer_close" data-action="close"><span>×</span></a>
+		<div class="ipsDrawer_content ipsSpacer_bottom ipsPad">
+			<ul class="ipsDrawer_list">
+				<li class="ipsDrawer_listTitle ipsType_reset">Créer...</li>
+				
+			</ul>
+		</div>
+	</div>
+</div>
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id='elGuestTerms' class='ipsPad_half ipsJS_hide' data-role='cookieConsentBar' data-controller='core.front.core.guestTerms'>
+	<div class='ipsLayout_container cGuestTerms'>
+		<div>
+			<h2 class='ipsType_sectionHead'>Information importante</h2>
+			<p class='ipsType_reset ipsType_medium cGuestTerms_contents'>Nous avons placé des <a href='https://www.webastro.net/cookies/'>cookies</a> sur votre appareil pour aider à améliorer ce site. Vous pouvez choisir <a href='https://www.webastro.net/cookies/'>d’ajuster vos paramètres de cookie</a>, sinon nous supposerons que vous êtes d’accord pour continuer.</p>
+		</div>
+		<div class='ipsFlex-flex:11 ipsFlex ipsFlex-fw:wrap ipsGap:3'>
+			
+			<form action="https://www.webastro.net/index.php?app=core&amp;module=system&amp;controller=cookies&amp;do=cookieConsentToggle&amp;ref=aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=&amp;csrfKey=82684748213ce1e41451f0caf184b649" method="post">
+			    <input type="hidden" name='ref' value="aHR0cHM6Ly93d3cud2ViYXN0cm8ubmV0L2ZvcnVtcy90b3BpYy83ODgxMi10ZXN0LWRlLWxhLWx1bmV0dGUtdHMtaW5kaXZpZHVhbC1lZC1hcG8tNzA0MjBtbS8=">
+                <button type="submit" name="status" value="1" class='ipsButton ipsButton_positive ipsButton_large ipsFlex-flex:11'><i class='fa fa-check'></i>&nbsp;Accept Cookies</button>
+                <button type="submit" name="status" value="0" class='ipsButton ipsButton_veryLight ipsButton_large ipsFlex-flex:11'>&nbsp;Reject Cookies</button>
+			</form>
+			
+		</div>
+	</div>
+</div>
+
+
+		
+
+	
+	<script type='text/javascript'>
+		var ipsDebug = false;		
+	
+		var CKEDITOR_BASEPATH = '//www.webastro.net/applications/core/interface/ckeditor/ckeditor/';
+	
+		var ipsSettings = {
+			
+			
+			cookie_path: "/",
+			
+			cookie_prefix: "ips4_",
+			
+			
+			cookie_ssl: true,
+			
+            essential_cookies: ["oauth_authorize","member_id","login_key","clearAutosave","lastSearch","device_key","IPSSessionFront","loggedIn","noCache","hasJS","cookie_consent","cookie_consent_optional","guestTermsDismissed","language","forumpass_*","cm_reg","location","currency","guestTransactionKey"],
+			upload_imgURL: "",
+			message_imgURL: "",
+			notification_imgURL: "",
+			baseURL: "//www.webastro.net/",
+			jsURL: "//www.webastro.net/applications/core/interface/js/js.php",
+			csrfKey: "82684748213ce1e41451f0caf184b649",
+			antiCache: "0b9a0afeb61796341727",
+			jsAntiCache: "0b9a0afeb61797088273",
+			disableNotificationSounds: true,
+			useCompiledFiles: true,
+			links_external: true,
+			memberID: 0,
+			lazyLoadEnabled: true,
+			blankImg: "//www.webastro.net/applications/core/interface/js/spacer.png",
+			googleAnalyticsEnabled: true,
+			matomoEnabled: false,
+			viewProfiles: true,
+			mapProvider: 'google',
+			mapApiKey: "[REDACTED]_____________________________",
+			pushPublicKey: "BH7jXERAFFXZ8AWnPfoCR7Tij72B4JCer_ptJH-_UO_InIsLpXgUnyX_anTMogtc7ET_7H-C-Ii7IY7pEU_Gg9E",
+			relativeDates: true
+		};
+		
+		
+		
+		
+			ipsSettings['maxImageDimensions'] = {
+				width: 1500,
+				height: 1000
+			};
+		
+		
+	</script>
+
+
+
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_global/root_library.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_global/root_js_lang_2.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_global/root_framework.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_core/global_global_core.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_global/root_front.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_core/front_front_core.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_forums/front_front_topic.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+<script type='text/javascript' src='https://www.webastro.net/uploads/javascript_global/root_map.js?v=0b9a0afeb61797088273' data-ips></script>
+
+
+
+	<script type='text/javascript'>
+		
+			ips.setSetting( 'date_format', jQuery.parseJSON('"mm\/dd\/yy"') );
+		
+			ips.setSetting( 'date_first_day', jQuery.parseJSON('0') );
+		
+			ips.setSetting( 'ipb_url_filter_option', jQuery.parseJSON('"none"') );
+		
+			ips.setSetting( 'url_filter_any_action', jQuery.parseJSON('"allow"') );
+		
+			ips.setSetting( 'bypass_profanity', jQuery.parseJSON('0') );
+		
+			ips.setSetting( 'emoji_style', jQuery.parseJSON('"native"') );
+		
+			ips.setSetting( 'emoji_shortcodes', jQuery.parseJSON('true') );
+		
+			ips.setSetting( 'emoji_ascii', jQuery.parseJSON('true') );
+		
+			ips.setSetting( 'emoji_cache', jQuery.parseJSON('1687476563') );
+		
+			ips.setSetting( 'image_jpg_quality', jQuery.parseJSON('85') );
+		
+			ips.setSetting( 'cloud2', jQuery.parseJSON('false') );
+		
+			ips.setSetting( 'isAnonymous', jQuery.parseJSON('false') );
+		
+		
+        
+    </script>
+
+
+
+<script type='application/ld+json'>
+{
+    "name": "Test de la lunette TS Individual ED APO 70/420mm",
+    "headline": "Test de la lunette TS Individual ED APO 70/420mm",
+    "text": "Test de la lunette TS Individual ED APO 70/420mm \n  \n\n \n\u00a0 \n \n\n \n \n\u00a0 \nhttp://www.teleskop-express.de/shop/product_info.php/language/en/info/p1151_TS-Individual-ED-APO-70-420mm---2--Crayford---Carbon---Case.html \n\u00a0 \nDiam\u00e8tre : 70 mm \nFocale : 420 mm \nf/D : 6 \nFormule optique : lunette doublet ED traitement multicouche \nCoulant : 2\" \nPorte oculaire : Crayford avec une plage de mise au point de 8,5 cm  \nPoids : environ 2 kg \n\u00a0 \nDescription : \nLa lunette TS Individual ED APO 70/420 est livr\u00e9e dans une belle mallette noire, souple mais suffisamment rigide. Le plus dr\u00f4le, c\u2019est la petite taille de la mallette : 28 x49 cm et 16 cm de hauteur. Il faut dire qu\u2019\u00e0 l\u2019int\u00e9rieur, la lunette repli\u00e9e ne mesure que 31 cm, c\u2019est compact. En plus, dans cette mallette, il y a la possibilit\u00e9 de ranger deux oculaires et un renvoi coud\u00e9 de 2\" sans difficult\u00e9. \n\u00a0 \nLa lunette en elle-m\u00eame est belle avec son tube en carbone et son pare-bu\u00e9e r\u00e9tractable. Le plus impressionnant est le couvercle qui est en m\u00e9tal et qui se visse sur le pare-bu\u00e9e. Aucun risque de chute, il faut faire presque 1,5 tours pour le d\u00e9visser. Ce c\u00f4t\u00e9-l\u00e0 est bien solide. De l\u2019autre c\u00f4t\u00e9 (porte-oculaire), le Crayford est de belle facture. Il y a 3 vis de serrage pour le coulant 2\", avec un serrage annulaire. La bague d\u2019adaptation au coulant 1.25\" est fournie et le serrage est annulaire \u00e9galement mais il ne se fait qu\u2019avec une seule vis. Le porte-oculaire est rotatif, ce qui est bien agr\u00e9able. M\u00eame si je ne l\u2019ai pas test\u00e9, je suppose que le porte-oculaire doit \u00eatre capable de porter une charge assez lourde. \n\u00a0 \n \n\n \n \n\u00a0 \nLa fixation de la lunette peut se faire sur un pied photo gr\u00e2ce \u00e0 ces 2 trous au pas Kodak mais la platine de fixation est \u00e9galement une queue d\u2019aronde au format Vixen. Besoin d\u2019aucune pi\u00e8ce suppl\u00e9mentaire, tout est l\u00e0 pour la fixer. \n\u00a0 \nJ\u2019ai achet\u00e9 en m\u00eame temps un point rouge ( http://www.teleskop-express.de/shop/product_info.php/info/p3034_TS-LED-Red-Dot-Finder-Metal-Design-for-Crayford-focusers-with-Sh.html ). Il y a 2 trous, bouch\u00e9s par une vis, sur le porte-oculaire, ce qui permet de mettre le chercheur \u00e0 droite ou \u00e0 gauche suivant les pr\u00e9f\u00e9rences ou les disponibilit\u00e9s. Ce point rouge est compl\u00e8tement en m\u00e9tal avec des r\u00e9glages pr\u00e9cis qui se font \u00e0 la cl\u00e9 6 pans. Il y a \u00e9galement la possibilit\u00e9 de choisir sa mire. En tout, les diff\u00e9rentes mires sont tr\u00e8s fines. J\u2019aime bien ce point rouge de part sa solidit\u00e9 et de la finesse de ses mires. \n\u00a0 \nVoici, les oculaires qui ont servi pour le test : \n-\tTS WA Erfle 30mm, 68\u00b0 soit un grossissement de 14x et un champ de 4,85\u00b0 \n-\tPentax XW 20mm, 70\u00b0 soit un grossissement de 21x et un champ de 3,33\u00b0 \n-\tNagler 11mm, 82\u00b0 soit un grossissement de 38x et un champ de 2,14\u00b0 \n-\tNagler 5mm, 82\u00b0 soit un grossissement de 84x et un champ de 0,97\u00b0 \n-\tTS HR Planetary, 60\u00b0 soit un grossissement de 131x et un champ de 0,45\u00b0 \n\u00a0 \nPour commencer, la vision en observation terrestre, car c\u2019est une lunette qui peut \u00e9galement servir \u00e0 observer la terre et ses habitants. J\u2019ai surtout utilis\u00e9 le 30mm et le Nag11. L\u2019image est tr\u00e8s belle, lumineuse, piqu\u00e9e dans les 2 oculaires. Les diff\u00e9rents plans se diff\u00e9rencient bien. Le plus impressionnant, c\u2019est la distance minimale qui est de seulement 5 m (cinq m\u00e8tres, il n\u2019y a pas d\u2019erreur). J\u2019ai pu observer une mouche se baladant sur un pissenlit sans difficult\u00e9. \n\u00a0 \nPassons \u00e0 ce que l\u2019on attend d\u2019une lunette astronomique, l\u2019observation des \u00e9toiles et des plan\u00e8tes. \n\u00a0 \nCommen\u00e7ons par l\u2019observation grand champ car c\u2019est le but premier de l\u2019achat de cette lunette. Chaussons l\u2019Erfle 30mm. C\u2019est l\u2019oculaire que j\u2019ai le plus utilis\u00e9 avec le Nag11. L\u2019image est belle, piqu\u00e9e du centre jusqu\u2019au 3/4 du champ, voir un peu plus. Apr\u00e8s les \u00e9toiles se d\u00e9forment \u00e0 cause d\u2019 un peu d\u2019astigmatisme. Je ne peux pas dire si ce d\u00e9faut vient de l\u2019oculaire ou de la lunette car on approche des limites du mat\u00e9riel. La Lune ne pr\u00e9sente pas de chromatisme sauf \u00e0 l\u2019extr\u00eame bord du champ. Ce n\u2019est pas une zone qui pose des probl\u00e8mes lors des observations habituelles.  \n\u00a0 \nVoici une petite s\u00e9lection d\u2019objets visit\u00e9s : le double amas devient triple, voire quadruple avec Stock2 et NGC957. M42 se retrouve bien entour\u00e9e par NGC1980 et NGC1981. Les grandes n\u00e9buleuses comme la Rosette n\u2019ont pas pu \u00eatre abord\u00e9es car la Lune \u00e9tait bien trop pr\u00e9sente lors des essais. La vision de M81 et M82 dans la lunette \u00e9tait tout de m\u00eame belle : les 2 dans le m\u00eame champ, certes toutes petites mais des d\u00e9tails commen\u00e7aient \u00e0 appara\u00eetre malgr\u00e9 la Lune et un ciel un peu voil\u00e9. \n\u00a0 \nAvec le Pentax 20mm, l\u2019image est nette et piqu\u00e9e sur tout le champ et avec tous les oculaires de focale plus faible jusqu\u2019au HR Planetary 3,2, l\u2019image est rest\u00e9e belle et piqu\u00e9e. Beaucoup d\u2019objets sont \u00e9galement pass\u00e9s dans ces oculaires, il n\u2019y a pas de chromatisme g\u00eanant, \u00e0 la rigueur visible sur l\u2019extr\u00eame bord du champ. \n\u00a0 \nLa lunette a \u00e9galement un excellent contraste qui a pu \u00eatre \u00e9prouv\u00e9 lors d\u2019une occultation d\u2019une \u00e9toile de magnitude 4. Avec le Nag11 et un ciel l\u00e9g\u00e8rement voil\u00e9, la disparition du c\u00f4t\u00e9 sombre a \u00e9t\u00e9 suivie sans difficult\u00e9 et j\u2019ai r\u00e9ussi \u00e0 voir l\u2019\u00e9mersion tr\u00e8s proche de la Lune du c\u00f4t\u00e9 illumin\u00e9 (je n\u2019ai pas vu la sortie imm\u00e9diate de l\u2019\u00e9toile car je ne regardais pas au bon endroit). \n\u00a0 \nSaturne \u00e9tait assez fine dans le HR Planetary 3,2 malgr\u00e9 la turbulence mais elle est tr\u00e8s petite. Cette vision est loin d\u2019\u00eatre d\u00e9sagr\u00e9able surtout que 2 satellites \u00e9taient bien visible. \n\u00a0 \nUn comparatif entre la lunette et le C8 + r\u00e9ducteur de focale a \u00e9t\u00e9 effectu\u00e9. Pour le grand champ, il n\u2019y a pas de surprise, la lunette est gagnante vu sa courte focale, les grands objets rentrent mieux. Sur la Lune, le C8 avec un Nag de 5 et la lunette un Nag de 11 pour avoir des grossissements similaires et pour que la Lune rentre enti\u00e8re dans le champ. L\u2019image est belle dans la lunette mais dans le C8, l\u2019image est plus fine et d\u00e9taill\u00e9e gr\u00e2ce \u00e0 son diam\u00e8tre sup\u00e9rieur. Pas de surprise, les instruments sont bien compl\u00e9mentaires. \n\u00a0 \nEn conclusion, c\u2019est une superbe lunette du point de vue esth\u00e9tique. Elle est l\u00e9g\u00e8re. Son montage sur une monture ou un pied photo est tr\u00e8s facile gr\u00e2ce \u00e0 sa petite queue d\u2019aronde int\u00e9gr\u00e9e. L\u2019image est piqu\u00e9e, contrast\u00e9e. Son domaine de pr\u00e9dilection est le grand champ pour tous les objets qui ont en g\u00e9n\u00e9ral du mal \u00e0 rentrer dans un t\u00e9lescope. C\u2019est une vue diff\u00e9rente sur l\u2019Univers qui nous entoure. \n\u00a0 \nVoici la fin du test en visuel. Je vous ferai part de mes impressions sur la photo quand le beau temps sera revenu. \n",
+    "dateCreated": "2011-04-12T13:13:03+0000",
+    "datePublished": "2011-04-12T13:13:03+0000",
+    "dateModified": "2011-04-12T17:06:33+0000",
+    "image": "https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif",
+    "author": {
+        "@type": "Person",
+        "name": "astrotophe",
+        "image": "https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif",
+        "url": "https://www.webastro.net/profile/104567-astrotophe/"
+    },
+    "interactionStatistic": [
+        {
+            "@type": "InteractionCounter",
+            "interactionType": "http://schema.org/ViewAction",
+            "userInteractionCount": 10107
+        },
+        {
+            "@type": "InteractionCounter",
+            "interactionType": "http://schema.org/CommentAction",
+            "userInteractionCount": 3
+        },
+        {
+            "@type": "InteractionCounter",
+            "interactionType": "http://schema.org/FollowAction",
+            "userInteractionCount": 1
+        }
+    ],
+    "@context": "http://schema.org",
+    "@type": "DiscussionForumPosting",
+    "@id": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/",
+    "isPartOf": {
+        "@id": "https://www.webastro.net/#website"
+    },
+    "publisher": {
+        "@id": "https://www.webastro.net/#organization",
+        "member": {
+            "@type": "Person",
+            "name": "astrotophe",
+            "image": "https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif",
+            "url": "https://www.webastro.net/profile/104567-astrotophe/"
+        }
+    },
+    "url": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/",
+    "discussionUrl": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/"
+    },
+    "pageStart": 1,
+    "pageEnd": 1,
+    "comment": [
+        {
+            "@type": "Comment",
+            "@id": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1087904",
+            "url": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1087904",
+            "author": {
+                "@type": "Person",
+                "name": "Franck34",
+                "image": "https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar2367_3.thumb.gif.d54bb6270500e6900524332e3d4f14cd.gif",
+                "url": "https://www.webastro.net/profile/100466-franck34/"
+            },
+            "dateCreated": "2011-04-12T13:20:07+0000",
+            "text": "Sympa la revue. \nAs-tu pris le flattener pour la photo ? \n",
+            "upvoteCount": 0
+        },
+        {
+            "@type": "Comment",
+            "@id": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1088067",
+            "url": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1088067",
+            "author": {
+                "@type": "Person",
+                "name": "astrotophe",
+                "image": "https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6986_15.thumb.gif.220942914dab61e32d26a9ccafadc3ae.gif",
+                "url": "https://www.webastro.net/profile/104567-astrotophe/"
+            },
+            "dateCreated": "2011-04-12T16:33:51+0000",
+            "text": "Oui, j\u0027ai pris le flattener mais je n\u0027ai malheureusement pas encore pu le tester.  ",
+            "upvoteCount": 0
+        },
+        {
+            "@type": "Comment",
+            "@id": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1088100",
+            "url": "https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1088100",
+            "author": {
+                "@type": "Person",
+                "name": "zaurel",
+                "image": "https://www.webastro.net/uploads/avatars/monthly_2018_03/avatar6124_29.thumb.gif.0a37433535a2583903b6b74655096a79.gif",
+                "url": "https://www.webastro.net/profile/103766-zaurel/"
+            },
+            "dateCreated": "2011-04-12T17:06:33+0000",
+            "text": "Je confirme: excellent instrument, qui pr\u00e9sente une image piqu\u00e9e et un contraste \u00e9tonnant, aussi bien en observation terrestre qu\u0027en astro. \nL\u0027instrument id\u00e9al pour voyager l\u00e9ger (tr\u00e8s l\u00e9ger!) et se faire plaisir sur le ciel et sur Terre! \n",
+            "upvoteCount": 0
+        }
+    ]
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://www.schema.org",
+    "publisher": "https://www.webastro.net/#organization",
+    "@type": "WebSite",
+    "@id": "https://www.webastro.net/#website",
+    "mainEntityOfPage": "https://www.webastro.net/",
+    "name": "Webastro",
+    "url": "https://www.webastro.net/",
+    "potentialAction": {
+        "type": "SearchAction",
+        "query-input": "required name=query",
+        "target": "https://www.webastro.net/search/?q={query}"
+    },
+    "inLanguage": [
+        {
+            "@type": "Language",
+            "name": "Fran\u00e7ais",
+            "alternateName": "fr-FR"
+        },
+        {
+            "@type": "Language",
+            "name": "English (USA)",
+            "alternateName": "en-US"
+        }
+    ]
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://www.schema.org",
+    "@type": "Organization",
+    "@id": "https://www.webastro.net/#organization",
+    "mainEntityOfPage": "https://www.webastro.net/",
+    "name": "Webastro",
+    "url": "https://www.webastro.net/",
+    "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.webastro.net/#logo",
+        "url": "https://www.webastro.net/uploads/monthly_2021_01/logo_200.png.8febabeab62207eed2a28bb21e59ab0c.png"
+    },
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5 Rue du Mar\u00e9chal Leclerc",
+        "addressLocality": "Acheville",
+        "addressRegion": "France",
+        "postalCode": "62320",
+        "addressCountry": "FR"
+    }
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+                "name": "Forums",
+                "@id": "https://www.webastro.net/forums/"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+                "name": "Le coin des observateurs",
+                "@id": "https://www.webastro.net/forums/forum/5-le-coin-des-observateurs/"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+                "name": "Le matériel",
+                "@id": "https://www.webastro.net/forums/forum/47-le-mat%C3%A9riel/"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+                "name": "Les tests",
+                "@id": "https://www.webastro.net/forums/forum/33-les-tests/"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+                "name": "Test de la lunette TS Individual ED APO 70/420mm"
+            }
+        }
+    ]
+}	
+</script>
+
+<script type='application/ld+json'>
+{
+    "@context": "http://schema.org",
+    "@type": "ContactPage",
+    "url": "https://www.webastro.net/contact/"
+}	
+</script>
+
+
+
+<script type='text/javascript'>
+    (() => {
+        let gqlKeys = [];
+        for (let [k, v] of Object.entries(gqlKeys)) {
+            ips.setGraphQlData(k, v);
+        }
+    })();
+</script>
+		
+      <script type="text/javascript" src="https://www.webastro.net/pages/jeux/puzzles_appels.js"></script>
+		<!--ipsQueryLog-->
+		<!--ipsCachingLog-->
+		
+		
+		
+        
+	</body>
+</html>

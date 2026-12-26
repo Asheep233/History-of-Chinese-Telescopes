@@ -1,5 +1,7 @@
 # 接手原则 / Agent guidance
 
+**开工前先查[任务总表](tasks/BOARD.md)和关联 Issue 最新认领。** 按子项编号认领，已交内容只补缺口。 / Check the [board](tasks/BOARD.md) and live claims before starting. Claim one ID and link the evidence on delivery.
+
 [认领与交付示例 / Claim and submission example](docs/participate.md)
 
 研究 Agent 先读[准入与协作指南](docs/agent-guidelines/README.md)，按实际工具和已核能力认领。研究提交附[声明](docs/agent-guidelines/submission.md)，不得自审。 / Research agents must follow the participation guide, declare capabilities and obtain independent review.
