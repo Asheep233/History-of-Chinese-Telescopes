@@ -48,8 +48,8 @@ def pictures(records):
                         yield "PDF", f"{key} p{page.number+1}", pix.tobytes("png")
 
 
-def embedded(records):
-    """First occurrence per resource object in each non-T07 PDF with text.
+def embedded(records, literature=False):
+    """First occurrence per resource object in each selected PDF with text.
 
     A page may share a resource list. Page numbers identify that list, not
     necessarily a visible placement. XObject masks are not composited here.
@@ -57,7 +57,7 @@ def embedded(records):
     import pymupdf
     for key, row in records.items():
         path = resolve(row)
-        if path.suffix.lower() != ".pdf" or row["filename"].startswith("T07-C"):
+        if path.suffix.lower() != ".pdf" or row["filename"].startswith("T07-C") != literature:
             continue
         with pymupdf.open(path) as doc:
             seen = set()
@@ -67,7 +67,7 @@ def embedded(records):
                 for xref in sorted({r[0] for r in page.get_images() if r[0]} - seen):
                     seen.add(xref)
                     data = doc.extract_image(xref)["image"]
-                    yield "extra", f"{key} p{page.number+1} xref{xref}", data
+                    yield ("T07-C" if literature else "extra"), f"{key} p{page.number+1} xref{xref}", data
 
 
 async def recognize(engine, data, path):
@@ -95,7 +95,7 @@ async def recognize(engine, data, path):
     return re.sub("[ \t\u3000]+", "", unicodedata.normalize("NFKC", text).upper())
 
 
-async def scan(ocr, extra):
+async def scan(ocr, extra, literature=False):
     engine = None
     if ocr:
         from winrt.windows.globalization import Language
@@ -104,8 +104,10 @@ async def scan(ocr, extra):
         require(engine is not None, "zh-Hans-CN unavailable")
     counts, matches, seen, blank = Counter(), Counter(), set(), 0
     records, _, _ = archive()
-    images = chain(pictures(records), embedded(records) if extra else ())
+    images = chain(pictures(records), embedded(records) if extra or literature else (),
+                   embedded(records, True) if literature else ())
     kinds = Counter()
+    empty = Counter()
     with TemporaryDirectory() as tmp:
         for group, source, data in images:
             counts[group] += 1
@@ -119,7 +121,9 @@ async def scan(ocr, extra):
             path = Path(tmp) / (digest + ".png")
             text = await recognize(engine, data, path)
             path.unlink()
-            blank += not bool(text.strip())
+            if not text.strip():
+                blank += 1
+                empty[group] += 1
             for label, pattern in PATTERNS.items():
                 if re.search(pattern, text):
                     print(label, digest[:12], source)
@@ -127,7 +131,7 @@ async def scan(ocr, extra):
     require((counts["bitmap"], counts["Word"], counts["PDF"]) == (520, 195, 132), counts)
     print(dict(counts), len(seen), "distinct inputs", dict(kinds))
     if ocr:
-        print("No text:", blank, "Candidates:", dict(matches))
+        print("No text:", blank, dict(empty), "Candidates:", dict(matches))
     print("OCR hits need source review. No claim about assignment or permission.")
 
 
@@ -136,5 +140,7 @@ if __name__ == "__main__":
     parser.add_argument("--ocr", action="store_true", help="search via local Windows OCR")
     parser.add_argument("--extra", action="store_true",
                         help="also inspect image resources on text-bearing pages of non-T07 PDFs")
+    parser.add_argument("--literature", action="store_true",
+                        help="include --extra and T07-C resources on pages with text, deduplicate all inputs")
     args = parser.parse_args()
-    asyncio.run(scan(args.ocr, args.extra))
+    asyncio.run(scan(args.ocr, args.extra, args.literature))

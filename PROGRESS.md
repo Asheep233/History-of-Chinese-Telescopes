@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [分派记录补查](review/S-C.md)覆盖新增 20 次提交、文档附加字段和 2,069 个图像输入。未定位派发单。[四图的 OHARA 版本](review/figures/metadata.md)核同三张单页与合订本，保留旧版权利标记及适用限制。 / Checked later upstream records, document fields and 2,069 more images. Three OHARA sheets match the 25-04 compilation. Assignment and permission remain unresolved.
+
 2026-12-27 · [按 9ac9327 交接](review/handoff.md)。逐条比对 309 个编号，保留主线 9 项，补交 293 项，另列 7 项待办。补早期原帖入口，分开列示 #9 合入前后的差集。 / Verified all 309 board IDs. Nine records carried over, 293 added, seven open. Earlier source links and both #9 comparisons are indexed.
 
 2026-12-27 · [六段 P1 和相关选片](review/decisions/priority.md)复核八种组合。对 289 处试读的 328 项建议作 843 次内存顺序与还原检查，未写回，ED-01 和 ED-04 未验收。 / Reviewed six priority passages and eight plate selections. All 843 local trial sequences reversed cleanly. Editorial decisions and checks on a revised manuscript remain open.

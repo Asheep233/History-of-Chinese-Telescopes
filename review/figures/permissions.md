@@ -1,6 +1,6 @@
 # 编辑核图时先找谁，带哪几个图号？
 
-[按查证对象列出分项](permissions.csv) · [32 条查验依据](permission-sources.csv) · [逐图权利台账](rights.csv) · [撤图时要连读的正文](alternatives.md) · [离线核对](../../tools/check_permissions.py)
+[按查证对象列出分项](permissions.csv) · [32 条查验依据](permission-sources.csv) · [四图的 OHARA 资料与两版权利标记](metadata.md) · [逐图权利台账](rights.csv) · [撤图时要连读的正文](alternatives.md) · [离线核对](../../tools/check_permissions.py)
 
 **截至 2026-12-27，未确认任何一处获得本次出版许可。** 本页说明联系哪一方、要核哪一件以及现有文字能证明到哪里。未联系权利人，未判断任何法定例外是否适用。公开可读、存有原图、标了摄影者或站方许可某种用途，都不能单独回答本书这一版能否刊用。
 

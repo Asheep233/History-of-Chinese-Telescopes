@@ -13,6 +13,16 @@
 - [图像复跑脚本](../tools/locate_pictures.py)默认清点，另加 `--extra` 包括后一组。加 `--ocr` 才调用 Windows 本机 zh-Hans-CN 识别器。使用 PyMuPDF、Pillow 和 Python/WinRT 的 Media.Ocr、Globalization、Graphics.Imaging、Storage 及其依赖。程序只输出命中类别、摘要前缀与来源，不导出识别全文。渲染、识别器和编码版本可能改变计数。未遍查有文字层的 T07-C 文献内部图片、独立软蒙版与行内图。
 - 原件中的 S00 分工按 S01–S16 编号。现存材料未给出 S-C 对应关系。任务 C、图像库 T07-C、这次科学建议 SC- 和复核分组都不能反推派发记录。原始分派者尚未给出“无记录”确认，故 S-C-01 未结。S-C-02 仍须等待派发证据或由编辑决定是否重派，不能以此检索自行豁免。
 
+## 2026-12-27 · 再查上游增量、文档附加字段与余下文献图像
+
+**仍待原分派人核实。** 这次查的是归档交接记录可能出现的位置。工具返回一个编号或某处未检出，都不能替代原始分派依据。
+
+- **上游历史。** 按下面旧快照与 [9ac9327](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/9ac9327b38ebd555bbc14b1bf4a7a2203637b105)、[另一公开分支 fdfb08f](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/fdfb08ff6d777a8d35979279ba11835dc705dfb5) 的并集查 73 条提交说明、2,300 个不同路径字串，未命中。另查相对旧快照多出的 20 次提交，按 Git 首次列示路径排除 `originals/` 后有 28 个新增文件对象，命中 15 个。逐处回看是进度、依赖、协作说明和两版原件表中的[通用科学审校规范](../originals/review/F-714757a6e3ac.md)。规范规定怎样写命题，并未把哪一部分交给 S-C。可用 `python -B tools/locate_sc.py --update` 复跑，须有上述 Git 对象。原件另按公开脱敏版核查。
+- **讨论与附件。** 查上游 6 个议题、9 个 PR、6 条会话评论和 1 条审阅，未见行内或提交评论。排除本草稿自述后，未找到原分派人对该任务的交接回复。Wiki 头仍为 bcdde076，未见发布包。仅限查询时能读取的公开记录。
+- **文档附加字段。** [只读检查](../tools/locate_metadata.py)查 58 个 PDF 的文档信息、27 份 XML 元数据、680 个书签和 1,890 个 URI，另查 7 个 Word 包的属性、对象说明、删除文字、域和外部关系。接口未返回 PDF 批注或表单控件。10 个 PDF 内嵌文件均名为 `Content Credentials`，均有 `jumb`、`c2pa.actions` 和 `c2pa.assertions` 标记。只检查标记和字面线索，不核签名或推断授权。[OHARA 版本标记另列](figures/metadata.md)。
+- **余下嵌图。** 补查 40 份 T07-C 文献有文字层的 788 页。按同文献的图像对象去重后有 2,098 个引用，按字节摘要进一步去重后又有 2,069 个输入。沿用同一识别器和匹配条件，1,797 个未识别到文字，272 个有文字，未出现新命中。资源表可能由多页共享，首次列出的页不保证是实际显示页。未穷尽内联图、软蒙版或不同图层合成后的文字。
+- **复跑。** `python -B tools/locate_metadata.py` 复核附加字段。`python -B tools/locate_pictures.py --literature` 合并三组清单，按相同次序去重，核得 3,179 个输入。加 `--ocr` 才执行本机识别。分批实际识别合计 2,242 个未识别到文字，原有 7 个宽松命中不变。这里统计识别输入，不能换算为图数或图权数量。
+
 ## 线索与检索范围（原件公开前的快照）
 
 | 入口 | 结果及边界 |
@@ -32,4 +42,4 @@
 2. 以 [S00 的 10 表](../research/science/F-b25e3073b1b5.csv)为准核对底本。12,313,115 字节的第二稿条目为 F-0a02dc5d524e，SHA-256 为 `0a02dc5d524ec6b0323140979d2ffd60be103b33691db2853aab4acf5eae19fc`。[原件](../originals/draft-2.pdf)已与 S00 完整核同，分别来自第 6、9 号输入。不同版本另做定位映射。
 3. 核原派发范围、04 命题、05 问题、06 证据、公式与计算、位置增量、异议及复核流水。对照已登记的命题与别名，防止重复编号。交由未参与初审的人复核，编辑决定另记。在此之前不得以本轮材料替代 S-C 放行。
 
-**English** · No identifiable S-C package was located within the public archive, reachable Git history, Wiki, releases or issue search. A handover mention establishes a search obligation only. The original PDF now matches S00. We checked the extracted text of 58 PDFs and seven Word files alongside 894 text files. A separate local OCR search over 1,110 distinct inputs produced seven loose matches, all unrelated on inspection. The absence of a label does not establish a missing assignment. The original dispatcher or editor must resolve it.
+**English** · No identifiable S-C package was located within the public archive, reachable Git history, Wiki, releases or issue search. A handover mention establishes a search obligation only. The original PDF now matches S00. We checked the extracted text of 58 PDFs and seven Word files alongside 894 text files. Local OCR across 3,179 distinct inputs produced seven loose matches, all unrelated on inspection. In 2,242 inputs no text was recognized. The absence of a label does not establish a missing assignment. The original dispatcher or editor must resolve it.
