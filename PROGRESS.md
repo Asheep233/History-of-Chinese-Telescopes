@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · FIG-001 至 101 补证。[按 110 处用途查 166 个连读位置及 43 处撤图备选](review/figures/alternatives.md)。图 75 的栏目按预告处理，图 87、88 共用报告。仍待逐件许可与编辑决定。 / Conditional alternatives for 53 numbered figures. The draft, permissions and editorial decisions remain unchanged.
+
 2026-12-27 · [图 10 右侧调焦件及图 13 月面的出处](review/figures/components.md)分别在 C014 第 5、9 页。出版方书面许可提示另查封面、图 08 与 89 的复用。12 幅商品图完成网络、图库和嵌图对读，未放行。 / Verified 19 panel records, nine uses to check against the publication notices and three versions of each of 12 JPEGs. No image clearance.
 
 2026-12-27 · [20 处跨组保留意见](review/decisions/cross-addendum.md)逐项对到试读。第 97 页三段分开记录买方退镜、两种测试方法说法和目视比较。合计 285 处试读，S-C、专业审定及编辑取舍仍待处理。 / Reconciled 27 reservations at 20 locations with the proposed readings. Linked three passages on the Askar 185, keeping contradictory accounts and sample limits visible.

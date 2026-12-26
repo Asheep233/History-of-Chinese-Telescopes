@@ -14,6 +14,7 @@ JOBS = (
     "check_supply", "check_annex", "check_apm", "check_originals", "check_pdf", "check_plates",
     "check_pilots", "check_passages", "check_scopes", "check_screening", "check_editions",
     "check_addenda", "check_catalog_proofs", "check_supplement", "check_readings", "check_claim_notes", "check_candidates", "check_paired", "check_reader", "check_components",
+    "check_uses",
 )
 
 
