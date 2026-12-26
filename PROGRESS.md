@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [分项状态和未决任务](tasks/BOARD.md)收录 #4、#5、#6 的材料及 PR #9、#10 提交情况。以 9c7c15d 为复核快照，新增提交须查差异。二稿 PDF 已公开，S-C 仍无可核交付记录。
+
 2026-12-14 · [读者导览 / Reader’s guide](docs/wiki/Home.md) 初版含型号、设计分工与图证三个案例。GitHub Wiki 尚待网页初始化。 / Three guided examples prepared. Native Wiki initialization pending.
 
 2026-12-14 · L02 [认领与交付示例 / Claim and submission example](docs/participate.md) · 115 mm 列价整理待独立复核，未改书稿。 / Price transcription pending independent review. Manuscript unchanged.
