@@ -28,7 +28,7 @@
 ## 交付与验收
 
 - [x] CI-01　删除 80 份重复文本，索引复用已有路径。保留严格查重和 1,479 个原件摘要。[线上检查通过](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/51970274641)。
-- [ ] CI-02　维护者合入去重修复后，核主分支最新检查结果、原件恢复和下载，记录提交号。与 #11 二选一，勿叠加查重豁免。
+- [x] CI-02　维护者合入去重修复后，核主分支最新检查结果、原件恢复和下载，记录提交号。与 #11 二选一，勿叠加查重豁免。 · [6cf7033 主分支实测](../review/screening/download.md)
 - [ ] PR-09　等待 L07-03。复核 #9 的独有证据，记录保留路径和处置理由。
 - [ ] PR-10　等待 BASE-02、PR-09 和最新工作流。核对与 #9 重合的进度条目、修正旧 PDF 缺失表述，留存验收版本。
 - [ ] BASE-03　逐项对照 [A 复查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/independent/A-review.md) 和 [计算底稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/calculations/S-A.md)，标明 142 个重算值、21 个谱线值的接受范围及未决项。

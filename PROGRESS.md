@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · CI-02　[核对 6cf7033 下载和恢复](review/screening/download.md)，主分支工作流成功，2,218 个文件匹配 Git 树，110 个来源的 6,712 个位置复原后逐件核对通过。 / Verified the main-branch run, downloaded tree and every restored member at 6cf7033.
+
 2026-12-26 · [#4 三处摘记及 #9 与 #10 的楼层差集](research/cases/pilot-delta.md)，[价签、批次、139 页六句及八项职责](research/cases/L07-batches.md)。共同 32 楼，只在 #9 有 7 楼，#10 另有 27 楼。未取得支付凭据。 / Compared both forum selections and the two generations without double-counting posts.
 
 2026-12-26 · [逐图核对](review/figures/plates.md)与[署名修复](review/figures/credit-links.csv)。封面同图 07，104 幅位图及 5 份 SVG 对回原件，37 处链接例外。按用途核权，未放行。PDF-01、02 及 FIG 的 11 批已在[总表](tasks/BOARD.md)标交。 / Matched all numbered illustrations and the cover. No permission inferred.
