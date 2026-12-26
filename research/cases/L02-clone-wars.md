@@ -4,7 +4,7 @@
 
 **问题**　2015 年美国市场上，Astro-Tech AT130EDT 送测样机与 Meade Series 6000 130 mm 能否追到同一家昆明工厂？第 7 章第二稿 pp.43–44，B2-P043-L006 至 B2-P044-L003，MODELS-008、009。沿用 L02-CN514014。2026-12-26 完成资料试做，无已知厂商利益关系。
 
-**可检验的判断**　能把 2.5 英寸齿条座追到一支由 Astronomics 送去试拍的 AT130。Meade 的 0507-00-05 说明书列 3 英寸 Crayford。两份记录足以质疑“调焦配置完全一样”的读法，尚不能把两个品牌的订单归给裕众，甚至不能确认 2015 年在售的每支 Meade 都按这版手册装配。若找到对应两批序列号的出货单或同号物料表，可把整机、镜筒、镜组三层分别重判。
+**可检验的判断**　能把 2.5 英寸齿条座追到一支由 Astronomics 送去试拍的 AT130。Meade 的 0507-00-05 规格表列 3 英寸 Crayford。两份记录足以质疑“调焦配置完全一样”的读法，尚不能把两个品牌的订单归给裕众，甚至不能确认 2015 年在售的每支 Meade 都按这版手册装配。若找到对应两批序列号的出货单或同号物料表，可把整机、镜筒、镜组三层分别重判。
 
 ## 同一条猜测怎样被反复引用
 
@@ -19,15 +19,15 @@
 
 [目标主题 9 月 10 日首帖](https://www.cloudynights.com/forums/topic/511705-first-light-image-at-130-edt/)的 turbo399 自述收到 Astronomics 的评估样机，130/910、f/7，原配 2.5 英寸齿条座，试用 QHY23 和 0.8× 减焦平场镜。910 × 0.8 = 728 mm，与文中工作焦距一致。送测关联需披露。作者对玻璃的等效描述无批次熔单支持。9 月样机和 10 月等货的说法可以并存。
 
-**L02-M6000-R3**　另查 [Meade 说明书，PDF 第 2 页 Specifications](https://www.sirius-optics.com.au/assets/manuals/meade/series_6000_ed_apo_manual.pdf#page=2)，文号 55-09003 Rev3，页尾 08/02/11，版权年 2009。115 与 130 栏分别列 0407-00-05、0507-00-05，805 与 910 mm，均为 f/7、三片、FK61、3 英寸双速 Crayford、带箱。表中列 Series 5000 天顶，第一页图注却写 Series 6000。115 mm 一栏的英寸换算也有疑点。表未确认论坛所说寻星镜与目镜，不能从缺列推定未配。此为品牌文件的经销商存本，非逐台检验。
+**L02-M6000-R3**　另查 [Meade 说明书，PDF 第 2 页 Specifications](https://www.sirius-optics.com.au/assets/manuals/meade/series_6000_ed_apo_manual.pdf#page=2)，文号 55-09003 Rev3，页尾 08/02/11，版权年 2009。115 与 130 栏分别列 0407-00-05、0507-00-05，805 与 910 mm，均为 f/7、三片、FK61、3 英寸双速 Crayford、带箱。表中列 Series 5000 天顶，第一页图注却写 Series 6000。同版第 1 页 Features 还写 30MM，与第 2 页的 3 英寸（76.2 mm）冲突。115 mm 一栏把直径折成 4 英寸也有疑点。已核[同版两页图面](https://4glaza.ru/external/upload/uf/8e8/hkd3tgi9eh3j807qkcv0jgwmi8x5vcra/meade-ota-6000-apo-80-115-130-crayford-focuser-um-en.pdf)，镜像只计一次。表末另列带支架的 8×50 寻星镜，115 和 130 两栏均为 Yes，80 栏为 No。支持第 11 楼所说的两款大口径寻星镜配置，目镜仍待查，不能从缺列推定未配。此为品牌文件的经销商存本，非逐台检验。
 
 **L02-KUO-20151017**　六月主题 L02-CN503750 的第 7 楼 Jim7728 另给了[裕众目录总页](http://www.united-optics.com/products/Telescope/Apochromatic_Telescope/Apochromatic.html)，第 8 楼转引同址。原址返回 404。以 20151002 为目标日查询 [Wayback 可用性接口](https://archive.org/wayback/available?url=http%3A%2F%2Fwww.united-optics.com%2Fproducts%2FTelescope%2FApochromatic_Telescope%2FApochromatic.html&timestamp=20151002)，返回[2015-10-17 02:48:58 UTC 的快照索引](https://web.archive.org/web/20151017024858/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/Apochromatic.html)。回放证书校验失败。记录的 200 属于快照元数据，内容仍待核，未把总页当作十月第 6 楼的两个产品页。
 
-另一本 [Meade 系列说明书第 1 页](https://www.astroshop.es/Produktdownloads/59598_1_Anleitung-EN.pdf#page=1)把双速座列为齿条式，与 Rev3 不同。两版未对应到同批货，故连品牌内部也不能一概而论。
+另一本 [Meade 系列说明书第 2 页](https://www.astroshop.es/Produktdownloads/59598_1_Anleitung-EN.pdf#page=2)把双速座列为齿条式，与 Rev3 不同。两版未对应到同批货，故连品牌内部也不能一概而论。
 
 ## 修改建议与复现
 
-- **原位置**　B2-P043-L006 的“卖”建议改为“论坛转述的标价为”。B2-P044-L001 的提问沿用六月原帖语境，十月讨论另起一句，避免把两帖当同日。
+- **原位置**　B2-P043-L006 的“卖”建议改为“论坛转述的标价为”。B2-P044-L001 的提问沿用六月原帖语境，十月讨论另起一句，避免把两帖当同日。B2-P044-L003 的“已经可以买到”改为“当时报价把一支 130 毫米三片列在 1799 美元”。
 - **建议增文**　“九月，一位试拍者说，Astronomics 送来的 AT130 装着 2.5 英寸齿条调焦座。十月的另一场讨论又把它和 Meade 并排放回价单。两栏写的都是 130 毫米，旧版 Meade 手册列的却是 3 英寸 Crayford。谁给谁供过哪批镜子，还缺工厂一端的记录。”
 - **交 M01**　查客户指定调焦座、旋转器和箱件的变更单，分清外观定制权、选件权、处方权。不同厂共用标准件、同厂按客户换件、外购物镜在不同地点装配均可解释现有观察。
 - **复现与限制**　匿名 HTTP 返回 403，浏览器停在验证页。以主题号限定检索，分次用 Odin Exodus、Max Power、schang、Starhawk 和页 2 的 January 15, 2016 对读索引保留的楼文和引用。表覆盖可见的 1–28 楼，可能遗漏编辑、删除及动态内容。链接按页加浏览器文本定位，若跳转失效按楼号和署名找。空角色表示未从发言判明，编辑列空白只表示未读到标记。用 6777265 与 AT 130 交叉检索，另以系列名、货号查手册。第 6 楼两条 2015 年原目录链接仍待找回。只摘数据与自撰摘要，图文转载权未取得。编辑验收、写回、正文回归均待办。
