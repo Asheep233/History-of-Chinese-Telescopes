@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [史实增补](review/screening/history-updates.md)分开合同日期、交货与报价，核准送检方向和两版说明的出处。33 条候选涉及 29 处，第 123 页三处连写系合行所致，撤回改字提议。 / Follow-up on contract dates, prices, inspections and versions. Three suggested changes were withdrawn after checking the printed line breaks.
+
 2026-12-26 · [科学修订补议](review/calculations/addenda.md)按独立意见整理 25 条候选，补画角截光反例和 OK-4 两种谱线核算。图 87、90 可按报告值另排审读校样，未改图稿。 / Proposed 25 science edits. The independent readings inform the baffle and glass checks and two numerical proofs. No change has been accepted.
 
 2026-12-26 · [H01-01 刊期与页码](research/cases/H01-issues.md)区分 9 月广告、11–12 月号评测和 1 月下旬的调价转述。[H02-01 镜尾与说明书](research/cases/H02-editions.md)区别转角器与整座旋转、旧款和 V3 的安装参照。 / Two newsletters and two ED80 reviews are distinguished. The 115 mm comparison keeps travel, mounting and spacing conflicts explicit.
