@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [L02，28 楼及送测路径](research/cases/L02-clone-wars.md) · [H02，115 mm 目录差异](research/cases/H02-115.md)。实时论坛和批次供货待核。 / Indexed posts, test unit and catalog differences. No batch attribution.
+
 2026-12-14 · [读者导览 / Reader’s guide](docs/wiki/Home.md) 初版含型号、设计分工与图证三个案例。GitHub Wiki 尚待网页初始化。 / Three guided examples prepared. Native Wiki initialization pending.
 
 2026-12-14 · L02 [认领与交付示例 / Claim and submission example](docs/participate.md) · 115 mm 列价整理待独立复核，未改书稿。 / Price transcription pending independent review. Manuscript unchanged.
