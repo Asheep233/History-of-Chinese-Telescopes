@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [42 条史实建议](review/decisions/history-changes.csv)另附[证据键](review/decisions/sources.md)。恢复 2004 年 8 月 10 日第 28 楼的记载，分开 2021 年 4 月 6、7 日两次发帖。 / Historical edits stay separate. Proposed dates still await editorial review.
+
 2026-12-26 · [科学原句与建议](review/decisions/science-changes.csv)共 135 条，覆盖 149 个问题号，另含材料表和待复核命题。[原件指纹](research/cases/sky-sources.csv)补至 34 条。 / Verbatim locators, candidate changes and later source checks. No acceptance or write-back.
 
 2026-12-26 · [70SA 行程与随镜报告通知](research/cases/SR-70.md)补核 8 份图录原件。2023 年按批次取消随镜报告，厂方称质检要求不变。 / Effective travel and two versions of one notice verified against the originals.
