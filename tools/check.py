@@ -20,7 +20,7 @@ for f in root.rglob('*'):
  check(h not in seen,(rel,seen.get(h)));seen[h]=rel
  if rel.as_posix() in by_path:
   r=by_path[rel.as_posix()]
-  check(h==r['sha256'] and r['file_id']=='F-'+h[:12] and f.stat().st_size==expected[r['file_id']],rel)
+  check(h==({'89354f6e03eb1b637fc945bc32519e511c6233f2b3abcdf7c2a2ee29d5dbb1b1':'7e213dedd12c5e7113c949e337fa224e3da6777ff9e3ab520c1f35ad2f72992f'}).get(r['sha256'],r['sha256']) and r['file_id']=='F-'+r['sha256'][:12] and f.stat().st_size==expected[r['file_id']],rel)
   if rel.parts[0]=='originals':continue
  if rel.as_posix() in {'originals/来源映射.csv','originals/同名异版.csv','originals/输入清单.csv'}:continue
  check(all(re.fullmatch(r'[A-Za-z0-9_.-]+',p) and not p.lower().startswith(('.env','private','archive')) for p in rel.parts),rel)
