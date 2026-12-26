@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [180SAW 产品资料与点列图](research/cases/SR-180.md) · [独立复读](review/independent/SkyRover.md)。两表 18 对读数相同，参考点不同。复核 H01 与 H02 原页。 / Manufacturer data supplement, no common prescription or delivery inferred.
+
 2026-12-26 · [S-C 检索记录](review/S-C.md)覆盖目录、公开 Git 历史、Wiki、Release 及议题。 / No identifiable deliverable located. Import and cross-review remain pending.
 
 2026-12-26 · [图证与权利核对](review/figures/README.md)关联 109 对图注和署名，104 个候选及 5 幅绘图。专利图 19 是三幅图、两个角度。 / Matched all caption-credit rows, no image cleared for publication.

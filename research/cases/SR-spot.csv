@@ -1,0 +1,7 @@
+position,pro_ima_mm,pro_rms_radius_um,pro_geo_radius_um,saw_ima_mm,saw_rms_radius_um,saw_geo_radius_um,pro_reference,saw_reference,source_pro,source_saw
+1,0.000,1.910,4.532,0.00,1.910,4.532,主光线,Centroid,SR-PRO-G,SR-355A
+2,8.300,2.153,5.416,8.300,2.153,5.416,主光线,Centroid,SR-PRO-G,SR-355A
+3,13.800,2.521,6.114,13.800,2.521,6.114,主光线,Centroid,SR-PRO-G,SR-355A
+4,19.400,2.900,6.443,19.400,2.900,6.443,主光线,Centroid,SR-PRO-G,SR-355A
+5,23.400,3.047,6.548,23.400,3.047,6.548,主光线,Centroid,SR-PRO-G,SR-355A
+6,27.500,3.249,8.131,27.500,3.249,8.131,主光线,Centroid,SR-PRO-G,SR-355A
