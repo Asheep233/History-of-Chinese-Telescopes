@@ -1,5 +1,6 @@
 """Rehearse active proposals and their reversal on S00 strings in memory only."""
 import argparse
+import re
 from collections import Counter
 from dataclasses import dataclass
 from itertools import permutations
@@ -214,6 +215,34 @@ def cuts(x, final):
     return plans
 
 
+def page_turn(x, final, plans):
+    """Test the link between 41.8 and 42.1 even when figures 31 and 32 move."""
+    pattern = re.compile(r"单占一页|[这上下前后跨整同本对另隔][一两几半]?页|翻页|[上下]半页|另起一页")
+    original = {k: r["原文合行"] for k, r in x.lines.items() if k <= location(141, 999)}
+    current = {k: final.get(k, s) for k, s in original.items()}
+    require(len(original) == 1601, "pre-bibliography selection")
+    before, after = ({k for k, text in layer.items() if pattern.search(text)}
+                     for layer in (original, current))
+    shared = {location(p, n) for p, n in ((23, 4), (25, 7), (42, 1), (121, 25), (125, 22))}
+    require(before == shared | {location(46, 5), location(114, 3)}
+            and after == shared | {location(92, 14)}, "page mentions")
+    uses = table(HERE / "uses.csv", "图号")
+    prev, curr = location(41, 8), location(42, 1)
+    require(list(current).index(prev) + 1 == list(current).index(curr), "reading order")
+    require(current[curr].startswith("为什么这道简单的减法值得单占一页？因为Orion名下也有110。"), curr)
+    require("相差115毫米" in current[prev] and "Megrez 110" in current[prev] and "天虎110ED" in current[prev], prev)
+    for removed in (set(), {"31"}, {"32"}, {"31", "32"}):
+        hidden, changed = simulate(uses, plans, removed)
+        require(not {prev, curr} & (hidden | changed.keys()), removed)
+        require((location(41, 5) in changed) == ("31" in removed), removed)
+        require((location(49, 7) in changed) == ("32" in removed), removed)
+        if "31" in removed:
+            require("第36帖" in changed[location(41, 5)], removed)
+        if "32" in removed:
+            require("差115毫米" in changed[location(49, 7)], removed)
+    print("PASS 1601 locations, 8 page-reference candidates, 4 figure combinations at pp. 41-42.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--show", help="one S00 location or REV number, for example REV-0143")
@@ -224,6 +253,7 @@ def main():
     number_checks()
     codes = priorities(x, spans, final)
     plans = cuts(x, final)
+    page_turn(x, final, plans)
     if args.show:
         key = args.show.upper()
         loc = x.discuss[key]["定位ID"] if key in x.discuss else key
