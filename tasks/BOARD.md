@@ -6,6 +6,8 @@
 
 首次汇总共 309 项，含 8 项已交记录。178 个定位合并 201 条提案、149 条问题和 7 条独立重拆要求，各定位只占一个框。状态以行内勾选和关联讨论为准。尚未指定负责人的条目请先查认领记录。
 
+本次 [#10 增量](../review/README.md)从 9c7c15d 起对照 6cf7033 新基线。原件复核先交 PDF-01、PDF-02 和 FIG 系列。图件勾选指已逐版对照，未授予出版许可。后续补查与审定分别留痕。
+
 **建议顺序**　维护者先处理 CI-02、BASE-02。研究者先做 L02-03、L07-03 或优先六段。图证与原件追溯可并行。独立复核和编辑批准分开登记。
 
 **先查再领。** 勾选表示该行所述产物已有记录，不代表合并、科学裁定或出版许可。空框也可能正在做，最新认领以关联 Issue 或 PR 的留言为准。评论不会自动同步到 Markdown。
@@ -74,8 +76,8 @@
 - [ ] BASE-02　复核 fd90aa7 之后的三次增量，分别记录合同、附录、样镜是否可接收。不得沿用旧版本审查结论。
 - [ ] S-C-01　只向原分派记录追溯，取得任务原文或明确的无记录回复。S00 的 S01–S16、任务 C、SC 编辑号不可直接映射。
 - [ ] S-C-02　依赖 S-C-01。若找到成果，核路径、摘要、责任范围及验收记录；若无从确认，由编辑决定是否重新分派，不推断已完成。
-- [ ] PDF-01　从 #10 的 592 条文献中提取同名多网址候选，按 PDF 实际链接交差异表，不重建书目。
-- [ ] PDF-02　按 annex.csv 核第 119 页起年表的 49 处栏界，交定位、栏名和更正值。已有逐段任务只引用结果。
+- [x] PDF-01　从 #10 的 592 条文献中提取同名多网址候选，按 PDF 实际链接交差异表，不重建书目。 · [PDF 首址实核](../review/screening/pdf.md) · [18 条差异](../review/screening/pdf-links.csv)
+- [x] PDF-02　按 annex.csv 核第 119 页起年表的 49 处栏界，交定位、栏名和更正值。已有逐段任务只引用结果。 · [逐栏核对](../review/screening/pdf-columns.csv) · [复核方法](../review/screening/pdf.md)
 - [ ] H01-01　在 [#1](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/1) 核 H01-ed80.md 所引会刊刊期和页码，区分广告、评测与上市日。
 - [ ] H02-01　在 [#2](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2) 核 H02-115.csv 两支 115/805 镜尾规格及手册版本，勿重复 L02 楼层整理。
 - [ ] S01-T-01　在 [#3](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/3) 独立复算 161 μm 示例，列参考面与温差。结论回填 B2-P080-L010，勿另开同段审查。
@@ -84,17 +86,17 @@
 
 以 [rights.csv](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/figures/rights.csv) 台账号分批。每批交 PDF 页码、实际图版、候选原件 ID、裁切差异、授权证据或未知。只核对已有候选，不以来源网址代授权。
 
-- [ ] FIG-001　图 01–10
-- [ ] FIG-011　图 11–20
-- [ ] FIG-021　图 21–30
-- [ ] FIG-031　图 31–40
-- [ ] FIG-041　图 41–50
-- [ ] FIG-051　图 51–60
-- [ ] FIG-061　图 61–70
-- [ ] FIG-071　图 71–80
-- [ ] FIG-081　图 81–90
-- [ ] FIG-091　图 91–100
-- [ ] FIG-101　图 101–109
+- [x] FIG-001　图 01–10 · [页码与图版](../review/figures/plates.csv#L3-L12) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-011　图 11–20 · [页码与图版](../review/figures/plates.csv#L13-L22) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-021　图 21–30 · [页码与图版](../review/figures/plates.csv#L23-L32) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-031　图 31–40 · [页码与图版](../review/figures/plates.csv#L33-L42) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-041　图 41–50 · [页码与图版](../review/figures/plates.csv#L43-L52) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-051　图 51–60 · [页码与图版](../review/figures/plates.csv#L53-L62) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-061　图 61–70 · [页码与图版](../review/figures/plates.csv#L63-L72) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-071　图 71–80 · [页码与图版](../review/figures/plates.csv#L73-L82) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-081　图 81–90 · [页码与图版](../review/figures/plates.csv#L83-L92) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-091　图 91–100 · [页码与图版](../review/figures/plates.csv#L93-L102) · [裁切与权利](../review/figures/plates.md)
+- [x] FIG-101　图 101–109 · [页码与图版](../review/figures/plates.csv#L103-L111) · [裁切与权利](../review/figures/plates.md)
 
 ## 逐段复核
 

@@ -13,6 +13,10 @@ EXCEPTIONS = {
     78: ("T07-F0087", "Rick Fienberg", "托兰斯、署名、报道", "原图字节已匹配，署名见刊物收录文字。核所用裁切。"),
     108: ("T07-F0083", "180SAW", "天虎、B09、海报", "核发布版次、作者和原始发布地址。"),
 }
+VECTORS = {
+    94: "F-6647ee4cf22e", 96: "F-3574d18f97dd", 98: "F-f9d6f4bf2d99",
+    106: "F-f3a59c4bcb2f", 107: "F-09fa3926d248",
+}
 DRAWINGS = {
     94: "155 mm 样品。逐波长追到同一序列号报告和绘图源数据。",
     96: "检查 36×24 与 44×33 画幅、两个圆的直径及比例，复算见 CAL-A。",
@@ -116,7 +120,8 @@ def build():
                 why += "只能说明现款，勿回投到 2014 年。"
         else:
             credit, source = "绘制者和底层数据作者待核", "第二稿图注与署名"
-            record_id = source_key = file_id = ""
+            record_id = source_key = ""
+            file_id = VECTORS[n]
             state = "未见对应 T07 单件许可"
             why = DRAWINGS[n] + "核绘制者权利。"
             alternate = "核准后重绘，或改用文字、公式。"
@@ -124,6 +129,7 @@ def build():
         table.append([label, r["图注ID"], r["署名ID"], method, key, record_id, source_key, file_id,
                       credit, source, state, why, alternate, "", "待核，未放行"])
     check(len({r[4] for r in table[1:] if r[4]}) == 104, "duplicate or missing candidate")
+    check(len({r[7] for r in table[1:] if r[7]}) == 109, "missing archive original")
     return table, methods, disposition
 
 
@@ -135,7 +141,7 @@ def run(write=False):
         TARGET.parent.mkdir(parents=True, exist_ok=True)
         TARGET.write_bytes(stream.getvalue().encode("utf8"))
     check(TARGET.read_text(encoding="utf8") == stream.getvalue(), "rights.csv differs")
-    print("PASS 342 T07 records, 109 caption-credit pairs, 104 candidates, 0 cleared")
+    print("PASS 342 T07 records, 109 caption-credit pairs, 104 T07 images, 5 SVGs, 0 cleared")
     print(dict(methods), dict(disposition))
 
 

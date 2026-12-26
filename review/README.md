@@ -31,7 +31,7 @@ L02 延续 [#4 原有的 115 mm 整理](https://github.com/Keith-JIANG-SUSTech/H
 - [180SAW](../research/cases/SR-180.md)将 7 月预告、9 月厂商回复和截至 12 月 26 日可见的产品资料分开。两幅点列图的 [18 对读数](../research/cases/SR-spot.csv)与[独立读图](independent/SkyRover.md)可交叉核对。参考点标注不同，共用处方、出货和实拍仍待证。
 - [S-A](calculations/S-A.md)重算 142 个值，另查 21 个谱线值。[S01-T](calculations/S01-T.md)从机械参考面区分管长、径向间隙与光学焦移。[A 复查](independent/A-review.md) · [温度复查](independent/T-review.md)。
 - [S-B、S-D](calculations/BD.md)复算和对查 305 行。[问题单](decisions/queue.csv)与[命题表](decisions/claims.csv)分别记录两类意见。先看[六处 P1](decisions/README.md)，再看[七条未匹配判断](decisions/gaps.md)。附加核查在首次比对之后，不能视为全盲。尚需专业复核与编辑裁决。
-- [S-C 搜索范围和复跑方法](S-C.md)列出历史版本、公开 Wiki 和未取得的材料。尚未定位可交叉审定的成果包。公开仓库中也未取得可对印面的二稿 PDF。[109 对图注和署名](figures/rights.csv)均未放行。材料归档、书稿授权和编辑批准分别记录。
+- [S-C 搜索范围和复跑方法](S-C.md)列出历史版本、公开 Wiki 和未取得的材料。尚未定位可交叉审定的成果包。[原件](../originals/draft-2.pdf)现已对照 166 页。[图版核对](figures/plates.md)含封面复用、5 份 SVG、25 处多址拼接和 5 处本机地址。[109 对图注和署名](figures/rights.csv)均未放行。材料归档、书稿授权和编辑批准分别记录。
 
 ## 复跑与声明
 
@@ -40,7 +40,7 @@ python -B tools/check.py
 python -B tools/check_roadmap.py
 ```
 
-第二条含第一条，在项目根目录用 Python 3.10 以上运行。15 项均已运行。加 `--verbose` 查看算例和 S-C 搜索输出。比对 54 份原件的查阅记录，其中 18 个摘要与档案相符。离线测试检查键、散列、算术、覆盖和片段位置，不能代替重开网页或核对图文授权。五个 AiryLab 报告另在本地核对过，复跑参数见 [BD](calculations/BD.md)。查阅用的外部原件没有纳入此提交。
+第二条含第一条，在项目根目录用 Python 3.10 以上运行。执行结果列出各检查和总数。加 `--verbose` 查看算例和 S-C 搜索输出。比对 54 份原件的查阅记录，其中 18 个摘要与档案相符。离线测试检查键、散列、算术、覆盖和片段位置，不能代替重开网页或核对图文授权。五个 AiryLab 报告另在本地核对过，复跑参数见 [BD](calculations/BD.md)。初轮外查文件不随本次复核新增。上游公开的原件随仓库读取。
 
 本次为 GPT-6、Codex desktop（版本未知）未评级试做，未获主编任命，无已知厂商利益关系。使用公开检索、网页和论坛、PDF 页面渲染、图件目读、Python 和 Git。不同复核记录来自分开的同模型会话，适用范围和先后次序见各自说明。主稿作者与专业审阅者尚未对本次建议作决定。
 

@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [逐图核对](review/figures/plates.md)与[署名修复](review/figures/credit-links.csv)。封面同图 07，104 幅位图及 5 份 SVG 对回原件，37 处链接例外。按用途核权，未放行。PDF-01、02 及 FIG 的 11 批已在[总表](tasks/BOARD.md)标交。 / Matched all numbered illustrations and the cover. No permission inferred.
+
 2026-12-26 · PDF-01、PDF-02 [原页复查](review/screening/pdf.md)。2,318 个定位、592 条书目首址、535 个表行与原件对读。49 处栏界仅涉及抽取，39 行保留 118 个空格位，三条并列网址只嵌首址。 / Rechecked the original PDF, exceptions, outline, table cells and annotation destinations.
 
 2026-12-26 · [原件与派发记录复查](review/S-C.md)。1,479 份原件逐一核对 SHA-256、大小、来源与重复数，第二稿两条来源均与 S00 相符。可检索材料仍无明确的 S-C 派发或交付记录。 / Verified the published originals and draft hash. No identifiable S-C assignment yet.
