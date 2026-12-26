@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [第 45、77、80 页的光学条件](review/calculations/defocus.md)与[三项补句](review/screening/paired-science.csv)。用圆瞳第一零点核对原审校系数。12.07 与 12.08 μm 均可重现，正文 12.1 μm 可留。打算比较同量波前离焦时，F5 移 50 μm 对应 F9 移 162 μm。 / Recomputed the first diffraction zero and matched defocus. Both rounding conventions support 12.1 μm. Three proposed clarifications await review.
+
 2026-12-27 · [ED-02 离线对读](review/decisions/reading.md)串联 516 处未决与附录、另 122 处复算和命题。按新旧编号查原句、逐段意见和试读，生成文件只在本地保留，未写回书稿。 / The local reader joins 516 decision locations and 122 additional calculation or claim locations. No generated page is published.
 
 2026-12-27 · [ED-02 逐条复读 173 条筛查候选](review/screening/assessment.md)。31 条提议改写，另联动一条附录。Meade 终止费的收款方在 8-K 正文与新闻稿中写法不同，并列待核。留存 17 件资料的摘要，未写回。 / Rechecked 173 leads. Proposed 31 changes and one linked annex entry. Kept the conflicting Meade recipient names visible and indexed 17 document digests. No manuscript changes.
