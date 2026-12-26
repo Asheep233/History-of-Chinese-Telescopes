@@ -35,3 +35,5 @@ Continue catalog, industry and optical reviews in #1–3. Record sources, counte
 ## 任务索引 · Task index
 
 2026-12-26 · [分项状态和未决任务](tasks/BOARD.md)收录 #4、#5、#6 的材料及 PR #9、#10 提交情况。以 9c7c15d 为复核快照，新增提交须查差异。二稿 PDF 已公开，S-C 仍无可核交付记录。
+
+2026-12-26 UTC · [L07-03 补充](research/cases/L07-302451-followup.md)核对六处跟帖，区分厂方补发说法与用户订购自述。待独立复核。
