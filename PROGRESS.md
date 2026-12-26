@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [图件版本](review/figures/versions.md)比对 29 幅候选图片和一份专利原文，另核附录未列的 8 个来源页。12 幅同尺寸异字节，全部图件仍待核权。 / Image bytes and site terms reviewed separately from permission.
+
 2026-12-26 · [附录 10 反查](review/screening/bibliography.md)从 595 行还原 592 条查阅入口，保留 14 条同题异址的备选。实际 PDF 链接待比对。 / Nine source sequences restored, with competing addresses retained.
 
 2026-12-26 · [折射镜复核导读](review/README.md)汇总 L02、L07、M01 的阶段成果，以 70SA 示范从楼号到原句的复查，补[单项研究模板](CONTRIBUTING.md)。公开 Wiki 已能访问，见 [S-C 记录](review/S-C.md)。待专业与编辑审定，未启动第三稿。 / Review guide and template update. The public Wiki is now accessible. All pilots remain open for review.

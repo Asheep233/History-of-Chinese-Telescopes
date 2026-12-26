@@ -1,6 +1,6 @@
 # 第二稿 109 幅图的来源与使用条件
 
-[逐图台账](rights.csv) · [第二稿署名](../../research/science/F-b1909189c094.csv) · [T07 总索引](../../research/images/F-e58566967f92.csv) · [原权利表](../../research/images/F-ef53ac2209e9.csv) · [复跑脚本](../../tools/figure_rights.py)
+[逐图台账](rights.csv) · [30 条直接链接与站点使用要求](versions.md) · [第二稿署名](../../research/science/F-b1909189c094.csv) · [T07 总索引](../../research/images/F-e58566967f92.csv) · [原权利表](../../research/images/F-ef53ac2209e9.csv) · [复跑脚本](../../tools/figure_rights.py)
 
 **截至 2026-12-26，未找到可以据以放行的逐图授权文件。** 109 条图注与 109 条署名均可回到第二稿。104 幅定位到候选图件，另 5 幅仅追到稿内绘图说明。没有取得第二稿 PDF 的成品页面，也未取得出版授权。这里记录的比对只涉及出处、内容及现有权限证据，不作法律认定。
 
