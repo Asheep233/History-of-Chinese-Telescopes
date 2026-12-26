@@ -1,0 +1,11 @@
+source_id,edition,accessed,url,locator,bytes,sha256,catalog_exact_match,rights
+A-O23,OHARA 2023-05,2026-12-26,https://oharacorp.com/wp-content/uploads/2023/06/ohara-pocket-catalog-2023-05.pdf,PDF 26–27，印页 24–25,1635686,7d4f5f0cde7a1f65b12f47572b694324f10c10498dd9fdf01ec33819bda13f09,F-7d4f5f0cde7a,仅查阅
+A-O25,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/all-detailed-data-20250418.pdf,PDF 39，S-FPL51,10943860,f8eae2eaddc7f91ce7327b1f51b6934520d914977477dac80c376296c4951725,,仅查阅
+A-O51,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/esfpl51.pdf,PDF 1，S-FPL51,246956,834912e8809a9e2c217f9e127ded14c8efa3b69339149b5e6f143ed194e725bc,,仅查阅
+A-O53,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/esfpl53.pdf,PDF 1，S-FPL53,246947,437b17d797bc5d117ef4b5670abfc3ecaad13f364c86825086058695201bc4b7,F-437b17d797bc,仅查阅
+A-O55,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/esfpl55.pdf,PDF 1，S-FPL55,246978,c06531f229882c03b367ce83d2abae3de953f78865255794c586fd4613210b4f,F-c06531f22988,仅查阅
+A-HOYA17,HOYA 2017-04-01 存本,2026-12-26,https://refractiveindex.info/download/data/2017/hoya_2017-04-01.agf,NM FCD1、FCD100 后的 CD 行,376367,9ca6b2bda157ba18333607f07a2af2458d7b097b86651ebb0743644b0ee96823,,仅查阅
+A-C23,CDGM 2023,2026-12-26,https://www.cdgmgd.com/accessory/2023-09-01/client/www.cdgmgd.com/456361a8-7b3f-448a-b759-7e157b6279cc.pdf,PDF 65 H-FK61，勿移用 66 页 B 型,15764232,2488ccb6f314fa3ab9732bfb8f32908a4ef99e6d07d0a800507cacec7a10edb2,,仅查阅
+A-OK,Acuitik 转录 LZOS，版本未注,2026-12-26,https://www.acuitik.com/en/materials/ok4lzos.html,Data Table 四个近似波长,20957,6679d1f5b502685e29af04ee3521d83df76e9699dc48d0d2596f512ae8be19f2,,仅查阅
+T-K6061,Kaiser Aluminum 管材,2026-12-26,https://online.kaiseraluminum.com/depot/PublicProductInformation/Document/1011/Kaiser_Aluminum_Soft_Alloy_Tube.pdf,PDF 13，6061 热膨胀,610617,6f33553bc84f476d27920f199b644676a79c3a25c1e58cc969256231c029b45d,,仅查阅
+A-M63,Malitson 1963 公开系数,2026-12-26,https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/main/database/data/main/CaF2/nk/Malitson.yml,DATA，formula 1，24 °C,525,ba76e85a7f8af0be7280588e6d4ca06cdacdbeea38884935b8c377cc44187cbb,,CC0 转录，论文另核
