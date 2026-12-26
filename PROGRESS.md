@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [149 条处置建议](review/decisions/queue.csv)分开命题与改稿意见。[七项补核](review/decisions/gaps.md)保留锁定缺口，[章节统计](review/decisions/chapters.csv)列出 1,998 处尚无两组命题的定位。 / Proposal and claim decisions are separate. Screening remains incomplete.
+
 2026-12-26 · [S-B 全表对读](review/independent/B-claims.csv)及 [S-D 全表对读](review/independent/D-claims.csv)覆盖既有 614 条，7 条未找到同义锁定判断。[核对 305 行](review/calculations/BD.md)并按正文收紧 17 格显示容差。 / Independent pilot with gaps, no scientific release.
 
 2026-12-26 · [180SAW 产品资料与点列图](research/cases/SR-180.md) · [独立复读](review/independent/SkyRover.md)。两表 18 对读数相同，参考点不同。复核 H01 与 H02 原页。 / Manufacturer data supplement, no common prescription or delivery inferred.
