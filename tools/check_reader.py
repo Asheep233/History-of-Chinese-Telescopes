@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 from check_candidates import ADDITIONAL, CORPORATE, assess
 from check_claim_notes import followup
+from check_paired import HISTORY, OPTS, paired
 from check_supplement import CASES, DEC, IND, INDEX, ROOT, SCREEN, Review, read, require, table, tokens
 
 PDF = ROOT / "originals/draft-2.pdf"
@@ -70,6 +71,7 @@ def sources():
                 db[key][url].append(label)
 
     for base, file, key, field, label in (
+            (SCREEN, "askar-observations", "复读键", "原址", "对读位置"),
             (SCREEN, "candidate-sources", "键", "原址", "原件定位"),
             (SCREEN, "candidate-documents", "复读键", "查阅地址", "PDF页或纵向像素行"),
             (SCREEN, "price-sources", "键", "网址", "原件定位"),
@@ -104,6 +106,8 @@ def sources():
             key = line.split("|")[1].strip()
             for url in re.findall(r"\]\((https?://[^)]+)\)", line):
                 add(key, url, "sources.md / " + key)
+    for key, url in OPTS.items():
+        add(key, url, "defocus.md / " + key)
     return db
 
 
@@ -144,10 +148,13 @@ def worklist():
     x = Review()
     notes, first = followup(x)
     checked, extra = assess(x, first)
-    fresh = first | extra
-    require(len(fresh) == 47 and not x.preview.keys() & fresh.keys(), "duplicate preview")
+    late, live, reserved = paired(x, first, extra)
+    fresh = first | extra | late
+    revised = {r["替代旧建议"]: r["提案号"] for r, _ in late.values() if r["替代旧建议"]}
+    require(len(fresh) == 53 and revised == {"SC-041": "XOP-003"}, "paired updates")
+    lookup = {code: k for k, codes in live.items() for code in codes}
     require(INDEX.read_text(encoding="utf8") == x.index(), "stale original index")
-    core = set(table(INDEX, "定位ID")) | {ADDITIONAL}
+    core = set(table(INDEX, "定位ID")) | {ADDITIONAL} | set(HISTORY)
     issues = grouped(x.discuss.values(), "定位ID")
     urgent = priority(issues)
     items = grouped(read(DEC / "bd-scope.csv"), "定位ID")
@@ -161,7 +168,7 @@ def worklist():
     original = table(SCREEN / "candidates.csv", "候选号")
     focus = core | items.keys() | numbers.keys()
     require((len(core), len(items.keys() - core), len(numbers.keys() - core), len(focus)) ==
-            (516, 100, 22, 638), "worklist scope")
+            (518, 100, 22, 640), "worklist scope")
     require(set(x.old) <= core and set(issues) <= core, "missing passages")
     pending = defaultdict(list)
     for change in x.all.values():
@@ -195,15 +202,19 @@ def worklist():
                 row["neighbors"].append([other, why])
 
         # Keep the order used for the full preview. Superseded text is never spliced back.
-        active = x.active(loc)
+        active = live.get(loc, [])
         proposed = x.preview.get(loc, "")
         if loc in fresh:
             r, proposed = fresh[loc]
-            active = [r["提案号"]]
-            remember(r["依据键"])
-            block("提案", active[0] + " · 后补，待复核", r["理由或反证"], "依据　" + r["依据键"])
-        for code in x.active(loc):
-            if code in x.all:
+        for code in active:
+            if loc in fresh and code == fresh[loc][0]["提案号"]:
+                r = fresh[loc][0]
+                remember(r["依据键"])
+                flag = " · 后补，待复核"
+                if r["替代旧建议"]:
+                    flag += " · 替代 " + r["替代旧建议"]
+                block("提案", code + flag, r["理由或反证"], "依据　" + r["依据键"])
+            elif code in x.all:
                 c = x.all[code]
                 remember(c.evidence)
                 suffix = " · 替代 " + "、".join(c.supersedes) if c.supersedes else ""
@@ -215,8 +226,8 @@ def worklist():
                 block("提案", code + " · 插在本行" + ins["相对位置"], ins["理由或反证"], "依据　" + ins["依据键"])
         for c in pending[loc]:
             if c.key not in active:
-                if c.key in x.next:
-                    status = "已被 " + x.next[c.key] + " 替代"
+                if c.key in x.next or c.key in revised:
+                    status = "已被 " + (x.next.get(c.key) or revised[c.key]) + " 替代"
                 else:
                     status = "已撤回 · " + x.retired[c.key]["撤回理由"]
                 block("历史版本", c.key + " · " + status, "旧提议　" + c.new, c.reason, "旧依据　" + c.evidence)
@@ -238,6 +249,15 @@ def worklist():
             r = notes[loc]
             block("后补判断", r["建议处理"] + " · " + r["原命题号"], r["补核依据与限度"], "对读　" + r["对读键"])
             remember(r["对读键"])
+        row["reserved"] = loc in reserved
+        if loc in reserved:
+            r = reserved[loc]
+            block("跨组补核", r["原保留命题"], r["补核意见"], r["仍有限制"])
+            for ref in tokens(r["另查提案"]):
+                near(lookup[ref], ref)
+        if loc in HISTORY:
+            for part in HISTORY:
+                near(part, "样品与测试")
         row["candidate"] = ""
         for ck in x.candidates.get(loc, []):
             r = checked[ck]
@@ -300,21 +320,23 @@ def validate(data):
     rows = data["records"]
     keyed = {r["id"]: r for r in rows}
     aliases = data["aliases"]
-    require(len(keyed) == len(rows) == 638 and PDF.is_file(), "reader inputs")
+    require(len(keyed) == len(rows) == 640 and PDF.is_file(), "reader inputs")
     require(all(aliases[k] == k for k in keyed) and not set(aliases.values()) - keyed.keys(), "aliases")
     require(aliases["SC-016"] == aliases["OPT-002"] == aliases["REV-0141"] == aliases["41.8"],
             "superseded term")
     require(aliases["CNH-002"] == ADDITIONAL and aliases["CNH-001"] == CORPORATE,
             "annex link")
+    require(aliases["SC-041"] == aliases["XOP-003"] == aliases["80.6"] and
+            aliases["XAS-003"] == aliases["97.5"], "later evidence")
     require(aliases["REV-0022"] == aliases["REV-0143"] == PICK, "joint P1")
     require(sum(len(r["codes"]) for r in rows) == 149 and
-            sum(len(r["active"]) for r in rows) == 319, "proposals")
-    counts = {"p1": 6, "core": 516, "active": 282, "limited": 143, "cross": 72,
+            sum(len(r["active"]) for r in rows) == 324, "proposals")
+    counts = {"p1": 6, "core": 518, "active": 285, "reserved": 20, "limited": 143, "cross": 72,
               "withdraw": 3, "candidate": 187, "hint": 29}
     for k, n in counts.items():
         require(sum(bool(r[k]) for r in rows) == n, k)
     blocks = Counter(b[0] for r in rows for b in r["blocks"])
-    require(blocks["B、D 命题"] == 614 and blocks["逐段意见"] == 178 and blocks["历史版本"] == 50,
+    require(blocks["B、D 命题"] == 614 and blocks["逐段意见"] == 178 and blocks["历史版本"] == 51,
             "review counts")
     require(blocks["A 组复算"] == 251 and blocks["候选复读"] == 187 and blocks["后补判断"] == 39,
             "linked references")
@@ -359,7 +381,7 @@ def main():
         with dest.open("x", encoding="utf8", newline="\n") as file:
             file.write(html)
         require(dest.read_text(encoding="utf8") == html, "local copy")
-    print("PASS 516 decision locations plus 122 context locations, 282 previews, 149 issues, "
+    print("PASS 518 decision locations plus 122 context locations, 285 previews, 149 issues, "
           "614 B/D claims, six P1 passages. No manuscript change.")
 
 

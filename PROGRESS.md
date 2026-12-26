@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [20 处跨组保留意见](review/decisions/cross-addendum.md)逐项对到试读。第 97 页三段分开记录买方退镜、两种测试方法说法和目视比较。合计 285 处试读，S-C、专业审定及编辑取舍仍待处理。 / Reconciled 27 reservations at 20 locations with the proposed readings. Linked three passages on the Askar 185, keeping contradictory accounts and sample limits visible.
+
 2026-12-27 · [第 45、77、80 页的光学条件](review/calculations/defocus.md)与[三项补句](review/screening/paired-science.csv)。用圆瞳第一零点核对原审校系数。12.07 与 12.08 μm 均可重现，正文 12.1 μm 可留。打算比较同量波前离焦时，F5 移 50 μm 对应 F9 移 162 μm。 / Recomputed the first diffraction zero and matched defocus. Both rounding conventions support 12.1 μm. Three proposed clarifications await review.
 
 2026-12-27 · [ED-02 离线对读](review/decisions/reading.md)串联 516 处未决与附录、另 122 处复算和命题。按新旧编号查原句、逐段意见和试读，生成文件只在本地保留，未写回书稿。 / The local reader joins 516 decision locations and 122 additional calculation or claim locations. No generated page is published.

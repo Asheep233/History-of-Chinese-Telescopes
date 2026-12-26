@@ -113,6 +113,7 @@ const opts=[
  ["p1","P1 优先",r=>r.p1],
  ["edits","有试读",r=>r.active.length],
  ["cross","跨组核对",r=>r.cross],
+ ["held","跨组保留",r=>r.reserved],
  ["issues","含问题号",r=>r.codes.length],
  ["links","多提案联读",r=>r.hint],
  ["cand","候选与续行",r=>r.candidate],
@@ -298,10 +299,10 @@ function render(r){
   for(const s of text)u.append(el("p","",s))
   g.get(kind).push(u)
  }
- for(const type of ["逐段意见","候选复读","后补判断","提案","问题","证据限制","B、D 命题",
+ for(const type of ["跨组补核","逐段意见","候选复读","后补判断","提案","问题","证据限制","B、D 命题",
                     "A 组复算","目录","历史版本"]){
   if(!g.has(type))continue
-  const open=["逐段意见","候选复读","后补判断"].includes(type)||type==="历史版本"&&r.withdraw||
+  const open=["跨组补核","逐段意见","候选复读","后补判断"].includes(type)||type==="历史版本"&&r.withdraw||
         !g.has("逐段意见")&&type==="提案"||!r.core&&type==="B、D 命题"
   const d=group(type,g.get(type).length,open)
   d.append(...g.get(type))
@@ -331,7 +332,7 @@ function render(r){
  }
  const foot=el("div","end")
  foot.append(el("p","","本页按 S00 合行显示原文。编号的小数点前是 PDF 页，后是本页定位序号。"))
- foot.append(el("p","","515 处原索引和 1 处联动附录以外，另列 122 处复算或命题。多处引用同一候选或复算时按原编号计一次。"))
+ foot.append(el("p","","515 处原索引、1 处联动附录及 2 处相邻正文之外，另列 122 处复算或命题。多处引用同一候选或复算时按原编号计一次。"))
  foot.append(el("p","","S-C 分派待确认。后补建议须经独立复核，书稿与图权仍待编辑处理。"))
  root.append(foot)
  page.replaceChildren(root)

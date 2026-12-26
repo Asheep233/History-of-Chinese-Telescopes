@@ -1,6 +1,6 @@
 # 39 处未列改句的命题，哪几处需要改？
 
-[逐处补查表](claims-followup.csv) · [七项科学补句](../screening/claims-science.csv) · [八项史实补句](../screening/claims-history.csv) · [11 幅图的读数和原件](../figures/readings.md) · [前次逐项判断](bd-scope.csv)
+[第 77 页系数与第 97 页后续证据](cross-addendum.md) · [逐处补查表](claims-followup.csv) · [七项科学补句](../screening/claims-science.csv) · [八项史实补句](../screening/claims-history.csv) · [11 幅图的读数和原件](../figures/readings.md) · [前次逐项判断](bd-scope.csv)
 
 [第一轮未决索引](remaining.md)里，39 处、79 个原命题有保留或退回意见，尚未涉及试读或撤回。2026 年 12 月 26 日按定位补查，建议沿用 21 处，另有 2 处须保留解释条件，14 处改写，2 处应更正早前的复核意见。跨段另改 94.3 对图 94 的指代，故提案共 15 条。与上一轮的 235 处试读不重叠。
 
