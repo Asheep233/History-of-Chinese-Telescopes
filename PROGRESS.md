@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [附录一至三](review/screening/annex.md)重建 170 条年表、12 行企业与 18 组版本的出处。81 条 T05 归入 80 个事件，49 处栏界待对图版。 / Reconciled the chronology, entity pointers and product groups. Verify transcription boundaries against the missing PDF.
+
 2026-12-26 · [M01 补例](research/cases/M01-395.md)对读两版合同及 395 零售回忆。区分供设计、工装和属地销售条件，补核博冠七份合同年份、金额与币种。[史实提案](review/screening/history-extra.csv)待审。 / A Model 395 contract comparison and seven Bosma orders, with dated amendments proposed.
 
 2026-12-26 · 新增独立复核记录。[七处空档](review/independent/seven-comparison.md)中两处仍有定位偏移，另核[目视与采样](review/independent/visual-result.md)、[目录与图示](review/independent/catalog-result.md)和[价格表](review/independent/prices-first.md)。补入价单税费与广告原页。21 项离线检查通过，编辑裁定另计。 / Four follow-up reviews, two misaligned anchors still open. All 21 offline checks pass. No approval implied.
