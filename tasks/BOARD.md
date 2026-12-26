@@ -336,184 +336,184 @@
 
 ### C01 · 从 80ED 到 180SAW
 
-- [ ] CHECK-C01-01　B2-P001-L001 至 B2-P001-L005 · 5 处
+- [x] CHECK-C01-01　B2-P001-L001 至 B2-P001-L005 · 5 处 · [批次结果](../review/screening/batches.csv#L2)
 
 ### C02 · 目录
 
-- [ ] CHECK-C02-01　B2-P002-L001 至 B2-P003-L001 · 30 处
-- [ ] CHECK-C02-02　B2-P003-L002 至 B2-P003-L031 · 30 处
-- [ ] CHECK-C02-03　B2-P003-L032 至 B2-P003-L046 · 15 处
+- [x] CHECK-C02-01　B2-P002-L001 至 B2-P003-L001 · 30 处 · [批次结果](../review/screening/batches.csv#L3)
+- [x] CHECK-C02-02　B2-P003-L002 至 B2-P003-L031 · 30 处 · [批次结果](../review/screening/batches.csv#L4)
+- [x] CHECK-C02-03　B2-P003-L032 至 B2-P003-L046 · 15 处 · [批次结果](../review/screening/batches.csv#L5)
 
 ### C03 · 序言　499美元的折射镜
 
-- [ ] CHECK-C03-01　B2-P004-L001 至 B2-P005-L005 · 12 处
+- [x] CHECK-C03-01　B2-P004-L001 至 B2-P005-L005 · 12 处 · [批次结果](../review/screening/batches.csv#L6)
 
 ### C04 · 01　长焦消色差镜的年代
 
-- [ ] CHECK-C04-01　B2-P006-L001 至 B2-P009-L005 · 30 处
-- [ ] CHECK-C04-02　B2-P009-L006 至 B2-P009-L006 · 1 处
+- [x] CHECK-C04-01　B2-P006-L001 至 B2-P009-L005 · 30 处 · [批次结果](../review/screening/batches.csv#L7)
+- [x] CHECK-C04-02　B2-P009-L006 至 B2-P009-L006 · 1 处 · [批次结果](../review/screening/batches.csv#L8)
 
 ### C05 · 02　2003年，Orion ED80进入美国市场
 
-- [ ] CHECK-C05-01　B2-P010-L001 至 B2-P014-L003 · 24 处
+- [x] CHECK-C05-01　B2-P010-L001 至 B2-P014-L003 · 24 处 · [批次结果](../review/screening/batches.csv#L9)
 
 ### C06 · 03　从80ED到100ED与120ED
 
-- [ ] CHECK-C06-01　B2-P015-L001 至 B2-P019-L002 · 24 处
+- [x] CHECK-C06-01　B2-P015-L001 至 B2-P019-L002 · 24 处 · [批次结果](../review/screening/batches.csv#L10)
 
 ### C07 · 04　中国制造兴起以前的国际天文望远镜市场
 
-- [ ] CHECK-C07-01　B2-P020-L001 至 B2-P023-L005 · 30 处
-- [ ] CHECK-C07-02　B2-P023-L006 至 B2-P025-L009 · 30 处
-- [ ] CHECK-C07-03　B2-P025-L010 至 B2-P026-L007 · 6 处
+- [x] CHECK-C07-01　B2-P020-L001 至 B2-P023-L005 · 30 处 · [批次结果](../review/screening/batches.csv#L11)
+- [x] CHECK-C07-02　B2-P023-L006 至 B2-P025-L009 · 30 处 · [批次结果](../review/screening/batches.csv#L12)
+- [x] CHECK-C07-03　B2-P025-L010 至 B2-P026-L007 · 6 处 · [批次结果](../review/screening/batches.csv#L13)
 
 ### C08 · 05　中国制造基地与早期海外订单
 
-- [ ] CHECK-C08-01　B2-P027-L001 至 B2-P031-L003 · 30 处
-- [ ] CHECK-C08-02　B2-P031-L004 至 B2-P033-L006 · 19 处
+- [x] CHECK-C08-01　B2-P027-L001 至 B2-P031-L003 · 30 处 · [批次结果](../review/screening/batches.csv#L14)
+- [x] CHECK-C08-02　B2-P031-L004 至 B2-P033-L006 · 19 处 · [批次结果](../review/screening/batches.csv#L15)
 
 ### C09 · 06　一支望远镜怎样由几家企业共同制造
 
-- [ ] CHECK-C09-01　B2-P034-L001 至 B2-P037-L006 · 30 处
-- [ ] CHECK-C09-02　B2-P037-L007 至 B2-P037-L007 · 1 处
+- [x] CHECK-C09-01　B2-P034-L001 至 B2-P037-L006 · 30 处 · [批次结果](../review/screening/batches.csv#L16)
+- [x] CHECK-C09-02　B2-P037-L007 至 B2-P037-L007 · 1 处 · [批次结果](../review/screening/batches.csv#L17)
 
 ### C10 · 07　同一支望远镜，多少块商标
 
-- [ ] CHECK-C10-01　B2-P038-L001 至 B2-P042-L001 · 30 处
-- [ ] CHECK-C10-02　B2-P042-L002 至 B2-P047-L011 · 30 处
-- [ ] CHECK-C10-03　B2-P047-L012 至 B2-P050-L005 · 30 处
-- [ ] CHECK-C10-04　B2-P050-L006 至 B2-P052-L010 · 30 处
-- [ ] CHECK-C10-05　B2-P052-L011 至 B2-P054-L010 · 24 处
+- [x] CHECK-C10-01　B2-P038-L001 至 B2-P042-L001 · 30 处 · [批次结果](../review/screening/batches.csv#L18)
+- [x] CHECK-C10-02　B2-P042-L002 至 B2-P047-L011 · 30 处 · [批次结果](../review/screening/batches.csv#L19)
+- [x] CHECK-C10-03　B2-P047-L012 至 B2-P050-L005 · 30 处 · [批次结果](../review/screening/batches.csv#L20)
+- [x] CHECK-C10-04　B2-P050-L006 至 B2-P052-L010 · 30 处 · [批次结果](../review/screening/batches.csv#L21)
+- [x] CHECK-C10-05　B2-P052-L011 至 B2-P054-L010 · 24 处 · [批次结果](../review/screening/batches.csv#L22)
 
 ### C11 · 08　从接受订单到共同开发
 
-- [ ] CHECK-C11-01　B2-P055-L001 至 B2-P059-L001 · 30 处
-- [ ] CHECK-C11-02　B2-P059-L002 至 B2-P060-L006 · 10 处
+- [x] CHECK-C11-01　B2-P055-L001 至 B2-P059-L001 · 30 处 · [批次结果](../review/screening/batches.csv#L23)
+- [x] CHECK-C11-02　B2-P059-L002 至 B2-P060-L006 · 10 处 · [批次结果](../review/screening/batches.csv#L24)
 
 ### C12 · 09　中国自主品牌的形成
 
-- [ ] CHECK-C12-01　B2-P061-L001 至 B2-P064-L008 · 30 处
-- [ ] CHECK-C12-02　B2-P065-L001 至 B2-P067-L001 · 19 处
+- [x] CHECK-C12-01　B2-P061-L001 至 B2-P064-L008 · 30 处 · [批次结果](../review/screening/batches.csv#L25)
+- [x] CHECK-C12-02　B2-P065-L001 至 B2-P067-L001 · 19 处 · [批次结果](../review/screening/batches.csv#L26)
 
 ### C13 · 10　国内市场、海外渠道与望远镜的价格
 
-- [ ] CHECK-C13-01　B2-P068-L001 至 B2-P070-L006 · 30 处
-- [ ] CHECK-C13-02　B2-P070-L007 至 B2-P071-L001 · 4 处
+- [x] CHECK-C13-01　B2-P068-L001 至 B2-P070-L006 · 30 处 · [批次结果](../review/screening/batches.csv#L27)
+- [x] CHECK-C13-02　B2-P070-L007 至 B2-P071-L001 · 4 处 · [批次结果](../review/screening/batches.csv#L28)
 
 ### C14 · 11　消色差物镜与光学玻璃
 
-- [ ] CHECK-C14-01　B2-P072-L001 至 B2-P075-L006 · 29 处
+- [x] CHECK-C14-01　B2-P072-L001 至 B2-P075-L006 · 29 处 · [批次结果](../review/screening/batches.csv#L29)
 
 ### C15 · 12　双片、三片与多片物镜
 
-- [ ] CHECK-C15-01　B2-P076-L001 至 B2-P078-L007 · 12 处
+- [x] CHECK-C15-01　B2-P076-L001 至 B2-P078-L007 · 12 处 · [批次结果](../review/screening/batches.csv#L30)
 
 ### C16 · 13　物镜与机械结构的制造
 
-- [ ] CHECK-C16-01　B2-P079-L001 至 B2-P083-L001 · 11 处
+- [x] CHECK-C16-01　B2-P079-L001 至 B2-P083-L001 · 11 处 · [批次结果](../review/screening/batches.csv#L31)
 
 ### C17 · 14　如何评价一支望远镜的光学质量
 
-- [ ] CHECK-C17-01　B2-P084-L001 至 B2-P088-L008 · 18 处
+- [x] CHECK-C17-01　B2-P084-L001 至 B2-P088-L008 · 18 处 · [批次结果](../review/screening/batches.csv#L32)
 
 ### C18 · 15　六英寸折射镜的价格与门槛
 
-- [ ] CHECK-C18-01　B2-P089-L001 至 B2-P091-L007 · 14 处
+- [x] CHECK-C18-01　B2-P089-L001 至 B2-P091-L007 · 14 处 · [批次结果](../review/screening/batches.csv#L33)
 
 ### C19 · 16　昆明天虎的大口径目视折射镜
 
-- [ ] CHECK-C19-01　B2-P092-L001 至 B2-P095-L004 · 26 处
+- [x] CHECK-C19-01　B2-P092-L001 至 B2-P095-L004 · 26 处 · [批次结果](../review/screening/batches.csv#L34)
 
 ### C20 · 17　嘉兴的185与203毫米折射镜
 
-- [ ] CHECK-C20-01　B2-P096-L001 至 B2-P099-L003 · 24 处
+- [x] CHECK-C20-01　B2-P096-L001 至 B2-P099-L003 · 24 处 · [批次结果](../review/screening/batches.csv#L35)
 
 ### C21 · 18　从中央星点到整片焦平面
 
-- [ ] CHECK-C21-01　B2-P100-L001 至 B2-P103-L015 · 30 处
-- [ ] CHECK-C21-02　B2-P103-L016 至 B2-P109-L008 · 24 处
+- [x] CHECK-C21-01　B2-P100-L001 至 B2-P103-L015 · 30 处 · [批次结果](../review/screening/batches.csv#L36)
+- [x] CHECK-C21-02　B2-P103-L016 至 B2-P109-L008 · 24 处 · [批次结果](../review/screening/batches.csv#L37)
 
 ### C22 · 19　天虎近二十年的产品布局与设计演变
 
-- [ ] CHECK-C22-01　B2-P110-L001 至 B2-P113-L002 · 30 处
-- [ ] CHECK-C22-02　B2-P113-L003 至 B2-P115-L003 · 30 处
-- [ ] CHECK-C22-03　B2-P115-L009 至 B2-P115-L014 · 3 处
+- [x] CHECK-C22-01　B2-P110-L001 至 B2-P113-L002 · 30 处 · [批次结果](../review/screening/batches.csv#L38)
+- [x] CHECK-C22-02　B2-P113-L003 至 B2-P115-L003 · 30 处 · [批次结果](../review/screening/batches.csv#L39)
+- [x] CHECK-C22-03　B2-P115-L009 至 B2-P115-L014 · 3 处 · [批次结果](../review/screening/batches.csv#L40)
 
 ### C23 · 结语　从一颗星到一整片焦平面
 
-- [ ] CHECK-C23-01　B2-P117-L001 至 B2-P117-L006 · 4 处
+- [x] CHECK-C23-01　B2-P117-L001 至 B2-P117-L006 · 4 处 · [批次结果](../review/screening/batches.csv#L41)
 
 ### C24 · 中国及国际天文望远镜制造业大事年表
 
-- [ ] CHECK-C24-01　B2-P119-L001 至 B2-P120-L004 · 30 处
-- [ ] CHECK-C24-02　B2-P120-L005 至 B2-P121-L011 · 30 处
-- [ ] CHECK-C24-03　B2-P121-L012 至 B2-P122-L012 · 30 处
-- [ ] CHECK-C24-04　B2-P122-L013 至 B2-P124-L001 · 30 处
-- [ ] CHECK-C24-05　B2-P124-L002 至 B2-P125-L004 · 30 处
-- [ ] CHECK-C24-06　B2-P125-L005 至 B2-P125-L028 · 24 处
+- [x] CHECK-C24-01　B2-P119-L001 至 B2-P120-L004 · 30 处 · [批次结果](../review/screening/batches.csv#L42)
+- [x] CHECK-C24-02　B2-P120-L005 至 B2-P121-L011 · 30 处 · [批次结果](../review/screening/batches.csv#L43)
+- [x] CHECK-C24-03　B2-P121-L012 至 B2-P122-L012 · 30 处 · [批次结果](../review/screening/batches.csv#L44)
+- [x] CHECK-C24-04　B2-P122-L013 至 B2-P124-L001 · 30 处 · [批次结果](../review/screening/batches.csv#L45)
+- [x] CHECK-C24-05　B2-P124-L002 至 B2-P125-L004 · 30 处 · [批次结果](../review/screening/batches.csv#L46)
+- [x] CHECK-C24-06　B2-P125-L005 至 B2-P125-L028 · 24 处 · [批次结果](../review/screening/batches.csv#L47)
 
 ### C25 · 主要制造企业、品牌及历史名称对照
 
-- [ ] CHECK-C25-01　B2-P126-L001 至 B2-P126-L015 · 15 处
+- [x] CHECK-C25-01　B2-P126-L001 至 B2-P126-L015 · 15 处 · [批次结果](../review/screening/batches.csv#L48)
 
 ### C26 · 十八组跨品牌折射望远镜型号对照
 
-- [ ] CHECK-C26-01　B2-P127-L001 至 B2-P128-L004 · 23 处
+- [x] CHECK-C26-01　B2-P127-L001 至 B2-P128-L004 · 23 处 · [批次结果](../review/screening/batches.csv#L49)
 
 ### C27 · 历史零售价格与购买力对照
 
-- [ ] CHECK-C27-01　B2-P129-L001 至 B2-P130-L013 · 30 处
-- [ ] CHECK-C27-02　B2-P130-L014 至 B2-P130-L018 · 5 处
+- [x] CHECK-C27-01　B2-P129-L001 至 B2-P130-L013 · 30 处 · [批次结果](../review/screening/batches.csv#L50)
+- [x] CHECK-C27-02　B2-P130-L014 至 B2-P130-L018 · 5 处 · [批次结果](../review/screening/batches.csv#L51)
 
 ### C28 · 常用光学玻璃参数及牌号对照
 
-- [ ] CHECK-C28-01　B2-P131-L001 至 B2-P131-L011 · 8 处
+- [x] CHECK-C28-01　B2-P131-L001 至 B2-P131-L011 · 8 处 · [批次结果](../review/screening/batches.csv#L52)
 
 ### C29 · 典型折射镜独立光学检测数据
 
-- [ ] CHECK-C29-01　B2-P132-L001 至 B2-P134-L001 · 6 处
+- [x] CHECK-C29-01　B2-P132-L001 至 B2-P134-L001 · 6 处 · [批次结果](../review/screening/batches.csv#L53)
 
 ### C30 · 天虎历年产品目录与型号演变
 
-- [ ] CHECK-C30-01　B2-P135-L001 至 B2-P136-L001 · 30 处
-- [ ] CHECK-C30-02　B2-P136-L002 至 B2-P136-L031 · 30 处
-- [ ] CHECK-C30-03　B2-P137-L001 至 B2-P138-L002 · 30 处
-- [ ] CHECK-C30-04　B2-P138-L003 至 B2-P138-L009 · 7 处
+- [x] CHECK-C30-01　B2-P135-L001 至 B2-P136-L001 · 30 处 · [批次结果](../review/screening/batches.csv#L54)
+- [x] CHECK-C30-02　B2-P136-L002 至 B2-P136-L031 · 30 处 · [批次结果](../review/screening/batches.csv#L55)
+- [x] CHECK-C30-03　B2-P137-L001 至 B2-P138-L002 · 30 处 · [批次结果](../review/screening/batches.csv#L56)
+- [x] CHECK-C30-04　B2-P138-L003 至 B2-P138-L009 · 7 处 · [批次结果](../review/screening/batches.csv#L57)
 
 ### C31 · 70SA历代版本与机械结构变化
 
-- [ ] CHECK-C31-01　B2-P139-L001 至 B2-P140-L010 · 7 处
+- [x] CHECK-C31-01　B2-P139-L001 至 B2-P140-L010 · 7 处 · [批次结果](../review/screening/batches.csv#L58)
 
 ### C32 · 摄影系统参数及后工作距离
 
-- [ ] CHECK-C32-01　B2-P141-L001 至 B2-P141-L023 · 21 处
+- [x] CHECK-C32-01　B2-P141-L001 至 B2-P141-L023 · 21 处 · [批次结果](../review/screening/batches.csv#L59)
 
 ### C33 · 主要文献、历史目录及图片来源
 
-- [ ] CHECK-C33-01　B2-P142-L001 至 B2-P143-L004 · 30 处
-- [ ] CHECK-C33-02　B2-P143-L005 至 B2-P144-L004 · 30 处
-- [ ] CHECK-C33-03　B2-P144-L005 至 B2-P145-L004 · 30 处
-- [ ] CHECK-C33-04　B2-P145-L005 至 B2-P146-L004 · 30 处
-- [ ] CHECK-C33-05　B2-P146-L005 至 B2-P147-L005 · 30 处
-- [ ] CHECK-C33-06　B2-P147-L006 至 B2-P148-L005 · 30 处
-- [ ] CHECK-C33-07　B2-P148-L006 至 B2-P149-L006 · 30 处
-- [ ] CHECK-C33-08　B2-P149-L007 至 B2-P150-L007 · 30 处
-- [ ] CHECK-C33-09　B2-P150-L008 至 B2-P151-L007 · 30 处
-- [ ] CHECK-C33-10　B2-P151-L008 至 B2-P152-L008 · 30 处
-- [ ] CHECK-C33-11　B2-P152-L009 至 B2-P153-L009 · 30 处
-- [ ] CHECK-C33-12　B2-P153-L010 至 B2-P154-L010 · 30 处
-- [ ] CHECK-C33-13　B2-P154-L011 至 B2-P155-L010 · 30 处
-- [ ] CHECK-C33-14　B2-P155-L011 至 B2-P156-L011 · 30 处
-- [ ] CHECK-C33-15　B2-P156-L012 至 B2-P157-L011 · 30 处
-- [ ] CHECK-C33-16　B2-P157-L012 至 B2-P158-L011 · 30 处
-- [ ] CHECK-C33-17　B2-P158-L012 至 B2-P159-L011 · 30 处
-- [ ] CHECK-C33-18　B2-P159-L012 至 B2-P160-L012 · 30 处
-- [ ] CHECK-C33-19　B2-P160-L013 至 B2-P161-L012 · 30 处
-- [ ] CHECK-C33-20　B2-P161-L013 至 B2-P162-L012 · 30 处
-- [ ] CHECK-C33-21　B2-P162-L013 至 B2-P163-L013 · 30 处
-- [ ] CHECK-C33-22　B2-P163-L014 至 B2-P164-L013 · 30 处
-- [ ] CHECK-C33-23　B2-P164-L014 至 B2-P165-L013 · 30 处
-- [ ] CHECK-C33-24　B2-P165-L014 至 B2-P166-L009 · 26 处
+- [x] CHECK-C33-01　B2-P142-L001 至 B2-P143-L004 · 30 处 · [批次结果](../review/screening/batches.csv#L60)
+- [x] CHECK-C33-02　B2-P143-L005 至 B2-P144-L004 · 30 处 · [批次结果](../review/screening/batches.csv#L61)
+- [x] CHECK-C33-03　B2-P144-L005 至 B2-P145-L004 · 30 处 · [批次结果](../review/screening/batches.csv#L62)
+- [x] CHECK-C33-04　B2-P145-L005 至 B2-P146-L004 · 30 处 · [批次结果](../review/screening/batches.csv#L63)
+- [x] CHECK-C33-05　B2-P146-L005 至 B2-P147-L005 · 30 处 · [批次结果](../review/screening/batches.csv#L64)
+- [x] CHECK-C33-06　B2-P147-L006 至 B2-P148-L005 · 30 处 · [批次结果](../review/screening/batches.csv#L65)
+- [x] CHECK-C33-07　B2-P148-L006 至 B2-P149-L006 · 30 处 · [批次结果](../review/screening/batches.csv#L66)
+- [x] CHECK-C33-08　B2-P149-L007 至 B2-P150-L007 · 30 处 · [批次结果](../review/screening/batches.csv#L67)
+- [x] CHECK-C33-09　B2-P150-L008 至 B2-P151-L007 · 30 处 · [批次结果](../review/screening/batches.csv#L68)
+- [x] CHECK-C33-10　B2-P151-L008 至 B2-P152-L008 · 30 处 · [批次结果](../review/screening/batches.csv#L69)
+- [x] CHECK-C33-11　B2-P152-L009 至 B2-P153-L009 · 30 处 · [批次结果](../review/screening/batches.csv#L70)
+- [x] CHECK-C33-12　B2-P153-L010 至 B2-P154-L010 · 30 处 · [批次结果](../review/screening/batches.csv#L71)
+- [x] CHECK-C33-13　B2-P154-L011 至 B2-P155-L010 · 30 处 · [批次结果](../review/screening/batches.csv#L72)
+- [x] CHECK-C33-14　B2-P155-L011 至 B2-P156-L011 · 30 处 · [批次结果](../review/screening/batches.csv#L73)
+- [x] CHECK-C33-15　B2-P156-L012 至 B2-P157-L011 · 30 处 · [批次结果](../review/screening/batches.csv#L74)
+- [x] CHECK-C33-16　B2-P157-L012 至 B2-P158-L011 · 30 处 · [批次结果](../review/screening/batches.csv#L75)
+- [x] CHECK-C33-17　B2-P158-L012 至 B2-P159-L011 · 30 处 · [批次结果](../review/screening/batches.csv#L76)
+- [x] CHECK-C33-18　B2-P159-L012 至 B2-P160-L012 · 30 处 · [批次结果](../review/screening/batches.csv#L77)
+- [x] CHECK-C33-19　B2-P160-L013 至 B2-P161-L012 · 30 处 · [批次结果](../review/screening/batches.csv#L78)
+- [x] CHECK-C33-20　B2-P161-L013 至 B2-P162-L012 · 30 处 · [批次结果](../review/screening/batches.csv#L79)
+- [x] CHECK-C33-21　B2-P162-L013 至 B2-P163-L013 · 30 处 · [批次结果](../review/screening/batches.csv#L80)
+- [x] CHECK-C33-22　B2-P163-L014 至 B2-P164-L013 · 30 处 · [批次结果](../review/screening/batches.csv#L81)
+- [x] CHECK-C33-23　B2-P164-L014 至 B2-P165-L013 · 30 处 · [批次结果](../review/screening/batches.csv#L82)
+- [x] CHECK-C33-24　B2-P165-L014 至 B2-P166-L009 · 26 处 · [批次结果](../review/screening/batches.csv#L83)
 
 ## 编辑关口
 

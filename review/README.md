@@ -6,6 +6,8 @@
 
 [二稿原件及 2,318 处定位复查](screening/pdf.md) · [书目实际链接](screening/pdf-links.csv) · [附录分栏与空值](screening/pdf-columns.csv) · [S-C 派发线索](S-C.md)
 
+[逐章补漏的 82 批](screening/batches.md)覆盖原 B、D 命题和逐段复核之外的 1,941 处。按[候选索引](screening/candidates.csv)追查 173 条陈述，或用[逐行结果](screening/index.csv)查每批为什么没有另立项目。
+
 ## 先选一个问题
 
 | 问题 | 本次核到哪一步 | 可以改变判断的证据 |
