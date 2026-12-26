@@ -1,5 +1,6 @@
 from pathlib import Path
 import csv, re, hashlib
+from collections import Counter, defaultdict
 root=Path(__file__).resolve().parents[1]
 errors=[];seen={};ids=set()
 def check(ok,msg):
@@ -20,7 +21,13 @@ for f in root.rglob('*'):
  check(h not in seen,(rel,seen.get(h)));seen[h]=rel
  if rel.as_posix() in by_path:
   r=by_path[rel.as_posix()]
-  check(h==({'89354f6e03eb1b637fc945bc32519e511c6233f2b3abcdf7c2a2ee29d5dbb1b1':'7e213dedd12c5e7113c949e337fa224e3da6777ff9e3ab520c1f35ad2f72992f'}).get(r['sha256'],r['sha256']) and r['file_id']=='F-'+r['sha256'][:12] and f.stat().st_size==expected[r['file_id']],rel)
+  key=r['file_id']
+  original=r['sha256']
+  public=original
+  if key=='F-89354f6e03eb':
+   check(original=='89354f6e03eb1b637fc945bc32519e511c6233f2b3abcdf7c2a2ee29d5dbb1b1',key)
+   public='7e213dedd12c5e7113c949e337fa224e3da6777ff9e3ab520c1f35ad2f72992f'
+  check(h==public and key=='F-'+original[:12] and f.stat().st_size==expected[key],rel)
   if rel.parts[0]=='originals':continue
  if rel.as_posix() in {'originals/来源映射.csv','originals/同名异版.csv','originals/输入清单.csv'}:continue
  check(all(re.fullmatch(r'[A-Za-z0-9_.-]+',p) and not p.lower().startswith(('.env','private','archive')) for p in rel.parts),rel)
@@ -34,6 +41,30 @@ for f in root.rglob('*'):
 files=rows('inventory/files.csv')
 refs={r['file_id'] for r in files}
 check(len(files)==len(refs) and all(re.fullmatch('F-[0-9a-f]{12}',x) for x in refs),'file ids')
+# Check both views of each source, including repeated uses of one file.
+by_id={r['file_id']:r for r in index}
+inputs=rows('originals/输入清单.csv')
+origins=rows('research/origins.csv')
+members=rows('originals/来源映射.csv')
+packages=defaultdict(list)
+counts=Counter()
+check(len(origins)==len(members),'source mapping length')
+for line,(origin,member) in enumerate(zip(origins,members),2):
+ no,key=origin['source_no'],origin['file_id']
+ if key not in by_id:
+  check(False,('unknown source ID',line))
+  continue
+ record=by_id[key]
+ fields=(no,origin['member_path'],record['archive_path'],record['sha256'],str(expected[key]))
+ check(fields==tuple(member[k] for k in ('来源号','原位置','唯一存放路径','SHA256','字节数')),('source mapping',line))
+ packages[no].append(key)
+ counts[key]+=1
+check(len(inputs)==len(packages) and {r['来源号'] for r in inputs}==set(packages),'source numbers')
+for row in inputs:
+ keys=packages[row['来源号']]
+ check(len(keys)==int(row['展开条数']) and len(set(keys))==int(row['包内唯一数']),('source counts',row['来源号']))
+for row in files:
+ check(counts[row['file_id']]==int(row['occurrences'])>0,('occurrences',row['file_id']))
 for f in (root/'data').glob('*.csv'):
  for row in rows(f):
   check(None not in row and None not in row.values(),f)
