@@ -1,5 +1,9 @@
 # P0 · 最高优先级 / Top priorities
 
+[任务总表与认领状态](tasks/BOARD.md) · [二稿逐段复核单](tasks/REVIEW.md) · [Draft two PDF](originals/draft-2.pdf)
+
+推进顺序：先按来源键合并已有调查的线索，再补原件、独立复核，最后由编辑裁定并回归。每步交付条件见总表。
+
 三项并列，立即开放认领。论坛调查按来源键把设计线索交给 M01。 / All three can start now. Link forum evidence to M01 by source ID.
 
 - [L02 · Cloudy Nights 中国制造史线索 | Trace Chinese manufacturing on Cloudy Nights](tasks/L02.md)

@@ -81,3 +81,7 @@ Inventory hashes and 149 excerpt matches checked. S-A awaits acceptance. S-B and
 其他任务包括 #1 同期目录、#2 代工体系、#3 光机复算。交付须含出处、反例、修改位置与复核结论。
 
 Continue catalog, industry and optical reviews in #1–3. Record sources, counterexamples, affected passages and decisions.
+
+## 任务索引 · Task index
+
+2026-12-26 · [分项状态和未决任务](tasks/BOARD.md)收录 #4、#5、#6 的材料及 PR #9、#10 提交情况。以 9c7c15d 为复核快照，新增提交须查差异。二稿 PDF 已公开，S-C 仍无可核交付记录。
