@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [70SA 行程与随镜报告通知](research/cases/SR-70.md)补核 8 份图录原件。2023 年按批次取消随镜报告，厂方称质检要求不变。 / Effective travel and two versions of one notice verified against the originals.
+
 2026-12-26 · [149 条处置建议](review/decisions/queue.csv)分开命题与改稿意见。[七项补核](review/decisions/gaps.md)保留锁定缺口，[章节统计](review/decisions/chapters.csv)列出 1,998 处尚无两组命题的定位。 / Proposal and claim decisions are separate. Screening remains incomplete.
 
 2026-12-26 · [S-B 全表对读](review/independent/B-claims.csv)及 [S-D 全表对读](review/independent/D-claims.csv)覆盖既有 614 条，7 条未找到同义锁定判断。[核对 305 行](review/calculations/BD.md)并按正文收紧 17 格显示容差。 / Independent pilot with gaps, no scientific release.
