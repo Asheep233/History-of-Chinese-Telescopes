@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [图权查证对象和版位](review/figures/permissions.md)。79 处拆为 135 项，含封面、局部与复用，按 26 组核对。32 条依据均未确认本书许可。 / Mapped 135 parts to 26 source groups, including mixed credits. No clearance claimed.
+
 2026-12-27 · [36 幅合成图追到 81 个分幅](review/figures/panels.md)。31 个图库对照、46 个网页对照、4 个待核。图 69 和 70 的内外分幅分别标注。 / Matched 77 panels, kept four unresolved and distinguished repeated photographs from similar views.
 
 2026-12-27 · [七处分图追到三份 PDF](review/figures/manuals.md)。图 97 另标量距图所在页，分列 34 与 36 mm 的原文出处。 / Located seven manual and data-sheet panels, including separate reference planes for the two Esprit accessories.
