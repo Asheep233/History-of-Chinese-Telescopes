@@ -1,4 +1,7 @@
 # 续作记录 · Progress
+## 折射镜篇复核 · Refractor review
+
+2026-12-26 · PR-09　[七楼重读](research/cases/L07-review.md)追到三条引用目标。厂方答重、用户问题与厂方减片说明分列。保留 #9 的原始检索和声明，未合入其分支。 / Rechecked the seven posts unique to the earlier selection. The earlier author's search log and attribution remain in #9.
 
 2026-12-26 · [CHECK 逐章补漏](review/screening/batches.md)按 82 批查余下 1,941 处。跨页合读后有 173 条候选，68 处补限制或续文，1,296 处沿用专项，404 处未另立命题。候选待查证。 / 82 batches cover the remaining 1,941 locations. The 173 candidate claims include twelve specification rows and await review.
 
@@ -24,7 +27,7 @@
 
 2026-12-26 · [L02 → M01，140 毫米样镜](research/cases/M01-140.md)分辨后焦目标、配对玻璃、具体报价和库存复检。补[四张文字备选表](review/figures/APM-tables.md)，不改变图权。 / Traced the 140 mm prototype and later advertised specifications. Four data tables proposed in lieu of unlicensed figures.
 
-2026-12-26 · [附录一至三](review/screening/annex.md)重建 170 条年表、12 行企业与 18 组版本的出处。81 条 T05 归入 80 个事件，49 处栏界待对图版。 / Reconciled the chronology, entity pointers and product groups. Verify transcription boundaries against the missing PDF.
+2026-12-26 · [附录一至三](review/screening/annex.md)重建 170 条年表、12 行企业与 18 组版本的出处。81 条 T05 归入 80 个事件，[随后核对原页](review/screening/pdf.md)确认 49 处栏界均为合行抽取所致。 / Reconciled the chronology, entity pointers and product groups. The original PDF resolves all 49 column boundaries.
 
 2026-12-26 · [M01 补例](research/cases/M01-395.md)对读两版合同及 395 零售回忆。区分供设计、工装和属地销售条件，补核博冠七份合同年份、金额与币种。[史实提案](review/screening/history-extra.csv)待审。 / A Model 395 contract comparison and seven Bosma orders, with dated amendments proposed.
 
@@ -34,7 +37,7 @@
 
 2026-12-26 · [图件版本](review/figures/versions.md)比对 29 幅候选图片和一份专利原文，另核附录未列的 8 个来源页。12 幅同尺寸异字节，全部图件仍待核权。 / Image bytes and site terms reviewed separately from permission.
 
-2026-12-26 · [附录 10 反查](review/screening/bibliography.md)从 595 行还原 592 条查阅入口，保留 14 条同题异址的备选。实际 PDF 链接待比对。 / Nine source sequences restored, with competing addresses retained.
+2026-12-26 · [附录 10 反查](review/screening/bibliography.md)从 595 行还原 592 条查阅入口，保留 14 条同题异址的备选。已补查[实际 PDF 链接](review/screening/pdf-links.csv)。 / Nine source sequences restored. Alternate addresses and the embedded links are recorded separately.
 
 2026-12-26 · [折射镜复核导读](review/README.md)汇总 L02、L07、M01 的阶段成果，以 70SA 示范从楼号到原句的复查，补[单项研究模板](CONTRIBUTING.md)。公开 Wiki 已能访问，见 [S-C 记录](review/S-C.md)。待专业与编辑审定，未启动第三稿。 / Review guide and template update. The public Wiki is now accessible. All pilots remain open for review.
 
@@ -64,9 +67,11 @@
 
 2026-12-26 · [H01，观测日、广告与镜筒报价](research/cases/H01-ed80.md) · [独立查源](review/independent/forum.md)追回 70SA 调节原帖、核对 59 项及 AT 两种调焦座。 / August 2003 use and dealer log, September ad lead, seven [source fingerprints](research/cases/history-sources.csv). Sales dates unconfirmed.
 
-2026-12-26 · [L07，70SA 交付与改版](research/cases/L07-70sa.md) · [M01，两代八项分工](research/cases/M01-70sa.md)。另核 Meade 手册内部冲突。 / Delivery, feedback and calibration compared. Design sign-off unknown.
+2026-12-26 · [L07，70SA 的 59 处选楼及改版](research/cases/L07-70sa.md)（与 [#9](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/9) 共有 32 处） · [M01，两代八项分工](research/cases/M01-70sa.md)。另核 Meade 手册内部冲突。 / Delivery, feedback and calibration compared. Design sign-off unknown.
 
 2026-12-26 · [L02，28 楼及送测路径](research/cases/L02-clone-wars.md) · [H02，115 mm 目录差异](research/cases/H02-115.md)。实时论坛和批次供货待核。 / Indexed posts, test unit and catalog differences. No batch attribution.
+
+## 其他记录 · Other entries
 
 2026-12-14 · [读者导览 / Reader’s guide](docs/wiki/Home.md) 初版含型号、设计分工与图证三个案例。GitHub Wiki 尚待网页初始化。 / Three guided examples prepared. Native Wiki initialization pending.
 

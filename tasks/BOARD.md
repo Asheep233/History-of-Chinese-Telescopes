@@ -29,7 +29,7 @@
 
 - [x] CI-01　删除 80 份重复文本，索引复用已有路径。保留严格查重和 1,479 个原件摘要。[线上检查通过](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/51970274641)。
 - [x] CI-02　维护者合入去重修复后，核主分支最新检查结果、原件恢复和下载，记录提交号。与 #11 二选一，勿叠加查重豁免。 · [6cf7033 主分支实测](../review/screening/download.md)
-- [ ] PR-09　等待 L07-03。复核 #9 的独有证据，记录保留路径和处置理由。
+- [x] PR-09　等待 L07-03。复核 #9 的独有证据，记录保留路径和处置理由。 · [七处原帖、引用目标和保留位置](../research/cases/L07-review.md)
 - [ ] PR-10　等待 BASE-02、PR-09 和最新工作流。核对与 #9 重合的进度条目、修正旧 PDF 缺失表述，留存验收版本。
 - [x] BASE-03　逐项对照 [A 复查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/independent/A-review.md) 和 [计算底稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/calculations/S-A.md)，标明 142 个重算值、21 个谱线值的接受范围及未决项。 · [163 项接受范围与未决点](../review/decisions/a-scope.csv)
 - [x] BASE-04　统计 S-B 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。 · [B 命题与问题](../review/decisions/scopes.md) · [逐号比对](../review/decisions/bd-scope.csv)
@@ -70,9 +70,9 @@
 
 ## 二稿复核与交接
 
-在 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 认领下列子项。查 [#10 复核导读](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/README.md) 和[二稿原件](../originals/draft-2.pdf)。旧记录中的 PDF 缺失是当时状态。原件已入库，尚须实际对照。
+在 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 认领下列子项。查 [#10 复核导读](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/README.md) 和[二稿原件](../originals/draft-2.pdf)。旧记录中的 PDF 缺失是当时状态。已完成[页内定位、栏位与书目](../review/screening/pdf.md)及[逐图对照](../review/figures/plates.md)。
 
-- [x] BASE-01　166 页 PDF 与[原件索引](../inventory/originals.csv)已在主分支。80 对重复文件已在本分支去重，主分支待合并；另有备选方案 [#11](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/11)。
+- [x] BASE-01　166 页 PDF 与[原件索引](../inventory/originals.csv)已在主分支。主分支已随 [#12](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/12) 去重 80 对文件，无需叠加备选方案 [#11](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/11)。
 - [x] BASE-02　复核 fd90aa7 之后的三次增量，分别记录合同、附录、样镜是否可接收。不得沿用旧版本审查结论。 · [三个增量的独立复核](../review/independent/base02.md) · [23 处意见](../review/independent/base02-rows.csv)
 - [ ] S-C-01　只向原分派记录追溯，取得任务原文或明确的无记录回复。S00 的 S01–S16、任务 C、SC 编辑号不可直接映射。
 - [ ] S-C-02　依赖 S-C-01。若找到成果，核路径、摘要、责任范围及验收记录；若无从确认，由编辑决定是否重新分派，不推断已完成。

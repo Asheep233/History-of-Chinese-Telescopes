@@ -62,6 +62,22 @@ def mufu(poster):
                 require(r[a] == now[key][b], (key, a))
     require(len(set(pids.values())) == 66 and pids[408416, 5] == "4174142"
             and pids[296802, 5] == "3593020", "unique posts")
+    # The three replies in the second-generation thread were indexed in
+    # the source list of PR 9, separately from the sale-announcement row.
+    exclusive = {
+        (294397, 42): ("3570158", "08:41"), (376691, 1): ("4059872", "18:55"),
+        (382222, 11): ("4143711", "13:36"), (382222, 14): ("4143790", "16:15"),
+        (382222, 15): ("4143794", "16:34"), (408416, 1): ("4174083", "10:19"),
+        (408416, 5): ("4174142", "11:42"),
+    }
+    require(set(exclusive) == before - now.keys(), "PR 9 only")
+    review = (F / "L07-review.md").read_text(encoding="utf-8").splitlines()
+    for i, r in enumerate(delta, 2):
+        if r["差异"] == "仅PR9":
+            pid, stamp = exclusive[int(r["主题号"]), int(r["楼层"])]
+            line, = [s for s in review if f"(L07-delta.csv#L{i})" in s]
+            require(r["pid"] == pid and r["发帖时间"].endswith(stamp)
+                    and stamp in line and r["原帖"] in line, pid)
     offers = read(F / "L07-offers.csv")
     require([int(r["标价CNY"]) for r in offers] == [4480, 4680, 4980, 4780], "offers")
     for j, offer in enumerate(offers):
