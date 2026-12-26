@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [S-B 全表对读](review/independent/B-claims.csv)及 [S-D 全表对读](review/independent/D-claims.csv)覆盖既有 614 条，7 条未找到同义锁定判断。[核对 305 行](review/calculations/BD.md)并按正文收紧 17 格显示容差。 / Independent pilot with gaps, no scientific release.
+
 2026-12-26 · [180SAW 产品资料与点列图](research/cases/SR-180.md) · [独立复读](review/independent/SkyRover.md)。两表 18 对读数相同，参考点不同。复核 H01 与 H02 原页。 / Manufacturer data supplement, no common prescription or delivery inferred.
 
 2026-12-26 · [S-C 检索记录](review/S-C.md)覆盖目录、公开 Git 历史、Wiki、Release 及议题。 / No identifiable deliverable located. Import and cross-review remain pending.
