@@ -1,6 +1,6 @@
 # 在本地对读原段、试读与依据
 
-[跨组补核](cross-addendum.md) · [515 处索引](remaining.md) · [39 处后补判断](claims.md) · [173 条候选复读](../screening/assessment.md) · [计算与命题范围](scopes.md) · [查阅程序](../../tools/check_reader.py)
+[用图、出处和正文联读](../figures/atlas.md) · [跨组补核](cross-addendum.md) · [515 处索引](remaining.md) · [39 处后补判断](claims.md) · [173 条候选复读](../screening/assessment.md) · [计算与命题范围](scopes.md) · [查阅程序](../../tools/check_reader.py)
 
 **ED-02 · 2026-12-27**　先核原文和证据，再开试读。每个定位保留原有问题号、分轮意见和后补说明。页面无编辑、验收或写回功能。复核人如需盲读，请从原题与底本另行起步，不要先看本页。
 
