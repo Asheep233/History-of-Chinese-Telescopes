@@ -2,7 +2,7 @@
 
 [逐处对照表](pass1-rows.csv) · [冻结初判表](pass1-first.csv) · [第二稿](../../originals/draft-2.pdf) · [S00](../../research/science/F-bddb7fee13b6.csv) · [原提交 #10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10)
 
-本轮核到 39 页、61 处。按原段处理，**41 处同意、17 处保留、3 处退回**。三处退回分别涉及图表顺序、库存去向和部分色散的计算。这里的“同意”只覆盖列出的判断及条件。专业审定、编辑验收、书稿写回、正文回归均未进行。
+本轮核了 39 页上的 61 处。按原段处理，**41 处同意、17 处保留、3 处退回**。三处退回分别涉及图表顺序、库存去向和部分色散的计算。这里的“同意”只覆盖列出的判断及条件。专业审定、编辑验收、书稿写回、正文回归均未进行。
 
 | 统计对象 | 同意 | 保留 | 退回 | 合计 |
 |---|---:|---:|---:|---:|
@@ -15,14 +15,14 @@
 
 ## 先处理两处优先段落
 
-- [第 17 页 L003](../../originals/draft-2.pdf#page=17) 当次镜子的焦内外环纹并不完全相同，合焦时的艾里斑却规整。[Vine 的 Star Test](https://www.scopeviews.co.uk/SW100EDPro.htm) 把这两种情形分开，REV-0109 与 SC-007 的术语修改成立。Focuser 段还有挂相机时调焦管滑出的经历。预紧、仰角是分析滑移的条件，作者没有给出临界载荷。
+- [第 17 页 L003](../../originals/draft-2.pdf#page=17) 这支样镜的焦内外环纹并不完全相同，合焦时的艾里斑却规整。[Vine 的 Star Test](https://www.scopeviews.co.uk/SW100EDPro.htm) 把这两种情形分开，REV-0109 与 SC-007 的术语修改成立。Focuser 段还有挂相机时调焦管滑出的经历。预紧、仰角是分析滑移的条件，作者没有给出临界载荷。
 - [第 41 页 L008](../../originals/draft-2.pdf#page=41) REV-0141 正确指出不能拿焦距差代替相对镜尾的焦点位置差。SC-016 保留了正确的差值，却把“分别”之后的数字排成图 32 的逆序。建议写“Megrez 110 和天虎 110ED 口径都是 110 毫米，标称原焦有效焦距分别是 655 和 770 毫米，相差 115 毫米”。前者见 [WO 规格](https://support.williamoptics.com/products/megrez-110)，后者见 [天虎参数图](http://www.sky-rover.com/kindeditor/attached/image/20140509/20140509171136953695.jpg)。图中 10 毫米目镜对应 65.5 和 77 倍，27 毫米光阑在理想投影下约 2.36° 与 2.01°，顺序也与型号相合。
 
 ## 另外两处退回
 
 ### 库存从哪里送到哪里
 
-[第 58 页 L008](../../originals/draft-2.pdf#page=58) 中，SC-022 把维修写成假设有用，首句的库存流向仍然倒置。[APM M.Ludes 的公告](https://www.cloudynights.com/forums/topic/520445-new-lunt-engineering-quality-control-introduced/) 收录正文写的是 Lunt 和经销商把库存送到德国 APM 检查。公告还说明问题物镜拟在德国修理，无法修理时再送制造方更换。不能由公告推出已经有某台重磨、换组或撞伤。建议先改流向，再用独立的一句介绍可能的维修情形，保留公告与实际执行的区别。
+[第 58 页 L008](../../originals/draft-2.pdf#page=58) 中，SC-022 把重新准直和重磨写成假设，避免把它们当作维修实例，段首却仍称“库存退回经销商”。[APM M.Ludes 的公告](https://www.cloudynights.com/forums/topic/520445-new-lunt-engineering-quality-control-introduced/) 收录正文写的是 Lunt 和经销商把库存送到德国 APM 检查。公告还说明问题物镜拟在德国修理，无法修理时再送制造方更换。不能由公告推出已经有某台重磨、换组或撞伤。[第 52 页 L003](../../originals/draft-2.pdf#page=52)与[第 57 页 L005](../../originals/draft-2.pdf#page=57)也已写明送德国 APM。建议明确回指这批 152 ED 库存镜，另起一句介绍可能的维修情形。
 
 ### OK-4 该列几个有效数字
 
@@ -63,7 +63,7 @@
 | 波前栏，Zonal | 473 | 39 | 152 | 0.801 | 0.76461 |
 | 最佳焦点，Modal Zernike | 473 | 25 | 138 | 0.897 | 0.89558 |
 
-第 17 页的三色焦移为 0、−20、+10 μm。解读 30 μm 总跨度时，须另看第 18 页球差分量。三色 WFE 栏未证明使用同一固定焦面，原栏与最佳焦点栏还换了处理模式。第 87 页图 90 若只换图注，跨三色的“校准后波前栏”仍暗示绿蓝两栏也明确记过对准。应连同行名一起核。
+该报告第 17 页的三色焦移为 0、−20、+10 μm。解读 30 μm 总跨度时，须另看第 18 页球差分量。三色 WFE 栏未证明使用同一固定焦面，原栏与最佳焦点栏还换了处理模式。第 87 页图 90 若只换图注，跨三色的“校准后波前栏”仍暗示绿蓝两栏也明确记过对准。建议一并修改行名。[第 87 页 L003](../../originals/draft-2.pdf#page=87)的标题“一次重新准直”还预设了具体操作，可改为“对准前后与最佳焦点栏”。
 
 [第 85 页图 87](../../originals/draft-2.pdf#page=85)嵌图 1392×421。以左上首像素为坐标原点，五个刻度线中心横坐标约 420、648、877、1105、1333.5，图底的 0 字中心却在 854.5。对每个彩点在约 19 像素高的局部条带里取色，求圆点主体的横向中心，逐台核对如下。表中“预计位置”用 x≈877＋0.914Δz，Δz 以 μm 计，绿蓝两色按顺序列出。
 
@@ -178,7 +178,7 @@
 
 </details>
 
-`142-024` 这类键指原稿 B2-P142-L024 的链接。来源页码按各自 PDF 计，印刷页码另注。字母键为本表短名，第三列按同一网址对照 [#10 的来源登记](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/research/cases/sky-sources.csv)。长图、页面和同文转载不可相加作独立证据。读取日期均为 2026 年 12 月 26 日。论坛若只能从收录文字读到日期、楼层和正文，只用作发言记录，原楼变动、附件与历史版本仍待核。产品网页没有据网址日期推算上市时间。
+`142-024` 这类键指原稿 B2-P142-L024 的链接。来源页码按各自 PDF 计，印刷页码另注。字母键为本表短名，第三列按同一网址对照 [#10 的来源登记](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/research/cases/sky-sources.csv)。长图、页面和同文转载不可相加作独立证据。读取日期均为 2026 年 12 月 26 日。论坛若只能从收录文字读到日期、楼层和正文，仅作为原站所收录的发言记录，原楼变动、附件与历史版本仍待核。产品图片的网址日期不能证明上市时间。
 
 <details>
 <summary>展开初判表的 86 个来源键及对应网址</summary>
@@ -353,6 +353,6 @@ primary_sources_checked: "原件和位置见初判表、原文索引及来源清
 unverified_sources: "部分论坛原楼及删改史、LZOS 官网目录原件、APQ 试验单、批次和实付记录"
 evidence_and_result_links: ["pass1-first.csv", "pass1-rows.csv", "pass1.md"]
 limitations_and_conflicts: ["非全盲，既往 D、T、K 工作见上", "未作独立实验或验证图文权利"]
-checks: "两表核读及编号、页码、处置、来源与摘要检查。仓库检查结果单列。"
+checks: "两表按 UTF-8、LF 读回，61 处、105 编号、101 个来源键及 20 份 PDF 摘要核对通过。2026-12-26 16:36 UTC 运行 python -B -X utf8 tools/check.py，PASS 2354 files 1479 archive IDs 897 data records。"
 independent_review: "本轮为未参与所评改文起草者的先判后比，重叠调查仍需独立复核，专业与编辑裁定待办"
 ```

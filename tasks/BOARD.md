@@ -31,10 +31,10 @@
 - [x] CI-02　维护者合入去重修复后，核主分支最新检查结果、原件恢复和下载，记录提交号。与 #11 二选一，勿叠加查重豁免。 · [6cf7033 主分支实测](../review/screening/download.md)
 - [ ] PR-09　等待 L07-03。复核 #9 的独有证据，记录保留路径和处置理由。
 - [ ] PR-10　等待 BASE-02、PR-09 和最新工作流。核对与 #9 重合的进度条目、修正旧 PDF 缺失表述，留存验收版本。
-- [ ] BASE-03　逐项对照 [A 复查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/independent/A-review.md) 和 [计算底稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/calculations/S-A.md)，标明 142 个重算值、21 个谱线值的接受范围及未决项。
-- [ ] BASE-04　统计 S-B 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。
-- [ ] BASE-05　统计 S-D 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。
-- [ ] BASE-06　等待 BASE-03 至 05 和 S-C-02，按定位汇总跨组分歧，交一份交叉审定记录。
+- [x] BASE-03　逐项对照 [A 复查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/independent/A-review.md) 和 [计算底稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/calculations/S-A.md)，标明 142 个重算值、21 个谱线值的接受范围及未决项。 · [163 项接受范围与未决点](../review/decisions/a-scope.csv)
+- [x] BASE-04　统计 S-B 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。 · [B 命题与问题](../review/decisions/scopes.md) · [逐号比对](../review/decisions/bd-scope.csv)
+- [x] BASE-05　统计 S-D 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。 · [D 的退回条目](../review/decisions/scopes.md#七条原退回问题的去向) · [受限证据编号](../review/decisions/evidence-gaps.csv)
+- [ ] BASE-06　等待 BASE-03 至 05 和 S-C-02，按定位汇总跨组分歧，交一份交叉审定记录。 · [先列 72 处交集，待 S-C](../review/decisions/cross-review.csv)
 
 ## L02
 

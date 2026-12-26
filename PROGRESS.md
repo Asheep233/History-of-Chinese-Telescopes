@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [BASE-03 至 05](review/decisions/scopes.md)逐项汇合 142+21 个数值、614 条命题与 149 个问题，区分 22 项证据限制，补入光机对读的关联段。[72 处交集](review/decisions/cross-review.csv)暂缺 S-C，不勾 BASE-06。 / Joined the existing reviews and evidence limitations without a new calculation round or final cross-group sign-off.
+
 2026-12-26 · [178 处逐段意见](review/decisions/second-pass.md)，含 S01-T-01。同一编号只计一次。201 条旧建议获同意 161、保留 32、退回 8，149 条问题与 7 个重拆号另计。新增修订、编辑裁定与写回均分开。 / Matched all review locations to the frozen proposals and issue IDs. The tube-contraction example is recorded at P080-L010.
 
 2026-12-26 · M01-04 至 06　[395 条款对照](research/cases/M01-395.md)、[七份合同的差异](research/cases/M01-contract-delta.md)和 [140 版本表](research/cases/M01-140.md)。分清供设计、销售例外、合同和批次。 / Compared two agreements, joined a split PDF row to check seven contracts and distinguished the 140 mm prototype from catalog versions.
