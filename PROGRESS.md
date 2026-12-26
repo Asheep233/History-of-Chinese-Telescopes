@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [七处分图追到三份 PDF](review/figures/manuals.md)。图 97 另标量距图所在页，分列 34 与 36 mm 的原文出处。 / Located seven manual and data-sheet panels, including separate reference planes for the two Esprit accessories.
+
 2026-12-27 · FIG 补证。[31 幅数据图与示意图](review/figures/charts.md)含 56 个图录引文，顺序对回 40 条书目。图 87 零字偏左，八个点的位置与报告相合。以九份原始响应[复核图 30、32 的标称值](review/calculations/addenda.md)。 / Compared the original citations and measurements. Label placement and source values are checked separately.
 
 2026-12-27 · FIG-031、ED-02。[图 37 的单售物镜](research/cases/H02-TS.md)标 800 mm。整镜德英页的减焦数及另售页的焦距不一。TSP-001 替代 XH-006，另补四处，包括第 45 页的朋友样镜。现合读 642 处，289 处有试读。 / TS lists 800 and 805 mm in different fields. Five proposals remain open, with earlier readings retained.
