@@ -39,9 +39,77 @@ def cn():
     require("80 mm" in notes[11]["limit"] and "6 楼" in notes[17]["observation"], "scope")
 
 
-def mufu(poster):
+def merged_nine(before, now, files):
+    # Keep the original 39-post comparison reproducible. Only two posts
+    # moved from the #10-only set to the intersection in the merged table.
+    timeline = (F / "L07-70sa-2014-2016.md").read_text(encoding="utf8")
+    selection = [s for s in timeline.splitlines() if s.startswith("| `L07-MUFU-")]
+    require(len(selection) == len(NINE), "merged table")
+    for tid, line in zip(NINE, selection, strict=True):
+        require(f"L07-MUFU-{tid}" in line, tid)
+    require("11:49、11:53" in selection[5] and "7 楼（11:53）" in timeline and
+            "30、32楼" in selection[7] and "11:16、17:36" in selection[7], "added posts")
+    added = {(296802, 7): "3593025", (376691, 32): "4143825"}
+    for key, pid in added.items():
+        require(key not in before and now[key]["pid"] == pid, key)
+    current = before | set(added)
+    both = set(now) | current
+    require((len(current), len(set(now) & current), len(current - set(now)),
+             len(set(now) - current), len(both)) == (41, 34, 7, 25, 66), "merged counts")
+
+    six = (F / "L07-302451-followup.md").read_text(encoding="utf8")
+    entries = read(F / "L07-replies.csv")
+    by_no = {int(r["楼层"]): r for r in entries}
+    require(len(by_no) == len(entries) == 11, "302451")
+    thread = {(302451, n) for n in by_no}
+    links = {6: 3, 7: 5, 8: 6, 9: 7, 11: 10, 12: 11, 13: 12}
+    extra = {(302451, n) for n in (5, 9, 10, 11, 12, 13)}
+    for n, r in by_no.items():
+        pid = r["pid"]
+        require(r["原帖"] == "https://bbs.imufu.cn/thread-302451-1-1.html#pid" + pid, n)
+        target = by_no[links[n]]["pid"] if n in links else ""
+        require(r["引用目标pid"] == target, ("quote", n))
+        if (302451, n) in both:
+            require(r["来源范围"] == "两表已有" and (302451, n) in current, n)
+            pair = now[302451, n]
+            require([pid, r["署名"], r["论坛显示"]] ==
+                    [pair["pid"], pair["alias"], pair["posted"]], n)
+        elif (302451, n) in extra:
+            lines = [s for s in six.splitlines() if s.startswith(f"|[{n}](")]
+            require(len(lines) == 1 and r["来源范围"] == "#14 补录" and r["原帖"] in lines[0]
+                    and r["署名"] in lines[0] and r["论坛显示"][5:] in lines[0], n)
+        else:
+            require(n in (3, 8) and r["来源范围"] == "引文上下文", n)
+    require(by_no[9]["编辑"] == "2014-12-02 00:04" and
+            by_no[12]["署名"] == by_no[9]["署名"], "9th post")
+    require(len(extra | both) == 72 and len(thread | both) == 74, "302451 counts")
+
+    guides = read(F / "L07-guides.csv")
+    require(len(guides) == len({r["SHA256"] for r in guides}) == 8, "guide figures")
+    for i, entry in enumerate(guides):
+        page, order = 778 - i // 4, i % 4 + 1
+        key = f"HQ{page}-{order}"
+        require(entry["来源键"] == key and entry["正文图序"] == str(order)
+                and entry["所属页"] == f"http://www.sky-rover.com/shownew.asp?hqId={page}", key)
+        date = ("20150806" if page == 778 else "20150715") if order == 1 else "20140613"
+        require(f"/{date}/{date}" in entry["图址"], key)
+        if files:
+            from PIL import Image
+            path = files / f"hq{page}-{order}.jpg"
+            require(sha256(path.read_bytes()).hexdigest() == entry["SHA256"]
+                    and path.stat().st_size == int(entry["字节"]), key)
+            with Image.open(path) as im:
+                require(f"{im.width}×{im.height}" == entry["像素"], key)
+                fields = im.getexif()
+                require(fields.get(306) == entry["EXIF DateTime"] and
+                        fields.get_ifd(34665).get(36867, "未读到") == entry["EXIF DateTimeOriginal"], key)
+    print("PASS merged #9 shares 34 of 41 posts, 72 with #14, 74 with quote context, 8 guide figures.")
+
+
+def mufu(poster, guides):
     before = {(t, n) for t in NINE for n in NINE[t]}
     now = {(int(r["source_id"][-6:]), int(r["post"])): r for r in read(F / "L07-events.csv")}
+    merged_nine(before, now, guides)
     delta = read(F / "L07-delta.csv")
     keys = {(int(r["主题号"]), int(r["楼层"])) for r in delta}
     require(len(keys) == len(delta) == 34 and keys == before ^ now.keys(), "selection difference")
@@ -103,9 +171,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pr9", action="store_true", help="also check the local PR 9 Git object")
     parser.add_argument("--poster", type=Path, help="optional original 671995 attachment, not a thumbnail")
+    parser.add_argument("--guides", type=Path, help="optional folder with hq777-1.jpg etc. (Pillow)")
     args = parser.parse_args()
     if args.pr9:
         earlier()
     cn()
-    mufu(args.poster)
-    print("PASS CN 1/6/11, 32 shared posts, 34 differences, 66 IDs, four listed offers, no receipts.")
+    mufu(args.poster, args.guides)
+    print("PASS CN 1/6/11, original #9 shares 32 posts, 34 differences, 66 IDs, four listed offers, no receipts.")
