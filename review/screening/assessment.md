@@ -1,5 +1,7 @@
 # 逐章筛查后，哪些说法要改？
 
+**图 37 后补**　[TS 单售件、整镜和借测样镜](../../research/cases/H02-TS.md)分列。TSP-001 替代 XH-006，另有四处联改。下表保留原批次的判断计数，最新试读见[合读索引](../decisions/reading.md)。
+
 [82 批筛查范围](batches.md) · [173 条原候选](candidates.csv) · [逐条核查](candidate-checks.csv) · [史实与表格改文](candidate-history.csv) · [科学改文](candidate-science.csv) · [计算条件](../calculations/candidate-limits.md)
 
 **ED-02 补证，2026-12-27。** 从二稿第 20 页起，按候选表原顺序复读。173 条跨 187 个 S00 定位，其中 14 处是续行。下列数字按候选计，不能当作错误数或采纳数。未经独立复核和编辑验收，书稿未动。

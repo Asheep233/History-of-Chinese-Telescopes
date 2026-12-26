@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · FIG-031、ED-02。[图 37 的单售物镜](research/cases/H02-TS.md)标 800 mm。整镜德英页的减焦数及另售页的焦距不一。TSP-001 替代 XH-006，另补四处，包括第 45 页的朋友样镜。现合读 642 处，289 处有试读。 / TS lists 800 and 805 mm in different fields. Five proposals remain open, with earlier readings retained.
+
 2026-12-27 · FIG-001 至 101 补证。[按 110 处用途查 166 个连读位置及 43 处撤图备选](review/figures/alternatives.md)。图 75 的栏目按预告处理，图 87、88 共用报告。仍待逐件许可与编辑决定。 / Conditional alternatives for 53 numbered figures. The draft, permissions and editorial decisions remain unchanged.
 
 2026-12-27 · [图 10 右侧调焦件及图 13 月面的出处](review/figures/components.md)分别在 C014 第 5、9 页。出版方书面许可提示另查封面、图 08 与 89 的复用。12 幅商品图完成网络、图库和嵌图对读，未放行。 / Verified 19 panel records, nine uses to check against the publication notices and three versions of each of 12 JPEGs. No image clearance.

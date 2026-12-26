@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter, defaultdict
 
+from check_115 import revise
 from check_candidates import assess
 from check_claim_notes import followup
 from check_paired import paired
@@ -16,8 +17,9 @@ def trial():
     _, first = followup(x)
     _, extra = assess(x, first)
     last, live, _ = paired(x, first, extra)
-    result = x.preview | {k: row[1] for k, row in (first | extra | last).items()}
-    require(len(result) == 285 and result.keys() == live.keys(), "trial scope")
+    further, live = revise(x, extra, live)
+    result = x.preview | {k: row[1] for k, row in (first | extra | last | further).items()}
+    require(len(result) == 289 and result.keys() == live.keys(), "trial scope")
     return x.lines, result, live
 
 
@@ -75,7 +77,7 @@ def examine():
             require(row[field].strip().endswith("。"), (f, field))
     require(Counter(r["类别"] for r in uses.values()) ==
             {"图像或页面": 79, "原稿重绘": 26, "稿内示意": 5}, "uses")
-    require((len(refs), len(proposals), len(suppressed)) == (166, 79, 265), "references")
+    require((len(refs), len(proposals), len(suppressed)) == (166, 83, 265), "references")
     require(suppressed & refs == {uses["封面"]["图注定位"]}, "caption in prose links")
 
     affected, proposals_by_figure, variant = set(), defaultdict(list), {}
@@ -92,13 +94,14 @@ def examine():
         variant[k] = current[k].replace(old, new, 1)
     for f, row in uses.items():
         require(tokens(row["撤图备选号"]) == proposals_by_figure.get(f, []), f)
-    require((len(variant), len(proposals_by_figure), len(affected & live.keys())) == (43, 53, 10),
+    require((len(variant), len(proposals_by_figure), len(affected & live.keys())) == (43, 53, 11),
             "alternatives")
     # These two references belong to true text tables. The patent uses its own figure numbers.
     for k, fragment in (("B2-P007-L006", "下表"), ("B2-P107-L006", "下表")):
         require(k not in suppressed | affected and fragment in current[k], k)
     require("图2是该页图1" in variant["B2-P029-L004"], "patent")
     require(all(text not in variant["B2-P048-L009"] for text in ("图47", "图48")), "70 vs 80")
+    require("800毫米" in variant["B2-P044-L006"] and "两栏" not in variant["B2-P044-L006"], "TS cell")
     return uses, edits, current, variant
 
 

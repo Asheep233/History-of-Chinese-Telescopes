@@ -1,6 +1,6 @@
 # H02-01　115/805 两条镜尾的连接位置
 
-[议题 #2](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2) · [原九栏](H02-115.csv) · [逐版对照](H02-editions.csv) · [中英文资料的核对起点](H02-115.md) · [天虎读图记录](../../review/independent/SkyRover.md)
+[图 37 单售物镜的 800 与 805 mm](H02-TS.md) · [议题 #2](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2) · [原九栏](H02-115.csv) · [逐版对照](H02-editions.csv) · [中英文资料的核对起点](H02-115.md) · [天虎读图记录](../../review/independent/SkyRover.md)
 
 **先看转角器装在哪里。** 天虎 #97357 页面把像场旋转器从主镜移到平场附件。AT 3.2 英寸系列的图和说明把相机转角器（CAA）画在调焦管后端，前面还有整座旋转机构。两款标称口径、焦距相同。仅凭这些目录无法判定工厂、批次或镜组处方。
 
