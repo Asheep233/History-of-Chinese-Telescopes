@@ -1,0 +1,50 @@
+键,关联旧键,网址,原件定位,读取层级,证据与限制,核对日,响应字节,SHA256,权利
+Q01,T05-S037,https://fred.stlouisfed.org/data/AEXJPUS,AEXJPUS，1985、1988年均美元兑日元,检索表,41.93与78.02美元，示例非成交,2026-12-26,,,查阅，转载另核
+Q02,T05-S038,https://fred.stlouisfed.org/data/JPNHCMF,JPNHCMF，1980、1985、1990、2002年,检索表,50.7、62.6、77.9、100，本币制造业小时报酬，已停更,2026-12-26,,,查阅，转载另核
+Q03,T05-S001,https://company7.com/library/unitron/unitron_114.html,In 1952段,网页,125美元包含两枚目镜和天顶，运另。经销商回顾,2026-12-26,111131,24676d114854b1e35e2dc25332a3836976466ee6c8111f41f769e730be303d91,查阅，转载另核
+Q04,,https://www.secinfo.com/dR7Km.8hv.htm,1997-02-27，1992栏ED系列,申报稿索引,2500–5000，后有异文,2026-12-26,,,查阅，转载另核
+Q05,T05-S019,https://www.secinfo.com/dR7Km.8k6.htm,1997-03-13，1972、1990、1992栏,申报稿索引,对应T05-S019，依次60–250、150–300、400–600，另ED为2000–5000,2026-12-26,,,查阅，转载另核
+Q06,T05-S052,https://www.secinfo.com/dR7Km.8np.htm,1997-03-25，1992栏ED系列,申报稿索引,对应T05-S052，2000–5000，同公司修订,2026-12-26,,,查阅，转载另核
+Q07,T05-S014,https://www.astrotreff.de/index.php?attachment%2F137037-der-ewige-klassiker-pdf%2F=#page=1,PDF1，图1下段,文件,德国商场1450/1595，作者自称持价表，不等于见到价表,2026-12-26,1871614,bbf321d3c83b8a9fdf08a98fa85b7498560d8adecfb551e3f5284dd709d5ead8,查阅，转载另核
+Q08,T05-S018,http://www.specola.altervista.org/alterpages/files/CATALOGOMEADE1992VENTENNALE1972_1992LISTINOMIOTTIGIUGNO1992.pdf#page=37,VX3322、3324、3326、3328，PDF37,文件,原页四项130、150、165、190万里拉，原页锚2为简史，核HTTP版,2026-12-26,5845775,4e30f5d1890e29d8ffa541a866fcfb81f26a79553b845a48d26deb4528d15b09,查阅，转载另核
+Q09,T05-S039,https://www.cloudynights.com/forums/topic/726814-meade-395-90mm-f11/,2020-10-14第9楼,回帖收录,390经纬台，1996近500美元，个人回忆,2026-12-26,,,查阅，转载另核
+Q10,T05-S025,https://www.kasonline.org/primefocus/1999/PF0199.pdf#page=6,PDF6，印页5左栏,文件,ShortTube配10、25目镜和正像棱镜，229美元,2026-12-26,7955880,c4370eecf00de0a97ed1e60007e4b49c37c68c8528deb813acd6a1fce4a58007,查阅，转载另核
+Q11,T01/S08,https://groups.google.com/g/sci.astro.amateur/c/74o5UMFZ7eE,Gary Hand，2000-07-05回帖,原串,Skywatcher150单筒650拟升725，套装另计，不证执行,2026-12-26,1276917,91ccc86fe58e0d77b6df87a460b54889df0bd1080c7b6109d86d9fee814698ee,查阅，转载另核
+Q12,T05-S069,https://meteorarchiv.mcse.hu/2004/Meteor-2004-11.pdf#page=67,PDF67，印页61两栏,文件,五款按当期广告，非成交,2026-12-26,31172723,b4bdf0b82d8671c97252d93097a5f6cad369e259c9f8f9e7f62b384977ce4861,查阅，转载另核
+Q13,T05-S070,https://www.ricoh-imaging.co.jp/japan/support/catalog/pdf/telescope200812.pdf,PDF4右侧印页7、PDF7规格表,文件,六种镜筒、75SDHF-XW套装与分购总价，税前,2026-12-26,9889301,b22561a9c80e0df991d4cca956644051979c9204d53ad9a52c4165a429b51219,查阅，转载另核
+Q14,T05-S068,https://www.astroarts.co.jp/news/2000/11/01p105sdp/index-j.shtml,2000-11-01规格及发售计划,同期报道,105SDP单筒450000，箱33000日元，非原厂发布原件,2026-12-26,15540,7c499dfa4a4223db6d45edeac3e919390cffac64a9f9b49f323cc50c6f6fdae3,查阅，转载另核
+Q15,T05-S058,https://www.ricoh-imaging.co.jp/japan/news/announce/20081205.html,2008-12-05停产公告,厂商网页,列五款和大型订制品，库存售完终止销售，保留天文目镜,2026-12-26,16574,46994afb432ec25dcff0e323f1fc835b5810243711def6eebde933a17b6fdcd8,查阅，转载另核
+Q16,T05-S060,https://www.ricoh-imaging.co.jp/japan/news/announce/20110425.html,2011-04-25维修公告,厂商网页,6月1日起移交指定产品维修，不推出生产承继,2026-12-26,16932,579f4b6e76b88d15cba9a5006faf4d7d779dc6c6f81862963ecbcc97c6eeff39,查阅，转载另核
+Q17,T05-S061,https://news.ricoh-imaging.co.jp/rim_info/2022/20221110_037684.html,2022-11-10新品发布,厂商网页,XW16.5与XW23，预定发售不证实售,2026-12-26,20644,42eee060dadc38281ebff08f77270b03155edb30543b80ccec8a6468fb70a273,查阅，转载另核
+Q18,T05-S071,https://www.hoya.com/wp-content/uploads/2022/03/09.pdf#page=50,PDF42、47、50，ペンタックス,文件,2009年3月期销售122190与营业亏损11571百万日元，非望远镜部门,2026-12-26,3995544,17096236bcd2c6ff3b57b51fdc331d2833dad6035a530c4bb588996fd69ffe0e,查阅，转载另核
+Q19,C/C-N65,https://spdf.askci.com/831085-%E8%82%A1%E8%BD%AC%E4%B9%A6.pdf,印页76、148–150、185，PDF页码均加1,文件,T07-C010，2013内贸毛利率有异文,2026-12-26,2651133,1b1eeade522db91818a8b0e4c1d5da6a5f8139c955588bf58f36e732d0678b0b,查阅，转载另核
+Q20,T07-C010,https://pdf.dfcfw.com/pdf/H2_AN201407300006479728_1.pdf,同Q19的第二托管地址,文件,同一文件，不累计证据,2026-12-26,2651133,1b1eeade522db91818a8b0e4c1d5da6a5f8139c955588bf58f36e732d0678b0b,查阅，转载另核
+Q21,C/C-N03,https://www.ssa.gov/oact/cola/AWI.html,National Average Wage Index，年度表和2025说明,官方表索引,美国工资指数，2026行使用2025,2026-12-26,,,查阅，转载另核
+Q22,A/N02,https://www.stats.gov.cn/xw/tjxw/tzgg/202302/t20230227_1918852.html,2003年在岗工资公告,统计局,14040，城镇单位,2026-12-26,84459,ea42a1586be6b68794f63a962c7e09deb419eaec9a45de7cd5abe364cbf5b969,查阅，转载另核
+Q23,,https://www.stats.gov.cn/xw/tjxw/tzgg/202302/t20230227_1918641.html,2004年在岗工资公告,统计局,16024，城镇单位,2026-12-26,64635,18e023b5f02e0fc811ef6525510950c4383eb29f7d7af2b41c24ac76041166ab,查阅，转载另核
+Q24,A/N01,https://www.stats.gov.cn/sj/zxfb/202303/t20230301_1919259.html,2010年在岗工资，表1,统计局,37147，城镇非私营,2026-12-26,616794,853bad8b50a40be5d48717aa6c4123346098e5e8349b1557241f656e51c05d4c,查阅，转载另核
+Q25,C/C-N06,https://www.stats.gov.cn/sj/ndsj/2012/html/J1002C.HTM,2012年鉴10-2，2010行,统计局,19109.4，城镇居民人均,2026-12-26,33994,b5a0b9509d64a72fa673c14d11924fbe4d6b74f77c6e4fc9b10f52eb54f7f6a5,查阅，转载另核
+Q26,C/C-N29,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899525.html,2016非私营,统计局,67569，城镇就业人员,2026-12-26,241625,a53693e6bcb4ecddf23a933b314bcf647a45e5dc4034b7dbcc8aa69de764b544,查阅，转载另核
+Q27,C/C-N29,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899526.html,2016私营,统计局,42833，城镇就业人员,2026-12-26,194994,3f3ef77e48aee66f8b2d008028f742dec5b915e05124de47e602fca07d525459,查阅，转载另核
+Q28,C/C-N29,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899428.html,2016公报，人民生活和社会保障,统计局,23821，全国居民人均,2026-12-26,1346913,7c5f89e5ff751e2d726312880dcdc643812e58744c3f8b03f62bcf9ebd9fee97,查阅，转载另核
+Q29,C/C-N30,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901108.html,2020非私营,统计局,97379，城镇就业人员,2026-12-26,265641,b48de21a61979ab9c78d8d49b22cfd6b7e6afc63869f97999378e5ab5eae29a5,查阅，转载另核
+Q30,C/C-N30,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901109.html,2020私营,统计局,57727，城镇就业人员,2026-12-26,215364,510a84cf8fd7893c72e8bc3e347f2ed0171dec0a292b782197fe42864988cab5,查阅，转载另核
+Q31,C/C-N30,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202101/t20210118_1812464.html,2020居民收入情况,统计局,32189，全国居民人均,2026-12-26,135845,af7cee8875a3f9f4ead31bedda43527d9e0c50b0f3179b65f8fb0f3e757a510c,查阅，转载另核
+Q32,C/C-N31,https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html,2025城镇单位工资,统计局,129441、71590，两种就业人员工资,2026-12-26,490109,156b4bf36bbd948fd544aefbbd873630330fa27f3121bdd1110ed17876405c30,查阅，转载另核
+Q33,C/C-N32,https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202601/t20260119_1962321.html,2025居民收入情况,统计局,43377，全国居民人均,2026-12-26,102136,c7d1d39dd00070dd0f8f9491e4ed5366bb45ea2826e09c5024f491fa8b1cbc2c,查阅，转载另核
+Q34,A/P50,https://bbs.imufu.cn/forum.php?extra=page%3D1&mod=viewthread&tid=154823,154823，pid1859705–08，12月16日发布,原帖,2010年，第二楼17日09:50编辑，第3至5楼16日已分别列三价,2026-12-26,365888,92abd4fe3577e55937066962462e61dc6387bf8088134a373b01e213edcdcae2,查阅，转载另核
+Q35,C/C-N66,https://bbs.imufu.cn/thread-27756-1-1.html,27756，2004-08-27第6楼pid224718,原帖,国内四千多为看法,2026-12-26,115667,2c017be42ff710522a45bfa3c6a4128ea8a0f7961812145f46cfdd75045fbf24,查阅，转载另核
+Q36,C/C-N49,https://www.cloudynights.com/forums/topic/272220-thinking-of-a-100mm-sw-ed-pro/,272220，2010-05-21第8、9楼,回帖收录,499被更正为599的对象是100ED，80只近似类比,2026-12-26,,,查阅，转载另核
+Q37,C/C-N48,https://www.cloudynights.com/forums/topic/513616-sky-watcher-pro-80ed/,513616，2016-02-12第11楼,回帖收录,Greyhaven常规649促销579美元，另述自购退货品,2026-12-26,,,查阅，转载另核
+Q38,C/C-N46,https://www2.arnes.si/~ucotar/astro/Sky%26Telescope/2020/aas_st_202010.pdf#page=2,2020-10号，PDF2封二,广告收录,8月1–31日促销，目录与活动窗口分开,2026-12-26,,,查阅，转载另核
+Q39,C/C-N55,https://www.skywatcherusa.com/products/evostar-80ed,2026-12-26，S11100,厂商网页,美国停产目录，1080美元，不证有货,2026-12-26,,,查阅，转载另核
+Q40,C/C-N50,https://bbs.imufu.cn/forum-9-245.html,目录页，主题376752,索引,目录分页变化，以下行原帖为准,2026-12-26,90444,d1b6f20ecadacc25d9839f3ee1a5f162bbfd57c4409401df500087d280d316f2,查阅，转载另核
+Q41,C/C-N50,https://bbs.imufu.cn/thread-376752-1-1.html,第1楼pid4061112与第13楼pid4061781,原帖,2016-05-09开帖、10日12:39编辑，12:40称已售，6500非成交证明,2026-12-26,88318,f03ad3e95c8ca1a4fe097095e3403f55c5a15b4f01caca498ac4dd9eee53d028,查阅，转载另核
+Q42,C/C-N67,https://bbs.imufu.cn/thread-377026-1-1.html,第1楼pid4065909,原帖,2016-05-16，18日15:29编辑，2200/2600元,2026-12-26,108589,398346c5e87a4fb027aa45400171307cd84e3f8965350463031d6709a43628d8,查阅，转载另核
+Q43,C/C-N68,https://bbs.imufu.cn/thread-378862-1-1.html,第1楼pid4096594,原帖,2016-07-03，2300元含附件,2026-12-26,124149,1c234e9c5a4c0142922605c040b202c5c702d1b35da54f47e3ee04db57a06b46,查阅，转载另核
+Q44,C/C-N69,https://bbs.imufu.cn/thread-815103-1-1.html,第1楼pid5040592,原帖,2022-07-22，24日15:52编辑，3680一行未写裸镜,2026-12-26,129735,24a499db7e952a24f03cbf821a7fe293222d4c1c29452fe6034283fbdcdc7f11,查阅，转载另核
+Q45,E-S14,https://bbs.imufu.cn/thread-297997-1-1.html,2014-08-22第1、6、8、13楼,原帖,1997双筒、1998获奖励与杂志订阅可同看第6及13楼,2026-12-26,186242,8817f936c0fbb0dcd488eddc8293c7bda7657249a6ac6e6c9b63b383c2bb314b,查阅，转载另核
+Q46,C/C-N53,https://www.vixen.co.jp/product/2617_03/,ED80Sf停产页，JAN4955295261703,厂商网页,80/600，外径100，附件按该款，不证他牌采购,2026-12-26,111569,89476cf249a6d577c1e7d2b64331bd00f8fb56ee556d1dacc17467bb8b034f39,查阅，转载另核
+Q47,,https://www.sec.gov/Archives/edgar/data/1032067/0000892569-97-000258.txt,1997-02-04，S-1第27页,EDGAR正文,ED系列2500–5000美元,2026-12-26,,,查阅，转载另核
+Q48,,https://www.sec.gov/Archives/edgar/data/1032067/0000892569-97-000977.txt,1997-04-09，424B4第27–28页,EDGAR正文,ED系列2000–5000美元，修订后口径,2026-12-26,,,查阅，转载另核
+Q49,,https://www.wkbpic.com/wkbx/SA/1952/1952-11-01.pdf#page=100,1952-11，Scientific American，PDF100,广告收录,Unitron同价经纬架款另列35倍地面目镜，未见114型号，不合并配置,2026-12-26,,,查阅，转载另核

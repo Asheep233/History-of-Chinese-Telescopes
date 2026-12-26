@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [价格核查](review/screening/prices.md)对读附录 4，追到 Meade 招股书版本差、博冠同份说明书两个毛利率和被改正的 100ED 类比。30 条提案未写回。 / Historical prices, competing filings and rounding checks, pending review.
+
 2026-12-26 · [图件版本](review/figures/versions.md)比对 29 幅候选图片和一份专利原文，另核附录未列的 8 个来源页。12 幅同尺寸异字节，全部图件仍待核权。 / Image bytes and site terms reviewed separately from permission.
 
 2026-12-26 · [附录 10 反查](review/screening/bibliography.md)从 595 行还原 592 条查阅入口，保留 14 条同题异址的备选。实际 PDF 链接待比对。 / Nine source sequences restored, with competing addresses retained.
