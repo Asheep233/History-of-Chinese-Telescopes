@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-26 · [科学增补](review/calculations/addenda.md)核 6D 和 QHY8L 的像元、画幅与厂站原尺寸图。图 107 联动图注、前后群及次页正文，另排只示片数的校样。 / Checked camera sampling against the gallery metadata. The revised reading proof for figure 107 shows element counts without inferred surface shapes.
+
 2026-12-26 · [目录与名称联查](review/screening/history-updates.md)续补 15 条，核定 102ED APO 帖名与 GP S 系列说明的适用范围。[两行插入建议](review/screening/insertions.csv)按原表定位补 60SA 和 70SA V4。 / Compared model names, launch notes and catalog entries. Two proposed insertions preserve the original row anchors.
 
 2026-12-26 · [PR-10 交接](review/handoff.md)按 9ac9327 更新，保留主线合入的 #9 作者记录，重算增量。草稿工作流与验收仍待维护者。 / Incorporated the merged #9 and retained its attribution. The current draft still needs maintainer review.
