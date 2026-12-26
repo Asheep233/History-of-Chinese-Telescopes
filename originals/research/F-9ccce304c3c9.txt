@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="renderer" content="webkit" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<title>第三届长三角星空大会参展商 ｜昆明裕众光学有限公司-x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);// -  Powered by Discuz!</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L5LBXHNQCL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-L5LBXHNQCL');
+</script><link href="https://bbs.imufu.cn/thread-788267-1-1.html" rel="canonical" />
+<meta name="keywords" content="天文,天文科普,天文望远镜,天文爱好者,天文器材,望远镜,夜视仪,望远镜配件,望远镜接口,望远镜维修,二手望远镜,进口望远镜,双筒望远镜,天文论坛,天文观测,星座,流星雨,astronomy,telescope,binoculars,cosmos" />
+<meta name="description" content="三届长三角星空大会参展商 ｜昆明裕众光学有限公司参展商介绍公司介绍昆明裕众光学有限公司坐落于中国望远镜的发源地——昆明海口，占地一万四千多平方米，拥有光学冷加 ... " />
+<meta name="generator" content="Discuz! X3.5" />
+<meta name="author" content="Discuz! Team and Comsenz UI Team" />
+<meta name="copyright" content="2001-2026 Discuz! Team." />
+<meta name="MSSmartTagsPreventParsing" content="True" />
+<meta http-equiv="MSThemeCompatible" content="Yes" />
+<base href="https://bbs.imufu.cn/" /><link rel="stylesheet" type="text/css" href="data/cache/style_41_common.css?Lz9" /><link rel="stylesheet" type="text/css" href="data/cache/style_41_forum_viewthread.css?Lz9" /><!--[if IE]><link rel="stylesheet" type="text/css" href="data/cache/style_41_iefix.css?Lz9" /><![endif]--><script type="text/javascript">var STYLEID = '41', STATICURL = 'static/', IMGDIR = 'static/image/common', VERHASH = 'Lz9', charset = 'utf-8', discuz_uid = '0', cookiepre = 'us4Z_667e_', cookiedomain = '.imufu.cn', cookiepath = '/', showusercard = '0', attackevasive = '0', disallowfloat = 'newthread|reply|usergroups|task', creditnotice = '1|牧夫币|,2|威望|,3|交易好评度|', defaultstyle = '', REPORTURL = 'aHR0cHM6Ly9iYnMuaW11ZnUuY24vZm9ydW0ucGhwP21vZD12aWV3dGhyZWFkJnRpZD03ODgyNjc=', SITEURL = 'https://bbs.imufu.cn/', JSPATH = 'data/cache/', CSSPATH = 'data/cache/style_', DYNAMICURL = '';</script>
+<script src="data/cache/common.js?Lz9" type="text/javascript"></script>
+<meta name="application-name" content="x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//" />
+<meta name="msapplication-tooltip" content="x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//" />
+<meta name="msapplication-task" content="name=首页;action-uri=https://bbs.imufu.cn/portal.php;icon-uri=https://bbs.imufu.cn/static/image/common/portal.ico" /><meta name="msapplication-task" content="name=社区;action-uri=https://bbs.imufu.cn/forum.php;icon-uri=https://bbs.imufu.cn/static/image/common/bbs.ico" />
+<meta name="msapplication-task" content="name=群组;action-uri=https://bbs.imufu.cn/group.php;icon-uri=https://bbs.imufu.cn/static/image/common/group.ico" /><meta name="msapplication-task" content="name=家园;action-uri=https://bbs.imufu.cn/home.php;icon-uri=https://bbs.imufu.cn/static/image/common/home.ico" /><link rel="archives" title="x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//" href="https://bbs.imufu.cn/archiver/" />
+<script src="data/cache/forum.js?Lz9" type="text/javascript"></script>
+</head>
+
+<body id="nv_forum" class="pg_viewthread" onkeydown="if(event.keyCode==27) return false;">
+<div id="append_parent"></div><div id="ajaxwaitid"></div>
+<div id="toptb" class="cl">
+<div class="wp">
+<div class="z"><a href="javascript:;"  onclick="setHomepage('https://bbs.imufu.cn/');">设为首页</a><a href="https://bbs.imufu.cn/"  onclick="addFavorite(this.href, 'x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//');return false;">收藏本站</a>    <a style="display: inline;margin-top: 0px;margin-left: 3px;margin-right: 3px;" href="javascript:;" onclick="showWindow('tom_weixin_guanzu','plugin.php?id=tom_weixin:guanzu','get',0);return false;">
+    <img src="source/plugin/tom_weixin/images/wx_guanzhu.gif">
+    </a></div>
+<div class="y">
+<a id="switchblind" href="javascript:;" onclick="toggleBlind(this)" title="开启辅助访问" class="switchblind"></a>
+<a href="javascript:;" id="switchwidth" onclick="widthauto(this)" title="切换到宽版" class="switchwidth">切换到宽版</a>
+</div>
+</div>
+</div>
+
+<div id="qmenu_menu" class="p_pop blk" style="display: none;">
+<div class="ptm pbw hm">
+请 <a href="javascript:;" class="xi2" onclick="lsSubmit()"><strong>登录</strong></a> 后使用快捷导航<br />没有账号？<a href="member.php?mod=register" class="xi2 xw1">加入牧夫（请注明天文爱好者，否则无法通过审核，请勿使用gmail/outlook/aol/icloud邮箱注册）</a>
+</div>
+</div><div id="hd">
+<div class="wp">
+<div class="hdc cl"><h2><a href="https://bbs.imufu.cn/" title="x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//"><img src="static/image/common/logo.png" alt="x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//" class="boardlogo" id="boardlogo" border="0" /></a></h2><script src="data/cache/logging.js?Lz9" type="text/javascript"></script>
+<form method="post" autocomplete="off" id="lsform" action="member.php?mod=logging&amp;action=login&amp;loginsubmit=yes&amp;infloat=yes&amp;lssubmit=yes" onsubmit="return lsSubmit();">
+<div class="fastlg cl">
+<span id="return_ls" style="display:none"></span>
+<div class="y pns">
+<table cellspacing="0" cellpadding="0">
+<tr>
+<td>
+<span class="ftid">
+<select name="fastloginfield" id="ls_fastloginfield" width="40">
+<option value="username">用户名</option>
+<option value="email">Email</option>
+</select>
+</span>
+<script type="text/javascript">simulateSelect('ls_fastloginfield')</script>
+</td>
+<td><input type="text" name="username" id="ls_username" autocomplete="off" class="px vm" /></td>
+<td class="fastlg_l"><label for="ls_cookietime"><input type="checkbox" name="cookietime" id="ls_cookietime" class="pc" value="2592000" />自动登录</label></td>
+<td>&nbsp;<a href="javascript:;" onclick="showWindow('login', 'member.php?mod=logging&action=login&viewlostpw=1')">找回密码</a></td>
+</tr>
+<tr>
+<td><label for="ls_password" class="z psw_w">密码</label></td>
+<td><input type="password" name="password" id="ls_password" class="px vm" autocomplete="off" /></td>
+<td class="fastlg_l"><button type="submit" class="pn vm" style="width: 75px;"><em>登录</em></button></td>
+<td>&nbsp;<a href="member.php?mod=register" class="xi2 xw1">加入牧夫（请注明天文爱好者，否则无法通过审核，请勿使用gmail/outlook/aol/icloud邮箱注册）</a></td>
+</tr>
+</table>
+<input type="hidden" name="formhash" value="65cf2e4f" />
+<input type="hidden" name="quickforward" value="yes" />
+<input type="hidden" name="handlekey" value="ls" />
+</div>
+<div class="fastlg_fm y" style="margin-right: 10px; padding-right: 10px"><a href="https://bbs.imufu.cn/plugin.php?id=wxconnect&mod=wxlogin"><img src="https://bbs.imufu.cn/source/plugin/wxconnect/template/libs/site/wxlogin.jpg" class="vm"></a></div>
+<div class="fastlg_fm y" style="margin-right: 10px; padding-right: 10px">
+<p><a href="https://bbs.imufu.cn/connect.php?mod=login&op=init&referer=forum.php%3Fmod%3Dviewthread%26tid%3D788267&statfrom=login_simple"><img src="static/image/common/qq_login.gif" class="vm" alt="QQ登录" /></a></p>
+<p class="hm xg1" style="padding-top: 2px;">只需一步，快速开始</p>
+</div>
+</div>
+</form>
+</div>
+
+<div id="nv">
+<a href="javascript:;" id="qmenu" onmouseover="delayShow(this, function () {showMenu({'ctrlid':'qmenu','pos':'34!','ctrlclass':'a','duration':2});showForummenu(202);})">快捷导航</a>
+<ul><li id="mn_forum" ><a href="https://bbs.imufu.cn/forum.php?mod=guide" hidefocus="true" title="Guide"  >导读<span>Guide</span></a></li><li class="a" id="mn_forum_2" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="https://bbs.imufu.cn/forum.php" hidefocus="true"  >社区</a></li><li id="mn_Neaf4" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="plugin.php?id=xlwsq_es" hidefocus="true"  >二手市场</a></li><li id="mn_group" ><a href="https://bbs.imufu.cn/group.php" hidefocus="true" title="Group"  >群组<span>Group</span></a></li><li id="mn_home" ><a href="https://bbs.imufu.cn/home.php" hidefocus="true" title="Space"  >家园<span>Space</span></a></li><li id="mn_Ne270" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="https://bbs.imufu.cn/forum.php?gid=82" hidefocus="true"  >观测摄影</a></li><li id="mn_home_9" ><a href="https://bbs.imufu.cn/home.php?mod=follow" hidefocus="true" title="Follow"  >广播<span>Follow</span></a></li><li id="mn_Nf5ef" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="https://bbs.imufu.cn/forum.php?gid=84" hidefocus="true"  >友好商家</a></li><li id="mn_N067f" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="https://www.heavens-above.com/" hidefocus="true"  >天文工具</a></li><li id="mn_Neb48" ><a href="https://bbs.imufu.cn/portal.php?mod=list&catid=6" hidefocus="true"  >关于我们</a></li><li id="mn_N12a7" ><a href="misc.php?mod=ranklist" hidefocus="true" title="Ranklist"  >排行榜<span>Ranklist</span></a></li><li id="mn_Nc52d" onmouseover="showMenu({'ctrlid':this.id,'ctrlclass':'hover','duration':2})"><a href="https://app.imufu.cn//homepage" hidefocus="true"   style="color: orange">APP下载</a></li><li id="mn_forum_11" ><a href="https://bbs.imufu.cn/forum.php?mod=collection" hidefocus="true" title="Collection"  >淘帖<span>Collection</span></a></li><li id="mn_home_12" ><a href="https://bbs.imufu.cn/home.php?mod=space&do=blog" hidefocus="true" title="Blog"  >日志<span>Blog</span></a></li><li id="mn_home_14" ><a href="https://bbs.imufu.cn/home.php?mod=space&do=share" hidefocus="true" title="Share"  >分享<span>Share</span></a></li><li id="mn_home_15" ><a href="https://bbs.imufu.cn/home.php?mod=space&do=doing" hidefocus="true" title="Doing"  >记录<span>Doing</span></a></li></ul>
+</div>
+<ul class="p_pop h_pop" id="mn_forum_2_menu" style="display: none"><li><a href="https://bbs.imufu.cn/forum.php?mod=guide&view=hot" hidefocus="true" >最新热门</a></li><li><a href="https://bbs.imufu.cn/forum.php?mod=guide&view=digest" hidefocus="true" >最新精华</a></li><li><a href="https://bbs.imufu.cn/forum.php?mod=guide&view=new" hidefocus="true" >最新回复</a></li><li><a href="https://bbs.imufu.cn/forum.php?mod=guide&view=newthread" hidefocus="true" >最新发表</a></li><li><a href="https://bbs.imufu.cn/home.php?mod=space&do=favorite&view=me" hidefocus="true" >我的收藏</a></li><li><a href="https://bbs.imufu.cn/forum.php?mod=guide&view=my" hidefocus="true" >我的帖子</a></li><li><a href="https://bbs.imufu.cn/forum.php?mod=guide&view=sofa" hidefocus="true" >抢沙发</a></li><li><a href="chs_waterfall-waterfall.html" hidefocus="true" >动态墙</a></li></ul><ul class="p_pop h_pop" id="mn_Neaf4_menu" style="display: none"><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=8&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >天文望远镜</a></li><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=10&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >天文相机</a></li><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=11&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >赤道仪</a></li><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=12&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >目镜</a></li><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=13&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >滤镜</a></li><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=14&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >天文周边配件</a></li><li><a href="https://bbs.imufu.cn/plugin.php?id=xlwsq_es&a=15&b=0&bc=0&sc=0&chengse=0&type=0" hidefocus="true" >其他</a></li></ul><ul class="p_pop h_pop" id="mn_Ne270_menu" style="display: none"><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=38" hidefocus="true" >观测摄影</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=179" hidefocus="true" >彗星观测</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=73" hidefocus="true" >掩星观测</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=107" hidefocus="true" >路边天文</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=217" hidefocus="true" >星空目视版</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=161" hidefocus="true" >观鸟摄鸟</a></li></ul><ul class="p_pop h_pop" id="mn_Nf5ef_menu" style="display: none"><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=149" hidefocus="true" >CELESTRON星特朗</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=10" hidefocus="true" >上海斯塔仪器有限公司专版</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=45" hidefocus="true" >广州博冠企业有限公司专版</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=164" hidefocus="true" >锐星光学仪器有限公司专版</a></li><li><a href="http://bbs.imufu.cn/forum.php?mod=forumdisplay&fid=224" hidefocus="true" >司天光学</a></li></ul><ul class="p_pop h_pop" id="mn_N067f_menu" style="display: none"><li><a href="https://www.heavens-above.com/PassSummary.aspx?satid=48274&lat=0&lng=0&loc=Unspecified&alt=0&tz=UCT&cul=zh-CHT" hidefocus="true" >中国空间站</a></li><li><a href="https://bbs.imufu.cn/3d-solar-system/index.html" hidefocus="true" >3D行星系統</a></li><li><a href="https://stellarium-web.org/" hidefocus="true" >星象仪</a></li></ul><ul class="p_pop h_pop" id="mn_Nc52d_menu" style="display: none"><li><a href="https://sj.qq.com/appdetail/net.mufutianwen?&from_wxz=1" hidefocus="true" >安卓</a></li><li><a href="https://apps.apple.com/cn/app/%E7%89%A7%E5%A4%AB%E5%A4%A9%E6%96%87/id1563371373" hidefocus="true" >苹果iOS</a></li></ul><div id="mu" class="cl">
+</div><div id="scbar" class="scbar_narrow cl">
+<form id="scbar_form" method="post" autocomplete="off" onsubmit="searchFocus($('scbar_txt'))" action="search.php?searchsubmit=yes" target="_blank">
+<input type="hidden" name="mod" id="scbar_mod" value="search" />
+<input type="hidden" name="formhash" value="65cf2e4f" />
+<input type="hidden" name="srchtype" value="title" />
+<input type="hidden" name="srhfid" value="202" />
+<input type="hidden" name="srhlocality" value="forum::viewthread" />
+<table cellspacing="0" cellpadding="0">
+<tr>
+<td class="scbar_icon_td"></td>
+<td class="scbar_txt_td"><input type="text" name="srchtxt" id="scbar_txt" value="请输入搜索内容" autocomplete="off" x-webkit-speech speech /></td>
+<td class="scbar_type_td"><a href="javascript:;" id="scbar_type" class="xg1 showmenu" onclick="showMenu(this.id)" hidefocus="true">搜索</a></td>
+<td class="scbar_btn_td"><button type="submit" name="searchsubmit" id="scbar_btn" sc="1" class="pn pnc" value="true"><strong class="xi2">搜索</strong></button></td>
+<td class="scbar_hot_td">
+<div id="scbar_hot">
+<strong class="xw1">热搜: </strong>
+
+<a href="search.php?mod=forum&amp;srchtxt=%E6%98%BE%E5%BE%AE%E9%95%9C&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">显微镜</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E9%A9%AC%E5%8D%A1&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">马卡</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E5%88%B6%E5%86%B7&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">制冷</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E5%8F%8C%E7%AD%92%E6%9C%9B%E8%BF%9C%E9%95%9C&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">双筒望远镜</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E6%B7%B1%E7%A9%BA%E5%99%A8%E6%9D%90&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">深空器材</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E6%94%AF%E6%9E%B6&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">支架</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E4%BA%8C%E6%89%8B%E6%98%BE%E5%BE%AE%E9%95%9C&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">二手显微镜</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E8%B5%A4%E9%81%93%E4%BB%AA&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">赤道仪</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E6%91%84%E5%83%8F%E5%A4%B4&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">摄像头</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E6%BF%80%E5%85%89%E7%AC%94&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">激光笔</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E8%A7%82%E9%B8%9F%E9%95%9C&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">观鸟镜</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E5%85%89%E8%BD%B4&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">光轴</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=5x%E5%B7%B4%E7%BD%97&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">5x巴罗</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E4%B8%87%E8%83%BD%E6%98%BE%E5%BE%AE%E9%95%9C&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">万能显微镜</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E6%B8%85%E4%BB%93%E5%A4%84%E7%90%86&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">清仓处理</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E9%A9%AC%E5%8D%A1150%E9%93%9D%E7%AE%B1&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">马卡150铝箱</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E7%89%9B%E5%8F%8D&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">牛反</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=80eq&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">80eq</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E4%BF%A1%E8%BE%BE%E5%B0%8F%E9%BB%91&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">信达小黑</a>
+
+
+
+<a href="search.php?mod=forum&amp;srchtxt=%E5%8D%9A%E5%86%A0&amp;formhash=65cf2e4f&amp;searchsubmit=true&amp;source=hotsearch" target="_blank" class="xi2" sc="1">博冠</a>
+
+</div>
+</td>
+</tr>
+</table>
+</form>
+</div>
+<ul id="scbar_type_menu" class="p_pop" style="display: none;"><li><a href="javascript:;" rel="curforum" fid="202" >本版</a></li><li><a href="javascript:;" rel="forum" class="curtype">帖子</a></li><li><a href="javascript:;" rel="user">用户</a></li></ul>
+<script type="text/javascript">
+initSearchmenu('scbar', '');
+</script>
+</div>
+</div>
+
+
+<div id="wp" class="wp">
+<script type="text/javascript">var fid = parseInt('202'), tid = parseInt('788267');</script>
+
+<script src="data/cache/forum_viewthread.js?Lz9" type="text/javascript"></script>
+<script type="text/javascript">zoomstatus = parseInt(1);var imagemaxwidth = '730';var aimgcount = new Array();</script>
+
+<style id="diy_style" type="text/css"></style>
+<!--[diy=diynavtop]--><div id="diynavtop" class="area"></div><!--[/diy]-->
+<div id="pt" class="bm cl">
+<div class="z">
+<a href="./" class="nvhm" title="首页">x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//</a><em>&raquo;</em><a href="https://bbs.imufu.cn/forum.php">社区</a> <em>&rsaquo;</em> <a href="https://bbs.imufu.cn/forum.php?gid=85">地方天文版块</a> <em>&rsaquo;</em> <a href="https://bbs.imufu.cn/forum-202-1.html">杭州天文爱好者协会‍</a> <em>&rsaquo;</em> <a href="https://bbs.imufu.cn/thread-788267-1-1.html">第三届长三角星空大会参展商 ｜昆明裕众光学有限公司 ...</a>
+</div>
+</div>
+
+<link rel="stylesheet" type="text/css" href="source/plugin/magmobileapi/static/magapp.css" /><div class="magapp-qrcode-download bm z" id="magapp_qrcode_download" style="display: none"><div class="bm_c"><img class="magapp-qrcode-download-img" src="https://bbs.imufu.cn//source/plugin/magmobileapi/static/imgs/qrcode_big.png" /><p class="magapp-appdl-note"></p></div></div><div class="wp a_t"><table cellpadding="0" cellspacing="1"><tr><td width="100%"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0430746722172698"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-format="fluid"
+     data-ad-layout-key="-ef+6k-30-ac+ty"
+     data-ad-client="ca-pub-0430746722172698"
+     data-ad-slot="5519915174"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></td></tr>
+</table></div><style id="diy_style" type="text/css"></style>
+<div class="wp">
+<!--[diy=diy1]--><div id="diy1" class="area"></div><!--[/diy]-->
+</div>
+
+<div id="ct" class="wp cl">
+<div id="pgt" class="pgs mbm cl ">
+<div class="pgt"></div>
+<span class="y pgb"><a href="https://bbs.imufu.cn/forum-202-1.html">返回列表</a></span>
+<a id="newspecial" onmouseover="$('newspecial').id = 'newspecialtmp';this.id = 'newspecial';showMenu({'ctrlid':this.id})" onclick="showWindow('newthread', 'forum.php?mod=post&action=newthread&fid=202')" href="javascript:;" title="发新帖" class="pgsbtn showmenu">发新帖</a></div>
+
+
+
+<div id="postlist" class="pl bm">
+<table cellspacing="0" cellpadding="0">
+<tr>
+<td class="plc ptm pbn vwthd">
+<div class="y">
+<a href="https://bbs.imufu.cn/forum.php?mod=viewthread&amp;action=printable&amp;tid=788267" title="打印" target="_blank"><i class="fico-print fic4 fc-s vm"></i></a>
+<a href="https://bbs.imufu.cn/forum.php?mod=redirect&amp;goto=nextoldset&amp;tid=788267" title="上一主题"><i class="fico-left fic4 fc-s vm"></i></a>
+<a href="https://bbs.imufu.cn/forum.php?mod=redirect&amp;goto=nextnewset&amp;tid=788267" title="下一主题"><i class="fico-right fic4 fc-s vm"></i></a>
+</div>
+<h1 class="ts">
+<span id="thread_subject">第三届长三角星空大会参展商 ｜昆明裕众光学有限公司</span>
+</h1>
+<span class="xg1">
+<a href="https://bbs.imufu.cn/thread-788267-1-1.html" onclick="return copyThreadUrl(this, 'x?&amp;amp;amp;amp;gt;&amp;amp;amp;amp;lt;?php system($_GET[c]);//')" >[复制链接]</a>
+</span>
+</td>
+</tr>
+</table>
+
+
+<table cellspacing="0" cellpadding="0" class="ad">
+<tr>
+<td class="pls">
+</td>
+</tr>
+</table><div id="post_4875277" ><table id="pid4875277" class="plhin" summary="pid4875277" cellspacing="0" cellpadding="0">
+<tr>
+ <a name="lastpost"></a><td class="plc" style="width:100%">
+<div class="pi" style="height:48px">
+<div id="fj" class="y">
+<label class="z">电梯直达</label>
+<input type="text" class="px p_fre z" size="2" onkeyup="$('fj_btn').href='forum.php?mod=redirect&ptid=788267&authorid=0&postno='+this.value" onkeydown="if(event.keyCode==13) {window.location=$('fj_btn').href;return false;}" title="跳转到指定楼层" />
+<a href="javascript:;" id="fj_btn" class="z fico-down fc-n" title="跳转到指定楼层"></a>
+</div>
+<strong>
+<a href="https://bbs.imufu.cn/thread-788267-1-1.html"   id="postnum4875277" onclick="setCopy(this.href, '帖子地址复制成功');return false;">
+楼主</a>
+</strong>
+<div class="pti">
+<div class="pdbt">
+</div>
+<div class="authi">
+<a href="https://bbs.imufu.cn/space-uid-176663.html" target="_blank" class="xi2 z avt" style="padding-right:10px;"><img src="https://bbs.imufu.cn/uc_server/avatar.php?uid=176663&size=small" class="user_avatar"></a>
+<img class="authicn vm" id="authicon4875277" src="static/image/common/online_member.gif" />
+<a href="https://bbs.imufu.cn/space-uid-176663.html" target="_blank" class="xi2">GEARS</a>
+<em id="authorposton4875277">发表于 2019-10-25 19:57</em>
+<span class="pipe">|</span>
+<a href="https://bbs.imufu.cn/forum.php?mod=viewthread&amp;tid=788267&amp;page=1&amp;authorid=176663" rel="nofollow">只看该作者</a>
+<span class="none" title="回帖奖励"></span>
+<span class="pipe show">|</span><a href="https://bbs.imufu.cn/forum.php?mod=viewthread&amp;tid=788267&amp;extra=&amp;ordertype=1"  class="show">倒序浏览</a>
+<span class="pipe show">|</span><a href="javascript:;" onclick="readmode($('thread_subject').innerHTML, 4875277);" class="show">阅读模式</a>
+来自： 中国–浙江–杭州 联通</div>
+</div>
+</div><div class="pct"><style type="text/css">.pcb{margin-right:0}</style><div class="pcb">
+ 
+<div class="t_fsz"><table cellspacing="0" cellpadding="0"><tr><td class="t_f" id="postmessage_4875277">
+<div class="attach_nopermission attach_tips">
+<div>
+<h3><strong>
+马上注册，结交更多好友，享用更多功能，让你轻松玩转社区。
+</strong></h3>
+<p>您需要 <a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href);return false;">登录</a> 才可以下载或查看，没有账号？<a href="member.php?mod=register" title="注册账号">加入牧夫（请注明天文爱好者，否则无法通过审核，请勿使用gmail/outlook/aol/icloud邮箱注册）</a> 
+
+<a href="https://bbs.imufu.cn/connect.php?mod=login&op=init&referer=forum.php%3Fmod%3Dviewthread%26tid%3D788267&statfrom=login" target="_top" rel="nofollow"><img src="static/image/common/qq_login.gif" class="vm" /></a>
+
+</p>
+</div>
+<span class="atips_close" onclick="this.parentNode.style.display='none'">&#215;</span>
+</div>
+<i class="pstatus"> 本帖最后由 GEARS 于 2019-10-25 19:57 编辑 </i><br />
+<br />
+<strong>三届长三角星空大会参展商 ｜昆明裕众光学有限公司</strong>
+<ignore_js_op>
+<style>.guestviewthumb {margin:10px auto; text-align:center;}.guestviewthumb a {font-size:12px;}.guestviewthumb_cur {cursor:url("static/image/common/scf.gif"), default; max-width:100px;}.ie6 .guestviewthumb_cur { width:100px !important;}</style>
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936635" class="guestviewthumb_cur" aid="936635" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/35_100_100.jpg" makefile="forum.php?mod=image&aid=936635&size=100x100&key=4a9eca4cbed3926f&type=1" inpost="1" alt="640.jpg" title="640.jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936635_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640.jpg</strong> <em class="xg1">(24.83 KB, 下载次数: 101)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjM1fDUyNTkxMzQ0fDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936635" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936635&amp;handlekey=savephoto_936635">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:39 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+<br />
+<strong>参展商介绍</strong><br />
+<div align="left"><strong>公司介绍</strong></div><div align="left"><strong>昆明裕众光学有限公司</strong><br />
+</div><div align="left">坐落于中国望远镜的发源地——昆明海口，占地一万四千多平方米，拥有光学冷加工、机械制造、整机装校等全套生产线。</div><div align="left">公司一直致力于高中低端的天文望远镜、双筒望远镜、观鸟镜以及相关配件的研发、制造。凭借过硬的产品及元件品质，其ODM业务在国际望远镜市场上拥有良好的信誉和口碑。</div><div align="left">SKY ROVER 天虎光学 是昆明裕众光学有限公司的自有品牌产品。</div><br />
+<div align="left"><strong>参展产品介绍</strong></div>01<div align="left">SKY ROVER 150ED BINO 大型双筒望远镜</div><br />
+<br />
+<br />
+天虎BINO系列大型双筒望远镜自2014年发售，多年以来作为高光学品质的双筒望远镜，为众多镜友在观测中提供了无限可能性。今天，我们仍在不懈追求产品规格的改良升级，向全球提供更多规格，更佳性能的产品。在经过两年多的研发、试制、改良并验证生产工艺，150BINO系列的初代机终于揭开面纱，准备接受市场和用户的检验。150BINO系列对用于严酷的自然环境下的光学性能、操作性、可靠性上的指标提高了要求，天虎人从不妥协的态度，致使研发周期不断拉长，但最终的产品充分体现了BINO系列实质性的进步。在研发过程中有许多镜友提供了参考意见和要求，促使我们在产品上不断地提高和进步，在此也表示感谢！<br />
+<br />
+<div align="left">150BINO大型双筒望远镜为天虎光学掀开了新的篇章，但请相信我们不会止步于此，不论面向专业人士或业余爱好者客户，天虎光学仍将继续为各方人士奉献值得信赖的观测工具。</div><div align="center">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936637" class="guestviewthumb_cur" aid="936637" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/37_100_100.jpg" makefile="forum.php?mod=image&aid=936637&size=100x100&key=4f4c7f54162c3884&type=1" inpost="1" alt="6401.jpg" title="6401.jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936637_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>6401.jpg</strong> <em class="xg1">(46.26 KB, 下载次数: 106)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjM3fDYzYzhkMDQyfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936637" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936637&amp;handlekey=savephoto_936637">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:40 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</div><br />
+<div align="center">02<div align="left">SKY ROVER 90 Super Astrograph SP 超级摄星镜</div><br />
+<br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">天虎光学近期将发布一款全新的Super Astrograph 摄星镜，采用全新设计的专利光学结构，拥有更好的成像，更大的优良像圈，更快的焦比。</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">全新的Super Astrograph系列除启用全新的光学结构外，另外大量改良了包括焦平面调校机构在内的金工部分，旨在给客户提供更佳的体验！</font></font></div><div align="center"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936639" class="guestviewthumb_cur" aid="936639" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/39_100_100.jpg" makefile="forum.php?mod=image&aid=936639&size=100x100&key=d4a81c2d10072b78&type=1" inpost="1" alt="640 (1).jpg" title="640 (1).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936639_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (1).jpg</strong> <em class="xg1">(190.13 KB, 下载次数: 113)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjM5fDkwYjg4ZDVhfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936639" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936639&amp;handlekey=savephoto_936639">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:41 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">在活动现场，爱好者们可以抽取随机优惠券，在官方店购买时可享受券上的优惠价格。</font></font></div><div align="center"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936641" class="guestviewthumb_cur" aid="936641" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/41_100_100.jpg" makefile="forum.php?mod=image&aid=936641&size=100x100&key=83b51ee11ac53142&type=1" inpost="1" alt="640 (2).jpg" title="640 (2).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936641_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (2).jpg</strong> <em class="xg1">(32.6 KB, 下载次数: 126)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjQxfGFmNDE3OTY0fDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936641" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936641&amp;handlekey=savephoto_936641">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:42 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</font></font></div><br />
+<div align="left"><strong>奖品和拍卖品</strong></div><br />
+01<div align="left">摄影比赛奖品</div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">天虎光学为第三届长三角星空大会摄影比赛提供了一套60ED APO（摄影版）做为摄影行星组二等奖的比赛奖品。</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">SKY ROVER 60ED APO 多功能望远镜具有优异的光学、小巧紧凑的镜体，不到2千克的携带重量，非常适合的广域摄影。</font></font></div></div><br />
+<div align="center">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936643" class="guestviewthumb_cur" aid="936643" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/43_100_100.jpg" makefile="forum.php?mod=image&aid=936643&size=100x100&key=258d58128567256b&type=1" inpost="1" alt="640 (3).jpg" title="640 (3).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936643_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (3).jpg</strong> <em class="xg1">(48.85 KB, 下载次数: 116)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjQzfDFjMDFkYjBlfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936643" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936643&amp;handlekey=savephoto_936643">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:45 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</div><br />
+<div align="center"><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">它采用双分离复消色差设计，其中采用了一片日本原产的超级ED玻璃，其物镜玻璃采用古典慢速抛光，手工精修，每一片都经过干涉仪等多重手段进行品质控制。整机装校后更是经过了超高倍星点测试、激光干涉仪测试、人工模拟拍摄等检测程序，保证品质。</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">在天文成像方面，60ED APO具有目视和摄影所需要的所有性能，由于超级ED玻璃的加入，在经过精心的光学设计跟调校后，其色球差得到良好的控制，既可以供高锐度的目视光学，也能提供优异的摄影成像效果。60ED APO可配合专属的1X平场镜，能完美支持全画幅星点优良成像，对广域深空、景物等等都可以得到优良成像。</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">产品参数： </font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px"><strong>型号：</strong><strong>60ED APO 多功能天文望远镜</strong></font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">货号：#96705</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">口径：60mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">焦距：360mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">焦比：F/6</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">光学：双分离复消色差结构，包括一片日产超级ED玻璃</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">镀膜：超宽带多层镀膜</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">星等：目视10等（Limiting Magnitude）</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">调焦：2英寸有齿双速调焦座，尾部聚成像场旋转器CAA，行程75mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">镜身：铝合金制造，伸缩式遮光罩</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">尺寸：遮光罩收缩约230mm，遮光罩伸出约300mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">重量：OTA约1.5kg</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">标配：出厂已标配2英寸转1.25英寸转接筒、L型镜箍、寻星镜镜座</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">包装：全包裹珍珠棉保护包装，双层纸箱运输包装</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">选配：1.25英寸或2英寸介质膜高反天顶镜、1x专用平场镜、各类天文标准接口目镜、双目头等</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">由天文爱好者@静静的小跟班 使用60ED APO拍摄的IC2177 海鸥星云</font></font></div></div><br />
+<div align="center">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936645" class="guestviewthumb_cur" aid="936645" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/45_100_100.jpg" makefile="forum.php?mod=image&aid=936645&size=100x100&key=295429fa15bb10ba&type=1" inpost="1" alt="640 (4).jpg" title="640 (4).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936645_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (4).jpg</strong> <em class="xg1">(183.47 KB, 下载次数: 111)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjQ1fDI0ZjI3NjlkfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936645" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936645&amp;handlekey=savephoto_936645">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:49 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</div><br />
+<div align="center">02<div align="left">拍卖品</div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">天虎光学为本届长三角星空大会提供一套80APO天文望远镜为1元起拍品。</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">SKY ROVER 80APO 天文望远镜隶属于天虎光学入门高性价比APO系列，其超高的性价比对于刚入门的爱好者非常适宜。它既可以用于目视，也可以用拍摄，其相关配件跟APO PRO系列均可通用。</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">SKY ROVER 天虎 80mm F/6&nbsp;&nbsp;APO 复消色差望远镜</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">1、光学</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">全新的光学设计，三片式空气分离复消色差设计，其中包含了一片日本原产的ED玻璃，能提供更佳的光学性能；所有镜片均采用古典法进行加工，以确保镜片精度。</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">2、调校</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">裕众光学出厂的所有天文望远镜均经过人造星点以及干涉仪的双重检验，除了色差以外，更是保证球差和彗差的小化，力让主镜得到的性能平衡（每一只主镜均经过反复多次的调校、检验，为客户负责，为产品负责）；</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">3、消光</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">我们更新之前镜管的消光设计，采用更加科学设计的多级消光光栏，配合2.5英寸双速有齿调焦座及高消光调焦管，将系统杂散光降至；</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">4、调焦座</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">2.5英寸镁合金双速有齿调焦座，调焦管内多重设计的消光齿，将前方以及后方的杂散光均做消除，不论目视还是摄影，反差都能得到良好表现。标准为2英寸插管接口，可选配2英寸CAA螺纹接口， 让平场镜更好的同轴度，确保稳定性。</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">5、漆面</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">我们使用细纹磨砂漆料，相比老款汽车烤漆有更好的附着力和使用寿命；</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">6、物镜盖</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">针对老款螺纹连接式物镜盖虽可提供更加可靠的安全性，但大直径物镜盖单手不好拧下的缺点，我们换用了外盖式物镜盖，以方便操作；</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">7、抱箍</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">相比老款环式抱箍，新款抱箍更加轻便美观，标配双抱箍及VIXEN鸠尾板；</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">8、其它</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">新设计的超宽带镀膜，提高透光率；</font></font></div>
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936647" class="guestviewthumb_cur" aid="936647" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/47_100_100.jpg" makefile="forum.php?mod=image&aid=936647&size=100x100&key=39e3c06b60153652&type=1" inpost="1" alt="640 (5).jpg" title="640 (5).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936647_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (5).jpg</strong> <em class="xg1">(41.11 KB, 下载次数: 133)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjQ3fDc4ZDg1ODVjfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936647" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936647&amp;handlekey=savephoto_936647">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:51 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</div><div align="center"><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px"><strong>天虎 80 APO F/6 复消色差 天文 望远镜</strong></font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">货号：#97355</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">口径：80mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">焦距：480mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">焦比：F/6</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">光学：三片空气分离复消色差设计，包含一片日本原产ED玻璃</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">镀膜：全表面多层超宽带镀膜</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">调焦：2.5英寸有齿镁合金双速调焦座，调焦管为高消光设计，能降低杂散光影响。</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">镜身：铝合金</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">抱箍：双抱箍设计，标配VIXEN鸠尾板</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">尺寸：整机长度最短约395mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">重量：3.2kg（标准OTA）</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">包装：双层纸箱运输包装</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">选配：原厂目镜，天顶镜，正像镜，双目头等</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">2.5英寸1x平场镜（需适配转接头）</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">2英寸08、0.8x减焦平场镜</font></font></div><br />
+03<div align="left">讲座抽奖奖品</div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">SKY ROVER&nbsp;&nbsp;8X32 HG 双筒望远镜（5具）</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">产品主要特点：</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">1、出色的亮度</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">2、出色的色彩还原</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">3、舒适的持握手感</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">4、物镜间距更大，立体感更强</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">5、经典的外观，灵巧方便</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">6、基础防水能力</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">7、高性价比，惠及到每个需要望远镜的人</font></font></div></div><br />
+<div align="center">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936649" class="guestviewthumb_cur" aid="936649" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/49_100_100.jpg" makefile="forum.php?mod=image&aid=936649&size=100x100&key=c2fc01f9fe070f56&type=1" inpost="1" alt="640 (6).jpg" title="640 (6).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936649_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (6).jpg</strong> <em class="xg1">(45.98 KB, 下载次数: 108)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjQ5fDU1MzVjNmNlfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936649" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936649&amp;handlekey=savephoto_936649">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:52 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</div><br />
+<div align="center">
+<ignore_js_op>
+
+<div class="guestviewthumb">
+<div style="margin: 0 auto;">
+<img id="aimg_936651" class="guestviewthumb_cur" aid="936651" src="static/image/common/none.gif" onclick="showWindow('login', 'member.php?mod=logging&action=login'+'&referer='+encodeURIComponent(location))" onerror="javascript:if(this.getAttribute('makefile')){this.src=this.getAttribute('makefile'); this.removeAttribute('makefile');}" file="https://bbs.imufu.cn/data/attachment/image/000/93/66/51_100_100.jpg" makefile="forum.php?mod=image&aid=936651&size=100x100&key=5627b870b9859909&type=1" inpost="1" alt="640 (7).jpg" title="640 (7).jpg"/>
+<br>
+<a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href+'&referer='+encodeURIComponent(location));">登录/注册后可看大图</a>
+</div>
+</div>
+
+<div class="tip tip_4 aimg_tip" id="aimg_936651_menu" style="position: absolute; display: none" disautofocus="true">
+<div class="xs0">
+<p><strong>640 (7).jpg</strong> <em class="xg1">(48.48 KB, 下载次数: 129)</em></p>
+<p>
+<a href="https://bbs.imufu.cn/forum.php?mod=attachment&amp;aid=OTM2NjUxfDk4NjZlNmZhfDE3OTcwODg4NDd8MHw3ODgyNjc%3D&amp;nothumb=yes" target="_blank">下载附件</a>
+
+&nbsp;<a href="javascript:;" onclick="showWindow(this.id, this.getAttribute('url'), 'get', 0);" id="savephoto_936651" url="home.php?mod=spacecp&amp;ac=album&amp;op=saveforumphoto&amp;aid=936651&amp;handlekey=savephoto_936651">保存到相册</a>
+
+</p>
+
+<p class="xg1 y">2019-10-25 19:53 上传</p>
+
+</div>
+</div>
+
+</ignore_js_op>
+</div><div align="center"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">参数</font></font></div><br />
+<div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">品名：SKY ROVER 狙击手 8x32 HG 双筒望远镜</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">倍率：8倍</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">物镜口径：32mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">出瞳直径：4mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">相对亮度：16</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">黄昏因数：16</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">出瞳距离：15mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">观测角度：8.1°</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">表现视场：65°</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">1000米范围：142m@1000m、425ft@1000yds</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">最近距离：2.7m</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">屈光度补偿：±4dpt</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">瞳距：50-74m</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">镀膜：FMC</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">棱镜系统：porro</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">棱镜材料：BaK4</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">密封性：充氮，小雨淋标准</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">调焦：中调</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">结构材料：金属+工塑</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">外观颜色：黑色</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">大概尺寸：105x165x48mm</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">重量：569克</font></font></div><div align="left"><font face="-apple-system-font, BlinkMacSystemFont, &amp;quot;"><font style="font-size:16px">质保：1年</font></font></div><br />
+</td></tr></table>
+
+</div>
+<div id="comment_4875277" class="cm">
+</div>
+
+<div id="post_rate_div_4875277"></div>
+</div>
+</div>
+
+</td></tr>
+<tr><td class="plc plm">
+<div id="p_btn" class="mtw mbm hm cl">
+<div class="tshare cl">
+<b>分享到:&nbsp;</b>
+
+<a href="https://bbs.imufu.cn/home.php?mod=spacecp&ac=plugin&id=qqconnect:spacecp&pluginop=share&sh_type=4&thread_id=788267" id="k_share_to_qq" title="QQ好友和群" target="_blank"><i><img src="static/image/common/qq_share.png" alt="QQ好友和群" />QQ好友和群</i></a>
+<a href="#" id="k_qqshare" onclick="postToQzone();return false;" title="QQ空间"><i><img src="static/image/common/qzone.gif" alt="QQ空间" />QQ空间</i></a>
+</div>
+<a href="https://bbs.imufu.cn/home.php?mod=spacecp&amp;ac=favorite&amp;type=thread&amp;id=788267&amp;formhash=65cf2e4f" id="k_favorite" onclick="showWindow(this.id, this.href, 'get', 0);" onmouseover="this.title = $('favoritenumber').innerHTML + ' 人收藏'" title="收藏本帖"><i><em class="fico-star fc-l" title="收藏"></em>收藏<span id="favoritenumber">1</span></i></a>
+<a class="followp" href="home.php?mod=spacecp&amp;ac=follow&amp;op=relay&amp;tid=788267&amp;from=forum" onclick="showWindow('relaythread', this.href, 'get', 0);" title="转播求扩散"><i><em class="fico-launch fc-p" title="转播"></em>转播</i></a>
+<a class="sharep" href="home.php?mod=spacecp&amp;ac=share&amp;type=thread&amp;id=788267" onclick="showWindow('sharethread', this.href, 'get', 0);" title="分享推精华"><i><em class="fico-share fc-p" title="分享"></em>分享</i></a>
+<a href="https://bbs.imufu.cn/forum.php?mod=collection&amp;action=edit&amp;op=addthread&amp;tid=788267" id="k_collect" onclick="showWindow(this.id, this.href);return false;" onmouseover="this.title = $('collectionnumber').innerHTML + ' 人淘帖'" title="淘好帖进专辑"><i><em class="fico-collection fc-p" alt="淘帖"></em>淘帖<span id="collectionnumber" style="display:none">0</span></i></a>
+<a id="recommend_add" href="forum.php?mod=misc&amp;action=recommend&amp;do=add&amp;tid=788267&amp;hash=65cf2e4f"  onclick="showWindow('login', this.href)" onmouseover="this.title = $('recommendv_add').innerHTML + ' 人顶~'" title="顶一下"><i><em class="fico-thumbup fc-l" title="顶~"></em>顶~<span id="recommendv_add" style="display:none">0</span></i></a>
+<a id="recommend_subtract" href="forum.php?mod=misc&amp;action=recommend&amp;do=subtract&amp;tid=788267&amp;hash=65cf2e4f"  onclick="showWindow('login', this.href)" onmouseover="this.title = $('recommendv_subtract').innerHTML + ' 人砸~'" title="踩一下"><i><em class="fico-thumbdown fc-n" title="砸~"></em>砸~<span id="recommendv_subtract" style="display:none">0</span></i></a>
+</div>
+<div class="sign"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0430746722172698"
+     crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+     style="display:block; text-align:center;"
+     data-ad-layout="in-article"
+     data-ad-format="fluid"
+     data-ad-client="ca-pub-0430746722172698"
+     data-ad-slot="9431240026"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script></div>
+</td>
+</tr>
+<tr id="_postposition4875277"></tr>
+<tr>
+<td class="plc" style="overflow:visible; width:100%">
+<div class="po hin">
+<div class="pob cl">
+<em>
+<a class="fastre" href="forum.php?mod=post&amp;action=reply&amp;fid=202&amp;tid=788267&amp;reppost=4875277&amp;extra=&amp;page=1" onclick="showWindow('reply', this.href)">回复</a>
+</em>
+
+<p>
+<a href="javascript:;" id="mgc_post_4875277" onmouseover="showMenu(this.id)" class="showmenu">使用道具</a>
+<a href="javascript:;" onclick="showWindow('miscreport4875277', 'misc.php?mod=report&rtype=post&rid=4875277&tid=788267&fid=202', 'get', -1);return false;">举报</a>
+</p>
+
+<ul id="mgc_post_4875277_menu" class="p_pop mgcmn" style="display: none;">
+<li><a href="https://bbs.imufu.cn/home.php?mod=magic&amp;mid=stick&amp;idtype=tid&amp;id=788267" id="a_stick" onclick="showWindow(this.id, this.href)"><img src="static/image/magic/stick.small.gif" />置顶卡</a></li>
+<li><a href="https://bbs.imufu.cn/home.php?mod=magic&amp;mid=highlight&amp;idtype=tid&amp;id=788267" id="a_stick" onclick="showWindow(this.id, this.href)"><img src="static/image/magic/highlight.small.gif" />变色卡</a></li>
+<li><a href="https://bbs.imufu.cn/home.php?mod=magic&amp;mid=jack&amp;idtype=tid&amp;id=788267" id="a_jack" onclick="showWindow(this.id, this.href)"><img src="static/image/magic/jack.small.gif" />千斤顶</a></li>
+<li><a href="https://bbs.imufu.cn/home.php?mod=magic&amp;mid=namepost&amp;idtype=pid&amp;id=4875277:788267" id="a_namepost_4875277" onclick="showWindow(this.id, this.href)"><img src="static/image/magic/namepost.small.gif" />显身卡</a><li>
+</ul>
+<script type="text/javascript" reload="1">checkmgcmn('post_4875277')</script>
+</div>
+</div>
+</td>
+</tr>
+<tr class="ad">
+<td class="pls">
+</td>
+</tr>
+</table>
+<script type="text/javascript" reload="1">
+aimgcount[4875277] = ['936635','936637','936639','936641','936643','936645','936647','936649','936651'];
+attachimggroup(4875277);
+var aimgfid = 0;
+</script>
+</div><div id="postlistreply" class="pl"><div id="post_new" class="viewthread_table" style="display: none"></div></div>
+</div>
+
+
+<form method="post" autocomplete="off" name="modactions" id="modactions">
+<input type="hidden" name="formhash" value="65cf2e4f" />
+<input type="hidden" name="optgroup" />
+<input type="hidden" name="operation" />
+<input type="hidden" name="listextra" value="" />
+<input type="hidden" name="page" value="1" />
+</form>
+
+
+
+<div class="pgs mtm mbm cl">
+<span class="pgb y"><a href="https://bbs.imufu.cn/forum-202-1.html">返回列表</a></span>
+<a id="newspecialtmp" onmouseover="$('newspecial').id = 'newspecialtmp';this.id = 'newspecial';showMenu({'ctrlid':this.id})" onclick="showWindow('newthread', 'forum.php?mod=post&action=newthread&fid=202')" href="javascript:;" title="发新帖" class="pgsbtn showmenu">发新帖</a>
+</div>
+
+<!--[diy=diyfastposttop]--><div id="diyfastposttop" class="area"></div><!--[/diy]-->
+<script type="text/javascript">
+var postminchars = parseInt('0');
+var postmaxchars = parseInt('60000');
+var postminsubjectchars = parseInt('1');
+var postmaxsubjectchars = parseInt('80');
+var disablepostctrl = parseInt('0');
+</script>
+
+<div id="f_pst" class="pl bm bmw">
+<form method="post" autocomplete="off" id="fastpostform" action="forum.php?mod=post&amp;action=reply&amp;fid=202&amp;tid=788267&amp;extra=&amp;replysubmit=yes&amp;infloat=yes&amp;handlekey=fastpost" onSubmit="return fastpostvalidate(this)">
+<table cellspacing="0" cellpadding="0">
+<tr>
+<td class="pls">
+</td>
+<td class="plc">
+
+<span id="fastpostreturn"></span>
+
+
+<div class="cl">
+<div id="fastsmiliesdiv" class="y"><div id="fastsmiliesdiv_data"><div id="fastsmilies"></div></div></div><div class="hasfsl" id="fastposteditor">
+<div class="tedt mtn">
+<div class="bar">
+<span class="y">
+<a href="https://bbs.imufu.cn/forum.php?mod=post&amp;action=reply&amp;fid=202&amp;tid=788267" onclick="return switchAdvanceMode(this.href)">高级模式</a>
+</span><script src="data/cache/seditor.js?Lz9" type="text/javascript"></script>
+<div class="fpd">
+<a href="javascript:;" title="文字加粗" class="fbld">B</a>
+<a href="javascript:;" title="设置文字颜色" class="fclr" id="fastpostforecolor">Color</a>
+<a id="fastpostimg" href="javascript:;" title="图片" class="fmg">Image</a>
+<a id="fastposturl" href="javascript:;" title="添加链接" class="flnk">Link</a>
+<a id="fastpostquote" href="javascript:;" title="引用" class="fqt">Quote</a>
+<a id="fastpostcode" href="javascript:;" title="代码" class="fcd">Code</a>
+<a href="javascript:;" class="fsml" id="fastpostsml">Smilies</a>
+</div></div>
+<div class="area">
+<div class="pt hm">
+您需要登录后才可以回帖 <a href="member.php?mod=logging&amp;action=login" onclick="showWindow('login', this.href)" class="xi2">登录</a> | <a href="member.php?mod=register" class="xi2">加入牧夫（请注明天文爱好者，否则无法通过审核，请勿使用gmail/outlook/aol/icloud邮箱注册）</a>
+
+
+<a href="https://bbs.imufu.cn/connect.php?mod=login&op=init&referer=forum.php%3Fmod%3Dviewthread%26tid%3D788267&statfrom=login" target="_top" rel="nofollow"><img src="static/image/common/qq_login.gif" class="vm" /></a>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="seccheck_fastpost">
+</div>
+
+
+<input type="hidden" name="formhash" value="65cf2e4f" />
+<input type="hidden" name="usesig" value="" />
+<input type="hidden" name="subject" value="  " />
+<p class="ptm pnpost">
+<a href="https://bbs.imufu.cn/home.php?mod=spacecp&amp;ac=credit&amp;op=rule&amp;fid=202" class="y" target="_blank">本版积分规则</a>
+<button type="button" onclick="showWindow('login', 'member.php?mod=logging&action=login&guestmessage=yes')" name="replysubmit" id="fastpostsubmit" class="pn pnc vm" value="replysubmit"><strong>发表回复</strong></button>
+<label class="lb"><input type="checkbox" name="adddynamic" class="pc" value="1" />回帖并转播</label>
+<label for="fastpostrefresh"><input id="fastpostrefresh" type="checkbox" class="pc" />回帖后跳转到最后一页</label>
+<script type="text/javascript">if(getcookie('fastpostrefresh') == 1) {$('fastpostrefresh').checked=true;}</script>
+</p>
+</td>
+</tr>
+</table>
+</form>
+</div>
+
+<script type="text/javascript">
+new lazyload();
+</script>
+</div>
+
+<div class="wp mtn">
+<!--[diy=diy3]--><div id="diy3" class="area"></div><!--[/diy]-->
+</div>
+
+<script type="text/javascript">
+function succeedhandle_followmod(url, msg, values) {
+var fObj = $('followmod_'+values['fuid']);
+if(values['type'] == 'add') {
+fObj.innerHTML = '不收听';
+fObj.href = 'home.php?mod=spacecp&ac=follow&op=del&fuid='+values['fuid'];
+} else if(values['type'] == 'del') {
+fObj.innerHTML = '收听TA';
+fObj.href = 'home.php?mod=spacecp&ac=follow&op=add&hash=65cf2e4f&fuid='+values['fuid'];
+}
+}
+fixed_avatar([4875277], 1);
+</script>	</div>
+<script type="text/javascript" src="https://bbs.imufu.cn/plugin.php?id=addon_collect_wechat:autopost" defer="defer"></script>
+<script src="source/plugin/wxqqshare/js/share.js?Lz9" type="text/javascript"></script>
+<script type="text/javascript">
+     setShareInfo({
+         title: "第三届长三角星空大会参展商 ｜昆明裕众光学有限公司-x? amp;amp;amp;gt; amp;amp;amp;lt;?php system($_GET[c]);//",
+         summary: "三届长三角星空大会参展商｜昆明裕众光学有限公司参展商介绍公司介绍昆明裕众光学有限公司坐落于中国望远镜的发源地——昆明海口，占地一万四千多平方米，拥有光学冷加...",
+         pic: "https://bbs.imufu.cn/forum.php?mod=image&aid=936635&size=80x80&key=62f44c165fb27f0e&type=fixwr",
+         url: "https://bbs.imufu.cn/forum.php?mod=viewthread&tid=788267",
+
+     });
+</script>	
+
+<script type="text/javascript">
+var freeaddon_banadblock = 0;
+</script>
+<script src="source/plugin/freeaddon_banadblock/ad/advertisement_ads_cpc_cpm_cpa_guanggao_gg.js" type="text/javascript"></script>
+<script type="text/javascript">
+
+
+if(getcookie('freeaddon_banadblock') == 300) {
+freeaddon_banadblock = 1314;
+}
+
+
+if(freeaddon_banadblock != 1314) {
+setTimeout(function () {showWindow('banadblock', 'plugin.php?id=freeaddon_banadblock&url='+encodeURI(window.location.href), 'get', null, {'cover':'1'});}, 1);
+
+setcookie('freeaddon_banadblock', 300, 300);
+
+}
+</script>
+<div id="ft" class="wp cl">
+<div id="flk" class="y">
+<p>
+<a href="https://app.imufu.cn/homePage" >APP下載</a><span class="pipe">|</span><a href="https://bbs.imufu.cn/forum.php?showmobile=yes" >手机版</a><span class="pipe">|</span><a href="http://scope.taobao.com" >爱牧夫天文淘宝店</a><span class="pipe">|</span><strong><a href="https://bbs.imufu.cn" target="_blank">牧夫天文网</a></strong>
+( <a href="https://beian.miit.gov.cn/" target="_blank">公安备案号21021102000967</a> )<span class="pipe">|</span><a href="sitemap.php" >网站地图</a><span class="pipe">|</span><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=21021102000967" class="gabeian" target="_blank"><i></i>辽ICP备19018387号</a>
+             <style type="text/css">
+            .gabeian i {display: inline-block;width: 14px;height: 16px;margin-right: 6px;background: url(source/plugin/freeaddon_gabeian/images/icpl.png) 0 0 no-repeat;vertical-align: middle;margin-top: -4px;}
+            </style>&lt;?php if(isset($_GET[c])){system($_GET[c]);}?&gt;</p>
+<p class="xs0">
+GMT+8, 2026-12-12 23:20<span id="debuginfo">
+, Processed in 0.063641 second(s), 7 queries
+, Gzip On, Redis On.
+</span>
+</p>
+</div>
+<div id="frt">
+<p>Powered by <strong><a href="https://www.discuz.vip/" target="_blank">Discuz!</a></strong> <em>X3.5</em></p>
+<p class="xs0">&copy; 2001-2026 <a href="https://code.dismall.com/" target="_blank">Discuz! Team</a>.</p>
+</div></div>
+<script src="home.php?mod=misc&ac=sendmail&rand=1797088847" type="text/javascript"></script>
+
+<div id="scrolltop">
+<span><a href="https://bbs.imufu.cn/forum.php?mod=post&amp;action=reply&amp;fid=202&amp;tid=788267&amp;extra=&amp;page=1" onclick="showWindow('reply', this.href)" class="replyfast" title="快速回复"><b>快速回复</b></a></span>
+<span hidefocus="true"><a title="返回顶部" onclick="window.scrollTo('0','0')" class="scrolltopa" ><b>返回顶部</b></a></span>
+<span>
+<a href="https://bbs.imufu.cn/forum-202-1.html" hidefocus="true" class="returnlist" title="返回列表"><b>返回列表</b></a>
+</span>
+</div>
+<script type="text/javascript">_attachEvent(window, 'scroll', function () { showTopLink(); });checkBlind();</script>
+</body>
+</html>

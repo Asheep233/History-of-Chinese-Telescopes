@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en-GB" prefix="og: https://ogp.me/ns#">
+<head >
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- Search Engine Optimisation by Rank Math - https://rankmath.com/ -->
+<title>New APM 100 ED APO Binoculars with 90° Prisms - BINOMANIA</title>
+<meta name="description" content="Markus Ludes of APM TELESCOPES, to celebrate the twenty-fifth anniversary of his company, is proposing, well in advance, the evolution of the 100 binoculars."/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://www.binomania.it/en/new-apm-100-and-apo-binoculars-with-90-prisms/" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="New APM 100 ED APO Binoculars with 90° Prisms - BINOMANIA" />
+<meta property="og:description" content="Markus Ludes of APM TELESCOPES, to celebrate the twenty-fifth anniversary of his company, is proposing, well in advance, the evolution of the 100 binoculars." />
+<meta property="og:url" content="https://www.binomania.it/en/new-apm-100-and-apo-binoculars-with-90-prisms/" />
+<meta property="og:site_name" content="Binomania – Binoculars and Optical Instrument Reviews" />
+<meta property="article:author" content="https://www.facebook.com/binomania" />
+<meta property="article:tag" content="APM" />
+<meta property="article:tag" content="APM 100 ED APO 90°" />
+<meta property="article:tag" content="astronomical binoculars" />
+<meta property="article:tag" content="100mm binoculars" />
+<meta property="article:tag" content="giant binoculars" />
+<meta property="article:tag" content="Markus Ludes" />
+<meta property="article:section" content="Binoculars" />
+<meta property="og:updated_time" content="2020-11-11T12:04:17+01:00" />
+<meta property="og:image" content="https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-2.jpg" />
+<meta property="og:image:secure_url" content="https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-2.jpg" />
+<meta property="og:image:width" content="854" />
+<meta property="og:image:height" content="640" />
+<meta property="og:image:alt" content="New APM 100 ED APO binoculars with 90° prisms" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="article:published_time" content="2015-01-31T10:08:38+01:00" />
+<meta property="article:modified_time" content="2020-11-11T12:04:17+01:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="New APM 100 ED APO Binoculars with 90° Prisms - BINOMANIA" />
+<meta name="twitter:description" content="Markus Ludes of APM TELESCOPES, to celebrate the twenty-fifth anniversary of his company, is proposing, well in advance, the evolution of the 100 binoculars." />
+<meta name="twitter:creator" content="@binomanianews" />
+<meta name="twitter:image" content="https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-2.jpg" />
+<meta name="twitter:label1" content="Written by" />
+<meta name="twitter:data1" content="Piergiovanni Salimbeni" />
+<meta name="twitter:label2" content="Time to read" />
+<meta name="twitter:data2" content="Less than a minute" />
+<script type="application/ld+json" class="rank-math-schema">{
+    "@context": "https:\/\/schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https:\/\/www.binomania.it\/en\/#organization",
+            "name": "Binomania \u2013 Binoculars and Optical Instrument Reviews",
+            "url": "https:\/\/www.binomania.it\/en",
+            "logo": {
+                "@type": "ImageObject",
+                "@id": "https:\/\/www.binomania.it\/en\/#logo",
+                "url": "http:\/\/www.binomania.it\/wp-content\/uploads\/2026\/01\/cropped-logo-binomania-2026.jpg",
+                "contentUrl": "http:\/\/www.binomania.it\/wp-content\/uploads\/2026\/01\/cropped-logo-binomania-2026.jpg",
+                "caption": "Binomania \u2013 recensioni binocoli e strumenti ottici",
+                "inLanguage": "en-GB",
+                "width": "512",
+                "height": "512"
+            }
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https:\/\/www.binomania.it\/en\/#website",
+            "url": "https:\/\/www.binomania.it\/en",
+            "name": "Binomania \u2013 Binoculars and Optical Instrument Reviews",
+            "publisher": {
+                "@id": "https:\/\/www.binomania.it\/en\/#organization"
+            },
+            "inLanguage": "en-GB"
+        },
+        {
+            "@type": "ImageObject",
+            "@id": "https:\/\/www.binomania.it\/wp-content\/uploads\/2015\/01\/APM-100-mm-ED-Apo-90-2.jpg",
+            "url": "https:\/\/www.binomania.it\/wp-content\/uploads\/2015\/01\/APM-100-mm-ED-Apo-90-2.jpg",
+            "width": "854",
+            "height": "640",
+            "inLanguage": "en-GB"
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https:\/\/www.binomania.it\/en\/new-apm-100-and-apo-binoculars-with-90-prisms\/#webpage",
+            "url": "https:\/\/www.binomania.it\/en\/new-apm-100-and-apo-binoculars-with-90-prisms\/",
+            "name": "New APM 100 ED APO Binoculars with 90\u00b0 Prisms - BINOMANIA",
+            "datePublished": "2015-01-31T10:08:38+01:00",
+            "dateModified": "2020-11-11T12:04:17+01:00",
+            "isPartOf": {
+                "@id": "https:\/\/www.binomania.it\/en\/#website"
+            },
+            "primaryImageOfPage": {
+                "@id": "https:\/\/www.binomania.it\/wp-content\/uploads\/2015\/01\/APM-100-mm-ED-Apo-90-2.jpg"
+            },
+            "inLanguage": "en-GB"
+        },
+        {
+            "@type": "Person",
+            "@id": "https:\/\/www.binomania.it\/en\/author\/pier\/",
+            "name": "Piergiovanni Salimbeni",
+            "url": "https:\/\/www.binomania.it\/en\/author\/pier\/",
+            "image": {
+                "@type": "ImageObject",
+                "@id": "https:\/\/secure.gravatar.com\/avatar\/26125ac567bd6376d78c1f8cffa2dab50c6155feab7aee9afd07caf18bc57c25?s=96\u0026amp;d=mm\u0026amp;r=g",
+                "url": "https:\/\/secure.gravatar.com\/avatar\/26125ac567bd6376d78c1f8cffa2dab50c6155feab7aee9afd07caf18bc57c25?s=96\u0026amp;d=mm\u0026amp;r=g",
+                "caption": "Piergiovanni Salimbeni",
+                "inLanguage": "en-GB"
+            },
+            "sameAs": [
+                "https:\/\/www.binomania.it",
+                "https:\/\/www.facebook.com\/binomania",
+                "https:\/\/twitter.com\/binomanianews"
+            ],
+            "worksFor": {
+                "@id": "https:\/\/www.binomania.it\/en\/#organization"
+            }
+        },
+        {
+            "@type": "BlogPosting",
+            "headline": "Nuovo binocolo APM 100 ED APO con prismi a 90\u00b0 - BINOMANIA",
+            "datePublished": "2015-01-31T10:08:38+01:00",
+            "dateModified": "2020-11-11T12:04:17+01:00",
+            "articleSection": "Binocoli",
+            "author": {
+                "@id": "https:\/\/www.binomania.it\/en\/author\/pier\/",
+                "name": "Piergiovanni Salimbeni"
+            },
+            "publisher": {
+                "@id": "https:\/\/www.binomania.it\/en\/#organization"
+            },
+            "description": "Markus Ludes di APM TELESCOPES per festeggiare i venticinque anni di attivit\u00e0 della sua azienda, propone con grande anticipo\u00a0, l\u0026#39;evoluzione del binocolo 100",
+            "name": "New APM 100 ED APO Binoculars with 90\u00b0 Prisms - BINOMANIA",
+            "@id": "https:\/\/www.binomania.it\/en\/new-apm-100-and-apo-binoculars-with-90-prisms\/#richSnippet",
+            "isPartOf": {
+                "@id": "https:\/\/www.binomania.it\/en\/new-apm-100-and-apo-binoculars-with-90-prisms\/#webpage"
+            },
+            "image": {
+                "@id": "https:\/\/www.binomania.it\/wp-content\/uploads\/2015\/01\/APM-100-mm-ED-Apo-90-2.jpg"
+            },
+            "inLanguage": "en-GB",
+            "mainEntityOfPage": {
+                "@id": "https:\/\/www.binomania.it\/en\/new-apm-100-and-apo-binoculars-with-90-prisms\/#webpage"
+            }
+        }
+    ]
+}</script>
+<!-- /Rank Math WordPress SEO plugin -->
+
+<link rel='dns-prefetch' href='//www.googletagmanager.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="BINOMANIA &raquo; Feed" href="https://www.binomania.it/en/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://www.binomania.it/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.binomania.it%2Fen%2Fnew-apm-100-and-apo-binoculars-with-90-prisms%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://www.binomania.it/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.binomania.it%2Fen%2Fnew-apm-100-and-apo-binoculars-with-90-prisms%2F&#038;format=xml" />
+<!-- www.binomania.it is managing ads with Advanced Ads 2.0.34 – https://wpadvancedads.com/ --><script id="binom-ready">
+			window.advanced_ads_ready=function(e,a){a=a||"complete";var d=function(e){return"interactive"===a?"loading"!==e:"complete"===e};d(document.readyState)?e():document.addEventListener("readystatechange",(function(a){d(a.target.readyState)&&e()}),{once:"interactive"===a})},window.advanced_ads_ready_queue=window.advanced_ads_ready_queue||[];		</script>
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='genesis-blocks-style-css-css' href='https://www.binomania.it/wp-content/plugins/genesis-blocks/dist/style-blocks.build.css?ver=1787266434' media='all' />
+<link rel='stylesheet' id='magazine-pro-css' href='https://www.binomania.it/wp-content/themes/magazine-pro/style.css?ver=3.7.2' media='all' />
+<style id="magazine-pro-inline-css">
+
+
+		a,
+		.entry-title a:focus,
+		.entry-title a:hover,
+		.nav-secondary .genesis-nav-menu a:focus,
+		.nav-secondary .genesis-nav-menu a:hover,
+		.nav-secondary .genesis-nav-menu .current-menu-item > a,
+		.nav-secondary .genesis-nav-menu .sub-menu .current-menu-item > a:focus,
+		.nav-secondary .genesis-nav-menu .sub-menu .current-menu-item > a:hover {
+			color: #0012dd;
+		}
+		
+		.custom-logo-link,
+		.wp-custom-logo .title-area {
+			max-width: 1080px;
+		}
+
+		.wp-custom-logo .header-widget-area {
+			max-width: calc(99% - 1080px);
+		}
+		
+		.site-header .search-form,
+		.wp-custom-logo .site-header .widget-area,
+		.wp-custom-logo .title-area {
+			float: none;
+			margin: 0 auto;
+			text-align: center;
+		}
+
+		.wp-custom-logo .site-header .widget-area {
+			margin-top: 20px;
+			max-width: 100%;
+		}
+
+		.site-header .search-form {
+			max-width: 1080px;
+		}
+		
+/*# sourceURL=magazine-pro-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#3858e9;--wp-admin-theme-color--rgb:56,88,233;--wp-admin-theme-color-darker-10:#2145e6;--wp-admin-theme-color-darker-10--rgb:33.0384615385,68.7307692308,230.4615384615;--wp-admin-theme-color-darker-20:#183ad6;--wp-admin-theme-color-darker-20--rgb:23.6923076923,58.1538461538,214.3076923077;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}body.admin-color-fresh{--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){body.admin-color-fresh{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}:root .has-inline-color,:root .has-link-color a,:root .has-text-color{-webkit-text-fill-color:currentColor}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;overflow-wrap:normal!important;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}@supports (not (-webkit-backdrop-filter:blur(1px))) and (not (-moz-appearance:none)){mtd[columnalign=right]{text-align:-webkit-right}mtd[columnalign=left]{text-align:-webkit-left}menclose[notation~=top]{border-top:.065em solid;padding-top:.1em}menclose[notation~=bottom]{border-bottom:.065em solid;padding-bottom:.1em}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--theme-primary: #0012dd;--wp--preset--color--theme-secondary: #008285;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 12px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 20px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-size--normal: 16px;--wp--preset--font-size--larger: 24px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-color{color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-color{color: var(--wp--preset--color--theme-secondary) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-background-color{background-color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-background-color{background-color: var(--wp--preset--color--theme-secondary) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-theme-primary-border-color{border-color: var(--wp--preset--color--theme-primary) !important;}.has-theme-secondary-border-color{border-color: var(--wp--preset--color--theme-secondary) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-normal-font-size{font-size: var(--wp--preset--font-size--normal) !important;}.has-larger-font-size{font-size: var(--wp--preset--font-size--larger) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='cookie-law-info-css' href='https://www.binomania.it/wp-content/plugins/cookie-law-info/legacy/public/css/cookie-law-info-public.css?ver=3.6.0' media='all' />
+<link rel='stylesheet' id='cookie-law-info-gdpr-css' href='https://www.binomania.it/wp-content/plugins/cookie-law-info/legacy/public/css/cookie-law-info-gdpr.css?ver=3.6.0' media='all' />
+<link rel='stylesheet' id='wp-show-posts-css' href='https://www.binomania.it/wp-content/plugins/wp-show-posts/css/wp-show-posts-min.css?ver=1.1.6' media='all' />
+<link rel='stylesheet' id='crp-style-rounded-thumbs-css' href='https://www.binomania.it/wp-content/plugins/contextual-related-posts/includes/frontend/css/rounded-thumbs.min.css?ver=4.6.1' media='all' />
+<style id="crp-style-rounded-thumbs-inline-css">
+
+					.crp_related.crp-rounded-thumbs {
+						--crp-thumb-width: 150px;
+						--crp-thumb-height: 150px;
+						--crp-aspect-ratio: 1;
+					}
+				
+/*# sourceURL=crp-style-rounded-thumbs-inline-css */
+</style>
+<link rel='stylesheet' id='eztoc-css' href='https://www.binomania.it/wp-content/plugins/easy-table-of-contents/assets/css/screen.min.css?ver=2.0.91' media='all' />
+<style id="eztoc-inline-css">
+div#ez-toc-container .ez-toc-title, .ez-toc-split-section .ez-toc-title {font-size: 120%;}div#ez-toc-container .ez-toc-title, .ez-toc-split-section .ez-toc-title {font-weight: 500;}div#ez-toc-container ul li , div#ez-toc-container ul li a, .ez-toc-split-section ul li , .ez-toc-split-section ul li a {font-size: 95%;}div#ez-toc-container ul li , div#ez-toc-container ul li a, .ez-toc-split-section ul li , .ez-toc-split-section ul li a {font-weight: 500;}div#ez-toc-container nav ul ul li, .ez-toc-split-section nav ul ul li {font-size: 90%;}.ez-toc-box-title {font-weight: bold; margin-bottom: 10px; text-align: center; text-transform: uppercase; letter-spacing: 1px; color: #666; padding-bottom: 5px;position:absolute;top:-4%;left:5%;background-color: inherit;transition: top 0.3s ease;}.ez-toc-box-title.toc-closed {top:-25%;}
+.ez-toc-container-direction {direction: ltr;}.ez-toc-counter ul{counter-reset: item ;}.ez-toc-counter nav ul li a::before {content: counters(item, '.', decimal) '. ';display: inline-block;counter-increment: item;flex-grow: 0;flex-shrink: 0;margin-right: .2em; float: left; }.ez-toc-widget-direction {direction: ltr;}.ez-toc-widget-container ul{counter-reset: item ;}.ez-toc-widget-container nav ul li a::before {content: counters(item, '.', decimal) '. ';display: inline-block;counter-increment: item;flex-grow: 0;flex-shrink: 0;margin-right: .2em; float: left; }
+/*# sourceURL=eztoc-inline-css */
+</style>
+<link rel='stylesheet' id='dashicons-css' href='https://www.binomania.it/wp-includes/css/dashicons.min.css?ver=7.2' media='all' />
+<link rel='stylesheet' id='magazine-pro-fonts-css' href='https://fonts.googleapis.com/css?family=Roboto:300,400|Raleway:400,500,900&#038;ver=3.7.2' media='all' />
+<link rel='stylesheet' id='magazine-pro-gutenberg-css' href='https://www.binomania.it/wp-content/themes/magazine-pro/lib/gutenberg/front-end.css?ver=3.7.2' media='all' />
+<style id="magazine-pro-gutenberg-inline-css">
+.gb-block-post-grid .gb-block-post-grid-more-link:hover,
+.gb-block-post-grid header .gb-block-post-grid-title a:hover {
+	color: #0012dd;
+}
+
+.button-more-link.gb-block-post-grid .gb-block-post-grid-more-link:hover,
+.gb-block-post-grid .is-grid .gb-block-post-grid-image a .gb-block-post-grid-date,
+.site-container .wp-block-button .wp-block-button__link {
+	background-color: #008285;
+	color: #ffffff;
+}
+
+.button-more-link.gb-block-post-grid .gb-block-post-grid-more-link:hover,
+.wp-block-button .wp-block-button__link:not(.has-background),
+.wp-block-button .wp-block-button__link:not(.has-background):focus,
+.wp-block-button .wp-block-button__link:not(.has-background):hover {
+	color: #ffffff;
+}
+
+.site-container .wp-block-button.is-style-outline .wp-block-button__link {
+	color: #008285;
+}
+
+.site-container .wp-block-button.is-style-outline .wp-block-button__link:focus,
+.site-container .wp-block-button.is-style-outline .wp-block-button__link:hover {
+	color: #23a5a8;
+}
+
+.site-container .wp-block-pullquote.is-style-solid-color {
+	background-color: #008285;
+}		.site-container .has-small-font-size {
+			font-size: 12px;
+		}		.site-container .has-normal-font-size {
+			font-size: 16px;
+		}		.site-container .has-large-font-size {
+			font-size: 20px;
+		}		.site-container .has-larger-font-size {
+			font-size: 24px;
+		}		.site-container .has-theme-primary-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-primary-color,
+		.site-container .wp-block-button.is-style-outline .wp-block-button__link.has-theme-primary-color {
+			color: #0012dd;
+		}
+		.site-container .has-theme-primary-background-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-primary-background-color,
+		.site-container .wp-block-pullquote.is-style-solid-color.has-theme-primary-background-color {
+			background-color: #0012dd;
+		}		.site-container .has-theme-secondary-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-secondary-color,
+		.site-container .wp-block-button.is-style-outline .wp-block-button__link.has-theme-secondary-color {
+			color: #008285;
+		}
+		.site-container .has-theme-secondary-background-color,
+		.site-container .wp-block-button .wp-block-button__link.has-theme-secondary-background-color,
+		.site-container .wp-block-pullquote.is-style-solid-color.has-theme-secondary-background-color {
+			background-color: #008285;
+		}
+/*# sourceURL=magazine-pro-gutenberg-inline-css */
+</style>
+<link rel='stylesheet' id='simple-social-icons-font-css' href='https://www.binomania.it/wp-content/plugins/simple-social-icons/css/style.css?ver=4.0.0' media='all' />
+<link rel='stylesheet' id='newsletter-css' href='https://www.binomania.it/wp-content/plugins/newsletter/style.css?ver=9.5.9' media='all' />
+<link rel='stylesheet' id='trp-language-switcher-v2-css' href='https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/css/trp-language-switcher-v2.css?ver=3.4.2' media='all' />
+<script id="jquery-core-js" src="https://www.binomania.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://www.binomania.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="cookie-law-info-js-extra">
+var Cli_Data = {"nn_cookie_ids":[],"cookielist":[],"non_necessary_cookies":[],"ccpaEnabled":"","ccpaRegionBased":"","ccpaBarEnabled":"","strictlyEnabled":["necessary","obligatoire"],"ccpaType":"gdpr","js_blocking":"","custom_integration":"","triggerDomRefresh":"","secure_cookies":"","is_scan":""};
+var cli_cookiebar_settings = {"animate_speed_hide":"500","animate_speed_show":"500","background":"#fff","border":"#444","border_on":"","button_1_button_colour":"#000","button_1_button_hover":"#000000","button_1_link_colour":"#fff","button_1_as_button":"1","button_1_new_win":"","button_2_button_colour":"#333","button_2_button_hover":"#292929","button_2_link_colour":"#444","button_2_as_button":"","button_2_hidebar":"","button_3_button_colour":"#000","button_3_button_hover":"#000000","button_3_link_colour":"#fff","button_3_as_button":"1","button_3_new_win":"","button_4_button_colour":"#000","button_4_button_hover":"#000000","button_4_link_colour":"#fff","button_4_as_button":"1","button_7_button_colour":"#61a229","button_7_button_hover":"#4e8221","button_7_link_colour":"#fff","button_7_as_button":"1","button_7_new_win":"","font_family":"inherit","header_fix":"","notify_animate_hide":"1","notify_animate_show":"","notify_div_id":"#cookie-law-info-bar","notify_position_horizontal":"right","notify_position_vertical":"bottom","scroll_close":"","scroll_close_reload":"","accept_close_reload":"","reject_close_reload":"","showagain_tab":"1","showagain_background":"#fff","showagain_border":"#000","showagain_div_id":"#cookie-law-info-again","showagain_x_position":"100px","text":"#000","show_once_yn":"","show_once":"10000","logging_on":"","as_popup":"","popup_overlay":"1","bar_heading_text":"","cookie_bar_as":"banner","popup_showagain_position":"bottom-right","widget_position":"left"};
+var log_object = {"ajax_url":"https://www.binomania.it/wp-admin/admin-ajax.php"};
+//# sourceURL=cookie-law-info-js-extra
+</script>
+<script id="cookie-law-info-js" src="https://www.binomania.it/wp-content/plugins/cookie-law-info/legacy/public/js/cookie-law-info-public.js?ver=3.6.0"></script>
+<script id="trp-language-switcher-js-v2-js" src="https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/js/trp-frontend-language-switcher.js?ver=3.4.2"></script>
+<script id="advanced-ads-advanced-js-js" src="https://www.binomania.it/wp-content/plugins/advanced-ads/assets/dist/advanced.js?ver=e480491395b197103386"></script>
+
+<!-- Google tag (gtag.js) snippet added by Site Kit -->
+<!-- Google Analytics snippet added by Site Kit -->
+<script id="google_gtagjs-js" src="https://www.googletagmanager.com/gtag/js?id=GT-NB9WB54" async></script>
+<script id="google_gtagjs-js-after">
+window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}
+gtag("set","linker",{"domains":["www.binomania.it"]});
+gtag("js", new Date());
+gtag("set", "developer_id.dZTNiMT", true);
+gtag("config", "GT-NB9WB54");
+ window._googlesitekit = window._googlesitekit || {}; window._googlesitekit.throttledEvents = []; window._googlesitekit.gtagEvent = (name, data) => { var key = JSON.stringify( { name, data } ); if ( !! window._googlesitekit.throttledEvents[ key ] ) { return; } window._googlesitekit.throttledEvents[ key ] = true; setTimeout( () => { delete window._googlesitekit.throttledEvents[ key ]; }, 5 ); gtag( "event", name, { ...data, event_source: "site-kit", ...( data && data.user_data ? {"developer_id.dZjRkOT":true} : {} ) } ); }; 
+//# sourceURL=google_gtagjs-js-after
+</script>
+<link rel="https://api.w.org/" href="https://www.binomania.it/en/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://www.binomania.it/en/wp-json/wp/v2/posts/7971" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.binomania.it/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.2" />
+<link rel='shortlink' href='https://www.binomania.it/en/?p=7971' />
+<meta name="cdp-version" content="1.6.0" /><meta name="generator" content="Site Kit by Google 1.193.0" /><link rel="alternate" hreflang="it-IT" href="https://www.binomania.it/nuovo-binocolo-apm-100-ed-apo-con-prismi-a-90/"/>
+<link rel="alternate" hreflang="en-GB" href="https://www.binomania.it/en/new-apm-100-and-apo-binoculars-with-90-prisms/"/>
+<link rel="alternate" hreflang="it" href="https://www.binomania.it/nuovo-binocolo-apm-100-ed-apo-con-prismi-a-90/"/>
+<link rel="alternate" hreflang="en" href="https://www.binomania.it/en/new-apm-100-and-apo-binoculars-with-90-prisms/"/>
+<style type="text/css">.saboxplugin-wrap{-webkit-box-sizing:border-box;-moz-box-sizing:border-box;-ms-box-sizing:border-box;box-sizing:border-box;border:1px solid #eee;width:100%;clear:both;display:block;overflow:hidden;word-wrap:break-word;position:relative}.saboxplugin-wrap .saboxplugin-gravatar{float:left;padding:0 20px 20px 20px}.saboxplugin-wrap .saboxplugin-gravatar img{max-width:100px;height:auto;border-radius:0;}.saboxplugin-wrap .saboxplugin-authorname{font-size:18px;line-height:1;margin:20px 0 0 20px;display:block}.saboxplugin-wrap .saboxplugin-authorname a{text-decoration:none}.saboxplugin-wrap .saboxplugin-authorname a:focus{outline:0}.saboxplugin-wrap .saboxplugin-desc{display:block;margin:5px 20px}.saboxplugin-wrap .saboxplugin-desc a{text-decoration:underline}.saboxplugin-wrap .saboxplugin-desc p{margin:5px 0 12px}.saboxplugin-wrap .saboxplugin-web{margin:0 20px 15px;text-align:left}.saboxplugin-wrap .sab-web-position{text-align:right}.saboxplugin-wrap .saboxplugin-web a{color:#ccc;text-decoration:none}.saboxplugin-wrap .saboxplugin-socials{position:relative;display:block;background:#fcfcfc;padding:5px;border-top:1px solid #eee}.saboxplugin-wrap .saboxplugin-socials a svg{width:20px;height:20px}.saboxplugin-wrap .saboxplugin-socials a svg .st2{fill:#fff; transform-origin:center center;}.saboxplugin-wrap .saboxplugin-socials a svg .st1{fill:rgba(0,0,0,.3)}.saboxplugin-wrap .saboxplugin-socials a:hover{opacity:.8;-webkit-transition:opacity .4s;-moz-transition:opacity .4s;-o-transition:opacity .4s;transition:opacity .4s;box-shadow:none!important;-webkit-box-shadow:none!important}.saboxplugin-wrap .saboxplugin-socials .saboxplugin-icon-color{box-shadow:none;padding:0;border:0;-webkit-transition:opacity .4s;-moz-transition:opacity .4s;-o-transition:opacity .4s;transition:opacity .4s;display:inline-block;color:#fff;font-size:0;text-decoration:inherit;margin:5px;-webkit-border-radius:0;-moz-border-radius:0;-ms-border-radius:0;-o-border-radius:0;border-radius:0;overflow:hidden}.saboxplugin-wrap .saboxplugin-socials .saboxplugin-icon-grey{text-decoration:inherit;box-shadow:none;position:relative;display:-moz-inline-stack;display:inline-block;vertical-align:middle;zoom:1;margin:10px 5px;color:#444;fill:#444}.clearfix:after,.clearfix:before{content:' ';display:table;line-height:0;clear:both}.ie7 .clearfix{zoom:1}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-twitch{border-color:#38245c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-behance{border-color:#003eb0}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-deviantart{border-color:#036824}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-digg{border-color:#00327c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-dribbble{border-color:#ba1655}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-facebook{border-color:#1e2e4f}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-flickr{border-color:#003576}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-github{border-color:#264874}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-google{border-color:#0b51c5}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-html5{border-color:#902e13}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-instagram{border-color:#1630aa}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-linkedin{border-color:#00344f}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-pinterest{border-color:#5b040e}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-reddit{border-color:#992900}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-rss{border-color:#a43b0a}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-sharethis{border-color:#5d8420}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-soundcloud{border-color:#995200}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-spotify{border-color:#0f612c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-stackoverflow{border-color:#a95009}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-steam{border-color:#006388}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-user_email{border-color:#b84e05}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-tumblr{border-color:#10151b}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-twitter{border-color:#0967a0}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-vimeo{border-color:#0d7091}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-windows{border-color:#003f71}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-whatsapp{border-color:#003f71}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-wordpress{border-color:#0f3647}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-yahoo{border-color:#14002d}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-youtube{border-color:#900}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-xing{border-color:#000202}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-mixcloud{border-color:#2475a0}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-vk{border-color:#243549}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-medium{border-color:#00452c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-quora{border-color:#420e00}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-meetup{border-color:#9b181c}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-goodreads{border-color:#000}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-snapchat{border-color:#999700}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-500px{border-color:#00557f}.saboxplugin-socials.sabox-colored .saboxplugin-icon-color .sab-mastodont{border-color:#185886}.sabox-plus-item{margin-bottom:20px}@media screen and (max-width:480px){.saboxplugin-wrap{text-align:center}.saboxplugin-wrap .saboxplugin-gravatar{float:none;padding:20px 0;text-align:center;margin:0 auto;display:block}.saboxplugin-wrap .saboxplugin-gravatar img{float:none;display:inline-block;display:-moz-inline-stack;vertical-align:middle;zoom:1}.saboxplugin-wrap .saboxplugin-desc{margin:0 10px 20px;text-align:center}.saboxplugin-wrap .saboxplugin-authorname{text-align:center;margin:10px 0 20px}}body .saboxplugin-authorname a,body .saboxplugin-authorname a:hover{box-shadow:none;-webkit-box-shadow:none}a.sab-profile-edit{font-size:16px!important;line-height:1!important}.sab-edit-settings a,a.sab-profile-edit{color:#0073aa!important;box-shadow:none!important;-webkit-box-shadow:none!important}.sab-edit-settings{margin-right:15px;position:absolute;right:0;z-index:2;bottom:10px;line-height:20px}.sab-edit-settings i{margin-left:5px}.saboxplugin-socials{line-height:1!important}.rtl .saboxplugin-wrap .saboxplugin-gravatar{float:right}.rtl .saboxplugin-wrap .saboxplugin-authorname{display:flex;align-items:center}.rtl .saboxplugin-wrap .saboxplugin-authorname .sab-profile-edit{margin-right:10px}.rtl .sab-edit-settings{right:auto;left:0}img.sab-custom-avatar{max-width:75px;}.saboxplugin-wrap {margin-top:0px; margin-bottom:0px; padding: 0px 0px }.saboxplugin-wrap .saboxplugin-authorname {font-size:18px; line-height:25px;}.saboxplugin-wrap .saboxplugin-desc p, .saboxplugin-wrap .saboxplugin-desc {font-size:14px !important; line-height:21px !important;}.saboxplugin-wrap .saboxplugin-web {font-size:14px;}.saboxplugin-wrap .saboxplugin-socials a svg {width:18px;height:18px;}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6544779634481080" crossorigin="anonymous"></script><link rel="icon" href="https://www.binomania.it/wp-content/uploads/2026/01/cropped-logo-binomania-2026-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="https://www.binomania.it/wp-content/uploads/2026/01/cropped-logo-binomania-2026-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://www.binomania.it/wp-content/uploads/2026/01/cropped-logo-binomania-2026-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://www.binomania.it/wp-content/uploads/2026/01/cropped-logo-binomania-2026-270x270.jpg" />
+<style id="wp-custom-css">
+/* ================================
+   MENU PRINCIPALE (HEADER NERO)
+   ================================ */
+.site-header {
+  background: #1e1e1e;
+}
+
+.site-header .genesis-nav-menu a {
+  color: #ffffff !important;
+}
+
+.site-header .genesis-nav-menu a:hover {
+  color: #1f5c8b !important;
+}
+
+/* ================================
+   MENU SECONDARIO (SFONDO BIANCO)
+   ================================ */
+.nav-secondary {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.nav-secondary .genesis-nav-menu a {
+  color: #1a1a1a !important;
+}
+
+.nav-secondary .genesis-nav-menu a:hover,
+.nav-secondary .genesis-nav-menu .current-menu-item > a {
+  color: #1f5c8b !important;
+}
+
+/* ================================
+   RECENSIONI PER MARCA – 2 COLONNE
+   ================================ */
+.page-template-default .entry-content ul.marchi,
+.page-template-default .entry-content .marchi ul {
+  column-count: 2;
+  column-gap: 40px;
+}
+
+.page-template-default .entry-content ul.marchi li,
+.page-template-default .entry-content .marchi li {
+  break-inside: avoid;
+  margin-bottom: 8px;
+}
+
+/* ================================
+   WIDGET "NEWS DAL FORUM" (RSS)
+   ================================ */
+
+/* Link RSS SOLO nella sidebar */
+.sidebar .widget_rss a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+.sidebar .widget_rss a:hover {
+  color: #1f5c8b;
+  text-decoration: underline;
+}
+/* Titolo widget RSS: NON link */
+.widget_rss .widget-title a {
+  color: #ffffff !important;      /* o il colore dei tuoi titoli */
+  text-decoration: none !important;
+  pointer-events: none;           /* disattiva il click */
+  cursor: default;
+}
+ 
+/* Uniforma i sei pulsanti della homepage */
+.binomania-pulsanti .wp-block-button__link {
+    min-width: 250px;
+    min-height: 90px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+</style>
+</head>
+<body class="wp-singular post-template-default single single-post postid-7971 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-genesis wp-child-theme-magazine-pro translatepress-en_GB content-sidebar genesis-breadcrumbs-hidden genesis-singular-image-hidden genesis-footer-widgets-visible primary-nav aa-prefix-binom-" itemscope itemtype="https://schema.org/WebPage"><div class="site-container"><ul class="genesis-skip-link"><li><a href="#genesis-content" class="screen-reader-shortcut"> Skip to main content</a></li><li><a href="#genesis-nav-secondary" class="screen-reader-shortcut"> Skip to secondary menu</a></li><li><a href="#genesis-sidebar-primary" class="screen-reader-shortcut"> Skip to primary sidebar</a></li><li><a href="#genesis-footer-widgets" class="screen-reader-shortcut"> Skip to footer</a></li></ul><nav class="nav-primary" aria-label="Main" itemscope itemtype="https://schema.org/SiteNavigationElement" id="genesis-nav-primary" data-no-translation-aria-label=""><div class="wrap"><ul id="menu-articoli" class="menu genesis-nav-menu menu-primary js-superfish"><li id="menu-item-39251" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-39251"><a href="https://www.binomania.it/en/" itemprop="url"><span itemprop="name">HOME</span></a></li>
+<li id="menu-item-39203" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-39203"><a href="#" itemprop="url"><span itemprop="name">SUBSCRIPTIONS</span></a>
+<ul class="sub-menu">
+	<li id="menu-item-36645" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36645"><a href="https://www.binomania.it/en/binomania-inside/" itemprop="url"><span itemprop="name">BINOMANIA INSIDE</span></a></li>
+	<li id="menu-item-39204" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-39204"><a href="https://www.binomania.it/en/binomania-senza-pubblicita/" itemprop="url"><span itemprop="name">BINOMANIA WITHOUT ADVERTISING’</span></a></li>
+	<li id="menu-item-38840" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-38840"><a href="https://www.binomania.it/en/category/binomania-inside/" itemprop="url"><span itemprop="name">INSIDE EXCLUSIVE ARTICLES</span></a></li>
+</ul>
+</li>
+<li id="menu-item-36858" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36858"><a href="https://www.binomania.it/en/binomania-reviews/" itemprop="url"><span itemprop="name">REVIEWS</span></a></li>
+<li id="menu-item-36868" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36868"><a href="https://www.binomania.it/en/binomania-guides/" itemprop="url"><span itemprop="name">GUIDES</span></a></li>
+<li id="menu-item-37109" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37109"><a href="https://www.binomania.it/en/2026-courses-calendar/" itemprop="url"><span itemprop="name">COURSES 2026</span></a></li>
+<li id="menu-item-37000" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-37000"><a href="https://www.binomania.it/en/where-to-buy/" itemprop="url"><span itemprop="name">SUGGESTED SHOPS</span></a></li>
+<li id="menu-item-37042" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-37042"><a href="https://www.binomania.it/phpBB3/index.php" itemprop="url"><span itemprop="name">FORUM</span></a></li>
+<li id="menu-item-36869" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36869"><a href="https://www.binomania.it/en/contacts/" itemprop="url"><span itemprop="name">CONTACTS</span></a></li>
+</ul></div></nav><header class="site-header" itemscope itemtype="https://schema.org/WPHeader"><div class="wrap"><div class="title-area"><a href="https://www.binomania.it/en/" class="custom-logo-link" rel="home"><img width="1717" height="808" src="https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026.jpg" class="custom-logo" alt="BINOMANIA" decoding="async" fetchpriority="high" srcset="https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026.jpg 1717w, https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026-300x141.jpg 300w, https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026-1200x565.jpg 1200w, https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026-768x361.jpg 768w, https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026-1536x723.jpg 1536w, https://www.binomania.it/wp-content/uploads/2026/07/cropped-sfondo-sito-binomania-2026-18x8.jpg 18w" sizes="(max-width: 1717px) 100vw, 1717px" /></a><p class="site-title" itemprop="headline">BINOMANIA</p><p class="site-description" itemprop="description">Reviews and field tests of optical instruments</p></div><div class="widget-area header-widget-area"><section id="search-13" class="widget widget_search"><div class="widget-wrap"><form class="search-form" method="get" action="https://www.binomania.it/en/" role="search" itemprop="potentialAction" itemscope itemtype="https://schema.org/SearchAction" data-trp-original-action="https://www.binomania.it/en/"><label class="search-form-label screen-reader-text" for="searchform-1" data-no-translation="" data-trp-gettext="">Search the site ...</label><input class="search-form-input" type="search" name="s" id="searchform-1" placeholder="Search the site ..." itemprop="query-input" data-no-translation-placeholder=""><input class="search-form-submit" type="submit" value="Search" data-no-translation-value=""><meta content="https://www.binomania.it/en/?s={s}" itemprop="target"><input type="hidden" name="trp-form-language" value="en"/></form></div></section>
+</div></div></header><nav class="nav-secondary" aria-label="Secondary" id="genesis-nav-secondary" itemscope itemtype="https://schema.org/SiteNavigationElement" data-no-translation-aria-label=""><div class="wrap"><ul id="menu-alto" class="menu genesis-nav-menu menu-secondary js-superfish"><li id="menu-item-33051" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33051"><a href="https://www.binomania.it/en/piergiovanni-salimbeni/" itemprop="url"><span itemprop="name">WHO AM I?</span></a></li>
+<li id="menu-item-36724" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36724"><a href="https://www.binomania.it/en/consultancy/" itemprop="url"><span itemprop="name">CONSULTANCY</span></a></li>
+<li id="menu-item-33050" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33050"><a href="https://www.binomania.it/en/why-binomania/" itemprop="url"><span itemprop="name">WHY BINOMANIA?</span></a></li>
+<li id="menu-item-33121" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-33121"><a href="https://www.binomania.it/en/disclaimer/" itemprop="url"><span itemprop="name">DISCLAIMER</span></a></li>
+<li id="menu-item-33045" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-33045"><a rel="privacy-policy" href="https://www.binomania.it/en/privacy-and-cookies/" itemprop="url"><span itemprop="name">PRIVACY AND COOKIES</span></a></li>
+</ul></div></nav><div class="site-inner"><div class="content-sidebar-wrap"><main class="content" id="genesis-content"><article class="post-7971 post type-post status-publish format-standard has-post-thumbnail category-binocoli tag-apm tag-apm-100-ed-apo-90 tag-binocoli-astronomici tag-binocoli-da-100-mm tag-binocoli-giganti tag-markus-ludes entry" aria-label="New APM 100 ED APO binoculars with 90° prisms" itemscope itemtype="https://schema.org/CreativeWork"><header class="entry-header"><h1 class="entry-title" itemprop="headline">New APM 100 ED APO binoculars with 90° prisms</h1>
+<p class="entry-meta"><time class="entry-time" itemprop="datePublished" datetime="2015-01-31T10:08:38+01:00">January 31, 2015</time> by <span class="entry-author" itemprop="author" itemscope itemtype="https://schema.org/Person"><a href="https://www.binomania.it/en/author/pier/" class="entry-author-link" rel="author" itemprop="url"><span class="entry-author-name" itemprop="name">Piergiovanni Salimbeni</span></a></span>  </p></header><div class="entry-content" itemprop="text"><div id="ez-toc-container" class="ez-toc-v2_0_91 counter-hierarchy ez-toc-counter ez-toc-grey ez-toc-container-direction">
+<div class="ez-toc-title-container">
+<p class="ez-toc-title" style="cursor:inherit">SUMMARY</p>
+<span class="ez-toc-title-toggle"><a href="#" class="ez-toc-pull-right ez-toc-btn ez-toc-btn-xs ez-toc-btn-default ez-toc-toggle" aria-label="Toggle Table of Content" data-no-translation-aria-label=""><span class="ez-toc-js-icon-con"><span class=""><span class="eztoc-hide" style="display:none;">Toggle</span><span class="ez-toc-icon-toggle-span"><svg style="fill: #999;color:#999" xmlns="http://www.w3.org/2000/svg" class="list-377408" width="20px" height="20px" viewbox="0 0 24 24" fill="none"><path d="M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z" fill="currentColor"></path></svg><svg style="fill: #999;color:#999" class="arrow-unsorted-368013" xmlns="http://www.w3.org/2000/svg" width="10px" height="10px" viewbox="0 0 24 24" version="1.2" baseprofile="tiny"><path d="M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z"/></svg></span></span></span></a></span></div>
+<nav><ul class='ez-toc-list ez-toc-list-level-1' ><li class='ez-toc-page-1 ez-toc-heading-level-3'><a class="ez-toc-link ez-toc-heading-1" href="#Ti_piace_Binomania_Sostieni_le_nostre_recensioni_indipendenti" >Do you like Binomania? Support our independent reviews!</a><ul class='ez-toc-list-level-4' ><li class='ez-toc-heading-level-4'><a class="ez-toc-link ez-toc-heading-2" href="#BINOMANIA_INSIDE" >BINOMANIA INSIDE</a></li><li class='ez-toc-page-1 ez-toc-heading-level-4'><a class="ez-toc-link ez-toc-heading-3" href="#SENZA_PUBBLICITA" >WITHOUT ADVERTISING</a></li></ul></li></ul></nav></div>
+<p>Markus Ludes of APM TELESCOPES, to celebrate the twenty-fifth anniversary of his company, is proposing, well in advance, the evolution of the 100 ED APO binoculars, <a href="https://www.binomania.it/en/review-of-the-apm-100-and-apo-45-binoculars-part-1-terrestrial-observation/" target="_blank" rel="noopener noreferrer">tested months ago by Binomania</a>.</p><div id="binom-3381853722" class="binom-contenuto-2 binom-entity-placement" role="region" aria-label="Advertisements" data-no-translation-aria-label=""><div style="max-width:760px;margin:30px auto;padding:24px 18px;background:#f4f7fa;border:1px solid #dce4eb;border-radius:12px;font-family:Arial,sans-serif;text-align:center;box-sizing:border-box;">
+
+  <h3 style="font-size:23px;color:#173d60;margin:0 0 10px;"><span class="ez-toc-section" id="Ti_piace_Binomania_Sostieni_le_nostre_recensioni_indipendenti"></span>
+    Do you like Binomania? Support our independent reviews!
+  <span class="ez-toc-section-end"></span></h3>
+
+  <p style="font-size:16px;color:#444;margin:0 0 22px;line-height:1.6;">
+    Choose how to support Binomania and browse without ads.
+  </p>
+
+  <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;">
+
+    <div style="flex:1 1 250px;max-width:340px;background:#fff;border:2px solid #1769aa;border-radius:10px;padding:20px 15px;box-sizing:border-box;">
+      <h4 style="font-size:21px;color:#1769aa;margin:0 0 10px;"><span class="ez-toc-section" id="BINOMANIA_INSIDE"></span>
+        BINOMANIA INSIDE
+      <span class="ez-toc-section-end"></span></h4>
+
+      <p style="font-size:25px;font-weight:bold;color:#222;margin:0 0 12px;">
+        €5 / month
+      </p>
+
+      <p style="font-size:15px;line-height:1.6;color:#444;">
+        Ad-free browsing, previews, a tester&#39;s diary, and around 30–50 exclusive pieces of content per year.
+      </p>
+
+      <a href="https://www.binomania.it/en/binomania-inside/"
+         style="display:inline-block;background:#1769aa;color:#fff;padding:13px 18px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px;">
+        Discover Binomania Inside
+      </a>
+    </div>
+
+    <div style="flex:1 1 250px;max-width:340px;background:#fff;border:1px solid #ccd6df;border-radius:10px;padding:20px 15px;box-sizing:border-box;">
+      <h4 style="font-size:21px;color:#173d60;margin:0 0 10px;"><span class="ez-toc-section" id="SENZA_PUBBLICITA"></span>
+        WITHOUT ADVERTISING
+      <span class="ez-toc-section-end"></span></h4>
+
+      <p style="font-size:25px;font-weight:bold;color:#222;margin:0 0 12px;">
+        €15 / year
+      </p>
+
+      <p style="font-size:15px;line-height:1.6;color:#444;">
+        Read all public reviews of Binomania without ads.
+      </p>
+
+      <a href="https://www.binomania.it/en/binomania-senza-pubblicita/"
+         style="display:inline-block;background:#43596c;color:#fff;padding:13px 18px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:12px;">
+        Discover the annual plan
+      </a>
+    </div>
+
+  </div>
+
+  <p style="font-size:13px;color:#666;margin:20px 0 0;line-height:1.5;">
+    Both subscriptions help support Binomania&#39;s field tests and independent reviews.
+  </p>
+
+</div>
+</div>
+<p><a href="https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3.jpg"><img decoding="async" class="alignnone size-full wp-image-7985" src="https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3.jpg" alt="APM-100-mm-ED-Apo-90-3.jpg" width="854" height="640" srcset="https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3.jpg 854w, https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3-300x224.jpg 300w, https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3-600x449.jpg 600w, https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3-50x37.jpg 50w, https://www.binomania.it/wp-content/uploads/2015/01/APM-100-mm-ED-Apo-90-3-160x120.jpg 160w" sizes="(max-width: 854px) 100vw, 854px" /></a></p>
+<p>The first example has already arrived at APM headquarters, I thank Mr Ludes for the first exclusive photos that I can finally publish (of the first binoculars supplied by APM to Lunt in the USA).<br />
+The company would like to point out that the optical performance is unchanged compared to the classic 45° version. It has a field stop of 23 mm and a fully illuminated field of view of 6 mm.</p>
+<p>The first units will be available in March/April. Pre-orders are already open, and the price is expected to be around €3,200.</p>
+<p>Binomania is obviously waiting for a specimen to test.</p><div id="binom-3896006053" class="binom-contenuto-4 binom-entity-placement" role="region" aria-label="Advertisements" data-no-translation-aria-label=""><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6544779634481080" crossorigin="anonymous"></script></div>
+<p>[print_gllr id=7973]</p>
+<!--[googlesitekit-end-of-content]-->
+<div class="saboxplugin-wrap" itemtype="http://schema.org/Person" itemscope itemprop="author"><div class="saboxplugin-tab"><div class="saboxplugin-gravatar"><img alt='Piergiovanni Salimbeni' src='https://secure.gravatar.com/avatar/26125ac567bd6376d78c1f8cffa2dab50c6155feab7aee9afd07caf18bc57c25?s=100&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/26125ac567bd6376d78c1f8cffa2dab50c6155feab7aee9afd07caf18bc57c25?s=200&#038;d=mm&#038;r=g 2x' class='avatar avatar-100 photo' height='100' width='100' itemprop="image"/></div><div class="saboxplugin-authorname"><a class="vcard author" href="https://www.binomania.it/en/author/pier/" rel="author"><span class="fn">Piergiovanni Salimbeni</span></a></div><div class="saboxplugin-desc"><div itemprop="description"><p><strong>Piergiovanni Salimbeni</strong> —is an independent journalist and tester, founder of Binomania.it, with over twenty-five years of experience evaluating optical and digital instruments. Always passionate about observational astronomy, popular science, and techno-thriller fiction, he is the author of the novels: THE DREAMLAND – The Secret of Area 51 and THE PURIFIER, available on Amazon.</p>
+</div></div><div class="clearfix"></div></div></div><div class="crp_related     crp-rounded-thumbs"><h2>Related Posts:</h2><ul><li><a href="https://www.binomania.it/en/apm-100-and-apo-90-binoculars/"     class="crp_link post-8899"><figure><img width="50" height="26" src="https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126-50x26.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="on the left the APM 100 APO 90° binoculars, next to them the Vixen BT 126-AA" style="" title="The APM 100 ED APO 90° binoculars have arrived." loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126-50x26.jpg 50w, https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126-300x153.jpg 300w, https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126-1024x522.jpg 1024w, https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126-768x392.jpg 768w, https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126-600x306.jpg 600w, https://www.binomania.it/wp-content/uploads/2015/10/APM-VS_BT126.jpg 1200w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">The APM 100 ED APO 90° binoculars have arrived.</span></a></li><li><a href="https://www.binomania.it/en/gallery-evento-binomania-6-7-settembre-2014/"     class="crp_link post-7128"><figure><img width="150" height="100" src="https://www.binomania.it/wp-content/uploads/2014/09/Evento_APM_100_45_ED_17.JPG" class="crp_featured crp_thumb crp_thumbnail" alt="Evento_APM_100_45_ED_17.JPG" style="" title="Gallery. Binomania Event, September 6-7, 2014" loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2014/09/Evento_APM_100_45_ED_17.JPG 1000w, https://www.binomania.it/wp-content/uploads/2014/09/Evento_APM_100_45_ED_17-300x200.jpg 300w, https://www.binomania.it/wp-content/uploads/2014/09/Evento_APM_100_45_ED_17-768x512.jpg 768w, https://www.binomania.it/wp-content/uploads/2014/09/Evento_APM_100_45_ED_17-600x400.jpg 600w, https://www.binomania.it/wp-content/uploads/2014/09/Evento_APM_100_45_ED_17-120x80.jpg 120w" sizes="auto, (max-width: 150px) 100vw, 150px" /></figure><span class="crp_title">Gallery. Binomania Event, September 6-7, 2014</span></a></li><li><a href="https://www.binomania.it/en/update-on-the-apm-120-sd-binoculars/"     class="crp_link post-9974"><figure><img width="50" height="38" src="https://www.binomania.it/wp-content/uploads/2016/08/APM-120-SD-12.-50x38.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="APM-120-SD-12." style="" title="Update on the APM 120 SD binoculars" loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2016/08/APM-120-SD-12.-50x38.jpg 50w, https://www.binomania.it/wp-content/uploads/2016/08/APM-120-SD-12.-300x225.jpg 300w, https://www.binomania.it/wp-content/uploads/2016/08/APM-120-SD-12.-600x450.jpg 600w, https://www.binomania.it/wp-content/uploads/2016/08/APM-120-SD-12.-160x120.jpg 160w, https://www.binomania.it/wp-content/uploads/2016/08/APM-120-SD-12..jpg 640w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">Update on the APM 120 SD binoculars</span></a></li><li><a href="https://www.binomania.it/en/new-binoculars-from-apm-update/"     class="crp_link post-9683"><figure><img width="50" height="38" src="https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb-50x38.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="post-536-0-37642300-1465730909_thumb" style="" title="New binoculars from APM: update" loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb-50x38.jpg 50w, https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb-300x225.jpg 300w, https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb-768x576.jpg 768w, https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb-600x450.jpg 600w, https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb-160x120.jpg 160w, https://www.binomania.it/wp-content/uploads/2016/06/post-536-0-37642300-1465730909_thumb.jpg 800w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">New binoculars from APM: update</span></a></li><li><a href="https://www.binomania.it/en/nuove-immagini-del-binocolo-apm-100-apo-90/"     class="crp_link post-8944"><figure><img width="50" height="28" src="https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-50x28.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="APM-100-APO-90_9" style="" title="New images of the APM 100 APO 90° binoculars" loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-50x28.jpg 50w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-300x170.jpg 300w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-1024x582.jpg 1024w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-768x436.jpg 768w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-600x341.jpg 600w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-750x420.jpg 750w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-630x350.jpg 630w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9-360x200.jpg 360w, https://www.binomania.it/wp-content/uploads/2015/10/APM-100-APO-90_9.jpg 1500w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">New images of the APM 100 APO 90° binoculars</span></a></li><li><a href="https://www.binomania.it/en/new_apm_120_sd/"     class="crp_link post-9365"><figure><img width="50" height="24" src="https://www.binomania.it/wp-content/uploads/2016/04/apm120ed2-50x24.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="apm120ed2" style="" title="The new APM 120 binoculars with SD optics are coming soon." loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2016/04/apm120ed2-50x24.jpg 50w, https://www.binomania.it/wp-content/uploads/2016/04/apm120ed2-300x144.jpg 300w, https://www.binomania.it/wp-content/uploads/2016/04/apm120ed2-768x369.jpg 768w, https://www.binomania.it/wp-content/uploads/2016/04/apm120ed2-600x288.jpg 600w, https://www.binomania.it/wp-content/uploads/2016/04/apm120ed2.jpg 957w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">The new APM 120 binoculars with SD optics are coming soon.</span></a></li><li><a href="https://www.binomania.it/en/ancora-indiscrezioni-da-mr-apm-markus-ludes-apm-120-sd-achro-e-i-nuovi-binocoli-fk-61-ed/"     class="crp_link post-9551"><figure><img width="50" height="33" src="https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-50x33.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="LEBinosGrouping" style="" title="More rumors from Mr APM, Markus Ludes (APM 120 SD - ACHRO and the new FK 61 ED binoculars" loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-50x33.jpg 50w, https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-300x201.jpg 300w, https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-1024x686.jpg 1024w, https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-768x514.jpg 768w, https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-600x402.jpg 600w, https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping-120x80.jpg 120w, https://www.binomania.it/wp-content/uploads/2016/06/LEBinosGrouping.jpg 1162w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">More rumors from Mr. APM, Markus Ludes (APM…</span></a></li><li><a href="https://www.binomania.it/en/apm120sd_first_images/"     class="crp_link post-9809"><figure><img width="50" height="26" src="https://www.binomania.it/wp-content/uploads/2016/07/120ED-45°-50x26.jpg" class="crp_featured crp_thumb crp_thumbnail" alt="120ED-45°" style="" title="Binomania Preview! The first photos of the new APM 120 SD." loading="lazy" decoding="async" srcset="https://www.binomania.it/wp-content/uploads/2016/07/120ED-45°-50x26.jpg 50w, https://www.binomania.it/wp-content/uploads/2016/07/120ED-45°-300x156.jpg 300w, https://www.binomania.it/wp-content/uploads/2016/07/120ED-45°-768x401.jpg 768w, https://www.binomania.it/wp-content/uploads/2016/07/120ED-45°-600x313.jpg 600w, https://www.binomania.it/wp-content/uploads/2016/07/120ED-45°.jpg 813w" sizes="auto, (max-width: 50px) 100vw, 50px" /></figure><span class="crp_title">Binomania Preview! The first photos of the new APM 120 SD.</span></a></li></ul><div class="crp_clear"></div></div></div><footer class="entry-footer"><p class="entry-meta"><span class="entry-categories">Filed Under: <a href="https://www.binomania.it/en/category/binoculars-2/" rel="category tag">Binoculars</a></span> <span class="entry-tags">Tagged With: <a href="https://www.binomania.it/en/tag/apm/" rel="tag">APM</a>, <a href="https://www.binomania.it/en/tag/apm-100-ed-apo-90/" rel="tag">APM 100 ED APO 90°</a>, <a href="https://www.binomania.it/en/tag/astronomical-binoculars-2/" rel="tag">astronomical binoculars</a>, <a href="https://www.binomania.it/en/tag/100mm-binoculars/" rel="tag">100mm binoculars</a>, <a href="https://www.binomania.it/en/tag/giant-binoculars-2/" rel="tag">giant binoculars</a>, <a href="https://www.binomania.it/en/tag/markus-ludes/" rel="tag">Markus Ludes</a></span></p></footer></article></main><aside class="sidebar sidebar-primary widget-area" role="complementary" aria-label="Primary Sidebar" itemscope itemtype="https://schema.org/WPSideBar" id="genesis-sidebar-primary" data-no-translation-aria-label=""><h2 class="genesis-sidebar-title screen-reader-text">Primary Sidebar</h2><section id="members-widget-login-2" class="widget login"><div class="widget-wrap"><h3 class="widgettitle widget-title">LOGIN USERS BINOMANIA INSIDE</h3>
+<img alt='' src='https://secure.gravatar.com/avatar/?s=96&#038;d=mm&#038;r=g' srcset='https://secure.gravatar.com/avatar/?s=192&#038;d=mm&#038;r=g 2x' class='avatar avatar-96 photo avatar-default' height='96' width='96' loading='lazy' decoding='async'/><p>Log in to the site.</p>
+<div class="members-login-form"><form name="loginform" id="loginform" action="https://www.binomania.it/wp-login.php" method="post"><p class="login-username">
+				<label for="user_login">User name</label>
+				<input type="text" name="log" id="user_login" autocomplete="username" class="input" value="" size="20" />
+			</p><p class="login-password">
+				<label for="user_pass">Password</label>
+				<input type="password" name="pwd" id="user_pass" autocomplete="current-password" spellcheck="false" class="input" value="" size="20" />
+			</p><p class="login-remember"><label><input name="rememberme" type="checkbox" id="rememberme" value="forever" /> Remind me</label></p><p class="login-submit">
+				<input type="submit" name="wp-submit" id="wp-submit" class="button button-primary" value="Sign in" />
+				<input type="hidden" name="redirect_to" value="https://www.binomania.it/en/nuovo-binocolo-apm-100-ed-apo-con-prismi-a-90/" />
+			</p><input type="hidden" name="members_login_form" value="1" /><input type="hidden" name="members_login_page" value="https://www.binomania.it/en/nuovo-binocolo-apm-100-ed-apo-con-prismi-a-90/" /></form></div></div></section>
+<section id="custom_html-3" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">BINOMANIA INSIDE</h3>
+<div class="textwidget custom-html-widget"><p>
+The private area where I share previews, test notes, field impressions, comparisons, and technical evaluations that precede and complement the public reviews.
+</p>
+
+<p>
+<a href="https://www.binomania.it/en/binomania-inside/">
+Access Binomania Inside
+</a>
+</p>
+</div></div></section>
+<section id="custom_html-8" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">ENGLISH VERSION</h3>
+<div class="textwidget custom-html-widget"><p><strong>Read Binomania in English.</strong></p>
+
+<p>
+The English version of the site is currently in progress.<br>
+New content is added regularly.
+</p>
+
+<p>
+<a href="https://www.binomania.it/en" target="_blank">
+Go to the English version
+</a>
+</p>
+</div></div></section>
+<section id="rss-2" class="widget widget_rss"><div class="widget-wrap"><h3 class="widgettitle widget-title"><a class="rsswidget rss-widget-feed" href="https://www.binomania.it/phpBB3/index.php"><img class="rss-widget-icon" style="border:0" width="14" height="14" src="https://www.binomania.it/wp-includes/images/rss.png" alt="RSS feed: NEWS DAL FORUM" loading="lazy" data-no-translation-alt="" /></a> <a class="rsswidget rss-widget-title" href="https://www.binomania.it/phpBB3/index.php">NEWS FROM THE FORUM</a></h3>
+<ul><li><a class='rsswidget' href='https://www.binomania.it/en/phpBB3/viewtopic.php/?p=136086#p136086'>Telescopi astronomici e accessori • Re: diagonali: ho bisogno di capire....</a></li><li><a class='rsswidget' href='https://www.binomania.it/en/phpBB3/viewtopic.php/?p=136085#p136085'>Telescopi astronomici e accessori • Re: diagonali: ho bisogno di capire....</a></li><li><a class='rsswidget' href='https://www.binomania.it/en/phpBB3/viewtopic.php/?p=136084#p136084'>Telescopi astronomici e accessori • Re: diagonali: ho bisogno di capire....</a></li></ul></div></section>
+<section id="custom_html-6" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">COMMUNITY BINOMANIA</h3>
+<div class="textwidget custom-html-widget"><div class="sidebar-box community-box">
+  <ul class="sidebar-links">
+    <li>
+      <a href="https://www.binomania.it/phpBB3/index.php/" target="_blank" rel="noopener">
+        The Binomania forum
+      </a>
+    </li>
+    <li>
+      <a href="https://www.youtube.com/@binomania" target="_blank" rel="noopener">
+        YouTube channel
+      </a>
+    </li>
+    <li>
+      <a href="https://www.binomania.it/en/newsletter/" target="_blank" rel="noopener">
+        Newsletter
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/groups/binocoli/" target="_blank" rel="noopener">
+        Facebook Group – Binoculars
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/groups/telescopi/" target="_blank" rel="noopener">
+        Facebook Group – Telescopes
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/groups/termicienotturni/" target="_blank" rel="noopener">
+        Facebook Group – Thermal Imaging and Camera Traps
+      </a>
+    </li>
+    <li>
+      <a href="https://www.facebook.com/groups/cannocchiali/" target="_blank" rel="noopener">
+        Facebook Group – Spotting Scopes and Riflescopes
+      </a>
+    </li>
+  </ul>
+</div>
+</div></div></section>
+<section id="nav_menu-7" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">ESSENTIAL GUIDES</h3>
+<div class="menu-guide-e-risorse-container"><ul id="menu-guide-e-risorse" class="menu"><li id="menu-item-36890" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36890"><a href="https://www.binomania.it/en/binomania-guides/" itemprop="url">THE BINOMANIA GUIDES</a></li>
+<li id="menu-item-36894" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36894"><a href="https://www.binomania.it/en/the-glossary-of-binomania/" itemprop="url">Glossary of binoculars and telescopes</a></li>
+<li id="menu-item-36891" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36891"><a href="https://www.binomania.it/en/collimate-binoculars/" itemprop="url">How to collimate binoculars</a></li>
+<li id="menu-item-36892" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36892"><a href="https://www.binomania.it/en/astronomical-binoculars/" itemprop="url">How to choose astronomical binoculars</a></li>
+<li id="menu-item-36893" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36893"><a href="https://www.binomania.it/en/astronomical-telescope/" itemprop="url">How to choose an astronomical telescope</a></li>
+<li id="menu-item-36895" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36895"><a href="https://www.binomania.it/en/powerful-binoculars/" itemprop="url">&quot;Powerful&quot; binoculars? Let&#39;s clarify.</a></li>
+<li id="menu-item-36896" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36896"><a href="https://www.binomania.it/en/professional-binoculars/" itemprop="url">“Professional” binoculars?</a></li>
+<li id="menu-item-36897" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36897"><a href="https://www.binomania.it/en/go-birdwatching/" itemprop="url">What is birdwatching?</a></li>
+</ul></div></div></section>
+
+		<section id="recent-posts-6" class="widget widget_recent_entries"><div class="widget-wrap">
+		<h3 class="widgettitle widget-title">RECENT ARTICLES</h3>
+
+		<ul>
+											<li>
+					<a href="https://www.binomania.it/en/zeiss-conquest-apia-85-recensione/">Recensione ZEISS Conquest Apia 85A 24–60×85: il test completo</a>
+									</li>
+											<li>
+					<a href="https://www.binomania.it/en/binomania-inside-zeiss-ap85-unistellar-anticipazioni/">Binomania Inside – Field Preview: ZEISS APIA 85 in Astronomical Use, Unistellar Binoculars, and Upcoming Reviews</a>
+									</li>
+											<li>
+					<a href="https://www.binomania.it/en/binomania-inside-nuovi-test-e-progetti-per-il-2027/">An intense week of field tests, new technologies, a preview of the Zeiss APIA 85, and reflections on the future of Binomania Inside.</a>
+									</li>
+											<li>
+					<a href="https://www.binomania.it/en/nikon-z70-mirrorless-dx-41-megapixel/">Nikon Z70: 41 megapixels in DX format, a new protagonist for nature photography?</a>
+									</li>
+											<li>
+					<a href="https://www.binomania.it/en/garmin-xero-l60i-recensione/">Garmin Xero L60i 7x32 Review: More Than a Laser Rangefinder</a>
+									</li>
+					</ul>
+
+		</div></section>
+<section id="custom_html-7" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">OTHER EDITORIAL PROJECTS</h3>
+<div class="textwidget custom-html-widget"><div class="sidebar-box projects-box">
+  <ul class="sidebar-links">
+    <li>
+      <a href="https://www.termicienotturni.it/" target="_blank" rel="noopener">
+        Termicienotturni.it<br>
+        <small>Thermal vision and night observation</small>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.rivistaluna.com/" target="_blank" rel="noopener">
+        RivistaLuna.com<br>
+        <small>Astronomy, Moon and Sky Observation</small>
+      </a>
+    </li>
+    <li>
+      <a href="https://www.landscapephotography.it/" target="_blank" rel="noopener">
+        LandscapePhotography.it<br>
+        <small>Landscape photography and photographic technique</small>
+      </a>
+    </li>
+  </ul>
+</div>
+</div></div></section>
+<section id="categories-5" class="widget widget_categories"><div class="widget-wrap"><h3 class="widgettitle widget-title">CATEGORIES</h3>
+<form action="https://www.binomania.it/en/" method="get" data-trp-original-action="https://www.binomania.it/en"><label class="screen-reader-text" for="cat">CATEGORIES</label><select  name='cat' id='cat' class='postform'>
+	<option value='-1' data-no-translation="" data-trp-gettext="">Select Category</option>
+	<option class="level-0" value="6">Outdoor Accessories (22)</option>
+	<option class="level-0" value="5569">Accessories for optical instruments (1)</option>
+	<option class="level-0" value="5258">Shooting accessories (1)</option>
+	<option class="level-0" value="2">Binoculars (648)</option>
+	<option class="level-0" value="5502">Binomania Inside (45)</option>
+	<option class="level-0" value="3">Binoscopes (5)</option>
+	<option class="level-0" value="1022">Rifle scopes (9)</option>
+	<option class="level-0" value="144">Comparative (23)</option>
+	<option class="level-0" value="13">Events, workshops, webinars (60)</option>
+	<option class="level-0" value="297">Photography (landscape and nature) and digiscoping (52)</option>
+	<option class="level-0" value="1970">Camera traps (32)</option>
+	<option class="level-0" value="2167">The essentials (11)</option>
+	<option class="level-0" value="1395">The Binomania BLOG (163)</option>
+	<option class="level-0" value="1181">the Binomania second-hand market (2)</option>
+	<option class="level-0" value="1062">Interviews (23)</option>
+	<option class="level-0" value="818">Microscopes and accessories (25)</option>
+	<option class="level-0" value="5497">Monoculars with and without reticle (1)</option>
+	<option class="level-0" value="451">Mounts, tripods, forks, heads, etc. (31)</option>
+	<option class="level-0" value="1918">Nature, Sky and Environment (17)</option>
+	<option class="level-0" value="5655">Podcast (1)</option>
+	<option class="level-0" value="802">Book reviews (14)</option>
+	<option class="level-0" value="5560">Red Dot (1)</option>
+	<option class="level-0" value="70">Reportages (57)</option>
+	<option class="level-0" value="1">Spotting Scope&nbsp;&nbsp;(181)</option>
+	<option class="level-0" value="1069">Rangefinders and bino-rangefinders (14)</option>
+	<option class="level-0" value="1119">Astronomical telescopes and accessories (183)</option>
+	<option class="level-0" value="476">Vintage and restoration (8)</option>
+	<option class="level-0" value="610">Night and Thermal Visors (5)</option>
+</select>
+<input type="hidden" name="trp-form-language" value="en"/></form><script>
+( ( dropdownId ) => {
+	const dropdown = document.getElementById( dropdownId );
+	function onSelectChange() {
+		setTimeout( () => {
+			if ( 'escape' === dropdown.dataset.lastkey ) {
+				return;
+			}
+			if ( dropdown.value && parseInt( dropdown.value ) > 0 && dropdown instanceof HTMLSelectElement ) {
+				dropdown.parentElement.submit();
+			}
+		}, 250 );
+	}
+	function onKeyUp( event ) {
+		if ( 'Escape' === event.key ) {
+			dropdown.dataset.lastkey = 'escape';
+		} else {
+			delete dropdown.dataset.lastkey;
+		}
+	}
+	function onClick() {
+		delete dropdown.dataset.lastkey;
+	}
+	dropdown.addEventListener( 'keyup', onKeyUp );
+	dropdown.addEventListener( 'click', onClick );
+	dropdown.addEventListener( 'change', onSelectChange );
+})( "cat" );
+
+//# sourceURL=WP_Widget_Categories%3A%3Awidget
+</script>
+</div></section>
+<section id="newsletterwidget-3" class="widget widget_newsletterwidget"><div class="widget-wrap"><h3 class="widgettitle widget-title">NEWSLETTER SUBSCRIPTION</h3>
+<div class="tnp tnp-subscription tnp-widget">
+<form method="post" action="https://www.binomania.it/wp-admin/admin-ajax.php?action=tnp&amp;na=s">
+<input type="hidden" name="nr" value="widget">
+<input type="hidden" name="nlang" value="">
+<div class="tnp-field tnp-field-firstname"><label for="tnp-1" data-no-translation="" data-trp-gettext="">First name</label>
+<input class="tnp-name" type="text" name="nn" id="tnp-1" value="" placeholder=""></div>
+<div class="tnp-field tnp-field-email"><label for="tnp-2" data-no-translation="" data-trp-gettext="">Email</label>
+<input class="tnp-email" type="email" name="ne" id="tnp-2" value="" placeholder="" required></div>
+<div class="tnp-field tnp-privacy-field"><label><input type="checkbox" name="ny" required class="tnp-privacy"> I accept the privacy policy</label></div><div class="tnp-field tnp-field-button" style="text-align: left"><input class="tnp-submit" type="submit" value="Subscribe" style="" data-no-translation-value="">
+</div>
+</form>
+</div>
+</div></section>
+</aside></div></div><div class="footer-widgets" id="genesis-footer-widgets"><h2 class="genesis-sidebar-title screen-reader-text">Footer</h2><div class="wrap"><div class="widget-area footer-widgets-1 footer-widget-area"><section id="nav_menu-2" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">GUIDES AND RESOURCES</h3>
+<div class="menu-guide-e-risorse-container"><ul id="menu-guide-e-risorse-1" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36890"><a href="https://www.binomania.it/en/binomania-guides/" itemprop="url">THE BINOMANIA GUIDES</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36894"><a href="https://www.binomania.it/en/the-glossary-of-binomania/" itemprop="url">Glossary of binoculars and telescopes</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36891"><a href="https://www.binomania.it/en/collimate-binoculars/" itemprop="url">How to collimate binoculars</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36892"><a href="https://www.binomania.it/en/astronomical-binoculars/" itemprop="url">How to choose astronomical binoculars</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36893"><a href="https://www.binomania.it/en/astronomical-telescope/" itemprop="url">How to choose an astronomical telescope</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36895"><a href="https://www.binomania.it/en/powerful-binoculars/" itemprop="url">&quot;Powerful&quot; binoculars? Let&#39;s clarify.</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36896"><a href="https://www.binomania.it/en/professional-binoculars/" itemprop="url">“Professional” binoculars?</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36897"><a href="https://www.binomania.it/en/go-birdwatching/" itemprop="url">What is birdwatching?</a></li>
+</ul></div></div></section>
+<section id="custom_html-10" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">For manufacturers</h3>
+<div class="textwidget custom-html-widget"><p style="font-size:14px; line-height:1.5;">
+<strong><a href="https://www.binomania.it/en/work-with-binomania/" title="Work with Binomania - Independent optics reviews and field testing">Work with Binomania</a></strong><br>
+Independent optics reviews and field testing since 2006. Long-form articles, video reviews and long-term visibility for manufacturers and distributors.
+</p>
+</div></div></section>
+<section id="custom_html-11" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">BINOMANIA</h3>
+<div class="textwidget custom-html-widget"><strong>BINOMANIA</strong>
+<ul>
+<li><a href="https://www.binomania.it/en/why-binomania/">Why Binomania</a></li>
+<li><a href="https://www.binomania.it/en/binomania-values/">The Values of Binomania</a></li>
+<li><a href="https://www.binomania.it/en/piergiovanni-salimbeni/">Piergiovanni Salimbeni</a></li>
+<li><a href="https://www.binomania.it/en/binoculars-forum/">Binoculars Forum</a></li>
+</ul>
+<p>© 2006–2026 Binomania – Independent reviews of binoculars and optical instruments.</p></div></div></section>
+</div><div class="widget-area footer-widgets-2 footer-widget-area"><section id="nav_menu-6" class="widget widget_nav_menu"><div class="widget-wrap"><h3 class="widgettitle widget-title">COMMUNITY</h3>
+<div class="menu-community-container"><ul id="menu-community" class="menu"><li id="menu-item-36882" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36882"><a href="https://www.binomania.it/phpBB3/index.php" itemprop="url">The Binomania forum</a></li>
+<li id="menu-item-36883" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-36883"><a href="https://www.binomania.it/en/newsletter/" itemprop="url">Newsletter</a></li>
+<li id="menu-item-36884" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36884"><a href="https://www.youtube.com/@binomania" itemprop="url">YouTube channel</a></li>
+<li id="menu-item-36885" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36885"><a href="https://www.instagram.com/salimbenipiergiovanni/" itemprop="url">Follow me on Instagram</a></li>
+<li id="menu-item-36886" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36886"><a href="https://www.facebook.com/groups/binocoli" itemprop="url">Facebook Group – Binoculars</a></li>
+<li id="menu-item-36887" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36887"><a href="https://www.facebook.com/groups/telescopi" itemprop="url">Facebook Group - Telescopes</a></li>
+<li id="menu-item-36888" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36888"><a href="https://www.facebook.com/groups/cannocchiali" itemprop="url">Facebook Group - Spotting Scopes and Telescopes</a></li>
+<li id="menu-item-36889" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-36889"><a href="https://www.facebook.com/groups/termicienotturni" itemprop="url">Facebook Group - Thermal Imaging Cameras - Camera Traps</a></li>
+</ul></div></div></section>
+<section id="custom_html-9" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">Binomania Forum on binoculars and optical instruments</h3>
+<div class="textwidget custom-html-widget"><p style="font-size:14px; line-height:1.5;">
+The <strong><a href="https://www.binomania.it/en/binoculars-forum/" title="Binomania Forum - Italian forum on binoculars and optical instruments">Binomania forum</a></strong> It is a space for discussion between enthusiasts of binoculars, telescopes, optical instruments and nature observation, with technical discussions and real-world experiences.
+</p>
+</div></div></section>
+</div><div class="widget-area footer-widgets-3 footer-widget-area"><section id="custom_html-4" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><h3 class="widgettitle widget-title">OTHER EDITORIAL PROJECTS</h3>
+<div class="textwidget custom-html-widget"><div class="footer-projects">
+  <ul>
+    <li>
+      <a href="https://www.termicienotturni.it/" target="_blank" rel="noopener">
+        Termicienotturni.it
+      </a><br>
+      <small>Thermal vision and night observation</small>
+    </li>
+
+    <li>
+      <a href="https://www.rivistaluna.com/" target="_blank" rel="noopener">
+        RivistaLuna.com
+      </a><br>
+      <small>Astronomy, Moon and Sky Observation</small>
+    </li>
+
+    <li>
+      <a href="https://www.landscapephotography.it/" target="_blank" rel="noopener">
+        LandscapePhotography.it
+      </a><br>
+      <small>Landscape photography and photographic technique</small>
+    </li>
+  </ul>
+</div>
+</div></div></section>
+<section id="custom_html-5" class="widget_text widget widget_custom_html"><div class="widget_text widget-wrap"><div class="textwidget custom-html-widget">
+<div class="footer-disclaimer">
+
+This site is owned by Dr. <strong>Piergiovanni Salimbeni</strong>, a registered journalist with the Order of Journalists (membership no. 175454), practicing independent professional activity with VAT number 03822680124.
+<br><br>
+
+<strong>Nature of the publication</strong><br>
+Binomania is an independent online publishing project, active since 2006, whose content is published without a fixed schedule. The site is not currently registered as a periodical newspaper with the Court.
+<br><br>
+
+<strong>Editorial independence and transparency</strong><br>
+Articles, technical reviews, videos, and reports are based on practical testing, field observations, and independent evaluations. Tools may be purchased from the author, temporarily loaned for testing, or reviewed as part of paid professional assignments. Editorial fees compensate for research, testing, editing, and audiovisual production and do not guarantee favorable reviews of the products reviewed. The provenance of the tools and any financial relationships with the companies are disclosed in the individual content. The site may generate revenue through advertisements managed by third-party platforms and affiliate links, appropriately identified. The products reviewed are not sold directly by Binomania.
+<br><br>
+
+<strong>Copyright</strong><br>
+All text and photographic content published on this site, unless otherwise indicated, is the property of the author and protected by Law No. 633 of 22 April 1941. Unauthorized reproduction and publication are prohibited, except for uses permitted by applicable law.
+<br><br>
+
+The brand <strong>BINOMANIA</strong> is deposited.
+<br><br>
+
+For information on the processing of personal data, please consult the Privacy and Cookies section.
+
+</div>
+</div></div></section>
+</div></div></div><footer class="site-footer" itemscope itemtype="https://schema.org/WPFooter"><div class="wrap"><p>
+</p></div></footer></div><script>
+var advancedAds = {"blogId":"1","privacy":{"enabled":false,"state":"not_needed"}};
+</script>
+<template id="tp-language" data-tp-language="en_GB"></template><script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/en/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/magazine-pro/*","/wp-content/themes/genesis/*","/en/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<!--googleoff: all--><div data-nosnippet="true" id="cookie-law-info-bar"><span>This site uses cookies to provide services. By using this site you consent to the use of cookies.<a class="medium cli-plugin-button cli-plugin-main-button cookie_action_close_header cli_action_button wt-cli-accept-btn" data-cli_action="accept" id="cookie_action_close_header" role="button" style="display:inline-block" tabindex="0" data-no-translation="" data-trp-gettext="">OK</a> </span></div><div data-nosnippet="true" id="cookie-law-info-again" style="display:none"><span id="cookie_hdr_showagain">Privacy &amp; Cookies Policy</span></div><div class="cli-modal" data-nosnippet="true" id="cliSettingsPopup" tabindex="-1" role="dialog" aria-labelledby="cliSettingsPopup" aria-hidden="true">
+  <div class="cli-modal-dialog" role="document">
+	<div class="cli-modal-content cli-bar-popup">
+		  <button type="button" class="cli-modal-close" id="cliModalClose">
+			<svg class="" viewbox="0 0 24 24"><path d="M19 6.41l-1.41-1.41-5.59 5.59-5.59-5.59-1.41 1.41 5.59 5.59-5.59 5.59 1.41 1.41 5.59-5.59 5.59 5.59 1.41-1.41-5.59-5.59z"></path><path d="M0 0h24v24h-24z" fill="none"></path></svg>
+			<span class="wt-cli-sr-only" data-no-translation="" data-trp-gettext="">Close</span>
+		  </button>
+		  <div class="cli-modal-body">
+			<div class="cli-container-fluid cli-tab-container">
+	<div class="cli-row">
+		<div class="cli-col-12 cli-align-items-stretch cli-px-0">
+			<div class="cli-privacy-overview">
+				<h4>Privacy Overview</h4>				<div class="cli-privacy-content">
+					<div class="cli-privacy-content-text">This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorised as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyse and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing experience.</div>
+				</div>
+				<a aria-label="Show more" class="cli-privacy-readmore" data-readless-text="Show less" data-readmore-text="Show more" role="button" tabindex="0" data-no-translation-aria-label="" data-no-translation-data-readless-text="" data-no-translation-data-readmore-text=""></a>			</div>
+		</div>
+		<div class="cli-col-12 cli-align-items-stretch cli-px-0 cli-tab-section-container">
+												<div class="cli-tab-section">
+						<div class="cli-tab-header">
+							<a role="button" tabindex="0" class="cli-nav-link cli-settings-mobile" data-target="necessary" data-toggle="cli-toggle-tab">
+								Necessary							</a>
+																						<div class="wt-cli-necessary-checkbox">
+									<input type="checkbox" class="cli-user-preference-checkbox" id="wt-cli-checkbox-necessary" data-id="checkbox-necessary" checked="checked" />
+									<label class="form-check-label" for="wt-cli-checkbox-necessary">Necessary</label>
+								</div>
+								<span class="cli-necessary-caption" data-no-translation="" data-trp-gettext="">Always Enabled</span>
+													</div>
+						<div class="cli-tab-content">
+							<div class="cli-tab-pane cli-fade" data-id="necessary">
+								<div class="wt-cli-cookie-description">
+									Necessary cookies are absolutely essential for the website to function properly. This category only includes cookies that ensures basic functionalities and security features of the website. These cookies do not store any personal information.								</div>
+							</div>
+						</div>
+					</div>
+																	<div class="cli-tab-section">
+						<div class="cli-tab-header">
+							<a role="button" tabindex="0" class="cli-nav-link cli-settings-mobile" data-target="non-necessary" data-toggle="cli-toggle-tab">
+								Non-necessary							</a>
+																						<div class="cli-switch">
+									<input type="checkbox" id="wt-cli-checkbox-non-necessary" class="cli-user-preference-checkbox" data-id="checkbox-non-necessary" checked='checked' />
+									<label for="wt-cli-checkbox-non-necessary" class="cli-slider" data-cli-enable="Enabled" data-cli-disable="Disabled" data-no-translation-data-cli-enable="" data-no-translation-data-cli-disable=""><span class="wt-cli-sr-only">Non-necessary</span></label>
+								</div>
+													</div>
+						<div class="cli-tab-content">
+							<div class="cli-tab-pane cli-fade" data-id="non-necessary">
+								<div class="wt-cli-cookie-description">
+									Any cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. It is mandatory to procure user consent prior to running these cookies on your website.								</div>
+							</div>
+						</div>
+					</div>
+										</div>
+	</div>
+</div>
+		  </div>
+		  <div class="cli-modal-footer">
+			<div class="wt-cli-element cli-container-fluid cli-tab-container">
+				<div class="cli-row">
+					<div class="cli-col-12 cli-align-items-stretch cli-px-0">
+						<div class="cli-tab-footer wt-cli-privacy-overview-actions">
+						
+															<a id="wt-cli-privacy-save-btn" role="button" tabindex="0" data-cli-action="accept" class="wt-cli-privacy-btn cli_setting_save_button wt-cli-privacy-accept-btn cli-btn" data-no-translation="" data-trp-gettext="">SAVE &amp; ACCEPT</a>
+													</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+  </div>
+</div>
+<div class="cli-modal-backdrop cli-fade cli-settings-overlay"></div>
+<div class="cli-modal-backdrop cli-fade cli-popupbar-overlay"></div>
+<!--googleon: all-->	<script type="text/javascript">
+		function genesisBlocksShare( url, title, w, h ){
+			var left = ( window.innerWidth / 2 )-( w / 2 );
+			var top  = ( window.innerHeight / 2 )-( h / 2 );
+			return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=600, height=600, top='+top+', left='+left);
+		}
+		// Open share popup via data attributes; never reads executable context from the DOM.
+		document.addEventListener( 'click', function( e ) {
+			var el = e.target && e.target.closest( '[data-gb-share-url]' );
+			if ( ! el ) { return; }
+			e.preventDefault();
+			genesisBlocksShare( el.getAttribute( 'data-gb-share-url' ), el.getAttribute( 'data-gb-share-label' ) || '', '600', '600' );
+		} );
+	</script>
+	<style type="text/css" media="screen"></style><script id="eztoc-scroll-scriptjs-js-extra">
+var eztoc_smooth_local = {"scroll_offset":"30","add_request_uri":"","add_self_reference_link":""};
+//# sourceURL=eztoc-scroll-scriptjs-js-extra
+</script>
+<script id="eztoc-scroll-scriptjs-js" src="https://www.binomania.it/wp-content/plugins/easy-table-of-contents/assets/js/smooth_scroll.min.js?ver=2.0.91"></script>
+<script id="eztoc-js-cookie-js" src="https://www.binomania.it/wp-content/plugins/easy-table-of-contents/vendor/js-cookie/js.cookie.min.js?ver=2.2.1"></script>
+<script id="eztoc-jquery-sticky-kit-js" src="https://www.binomania.it/wp-content/plugins/easy-table-of-contents/vendor/sticky-kit/jquery.sticky-kit.min.js?ver=1.9.2"></script>
+<script id="eztoc-js-js-extra">
+var ezTOC = {"smooth_scroll":"1","visibility_hide_by_default":"","scroll_offset":"30","fallbackIcon":"\u003Cspan class=\"\"\u003E\u003Cspan class=\"eztoc-hide\" style=\"display:none;\"\u003EToggle\u003C/span\u003E\u003Cspan class=\"ez-toc-icon-toggle-span\"\u003E\u003Csvg style=\"fill: #999;color:#999\" xmlns=\"http://www.w3.org/2000/svg\" class=\"list-377408\" width=\"20px\" height=\"20px\" viewBox=\"0 0 24 24\" fill=\"none\"\u003E\u003Cpath d=\"M6 6H4v2h2V6zm14 0H8v2h12V6zM4 11h2v2H4v-2zm16 0H8v2h12v-2zM4 16h2v2H4v-2zm16 0H8v2h12v-2z\" fill=\"currentColor\"\u003E\u003C/path\u003E\u003C/svg\u003E\u003Csvg style=\"fill: #999;color:#999\" class=\"arrow-unsorted-368013\" xmlns=\"http://www.w3.org/2000/svg\" width=\"10px\" height=\"10px\" viewBox=\"0 0 24 24\" version=\"1.2\" baseProfile=\"tiny\"\u003E\u003Cpath d=\"M18.2 9.3l-6.2-6.3-6.2 6.3c-.2.2-.3.4-.3.7s.1.5.3.7c.2.2.4.3.7.3h11c.3 0 .5-.1.7-.3.2-.2.3-.5.3-.7s-.1-.5-.3-.7zM5.8 14.7l6.2 6.3 6.2-6.3c.2-.2.3-.5.3-.7s-.1-.5-.3-.7c-.2-.2-.4-.3-.7-.3h-11c-.3 0-.5.1-.7.3-.2.2-.3.5-.3.7s.1.5.3.7z\"/\u003E\u003C/svg\u003E\u003C/span\u003E\u003C/span\u003E","chamomile_theme_is_on":""};
+//# sourceURL=eztoc-js-js-extra
+</script>
+<script id="eztoc-js-js" src="https://www.binomania.it/wp-content/plugins/easy-table-of-contents/assets/js/front.min.js?ver=2.0.91-1795560828"></script>
+<script id="genesis-blocks-dismiss-js-js" src="https://www.binomania.it/wp-content/plugins/genesis-blocks/dist/assets/js/dismiss.js?ver=1787266434"></script>
+<script id="hoverIntent-js" src="https://www.binomania.it/wp-includes/js/hoverIntent.min.js?ver=1.10.2"></script>
+<script id="superfish-js" src="https://www.binomania.it/wp-content/themes/genesis/lib/js/menu/superfish.min.js?ver=1.7.10"></script>
+<script id="superfish-args-js" src="https://www.binomania.it/wp-content/themes/genesis/lib/js/menu/superfish.args.min.js?ver=3.6.2"></script>
+<script id="skip-links-js" src="https://www.binomania.it/wp-content/themes/genesis/lib/js/skip-links.min.js?ver=3.6.2"></script>
+<script id="magazine-pro-move-entry-dates-js" src="https://www.binomania.it/wp-content/themes/magazine-pro/js/move-entry-dates.js?ver=1.1.0"></script>
+<script id="magazine-pro-responsive-menu-js-extra">
+var genesis_responsive_menu = {"mainMenu":"Menu","subMenu":"Submenu","menuClasses":{"combine":[".nav-primary",".nav-header",".nav-secondary"]}};
+//# sourceURL=magazine-pro-responsive-menu-js-extra
+</script>
+<script id="magazine-pro-responsive-menu-js" src="https://www.binomania.it/wp-content/themes/magazine-pro/js/responsive-menus.min.js?ver=3.7.2"></script>
+<script id="newsletter-js-extra">
+var newsletter_data = {"action_url":"https://www.binomania.it/wp-admin/admin-ajax.php"};
+//# sourceURL=newsletter-js-extra
+</script>
+<script id="newsletter-js" src="https://www.binomania.it/wp-content/plugins/newsletter/main.js?ver=9.5.9"></script>
+<script id="advanced-ads-find-adblocker-js" src="https://www.binomania.it/wp-content/plugins/advanced-ads/admin/assets/js/advertisement.js"></script>
+<script id="googlesitekit-events-provider-content-events-js-before">
+window._googlesitekit = window._googlesitekit || {};
+window._googlesitekit.contentEvents = {"postID":7971,"isReadableSinglePost":true,"hasVimeoEmbed":false,"wordCount":132,"estimatedReadTimeSeconds":33,"isLastPageOfMultiPagePost":true,"readTimeThresholdPercent":85,"minimumReadTimeSeconds":5};
+//# sourceURL=googlesitekit-events-provider-content-events-js-before
+</script>
+<script id="googlesitekit-events-provider-content-events-js" src="https://www.binomania.it/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer></script>
+<script id="googlesitekit-events-provider-wpforms-js" src="https://www.binomania.it/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-wpforms-7c53eae50325da8a6935.js" defer></script>
+
+<nav
+    class="trp-language-switcher trp-floating-switcher trp-ls-dropdown trp-switcher-position-bottom"
+    style="--bg:#ffffff;--bg-hover:#0000000d;--text:#143852;--text-hover:#1d2327;--border:1px solid #1438521a;--border-radius:8px 8px 0px 0px;--flag-radius:2px;--flag-size:18px;--aspect-ratio:4/3;--font-size:14px;--switcher-width:auto;--switcher-padding:10px 0;--transition-duration:0.2s;--bottom:0px;--right:10vw"
+    role="navigation"
+    aria-label="Website language selector"
+    data-no-translation
+>
+    
+            <div class="trp-language-switcher-inner">
+            <div class="trp-language-item trp-language-item__current" title="English (UK)" role="button" tabindex="0" aria-expanded="false" aria-label="Change language" aria-controls="trp-switcher-dropdown-list" data-no-translation><img src="https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/en_GB.svg" class="trp-flag-image" alt="" role="presentation" loading="lazy" decoding="async" width="18" height="14" /><span class="trp-language-item-name">English (UK)</span></div>
+            <div
+                class="trp-switcher-dropdown-list"
+                id="trp-switcher-dropdown-list"
+                role="group"
+                aria-label="Available languages"
+                hidden
+ inert
+>
+                                    <a href="https://www.binomania.it/nuovo-binocolo-apm-100-ed-apo-con-prismi-a-90/" class="trp-language-item" title="Italiano" data-no-translation><img src="https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/flags/4x3/it_IT.svg" class="trp-flag-image" alt="" role="presentation" loading="lazy" decoding="async" width="18" height="14" /><span class="trp-language-item-name">Italiano</span></a>                            </div>
+        </div>
+
+    </nav>
+<script>!function(){window.advanced_ads_ready_queue=window.advanced_ads_ready_queue||[],advanced_ads_ready_queue.push=window.advanced_ads_ready;for(var d=0,a=advanced_ads_ready_queue.length;d<a;d++)advanced_ads_ready(advanced_ads_ready_queue[d])}();</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a69063f738347af8',t:'MTc5NzExNjkwMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a69063f738347af8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+<!-- Dynamic page generated in 2.710 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2026-12-13 00:08:23 -->
+
+<!-- super cache --><script type="text/javascript" id="trp-dynamic-translator-js-extra"> var trp_data = {"trp_custom_ajax_url":"https:\/\/www.binomania.it\/wp-content\/plugins\/translatepress-multilingual\/includes\/trp-ajax.php","trp_wp_ajax_url":"https:\/\/www.binomania.it\/wp-admin\/admin-ajax.php","trp_language_to_query":"en_GB","trp_original_language":"it_IT","trp_blog_id":1,"trp_current_language":"en_GB","trp_skip_selectors":["[data-no-translation]","[data-no-dynamic-translation]","[data-trp-translate-id-innertext]","script","style","head","trp-span","translate-press","#query-monitor-main","[data-trp-translate-id]","[data-trpgettextoriginal]","[data-trp-post-slug]"],"trp_base_selectors":["data-trp-translate-id","data-trpgettextoriginal","data-trp-post-slug"],"trp_attributes_selectors":{"text":{"accessor":"outertext","attribute":false},"block":{"accessor":"innertext","attribute":false},"image_src":{"selector":"img[src]","accessor":"src","attribute":true},"submit":{"selector":"input[type='submit'],input[type='button'], input[type='reset']","accessor":"value","attribute":true},"placeholder":{"selector":"input[placeholder],textarea[placeholder]","accessor":"placeholder","attribute":true},"title":{"selector":"[title]","accessor":"title","attribute":true},"a_href":{"selector":"a[href]","accessor":"href","attribute":true},"button":{"accessor":"outertext","attribute":false},"option":{"accessor":"innertext","attribute":false},"aria_label":{"selector":"[aria-label]","accessor":"aria-label","attribute":true},"video_src":{"selector":"video[src]","accessor":"src","attribute":true},"video_poster":{"selector":"video[poster]","accessor":"poster","attribute":true},"video_source_src":{"selector":"video source[src]","accessor":"src","attribute":true},"audio_src":{"selector":"audio[src]","accessor":"src","attribute":true},"audio_source_src":{"selector":"audio source[src]","accessor":"src","attribute":true},"picture_image_src":{"selector":"picture image[src]","accessor":"src","attribute":true},"picture_source_srcset":{"selector":"picture source[srcset]","accessor":"srcset","attribute":true},"image_alt":{"selector":"img[alt]","accessor":"alt","attribute":true},"meta_desc":{"selector":"meta[name=\"description\"],meta[property=\"og:title\"],meta[property=\"og:description\"],meta[property=\"og:site_name\"],meta[property=\"og:image:alt\"],meta[name=\"twitter:title\"],meta[name=\"twitter:description\"],meta[name=\"twitter:image:alt\"],meta[name=\"DC.Title\"],meta[name=\"DC.Description\"],meta[property=\"article:section\"],meta[property=\"article:tag\"]","accessor":"content","attribute":true},"page_title":{"selector":"title","accessor":"innertext","attribute":false},"meta_desc_img":{"selector":"meta[property=\"og:image\"],meta[property=\"og:image:secure_url\"],meta[name=\"twitter:image\"]","accessor":"content","attribute":true}},"trp_attributes_accessors":["outertext","innertext","src","value","placeholder","title","href","aria-label","poster","srcset","alt","content"],"gettranslationsnonceregular":"1510236d97","showdynamiccontentbeforetranslation":false,"skip_strings_from_dynamic_translation":[],"skip_strings_from_dynamic_translation_for_substrings":{"href":["amazon-adsystem","googleads","g.doubleclick"]},"duplicate_detections_allowed":100,"trp_share_dynamic_translation_requests":"yes","trp_indexeddb_cache":{"protocol":2,"site":"http:\/\/www.binomania.it","source":"it_IT","language":"en_GB","generation":{"protocol":2,"revision":1796770478095,"scope":"wp_trp_dictionary_it_it_en_gb"},"revalidate_after":1800},"trp_translate_numerals_opt":"no","trp_no_auto_translation_selectors":["[data-no-auto-translation]"]};</script><script src="https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/js/trp-dynamic-cache.js?ver=3.4.2"></script><script src="https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/js/trp-translation-requests.js?ver=3.4.2"></script><script src="https://www.binomania.it/wp-content/plugins/translatepress-multilingual/assets/js/trp-translate-dom-changes.js?ver=3.4.2" id="trp-dynamic-translator-js"></script>

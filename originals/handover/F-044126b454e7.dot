@@ -1,0 +1,8 @@
+digraph G {
+ graph [rankdir=LR, bgcolor="white", fontname="Noto Sans CJK SC", fontsize=18, labelloc=t, label="中国民用望远镜制造与海外渠道：分期关系（限定证据范围）", nodesep=.40, ranksep=.75, pad=.3];
+ node [shape=box, style="rounded,filled", fillcolor="#edf3f7", color="#607080", fontname="Noto Sans CJK SC", fontsize=11, margin=".16,.09"];
+ edge [fontname="Noto Sans CJK SC", fontsize=10, color="#455a64", arrowsize=.7];
+ subgraph cluster_1 {label="1990年代—2008：信达";color="#b9c6d1"; s [label="台湾信达 / 苏州生产\n精确设厂日待工商档案"]; sw [label="Sky-Watcher\n1999品牌"]; orion [label="Orion ED80\n2003进口销售"]; ce [label="Celestron\n2005收购"]; s->sw [label="自有品牌 [14]"]; s->orion [label="制造 [C-N01]"]; s->ce [label="关联方SW Technology收购 [26]",color="#784e24"]; }
+ subgraph cluster_2 {label="1997—2013：晶华及海外渠道";color="#b9c6d1"; j [label="广州晶华 JOC\n1997"]; b [label="Bresser\n1999 Meade / 2009新股东"]; es [label="Explore Scientific LLC\n2008成立 / 后续经营主体变化"]; m [label="Meade 美国主体\n2013 Sunny协议"];j->b [label="供货后共同收购 [C-N13/14]",color="#784e24"];j->es [label="多款制造 [C-N15]"];j->m [label="拟议收购终止 [C-N16]",style=dotted,arrowhead=tee];}
+ subgraph cluster_3 {label="2003—2026：昆明及嘉兴";color="#b9c6d1";ku [label="昆明裕众 KUO\n2003制造历史 / 2016迁园区"]; sr [label="天虎 SKY ROVER\n2017云南天虎自述成立"];at [label="AT125EDL\n2023测试作者归属"];sharp [label="嘉兴锐星\n2000企业历史"];askar [label="Sharpstar / Askar\n自有品牌"];apm [label="APM 2019\nUO140/152、SST107"]; lzos [label="LZOS / TMB\n俄制物镜路线"];ku->sr [label="品牌连续；法人关系未证 [27,C-N37]",style=dashed];ku->at [label="作者线索 [C-N22]",style=dashed];ku->apm [label="光学件/镜尾 [95]（旧稿）"];sharp->askar [label="自有品牌 [38]"];sharp->apm [label="SST供货/德国改进 [95]（旧稿）"];lzos->apm [label="物镜 [95]（旧稿）"];}
+}

@@ -6,14 +6,26 @@ def check(ok,msg):
  if not ok: errors.append(str(msg))
 def rows(name):
  with (root/name).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
+index=rows('inventory/originals.csv')
+expected={r['file_id']:int(r['bytes']) for r in rows('inventory/files.csv')}
+check(len(index)==len(expected) and {r['file_id'] for r in index}==set(expected),'original IDs')
+by_path={r['repo_path']:r for r in index}
+check(len(by_path)==len(index),'duplicate original paths')
+for path in by_path:
+ check((root/path).is_file() and root in (root/path).resolve().parents,path)
 for f in root.rglob('*'):
  rel=f.relative_to(root)
  if not f.is_file() or '.git' in rel.parts or '__pycache__' in rel.parts:continue
+ h=hashlib.sha256(f.read_bytes()).hexdigest()
+ check(h not in seen,(rel,seen.get(h)));seen[h]=rel
+ if rel.as_posix() in by_path:
+  r=by_path[rel.as_posix()]
+  check(h==r['sha256'] and r['file_id']=='F-'+h[:12] and f.stat().st_size==expected[r['file_id']],rel)
+  if rel.parts[0]=='originals':continue
+ if rel.as_posix() in {'originals/来源映射.csv','originals/同名异版.csv','originals/输入清单.csv'}:continue
  check(all(re.fullmatch(r'[A-Za-z0-9_.-]+',p) and not p.lower().startswith(('.env','private','archive')) for p in rel.parts),rel)
  check(f.suffix.lower() in ['.py','.csv','.md','.yml','.cff','.txt'] or f.name in ['.gitignore','.gitattributes'],rel)
  check(f.stat().st_size<5*1024**2,rel)
- h=hashlib.sha256(f.read_bytes()).hexdigest()
- check(h not in seen,(rel,seen.get(h)));seen[h]=rel
  if f.suffix=='.md':
   for ref in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)',f.read_text(encoding='utf8')):
    if ref.startswith(('http://','https://','#')):continue

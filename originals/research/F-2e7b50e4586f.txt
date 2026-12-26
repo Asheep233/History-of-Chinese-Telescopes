@@ -1,0 +1,674 @@
+<DOCUMENT>
+<TYPE>8-K
+<SEQUENCE>1
+<FILENAME>a09-4168_18k.htm
+<DESCRIPTION>8-K
+<TEXT>
+
+<html>
+
+<head>
+
+
+
+
+
+</head>
+
+<body lang="EN-US">
+
+<div style="font-family:Times New Roman;">
+
+<div style="border-bottom:solid windowtext 1.0pt;border-left:none;border-right:none;border-top:solid windowtext 3.0pt;padding:1.0pt 0in 1.0pt 0in;">
+
+<p style="border:none;margin:0in 0in .0001pt;padding:0in;punctuation-wrap:simple;text-autospace:none;"><font size="1" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+
+</div>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<h5 align="center" style="font-weight:normal;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="5" face="Times New Roman" style="font-size:18.0pt;font-weight:bold;">UNITED
+STATES</font></b></h5>
+
+<h5 align="center" style="font-weight:normal;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="5" face="Times New Roman" style="font-size:18.0pt;font-weight:bold;">SECURITIES
+AND EXCHANGE COMMISSION</font></b></h5>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="2" face="Times New Roman" style="font-size:10.0pt;font-style:normal;">WASHINGTON, DC 20549</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></i></b></h2>
+
+<div align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><hr size="1" width="25%" noshade color="black" align="center"></div>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<h5 align="center" style="font-weight:normal;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="5" face="Times New Roman" style="font-size:18.0pt;font-weight:bold;">FORM&nbsp;8-K</font></b></h5>
+
+<h5 align="center" style="font-weight:normal;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></h5>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="3" face="Times New Roman" style="font-size:12.0pt;font-style:normal;">CURRENT REPORT</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="3" face="Times New Roman" style="font-size:12.0pt;font-style:normal;">PURSUANT TO SECTION&nbsp;13
+OR 15(d)&nbsp;OF THE</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="3" face="Times New Roman" style="font-size:12.0pt;font-style:normal;">SECURITIES EXCHANGE ACT
+OF 1934</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="2" face="Times New Roman" style="font-size:10.0pt;font-style:normal;">Date of report (Date of earliest event reported)</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="2" face="Times New Roman" style="font-size:10.0pt;font-style:normal;">January&nbsp;27, 2009</font></i></b></h2>
+
+<h2 align="center" style="font-style:italic;font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></i></b></h2>
+
+<div align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><hr size="1" width="25%" noshade color="black" align="center"></div>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<h6 align="center" style="font-style:italic;font-weight:normal;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><i><font size="5" face="Times New Roman" style="font-size:18.0pt;font-style:normal;font-weight:bold;">MEADE
+INSTRUMENTS CORP.</font></i></b></h6>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(Exact Name of Registrant as Specified in Charter)</font></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="32%" valign="top" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="font-size:10.0pt;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Delaware<br>
+  </font></b>(State or Other Jurisdiction of<br>
+  Incorporation)</p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in 0in 0in 0in;width:2.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="32%" valign="top" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="font-size:10.0pt;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">0-22183<br>
+  </font></b>(Commission File Number)</p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in 0in 0in 0in;width:2.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="32%" valign="top" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="font-size:10.0pt;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">95-2988062<br>
+  </font></b>(IRS Employer<br>
+  Identification No.)</p>
+  </td>
+ </tr>
+ <tr>
+  <td width="32%" valign="top" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in 0in 0in 0in;width:2.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="32%" valign="top" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in 0in 0in 0in;width:2.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="32%" valign="top" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="66%" colspan="3" valign="bottom" style="padding:0in 0in 0in 0in;width:66.0%;">
+  <p align="center" style="font-size:10.0pt;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">6001 Oak Canyon<br>
+  Irvine, California<br>
+  </font></b>(Address of principal executive offices)</p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in 0in 0in 0in;width:2.0%;">
+  <p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="32%" valign="bottom" style="padding:0in 0in 0in 0in;width:32.0%;">
+  <p align="center" style="font-size:10.0pt;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">92618-5200<br>
+  </font></b>(Zip Code)</p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">(949) 451-1450</font></b></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Registrant&#146;s telephone number, including area code</font></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p align="center" style="font-size:10.0pt;margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Not Applicable </font></b>(Former Name or
+Former Address, if Changed Since Last Report)</p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<div align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><hr size="1" width="25%" noshade color="black" align="center"></div>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Check the appropriate box below if the Form&nbsp;8-K filing is
+intended to simultaneously satisfy the filing obligation of the registrant
+under any of the following provisions (see General Instruction A.2. below):</font></p>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Written
+  communications pursuant to Rule&nbsp;425 under the Securities Act (17 CFR
+  230.425)</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Soliciting
+  material pursuant to Rule&nbsp;14a-12 under the Exchange Act (17 CFR
+  240.14a-12)</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Pre-commencement
+  communications pursuant to Rule&nbsp;14d-2(b)&nbsp;under the Exchange
+  Act (17 CFR 240.14d-2(b))</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="2%" valign="top" style="padding:0in .7pt 0in .7pt;width:2.34%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Wingdings" style="font-size:10.0pt;">o</font></p>
+  </td>
+  <td width="1%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:1.1%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="96%" valign="top" style="padding:0in .7pt 0in .7pt;width:96.54%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Pre-commencement
+  communications pursuant to Rule&nbsp;13e-4(c)&nbsp;under the Exchange
+  Act (17 CFR 240.13e-4(c))</font></p>
+  </td>
+ </tr>
+</table>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt 40.5pt;text-indent:-40.5pt;"><font face="Times New Roman">&nbsp;</font></p>
+
+<div style="border-bottom:solid windowtext 3.0pt;border-left:none;border-right:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 1.0pt 0in;">
+
+<p style="border:none;margin:0in 0in .0001pt 40.5pt;padding:0in;text-indent:-40.5pt;"><font size="1" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+
+</div>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt 40.5pt;text-indent:-40.5pt;"><font face="Times New Roman">&nbsp;</font></p>
+
+<div style="margin:0in 0in .0001pt;"><hr size="3" width="100%" noshade color="#010101" align="left"></div>
+
+</div>
+<!-- SEQ.=1,FOLIO='',FILE='C:\JMS\c900187\09-4168-1\task3330091\4168-1-ba.htm',USER='c900187',CD='Feb  3 00:51 2009' -->
+
+
+<br clear="all" style="page-break-before:always;">
+
+
+<div>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt 40.5pt;text-indent:-40.5pt;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt .25in;text-indent:-.25in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Item 1.01</font></b><b><font size="1" face="Times New Roman" style="font-size:3.0pt;font-weight:bold;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </font></b><b><font face="Times New Roman" style="font-weight:bold;">Entry into a Material Definitive Agreement</font></b></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt 40.5pt;text-indent:-40.5pt;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Under a Purchase
+Agreement dated January&nbsp;27, 2009, by and among Meade Instruments Europe
+Corp., a California corporation (&#147;MIEC&#148;), Bresser GmbH, a German corporation (&#147;Bresser&#148;),
+Meade Instruments Corp., a Delaware corporation (the &#147;Company&#148;), Helmut Ebbert,
+Meade Instruments Europe GmbH&nbsp;&amp; Co. KG (&#147;Meade Europe&#148;) and Meade
+Instruments Verwaltungs GmbH, MIEC, a wholly-owned subsidiary of the Company,
+sold all of its shares in Meade Europe to Bresser, for gross cash proceeds of
+approximately &#128;9.4 million, or approximately USD $12.4 million.&#160; Mr.&nbsp;Ebbert, a managing director of Meade
+Europe, is also the managing director of and an investor in Bresser.&#160; Meade Europe generally sells Bresser branded
+optical products in Europe and distributes Meade&#146;s optical products in
+Europe.&#160; This distribution relationship
+will continue after the sale for at least one year.</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;text-indent:.25in;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">In conjunction with
+this sale, the Company also announced that it has completed its formal review
+of strategic alternatives.</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;text-indent:.25in;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">In conjunction with
+the divestiture, on January&nbsp;27, 2009, the Company and certain of its
+subsidiaries entered into the Limited Consent Agreement with Bank of
+America,&nbsp;N.A. (the &#147;Lender&#148;).&nbsp; The Limited Consent Agreement released
+the Lender&#146;s lien on the assets divested and reduced the amount available on
+the Company&#146;s credit facility.</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;text-indent:.25in;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">On January&nbsp;29,
+2009, the Company issued a press release announcing the sale of Meade Europe
+and entry into the Limited Consent Agreement.</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;text-indent:.25in;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt .25in;text-indent:-.25in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Item 2.01</font></b><b><font size="1" face="Times New Roman" style="font-size:3.0pt;font-weight:bold;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </font></b><b><font face="Times New Roman" style="font-weight:bold;">Completion of Acquisition or Disposition</font></b></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt .25in;text-indent:-.25in;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">See Item 1.01 above.</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;text-indent:.25in;"><font face="Times New Roman">&nbsp;</font></p>
+
+<p style="font-size:10.0pt;margin:0in 0in .0001pt;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">Item 9.01</font></b><b><font size="1" face="Times New Roman" style="font-size:3.0pt;font-weight:bold;">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160; </font></b><b><font face="Times New Roman" style="font-weight:bold;">Financial Statements and Exhibits</font></b></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(b) Pro Forma
+Financial Information.</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">See Exhibit 99.2 for
+certain pro forma financial information assuming the completion of the sale of Meade
+Europe at the beginning of certain specified fiscal periods.</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">(d) Exhibits.</font></p>
+
+<p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="96%" style="border-collapse:collapse;margin-left:.25in;width:96.68%;">
+ <tr>
+  <td width="7%" valign="bottom" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p style="margin:0in 0in .0001pt;"><b><font size="1" face="Times New Roman" style="font-size:8.0pt;font-weight:bold;">Exhibit&nbsp;No.</font></b></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="1" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="89%" valign="bottom" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="1" face="Times New Roman" style="font-size:8.0pt;font-weight:bold;">Exhibit&nbsp;Title&nbsp;or&nbsp;Description</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="border:none;padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="border:none;padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">10.116</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Limited Consent Agreement dated
+  January&nbsp;27, 2009 by and among Bank of America,&nbsp;N.A., Meade
+  Instruments Corp., Simmons Outdoor Corporation and Coronado
+  Instruments,&nbsp;Inc.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">10.117</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Purchase Agreement dated January&nbsp;27, 2009
+  by and among Meade Instruments Europe Corp., a California corporation,
+  Bresser GmbH, a German corporation, Meade Instruments Corp., a Delaware
+  corporation, Helmut Ebbert, Meade Instruments Europe GmbH&nbsp;&amp; Co. KG
+  and Meade Instruments Verwaltungs GmbH.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">99.1</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Press Release, dated January&nbsp;29, 2009,
+  issued by Meade Instruments Corp.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="7%" valign="top" style="padding:0in .7pt 0in .7pt;width:7.98%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">99.2</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.22%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="89%" valign="top" style="padding:0in .7pt 0in .7pt;width:89.8%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Unaudited Pro Forma Consolidated Financial
+  Information.</font></p>
+  </td>
+ </tr>
+</table>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:.25in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">2</font></p>
+
+<div style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><hr size="3" width="100%" noshade color="#010101" align="left"></div>
+
+</div>
+<!-- SEQ.=1,FOLIO='2',FILE='C:\JMS\c900187\09-4168-1\task3330091\4168-1-ba.htm',USER='c900187',CD='Feb  3 00:51 2009' -->
+
+
+<br clear="all" style="page-break-before:always;">
+
+
+<div>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;text-indent:0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">SIGNATURE</font></b></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Pursuant to the requirements
+of the Securities Exchange Act of 1934, the registrant has duly caused this
+report to be signed on its behalf by the undersigned hereunto duly authorized.</font></p>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Dated: February&nbsp;2,
+  2009</font></p>
+  </td>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">MEADE INSTRUMENTS CORP.</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="50%" valign="top" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">/s/ Paul E. Ross</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="50%" valign="top" style="border:none;padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Paul E. Ross,</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="50%" valign="top" style="padding:0in .7pt 0in .7pt;width:50.0%;">
+  <p style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Senior Vice President -
+  Finance and<br>
+  Chief Financial Officer</font></p>
+  </td>
+ </tr>
+</table>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;text-indent:0in;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">3</font></p>
+
+<div style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;text-indent:0in;"><hr size="3" width="100%" noshade color="#010101" align="left"></div>
+
+</div>
+<!-- SEQ.=1,FOLIO='3',FILE='C:\JMS\c900187\09-4168-1\task3330091\4168-1-ba.htm',USER='c900187',CD='Feb  3 00:51 2009' -->
+
+
+<br clear="all" style="page-break-before:always;">
+
+
+<div>
+
+<p style="font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></b></p>
+
+<p style="font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;">EXHIBIT INDEX</font></b></p>
+
+<p style="font-weight:bold;margin:0in 0in .0001pt;page-break-after:avoid;text-align:center;"><b><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></b></p>
+
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:collapse;width:100.0%;">
+ <tr>
+  <td width="11%" valign="bottom" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p style="margin:0in 0in .0001pt;"><b><font size="1" face="Times New Roman" style="font-size:8.0pt;font-weight:bold;">Exhibit&nbsp;No.</font></b></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="1" face="Times New Roman" style="font-size:1.0pt;font-weight:bold;">&nbsp;</font></b></p>
+  </td>
+  <td width="86%" valign="bottom" style="border:none;border-bottom:solid windowtext 1.0pt;padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><b><font size="1" face="Times New Roman" style="font-size:8.0pt;font-weight:bold;">Exhibit&nbsp;Title&nbsp;or&nbsp;Description</font></b></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="border:none;padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="border:none;padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">10.116</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Limited Consent Agreement dated
+  January&nbsp;27, 2009 by and among Bank of America,&nbsp;N.A., Meade
+  Instruments Corp., Simmons Outdoor Corporation and Coronado
+  Instruments,&nbsp;Inc.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">10.117</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Purchase Agreement dated January&nbsp;27, 2009
+  by and among Meade Instruments Europe Corp., a California corporation,
+  Bresser GmbH, a German corporation, Meade Instruments Corp., a Delaware
+  corporation, Helmut Ebbert, Meade Instruments Europe GmbH&nbsp;&amp; Co. KG
+  and Meade Instruments Verwaltungs GmbH.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">99.1</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Press Release, dated January&nbsp;29, 2009,
+  issued by Meade Instruments Corp.</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+  </td>
+ </tr>
+ <tr>
+  <td width="11%" valign="top" style="padding:0in .7pt 0in .7pt;width:11.04%;">
+  <p align="center" style="margin:0in 0in .0001pt;text-align:center;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">99.2</font></p>
+  </td>
+  <td width="2%" valign="bottom" style="padding:0in .7pt 0in .7pt;width:2.14%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:1.0pt;">&nbsp;</font></p>
+  </td>
+  <td width="86%" valign="top" style="padding:0in .7pt 0in .7pt;width:86.82%;">
+  <p style="margin:0in 0in .0001pt;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">Unaudited Pro Forma Consolidated Financial
+  Information.</font></p>
+  </td>
+ </tr>
+</table>
+
+<p align="center" style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-align:center;text-autospace:none;"><font size="2" face="Times New Roman" style="font-size:10.0pt;">&nbsp;</font></p>
+
+<div style="margin:0in 0in .0001pt;punctuation-wrap:simple;text-autospace:none;"><hr size="3" width="100%" noshade color="#010101" align="left"></div>
+
+</div>
+<!-- SEQ.=1,FOLIO='',FILE='C:\JMS\c900187\09-4168-1\task3330091\4168-1-ba.htm',USER='c900187',CD='Feb  3 00:51 2009' -->
+
+
+<script type="text/javascript"  src="/UpFYRkHxeIqV/lR/X9iLtNExM7/EhpE4JmS0Qhrtc9D/aioOJQUXBw/T2heVWx/wEmc"></script></body>
+
+</html>
+</TEXT>
+</DOCUMENT>
