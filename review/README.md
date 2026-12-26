@@ -4,7 +4,7 @@
 
 **2026 年 12 月 26 日，交编辑复核。** 三个优先问题各有一项有范围的调查。最容易复查的是 70SA 的调节器。2014 年的厂商回复和 2016 年的开售公告都谈到出厂调节。只读 2021 年的回顾，容易把 V3 当成首次。下面可以从原帖追到第 139 页的建议，再看哪些证据还缺。原书未改，第三稿未启动。
 
-[六段优先意见与其余未决项](decisions/remaining.md) · [按页查建议替代和撤回](decisions/conflicts.csv) · [29 处联读](decisions/linked-edits.csv)
+[六段优先意见与其余未决项](decisions/remaining.md) · [按页查建议替代和撤回](decisions/conflicts.csv) · [29 处联读](decisions/linked-edits.csv) · [39 处命题补核](decisions/claims.md) · [173 条候选复读](screening/assessment.md)
 
 [二稿原件及 2,318 处定位复查](screening/pdf.md) · [书目实际链接](screening/pdf-links.csv) · [附录分栏与空值](screening/pdf-columns.csv) · [S-C 派发线索](S-C.md)
 

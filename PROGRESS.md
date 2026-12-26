@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [ED-02 逐条复读 173 条筛查候选](review/screening/assessment.md)。31 条提议改写，另联动一条附录。Meade 终止费的收款方在 8-K 正文与新闻稿中写法不同，并列待核。留存 17 件资料的摘要，未写回。 / Rechecked 173 leads. Proposed 31 changes and one linked annex entry. Kept the conflicting Meade recipient names visible and indexed 17 document digests. No manuscript changes.
+
 2026-12-27 · ED-02 [两条科学改句及复算](review/calculations/candidate-limits.md)。注明薄正透镜与材料表的适用范围，待独立复核。 / Two proposed changes specify the lens model and the provenance of glass data.
 
 2026-12-26 · [派发记录的图像补查](review/S-C.md)用本地 OCR 读 1,110 个不同输入，复看 7 处宽松命中。未定位 S-C 任务原文，仍等原派发方确认。 / Seven loose OCR matches led to equipment pages and product images. The original assignment remains unresolved.
