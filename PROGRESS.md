@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · [#4 三处摘记及 #9 与 #10 的楼层差集](research/cases/pilot-delta.md)，[价签、批次、139 页六句及八项职责](research/cases/L07-batches.md)。共同 32 楼，只在 #9 有 7 楼，#10 另有 27 楼。未取得支付凭据。 / Compared both forum selections and the two generations without double-counting posts.
+
 2026-12-26 · [逐图核对](review/figures/plates.md)与[署名修复](review/figures/credit-links.csv)。封面同图 07，104 幅位图及 5 份 SVG 对回原件，37 处链接例外。按用途核权，未放行。PDF-01、02 及 FIG 的 11 批已在[总表](tasks/BOARD.md)标交。 / Matched all numbered illustrations and the cover. No permission inferred.
 
 2026-12-26 · PDF-01、PDF-02 [原页复查](review/screening/pdf.md)。2,318 个定位、592 条书目首址、535 个表行与原件对读。49 处栏界仅涉及抽取，39 行保留 118 个空格位，三条并列网址只嵌首址。 / Rechecked the original PDF, exceptions, outline, table cells and annotation destinations.
