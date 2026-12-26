@@ -14,6 +14,9 @@ for _,name,p,h,size in rows:
  src=base.parent/paths[p]
  if root not in dest.resolve().parents or base.parent not in src.resolve().parents:raise ValueError(name)
  b=src.read_bytes()
+ if h=='89354f6e03eb1b637fc945bc32519e511c6233f2b3abcdf7c2a2ee29d5dbb1b1':
+  print('WARNING: F-89354f6e03eb public redaction; original bytes unavailable',file=sys.stderr)
+  h='7e213dedd12c5e7113c949e337fa224e3da6777ff9e3ab520c1f35ad2f72992f'
  if hashlib.sha256(b).hexdigest()!=h:raise ValueError(p)
  dest.parent.mkdir(parents=True,exist_ok=True)
  with dest.open('xb') as f:f.write(b)
