@@ -45,7 +45,7 @@ def prices():
         tag, diameter, f = r["套装代号"], int(r["口径mm"]), r["调焦座英寸"]
         key = (tag, diameter, f, r["减焦镜规格"])
         require(key not in amounts and r["证据键"] == "AP19", key)
-        require(r["镜箱"] == ("另计" if diameter == 140 else "含箱"), key)
+        require(r["镜箱"] == ("不含箱" if diameter == 140 else "含箱"), key)
         require(int(r["系统标称片数"]) == (5 if tag == "UO" else 6), key)
         require(r["报价焦比"] == {107: "4.87", 140: "5.25", 152: "6"}[diameter], key)
         amounts[key] = int(r["标价USD"])
@@ -57,7 +57,7 @@ def prices():
             continue
         pair, f, case, m63, m82 = line.strip("|").split("|")
         tag, dia = pair.split()
-        require(case == ("另计" if dia == "140" else "含箱"), pair)
+        require(case == ("不含箱" if dia == "140" else "含箱"), pair)
         for model, value in (("M63", m63), ("M82", m82)):
             key = (tag, int(dia), f, model)
             if value == "未列":
@@ -73,6 +73,17 @@ def prices():
     diffs += [amounts["LZOS", 152, "3.5", m] - amounts["LZOS", 152, "3.7", m]
               for m in ("M63", "M82")]
     require(diffs == [100, 500, 500, 5500, 800, 800], diffs)
+    subtotal = []
+    for f in ("2.5", "3.7"):
+        amount = amounts["UO", 140, f, "M63"]
+        fee = amount * D("0.08")  # seller's illustrative allowance, not an invoice
+        subtotal.append(amount + fee)
+        line, = [s for s in matrix.splitlines() if s.startswith(f"|{f}|M63 套装，不含箱|")]
+        cols = line.strip("|").split("|")
+        require(len(cols) == 6 and "未列增值税" in cols[3], f)
+        require([D(cols[i].replace(",", "")) for i in (2, 4, 5)] ==
+                [amount, fee, amount + fee], line)
+    require(subtotal == [3132, 3672] and subtotal[1] - subtotal[0] == 540, subtotal)
     print("USD price differences", diffs)
 
 
