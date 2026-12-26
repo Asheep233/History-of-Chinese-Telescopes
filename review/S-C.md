@@ -1,8 +1,16 @@
 # S-C · 交付物去向
 
-**2026-12-26 查至公开分支和 PR #7–9，尚未定位可核验的 S-C 包。** 本轮只完成了交付状态调查。保留“待定位”，不补造档名、主责范围、审定结果或交接人。相同名称的个人副本、未发布附件和被改名的材料仍有可能存在。
+**2026-12-26 对读上游公开原件后，仍未定位可核验的 S-C 派发单或交付包。** 本轮只完成了交付状态调查。保留“待定位”，不补造档名、主责范围、审定结果或交接人。相同名称的个人副本、未发布附件和被改名的材料仍有可能存在。
 
-## 线索与检索范围
+## S-C-01 · 原件复查
+
+[原件索引](../inventory/originals.csv)和[原始成员映射](../originals/来源映射.csv)已公开。用 `python -B tools/check_originals.py` 核 110 份输入、6,712 个成员和 1,479 份文件共 366,912,697 字节。逐条核对第几包、包内原路径、唯一存放路径、内容摘要、大小与重复次数。原件位置跟随索引，不假定全在同一个目录。输入包未原样保存，未核 ZIP 外壳字节。
+
+- 对 894 份 UTF-8 文本（含无扩展名文本、SVG、HTML 与源代码）和 7 份 DOCX 的 Word 段落查独立 S-C 标记。另用 `python -B tools/check_originals.py --pdf`（PyMuPDF 2.3，MuPDF 1.28.7）检索 58 份 PDF、1,399 页的文字层。清单、成员路径和上述内容均未检出这一标记。另查 SC审校、SC复核、SC交付和“科学审校丙”等写法，未得到可核验的分派原文。
+- 其中 17 份 PDF 的 132 页无可抽取文字。逐页看缩略图，主要是手册、目录、专利图、图像样张和早期材料。未逐字 OCR，也未将 520 份独立位图当作已检索文本。不能排除图片小字、改名文件、未归档对话或另存派发记录。
+- 原件中的 S00 分工按 S01–S16 编号。现存材料未给出 S-C 对应关系。任务 C、图像库 T07-C、这次科学建议 SC- 和复核分组都不能反推派发记录。原始分派者尚未给出“无记录”确认，故 S-C-01 未结。S-C-02 仍须等待派发证据或由编辑决定是否重派，不能以此检索自行豁免。
+
+## 线索与检索范围（原件公开前的快照）
 
 | 入口 | 结果及边界 |
 |---|---|
@@ -18,7 +26,7 @@
 ## 拿到候选包后的核对顺序
 
 1. 登记提供渠道、包名、原路径、版次、访问条件和文件摘要。保留原件，检查同一文件是否已在其他来源号出现。
-2. 以 [S00 的 10 表](../research/science/F-b25e3073b1b5.csv)为准核对底本。12,313,115 字节的第二稿条目为 F-0a02dc5d524e，SHA-256 为 `0a02dc5d524ec6b0323140979d2ffd60be103b33691db2853aab4acf5eae19fc`。仓库中是版本记录，本次未重获这个 PDF。不同版本另做定位映射。
+2. 以 [S00 的 10 表](../research/science/F-b25e3073b1b5.csv)为准核对底本。12,313,115 字节的第二稿条目为 F-0a02dc5d524e，SHA-256 为 `0a02dc5d524ec6b0323140979d2ffd60be103b33691db2853aab4acf5eae19fc`。[原件](../originals/draft-2.pdf)已与 S00 完整核同，分别来自第 6、9 号输入。不同版本另做定位映射。
 3. 核原派发范围、04 命题、05 问题、06 证据、公式与计算、位置增量、异议及复核流水。对照已登记的命题与别名，防止重复编号。交由未参与初审的人复核，编辑决定另记。在此之前不得以本轮材料替代 S-C 放行。
 
-**English** · No identifiable S-C package was located within the public archive, reachable Git history, Wiki, releases or issue search. A handover mention establishes a search obligation only. Preserve the gap and verify the manuscript hash before importing any candidate.
+**English** · No identifiable S-C package was located within the public archive, reachable Git history, Wiki, releases or issue search. A handover mention establishes a search obligation only. The original PDF now matches S00. We checked the extracted text of 58 PDFs and seven Word files alongside 894 text files. The absence of a label does not establish a missing assignment. The original dispatcher or editor must resolve it.
