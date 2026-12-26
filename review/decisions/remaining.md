@@ -1,6 +1,6 @@
 # 哪些建议可以合读，哪些还要另查？
 
-[按页查 515 处](conflicts.csv) · [29 处联读要点](linked-edits.csv) · [178 处逐段原意见](second-pass.md) · [问题原表](queue.csv) · [二稿原件](../../originals/draft-2.pdf)
+[离线对读与按编号检索](reading.md) · [按页查 515 处](conflicts.csv) · [29 处联读要点](linked-edits.csv) · [178 处逐段原意见](second-pass.md) · [问题原表](queue.csv) · [二稿原件](../../originals/draft-2.pdf)
 
 **ED-02　2026 年 12 月 26 日**　供编辑选择的读法。用定位号或问题号查旧意见，再查同一行的替代、撤回、依序试读及证据限制。索引是几组定位的并集，一个位置只占一行。`未决、无、未做`依次指编辑验收、写回和回归。以下均为提交者整理，后补改句另须独立复核。
 
@@ -50,6 +50,6 @@ python -X utf8 tools/check_supplement.py --show ROW-001
 
 - [B、D 逐项判断](bd-scope.csv)在 101 处有保留或退回。39 处、79 个命题不在上述改句或撤回的 238 处之内。图中数值应对照 PDF 和原图，不宜一律另起段落。已有改句处也要按命题号再查，避免一处更正掩盖另一个条件。
 - [22 个证据限制](evidence-gaps.csv)涉及 143 处，[跨组问题](cross-review.csv)涉及 72 处。发现新资料须核版本、适用对象和对应命题。S-C 的分派仍[待确认](../S-C.md)，没有补作跨组终审。
-- [补查的 173 项](../screening/candidates.csv)连同续段涉及 187 处。四项与本轮提案相交，分别见 GEO-003、DAT-001、DAT-002、SER-003。余项须分清需要补证、改句或沿用原阐述。`未列改句`只说明索引里没有替换片段。
+- [补查的 173 项](../screening/candidates.csv)连同续段涉及 187 处。四项与本轮提案相交，分别见 GEO-003、DAT-001、DAT-002、SER-003。[逐条复读结果](../screening/assessment.md)分列沿用、限定、补证、改写和前案。`未列改句`只说明索引里没有替换片段。
 
 **Scope in English**　This is a decision aid. Original votes, later revisions, withdrawn readings and uncovered claims remain distinct. No approval, manuscript edit, release of images or post-edit regression is recorded.
