@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-26 · BASE-02　[独立复核](review/independent/base02.md)逐版查看 fd90aa7 后三个增量。24 项中同意 16 项、保留 4 项、退回 4 项。保留意见原文，待编辑决定。 / Independent comparison of the three increments across 23 passages. Research acceptance and editorial clearance remain separate.
+
 2026-12-26 · L02-04、05　[AT130 测试与出货](research/cases/L02-batches.md)缺批号连接。[两套 140 的逐笔复算](review/figures/APM-tables.md)分别为 2,900 和 3,400 美元，均不含箱，运费、进口费用另记。 / Separated trial and delivery dates, compared the two 140 mm quotes and corrected case inclusion.
 
 2026-12-26 · CI-02　[核对 6cf7033 下载和恢复](review/screening/download.md)，主分支工作流成功，2,218 个文件匹配 Git 树，110 个来源的 6,712 个位置复原后逐件核对通过。 / Verified the main-branch run, downloaded tree and every restored member at 6cf7033.

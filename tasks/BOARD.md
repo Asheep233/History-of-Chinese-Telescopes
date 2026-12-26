@@ -73,7 +73,7 @@
 在 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 认领下列子项。查 [#10 复核导读](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/README.md) 和[二稿原件](../originals/draft-2.pdf)。旧记录中的 PDF 缺失是当时状态。原件已入库，尚须实际对照。
 
 - [x] BASE-01　166 页 PDF 与[原件索引](../inventory/originals.csv)已在主分支。80 对重复文件已在本分支去重，主分支待合并；另有备选方案 [#11](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/11)。
-- [ ] BASE-02　复核 fd90aa7 之后的三次增量，分别记录合同、附录、样镜是否可接收。不得沿用旧版本审查结论。
+- [x] BASE-02　复核 fd90aa7 之后的三次增量，分别记录合同、附录、样镜是否可接收。不得沿用旧版本审查结论。 · [三个增量的独立复核](../review/independent/base02.md) · [23 处意见](../review/independent/base02-rows.csv)
 - [ ] S-C-01　只向原分派记录追溯，取得任务原文或明确的无记录回复。S00 的 S01–S16、任务 C、SC 编辑号不可直接映射。
 - [ ] S-C-02　依赖 S-C-01。若找到成果，核路径、摘要、责任范围及验收记录；若无从确认，由编辑决定是否重新分派，不推断已完成。
 - [x] PDF-01　从 #10 的 592 条文献中提取同名多网址候选，按 PDF 实际链接交差异表，不重建书目。 · [PDF 首址实核](../review/screening/pdf.md) · [18 条差异](../review/screening/pdf-links.csv)
