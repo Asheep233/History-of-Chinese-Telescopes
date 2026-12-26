@@ -5,6 +5,7 @@ No network calls. See review/figures/panels.md for external input names.
 import argparse
 from collections import Counter
 from hashlib import sha256
+from html.parser import HTMLParser
 from io import BytesIO
 from pathlib import Path
 import re
@@ -14,7 +15,7 @@ from check_components import F, INDEX, correlation, down, local
 from check_supplement import ROOT, SCREEN, read, require, table
 
 PHOTOS = ROOT / "research/images/F-e58566967f92.csv"
-UNMATCHED = {"14-1", "14-2", "27-1", "102-2"}
+UNMATCHED = {"14-1", "14-2"}
 TRIPLES = {"04", "09", "15", "23", "33", "38", "39", "73", "77", "92", "101"}
 OTHER_DOCS = {"01", "02", "07", "08", "10", "11", "12", "13", "81", "93", "97"}
 # Alternate file, grayscale correlation and RGB mean absolute error in the SAME crop.
@@ -26,6 +27,84 @@ CONTROLS = {
 }
 CURRENT_91 = "51681daec8576ee0697e7a5c5eff4b7cf27785fce535c0af837e6119fab18510"
 
+RC_URL = "https://astrobackyard.com/william-optics-redcat-71/"
+RC_PHOTO = "https://astrobackyard.com/wp-content/uploads/2021/11/cat71-review.jpg"
+
+
+SID_PHOTO = "https://explorescientific.com/cdn/shop/files/sidara-lineup-river.jpg?v=1791841405&width=1000"
+
+
+def check_menu(path):
+    class Menu(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.in_nav = False
+            self.target = self.canonical = ""
+            self.matches = []
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "link" and a.get("rel") == "canonical":
+                self.canonical = a["href"]
+            if tag == "nav":
+                self.in_nav = True
+            if tag == "a":
+                self.target = a.get("href", "")
+            if tag == "img" and self.in_nav and "https:" + a.get("src", "") == SID_PHOTO:
+                self.matches.append((self.target, a.get("alt")))
+
+        def handle_endtag(self, tag):
+            if tag == "a":
+                self.target = ""
+            if tag == "nav":
+                self.in_nav = False
+
+    raw = path.read_bytes()
+    require(sha256(raw).hexdigest() == "8ab4fba8c1c3a7ed5a21331d6e864b5fa7b4266bda1d4658403785288f99fba7",
+            "Explore Scientific snapshot changed")
+    parser = Menu()
+    parser.feed(raw.decode("utf8"))
+    parser.close()
+    expected = ("/collections/sidara-series-telescopes", "Sidara Series telescopes set up beside a river")
+    require(parser.canonical == bibliography()["E/68"] and expected in parser.matches, "Sidara navigation")
+    print("Verified the Sidara link and the riverside photo in the FCD1 page navigation.")
+
+
+def check_article(path):
+    class Tags(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.tags = []
+
+        def handle_starttag(self, tag, attrs):
+            if tag in ("link", "img", "meta"):
+                self.tags.append((tag, dict(attrs)))
+
+    raw = path.read_bytes()
+    require(sha256(raw).hexdigest() == "f79ca54234f9dd6d3969c3e9ad240b299a86aab18b24e4f3d611e1c151b06edb",
+            "RedCat 71 article snapshot changed")
+    parser = Tags()
+    parser.feed(raw.decode("utf8"))
+    parser.close()
+    require(any(tag == "link" and a.get("rel") == "canonical" and a.get("href") == RC_URL
+                for tag, a in parser.tags), "RedCat page")
+    require(any(tag == "img" and a.get("data-src") == RC_PHOTO and a.get("width") == "688" and
+                a.get("height") == "360" and a.get("alt") == "William Optics Cat 71"
+                for tag, a in parser.tags), "RedCat photo")
+    meta = {a.get("property"): a.get("content", "") for tag, a in parser.tags if tag == "meta"}
+    require(meta["article:published_time"][:10] == "2021-11-16" and
+            meta["article:modified_time"][:10] == "2025-02-24" and
+            meta["og:image"].endswith("/william-optics-redcat71-review.jpg"), "RedCat dates or preview")
+    print("Verified the RedCat 71 article and its 688 x 360 in-text image link.")
+
+
+def bibliography():
+    bib = {r["模块内键"].split("|")[0]: r["网址"] for r in read(SCREEN / "bibliography.csv")
+           if r["模块内键"].startswith("E/")}
+    # Editorial supplements are not new keys in the frozen second-draft bibliography.
+    bib["P/RC71"] = RC_URL
+    return bib
+
 
 def records():
     rows = table(F / "panels.csv", "分幅号")
@@ -34,8 +113,7 @@ def records():
     plates = table(F / "plates.csv", "图号")
     photos = table(PHOTOS, "图片编号")
     prior = {r["来源键"]: r for r in read(F / "reading-sources.csv") if r["来源键"].startswith("J")}
-    bib = {r["模块内键"].split("|")[0]: r["网址"] for r in read(SCREEN / "bibliography.csv")
-           if r["模块内键"].startswith("E/")}
+    bib = bibliography()
     # Remove native figures with dedicated checks, count the remaining panels by position.
     figures = [f for f, u in uses.items() if u["类别"] == "图像或页面" and
                f not in OTHER_DOCS | {"19", "78", "108", "封面"} and not 41 <= int(f) <= 68]
@@ -43,8 +121,8 @@ def records():
                 for i, side in enumerate("左中右" if f in TRIPLES else "左右", 1)
                 if (i != 1 or f not in {"36", "89"})}
     require(len(figures) == 36 and list(rows) == list(expected) and len(rows) == 81, "panel order")
-    require(Counter(r["比对"] for r in rows.values()) == {"T07": 31, "网页": 46, "未对图": 4}, "split")
-    require(len({r["来源键"] for r in rows.values()}) == 31 and
+    require(Counter(r["比对"] for r in rows.values()) == {"T07": 31, "网页": 48, "未对图": 2}, "split")
+    require(len({r["来源键"] for r in rows.values()}) == 32 and
             {k for k, r in rows.items() if r["比对"] == "未对图"} == UNMATCHED, "gaps")
     seen = set()
     for key, r in rows.items():
@@ -56,7 +134,18 @@ def records():
                 p["提取字节SHA256"] == photos[u["图库号"]]["SHA256"] and
                 r["出版状态"] == u["出版状态"] == "未放行", key)
         page = bib[r["来源键"]]
-        require(page in rights[f]["source"].split("；") and r["识别位置"].endswith("。"), key)
+        require(r["识别位置"].endswith("。"), key)
+        if key == "102-2":
+            require(page == RC_URL and r["原图址"] == RC_PHOTO and rights[f]["source"] == bib["E/62"] and
+                    page != bib["E/62"] and rows["102-1"]["来源键"] == "E/62" and
+                    r["对照件SHA256"] == "ec673f1c0a97cbaaacbf986ccde696fe0972edda59bfd0f5ae3a6d9535112a17" and
+                    r["左上右下px"] == "700 38 1392 400" and "RedCat 71" in u["核对要点"], key)
+        else:
+            require(page in rights[f]["source"].split("；"), key)
+        if key == "27-1":
+            require(r["原图址"] == SID_PHOTO and r["对照件SHA256"] ==
+                    "259daa07ab9e51c94ab527a64568071f9a827b292e926f3c8bc76aedd3d33928" and
+                    r["左上右下px"] == "68 0 624 370" and "Sidara" in u["核对要点"], key)
         if key in UNMATCHED:
             require(not any(r[k] for k in ("另件号", "原图址", "对照件SHA256", "对照宽高",
                                             "左上右下px", "灰度相关", "通道平均绝对差", "核对日")), key)
@@ -133,7 +222,7 @@ def aligned_peaks(part, reference):
     return sum(any((x-s)**2 + (y-t)**2 <= 4 for s, t in candidates) for x, y in bright)
 
 
-def verify(rows, plates, photos, folder):
+def verify(rows, plates, photos, folder, controls=False):
     index = table(INDEX, "file_id")
 
     def photo(code):
@@ -153,6 +242,19 @@ def verify(rows, plates, photos, folder):
         other = photo(r["另件号"]) if r["比对"] == "T07" else web(key, r["对照件SHA256"])
         require(f"{other.width}×{other.height}" == r["对照宽高"], key)
         compare(part, other, float(r["灰度相关"]), float(r["通道平均绝对差"]), key)
+        if controls and key == "27-1":
+            larger = web("27-wide", "d30189558b0e3a019459acd7dd2762fa0dd77d2a14e4cc6e906d8e496324cb9b")
+            require(larger.size == (2400, 1600), key)
+            compare(part, larger, 0.99819, 4.853, "Sidara wider response")
+        if key == "102-2":
+            if controls:
+                preview = web("102-og", "1cce89feaa5bede6586f100ac3f51ef5efcd9a5cfb9e44aeb3953bfd93be63d9")
+                require(preview.size == (1200, 628), key)
+                compare(part, preview, -0.22739, 63.574, "RedCat preview")
+            for other_key, corr, delta in (("102-1", 0.06840, 73.860), ("101-2", 0.24696, 68.455)):
+                control = web(other_key, rows[other_key]["对照件SHA256"])
+                compare(part, control, corr, delta, (key, other_key))
+            print("Figure 102 right, RedCat 71. Controls: 102 left and 101 middle.")
         if key == "16-1":
             control = web("16-2", rows["16-2"]["对照件SHA256"])
             hits, negative = aligned_peaks(part, other), aligned_peaks(part, control)
@@ -174,19 +276,28 @@ def verify(rows, plates, photos, folder):
     resampled = compare(a, b, 0.99572, 8.695, "resize")
     for x, corr, mad in ((0, 0.99430, 10.023), (1, 0.99546, 9.009), (2, 0.99419, 9.932)):
         require(resampled < compare(a, b.crop((x, 0, x + a.width, 680)), corr, mad, x), x)
-    require(checked == (77 if folder else 31), checked)
+    require(checked == (79 if folder else 31), checked)
     print(f"Compared {checked} panels, 7 alternatives and 2 Equinox versions.")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pixels", action="store_true", help="compare archive files with Pillow")
-    parser.add_argument("--external", type=Path, help="also check 47 local responses with Pillow")
+    parser.add_argument("--external", type=Path, help="also check 49 local responses with Pillow")
+    parser.add_argument("--article", type=Path, help="check the local RedCat 71 article snapshot")
+    parser.add_argument("--menu", type=Path, help="check the Explore Scientific menu snapshot")
+    parser.add_argument("--controls", action="store_true", help="also compare 27-wide.img and 102-og.img")
     args = parser.parse_args()
+    if args.controls and not args.external:
+        parser.error("--controls requires --external")
+    if args.menu:
+        check_menu(args.menu)
+    if args.article:
+        check_article(args.article)
     result = records()
     if args.pixels or args.external:
-        verify(*result, args.external)
-    print("PASS 36 figures, 81 panel entries, 31 source keys. Four panels unresolved.")
+        verify(*result, args.external, args.controls)
+    print("PASS 36 figures, 81 panel entries, 32 source keys. Two panels unresolved.")
 
 
 if __name__ == "__main__":

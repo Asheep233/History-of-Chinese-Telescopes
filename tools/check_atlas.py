@@ -7,9 +7,9 @@ import re
 
 import check_reader
 from check_components import DOCS, F, INDEX
-from check_panels import PHOTOS
+from check_panels import PHOTOS, bibliography
 from check_permissions import evidence
-from check_supplement import ROOT, S00, SCREEN, read, require, table, tokens
+from check_supplement import ROOT, S00, read, require, table, tokens
 from check_withdrawals import checked
 
 
@@ -29,8 +29,7 @@ def record_map():
     archive = table(INDEX, "file_id")
     docs = table(DOCS, "文献号")
     photos = table(PHOTOS, "图片编号")
-    bibliography = {r["模块内键"].split("|")[0]: r["网址"] for r in read(SCREEN / "bibliography.csv")
-                    if r["模块内键"].startswith("E/")}
+    bib = bibliography()
 
     def asset(key):
         item = archive[key]
@@ -43,7 +42,7 @@ def record_map():
     def picture(code):
         return asset("F-" + photos[code]["SHA256"][:12])
 
-    return archive, docs, photos, bibliography, asset, sheet, picture
+    return archive, docs, photos, bib, asset, sheet, picture
 
 
 def parts_by_figure(groups, pieces, sources, mappings):
@@ -207,7 +206,9 @@ def validate(data):
                 boxes += 1
             if p["pending"]:
                 pending.append(p["ref"].split()[0])
-    require(boxes == 96 and pending == ["14-1", "14-2", "27-1", "102-2"], (boxes, pending))
+    require(boxes == 98 and pending == ["14-1", "14-2"], (boxes, pending))
+    require(rows[102]["parts"][1]["links"][0][1] == bibliography()["P/RC71"] and
+            rows[102]["parts"][1]["box"] == [700, 38, 1392, 400], "RedCat 71")
     require(rows[0]["img"] == rows[7]["img"] and rows[0]["loc"] != rows[7]["loc"], "cover")
     require([p["code"] for p in rows[89]["parts"]] == ["CNR", "ASK"], "split rights")
     require(len(data["marks"]) == 18 and sum(len(r["inside"]) for r in rows) == 46, "marks")
@@ -241,7 +242,7 @@ def main():
             with dest.open("x", encoding="utf8", newline="\n") as stream:
                 stream.write(html)
             require(dest.read_text(encoding="utf8") == html, dest)
-    print("PASS 110 plates, 135 parts, 96 frames, 430 locations, 162 linked to the reader. No writeback.")
+    print("PASS 110 plates, 135 parts, 98 frames, 430 locations, 162 linked to the reader. No writeback.")
 
 
 if __name__ == "__main__":

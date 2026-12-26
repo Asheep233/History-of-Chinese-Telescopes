@@ -49,6 +49,7 @@ def allocation(uses):
         src = r["文献"]
         include(r["图号"], r["分幅"], MANUALS[src], "manuals", src + " p." + r["原件PDF页"])
     sites = {f"E/{n}": group for group, ns in PAGES.items() for n in ns}
+    sites["P/RC71"] = "ABY"
     for r in read(F / "panels.csv"):
         group = "ASK" if r["另件号"] == "J09" else sites[r["来源键"]]
         include(r["图号"], r["分幅"], group, "panels", r["分幅号"] + " " + r["来源键"])
