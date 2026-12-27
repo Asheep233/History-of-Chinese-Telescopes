@@ -53,9 +53,15 @@ def check(rows):
         require(filename.endswith({"8-K": "8k.htm", "EX-2.1": "dex21.htm",
                                    "EX-99.2": "dex992.htm", "EX-99.3": "dex993.htm"}[form]) and
                 r["表单或附件"] == form and r["参照日期"] == date, key + " document")
+        # Cross-references in 8-K entries also carry exhibit numbers.
+        exhibits = re.findall(r"附件\s*(\d+(?:\.\d+)*)", r["缺失影响与建议"])
         if pos and form.startswith("EX-"):
-            exhibits = re.findall(r"附件\s*(\d+(?:\.\d+)*)", r["缺失影响与建议"])
             require(exhibits == [form[3:]], key + " exhibit number")
+        elif key == "JJUL":
+            # C-N16 is the press release attached to this very filing.
+            require(exhibits == [rows[4]["表单或附件"][3:]], key + " C-N16 exhibit")
+        elif key == "T03/T03-02":
+            require(exhibits == ["2.1"], key + " July and August exhibits")
         refs = r["关联页段"].split("|")
         require(len(set(refs)) == len(refs) and all(k in lines for k in refs) and
                 locator(annex) in refs and lines[locator(annex)]["原文合行"].startswith(date + "｜") and
@@ -82,7 +88,11 @@ def check(rows):
                          "MIEC, a wholly-owned subsidiary of the Company, sold all of its shares "
                          "in Meade Europe to Bresser"]
                 title = r["缺失影响与建议"]
-                require(0 <= title.find("MIEC") < title.find("Bresser GmbH"), key + " seller and buyer")
+                sale = "MIEC 向 Bresser GmbH 出售所持 Meade Europe 权益"
+                require(re.findall(r"建议写“([^”]+)”", title) == [f"Meade 8-K · {sale}（2009）"],
+                        key + " seller and buyer in title")
+                require("MIEC 将所持 Meade Europe 的全部权益售予 Bresser GmbH" in r["原文可支持"],
+                        key + " seller and buyer in summary")
             else:
                 terms = ["May 17, 2013", "$3.45", "end of July 2013", "shareholder approval",
                          "JOC North America LLC (“JOCNA”)", "wholly-owned merger subsidiary"]
