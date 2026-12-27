@@ -44,4 +44,26 @@
 2. 以 [S00 的 10 表](../research/science/F-b25e3073b1b5.csv)为准核对底本。12,313,115 字节的第二稿条目为 F-0a02dc5d524e，SHA-256 为 `0a02dc5d524ec6b0323140979d2ffd60be103b33691db2853aab4acf5eae19fc`。[原件](../originals/draft-2.pdf)已与 S00 完整核同，分别来自第 6、9 号输入。不同版本另做定位映射。
 3. 核原派发范围、04 命题、05 问题、06 证据、公式与计算、位置增量、异议及复核流水。对照已登记的命题与别名，防止重复编号。交由未参与初审的人复核，编辑决定另记。在此之前不得以本轮材料替代 S-C 放行。
 
+## 先在本地核候选 ZIP
+
+在仓库根目录运行 `python -B tools/inspect_review.py ../candidate.zip`。换成原件在仓库外的实际路径。只读一份本地 ZIP，不解压到磁盘、不运行随包程序、不联网。输出在终端，含包的完整 SHA-256、字节数、公开来源号、计数和按序定位的提示。结果留在本地。校验不判断投递者身份，不能替代原派发或验收凭证。
+
+**遇到同名、改名和重号，按以下顺序判读。**
+
+1. `same_zip` 对[输入清单](../originals/输入清单.csv)的原 ZIP 摘要。`same_paths_and_bytes` 对成员相对路径和内容摘要，`same_bytes_with_multiplicity` 忽略路径但保留重复次数。目录条目不计文件。`shared_files_by_source` 按 3、5、6、7 号分别报交集，不能相加。`unregistered` 列未登记成员的序位。第 13 号 PR 涉及的脱敏副本单列，若遇历史原件请保持私下核验。
+2. `tables` 每行给 ZIP 条目序位、表类及表内不同主键数。`distinct_ids` 合并同类表，按 S00 列名顺序与既有记录逐字段比较。`same`、`changed`、`unseen` 分别指同号同值、同号异值、未见该号。查到新号也可能只是另编别名。`marker_candidates` 仅表明成员名或可读文本命中字面模式。未把 ZIP 外层文件名当派发依据。
+3. `inspect_locally` 中的位置按 **[ZIP 条目序位，CSV 记录序位]** 查，均从 1 起，前者含目录，后者含表头。清单按行号，只有一个序位的先查对应文件。`repeated_rows` 为同号同值重现。`conflicting_rows` 并列首条与冲突条的位置，后续计数暂按首条，须回原件查版本。`outside_` 开头表示所指编号未在本包相应表中识别到。`location_or_text` 与 `other_baseline` 须先排查不同底本。`different_context` 可能是跨页另加定位。遇到 `partial_`、脚本路径或摘要差异、清单外引和嵌套包，另查原件。
+4. `s00_pdf` 计实际字节相同的二稿文件，`s00_reference` 只计版本表内底本摘要和字节数相符的条目。空缺不能认作匹配。未解析手工变体、扫描件、嵌套附件和专用格式。只按六类 S00 表的完整列集读 UTF-8 CSV，另认版本表及 `SHA256.txt`、`SHA256SUMS.txt` 的两空格或星号格式。版本、异议、独立锁定时间、证据是否成立与谁有权验收，一律回到上面的人工步骤。
+
+**用已有四组材料检验。** `python -B tools/check_receipt.py` 从公开成员在内存重包，比对结果如下。重包外壳均与原 ZIP 摘要不同，原路径与内容全部对回。测试没有创建任何 S-C 记录。
+
+|来源|文件数|与交接直接相关的结果|
+|---|---:|---|
+|3 · S-D|31|清单 30 件，版本表引用二稿。分表与总表重复 211＋105＋48＋103＝467 行。按不同主键仍是 211 条命题。|
+|5 · S-B|23|清单 22 件，403 条命题。另将全部文件改名再比，仍识别 23 件和同一批命题，202 行脚本路径需重查。|
+|6 · S00|23|含二稿文件、版本引用及六张空模板。[复核流水](../originals/review/F-9ed1d6830488.csv)同时见于 5、6，不能视为新增审定。|
+|7 · S-A|9|清单中 4 件在包内换了目录，6 件在其他来源，1 件只与输入包摘要相符。另见[清单的具体解释](dispatch.md)。|
+
+当前检查只接受未加密的普通 ZIP 成员（存储或 Deflate），包和单文件均不超过 64 MiB，合计展开量不超过 128 MiB，最多 1,024 条目，每张主表最多 25,000 条数据。遇到路径冲突、特殊文件、损坏、超限或表形异常时，保留原件，另行核实。工具未覆盖的材料仍待人工检查。
+
 **English** · No identifiable S-C package was located within the public archive, reachable Git history, Wiki, releases or issue search. A handover mention establishes a search obligation only. The original PDF now matches S00. We checked the extracted text of 58 PDFs and seven Word files alongside 894 text files. Local OCR across 3,179 distinct inputs produced seven loose matches, all unrelated on inspection. In 2,242 inputs no text was recognized. The absence of a label does not establish a missing assignment. The original dispatcher or editor must resolve it.
