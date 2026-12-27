@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [第 93、101、141 页 155](research/cases/GPS-155.md)按货号核三种后截距起点，辨 31958600、31958612。67 星中最远一对超过 1240 mm 单幅模型。 / Matched 30 records, compared the two tube configurations and checked 2211 star pairs. Kept the NGC 281 setup separate from the lunar account.
+
 2026-12-27 · [图 95](research/cases/SR-180.md#图-95-的外场光斑朝哪一边)重核中文首帖、英文公告、拼图和后出的 180SAW。外场色块上下相反，按型号分开，未推实镜色差。 / Rechecked the two PRO images and the printed plate against the SAW sheet at 13 outer positions, 18 settings each.
 
 2026-12-27 · [第 92 页 130 GPS](research/cases/GPS-130.md)按地区区分 98639 与带减焦镜的套装，核 26 个孔位、11 kg 的两种含义及同一商品英法两版的 8000、800 mm。 / Checked the pictured plate against the drawing, with 22 holes outside the fit. Kept the conflicting descriptions and the specific shipment open.

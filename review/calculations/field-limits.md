@@ -20,11 +20,11 @@
 |100.17|Esprit 100|550|[100 ED，SL131203，PDF 12 页](https://inter-static.skywatcher.com/upfiles/en_download_caty01390352363.pdf#page=12)列带双片平场镜的全照明场 40。[产品页](https://www.skywatcher.com/product/esprit-100-ed-apo-triplet/)泛称全画幅校正。|按该版手册，43.27 大于 40。不能把校正范围当成全照明直径或套用 EDX 附件。|
 |100.18|SQA130|624|[锐星规格表](https://www.sharpstar-optics.com/Products_1/SQA130.html)的画幅栏列中画幅 55、涵盖全画幅 44。|另有建议接驳长度 55。前一个 55 横量，后一个沿光轴量。|
 |101.2|130SAP|650|[天虎中文 328](http://www.sky-rover.com/showproject.asp?ProdNum=328)，货号 99726。[英文图](https://skyroveroptics.com/products/130-sap-f-5-medium-format-specialist-astrograph-petzval-telescope)也列 650、55。|核到中画幅标称。光斑和照明表现要看各自的判据。|
-|101.3|155 GPS + 0.8×|992|[专用减焦镜页内图](https://skyroveroptics.com/products/0-8x-specialist-reducer-for-155gps)明确写 1240 到 992、f/8 到 f/6.4，像圈 55，出厂后截距 55。|与 1240 × 0.8 相合。两个 55 对应不同尺寸，不沿用到原焦。|
+|101.3|155 GPS + 0.8×|992|[专用减焦镜页内图](https://skyroveroptics.com/products/0-8x-specialist-reducer-for-155gps)明确写 1240 到 992、f/8 到 f/6.4，像圈 55，出厂后截距 55。|与 1240 × 0.8 相合。两个 55 对应不同尺寸，不沿用到原焦。[核定专用款 25688，另分可调版 353](../../research/cases/GPS-155.md)。|
 |101.4|Pleiades 181|998|[William Optics 支持页](https://support.williamoptics.com/products/pleiades-181)同列 181、998、f/5.5、55。|采用 998。由舍入焦比反乘得 995.5。调焦座的 4.1 与 3.7 英寸分歧仍留在第 115 页。|
 |101.5|180SAW（推算）|1008|[第 118 页预告](../../originals/draft-2.pdf#page=118)可按 180 × 5.6 推算。后见[产品 355](http://www.sky-rover.com/showproject.asp?ProdNum=355)货号 98699，直接列 1008、55，后截距另列参考值 55。|说明前后资料层次。后出参数图核得同值，不能倒填为预告图原有字段。[此前独立读图](../independent/SkyRover.md)仍有效。|
 |101.6|Esprit 150ED|1050|[SL131119，PDF 15–16 页](../../originals/research/F-c39833d59ba5.pdf#page=15)带双片平场镜列 1050 和无渐晕直径 44。|另一支三片减焦平场镜对应 810。见[第 8、11 与 15 页的口径差别](../figures/manuals.md)。|
-|101.7|155 GPS原焦|1240|[中文 314](http://www.sky-rover.com/showproject.asp?ProdNum=314)与[英文 155 GPS](https://skyroveroptics.com/products/155mm-f-8-gps-telescope)参数图均列 1240。|当前两份规格不能确定第 93 页 2021 年实物的附件清单。减焦镜的像圈不移给原焦。|
+|101.7|155 GPS原焦|1240|[中文 314](http://www.sky-rover.com/showproject.asp?ProdNum=314)与[英文 155 GPS](https://skyroveroptics.com/products/155mm-f-8-gps-telescope)参数图均列 1240。|当前两份规格不能确定第 93 页 2021 年实物的附件清单。减焦镜的像圈不移给原焦。[厂页 NGC 281 样片也另核](../../research/cases/GPS-155.md)。|
 |101.8|180 APO PRO原焦|1260|[厂方公告](https://skyroveroptics.com/blogs/blog/coming-soon-sky-rover-180apo-pro-astronomical-telescope)列 180、目视 f/7，故原焦按 180 × 7 算。摄影 f/5.6 涉及专用 0.8 倍附件。|图 95 的 27.5 像高用在减焦组合。原焦一行不凭这张图写 55。|
 
 ### 上表怎样影响第 93、95、103、105 页

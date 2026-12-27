@@ -103,11 +103,16 @@ def catalog(files, data):
     ids = {r["HIP对应"] for r in data if r["HIP对应"]}
     hip = hipparcos(files["hip"], ids | {"26241"}, 2014.)
     require(abs(tangent(*hip["26241"], FIELDS["m42"][0])-CHECK_STAR) < .0001, "check star")
+    return tycho(files, data, BLOCKS, 2014.), hip
+
+
+def tycho(files, data, blocks, epoch):
+    """Read indexed Tycho-2 positions for the selected epoch and table blocks."""
     with gzip.open(files["index"], "rt", encoding="ascii") as src:
         starts = [int(row[:7]) for row in src]
     require(len(starts) == 9538, "Tycho-2 region index")
     points = {}
-    for block in BLOCKS:
+    for block in blocks:
         lines = gzip.decompress(files[block].read_bytes()).decode("ascii").splitlines()
         require(len(lines) == 127000, block)
         if block == "09":
@@ -126,10 +131,10 @@ def catalog(files, data):
                     and r[13] == " " and r[142:148].strip() == row["HIP对应"] and float(r[123:129]) <= 11.5,
                     key)
             a, b = float(r[15:27]), float(r[28:40])
-            years = 14 / 3600000
+            years = (epoch-2000.) / 3600000
             points[key] = (a + float(r[41:48])*years/cos(radians(b)), b + float(r[49:56])*years)
     require(len(points) == len(data), "catalog coverage")
-    return points, hip
+    return points
 
 
 def field(key, data, stars, image):
