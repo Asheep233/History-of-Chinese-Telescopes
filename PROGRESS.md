@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-03 [图 14 的两页和四张照片](review/figures/company-seven.md)均已核到。80ED 与 100ED 商品页共用调焦座照片。重跑 81 处分幅，31 处对到图库，50 处对到网页。[图版核对](review/figures/atlas.md)现有 100 个可核图框。[图源校样](review/figures/credit-proof.md)补四个网页或 PDF 响应，余 15 址直取受限。未改书稿与许可状态。 / Matched both panels of figure 14 and rechecked the full panel set. No publication clearance implied.
+
 2026-12-27 · ED-03 [八处综合判断的出处](review/screening/attribution.md)。买家原帖支持第 33 页点名，撤回只按评测者表述的筛查意见。第 70 页分开写套装、复检和保修分工。核 14 份响应，书稿、候选及编辑决定未动。 / Checked eight interpretive passages. Corrected the Synta buyer attribution and scoped the warranty evidence.
 
 2026-12-27 · ED-01 [独立审读材料](review/decisions/blind.md)。按 S00 重新取 350 条重大及 32 条分层样本，合为 181 段。另抽查 33 章暂列排除的 55 处，只提供原页入口。两份离线表分别存草稿和锁定稿，管理对照另存。未派发或代签。 / Prepared two separate offline review forms and a coordinator key. No formal decisions recorded.

@@ -1,18 +1,39 @@
-# 图 14　谁把 80ED 文件名和 100ED 页放在了一起
+# 图 14　100ED 页为什么会出现 80ED 的文件名？
 
-[二稿第 15 页](../../originals/draft-2.pdf#page=15) · [旧图 16](../../originals/images/F-0242ae0c5ba3.jpg) · [分幅索引](panels.csv) · [独立复核输入 VIS-067](../independent/visual-input.csv)
+[二稿第 15 页](../../originals/draft-2.pdf#page=15) · [旧图 16](../../originals/images/F-0242ae0c5ba3.jpg) · [分幅索引](panels.csv#L10) · [原独立复核输入 VIS-067](../independent/visual-input.csv#L68) · [留图备选](retained.csv#L12)
 
-**B2-P015-L005　建议删去“只能证明网页沿用了图”。** 两个网页都给出了图注和标示字节数。还能查到一则明确并列两条链接的论坛发言。不过，现有材料仍不足以把右幅的像素对应到具体一份单图，更不能由图说推断两款调焦座通用。
+**两页确实共用调焦座配图。** 2026-12-27 复取到 [100ED 商品页 E/19](https://www.company7.com/orion/telescopes/orion100EDf9.html)和 [80ED 商品页](https://www.company7.com/orion/telescopes/orion80EDf7.5.html)的 HTML。右侧近照的小图 `src` 和外层放大图 `href` 在两页分别相同。两幅现均可逐件对图，原先只读到 100ED 图说的记录由这次结果补足。文件名本身无法证明哪个网页先使用照片，两款实物零件是否相同、能否互换仍无从判定。
 
-## 三种不同的记录
+若两幅都获准保留，B2-P015-L005 可试读为“图 14　Company Seven 的 Orion 100ED 镜筒。右为该站 80ED 和 100ED 商品页共用的调焦座配图。” 正文 B2-P015-L006 的焦距和出瞳可另行复算。照片取用、裁切和授权尚待核定。
 
-|记录|这次实际读到的内容|限度|
-|---|---|---|
-|E/19 · [Company Seven 100ED 页](https://www.company7.com/orion/telescopes/orion100EDf9.html)|整镜图 61,288 和 99,351 字节，调焦座图 52,574 和 88,227 字节。后者配文写 Orion ED。|据页面可读文字，未核到该页两个原始图片标签。网页所标大小并非二稿分幅的字节数。|
-|[Company Seven 80ED 页](https://www.company7.com/orion/telescopes/orion80EDf7.5.html)|调焦座小图 `Orion80EDFocuser300300.jpg`，标签宽高 300 × 300。外层链接为 `Orion80EDFocuser500476.jpg`，标签宽高 500 × 476。配文也标 52,574 和 88,227 字节。|本次保留的 HTML 响应摘要为 `95e0ae960877cc3f4b35126bba9afa1c68d215af0110df00b2acbea5f918db8b`。标签尺寸和大图原始像素尺寸分开记。|
-|[Cloudy Nights 839507](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/) · 2022-09-03 第 18、20、22 帖|在第 18 帖，Jon Isaacs 将上面的 500476 链接作为 100ED 调焦座照片，另列 E/19。第 20 帖引用两条地址，回帖人重新考虑早年的记忆。第 22 帖还提出过换件猜想。|可检索到的帖子正文。第 20 帖的转引与第 18 帖只算一条线索。原帖讨论一支二手镜，还不能把网页照片、他人回忆及买到手的实物当成同一件。|
+## 两对链接和四个文件
 
-二稿图 14 左边是长镜筒，右边是方形的调焦座近照。方形构图与 80ED 页小图的显示比例相容，但裁切、重新缩放和压缩均可能改变画面。不能因第 18 帖指向大图，就认定编辑取自大图。
+二稿嵌图与旧图 16 逐字节一致，1392 × 355。旧图已经拼排并重新编码。下表以左侧矩形 `0 100 692 255`、右侧矩形 `869 0 1224 355` 比较，右、下边界不含。前两行来自 100ED 页，后两行在两个商品页同时出现。尺寸来自解码，字节数按实际文件计。
+
+| 分幅与网页文件 | 像素 | 字节 | 灰度相关 | RGB 每通道平均绝对差 |
+|---|---:|---:|---:|---:|
+| 左 · [小图](https://www.company7.com/orion/graphics/Orion100edota650146.jpg) | 650 × 146 | 61,288 | 0.99951 | 2.122 |
+| 左 · [放大图](https://www.company7.com/orion/graphics/Orion100edota828187.jpg) | 828 × 187 | 99,351 | 0.99948 | 2.418 |
+| 右 · [小图](https://www.company7.com/orion/graphics/Orion80EDFocuser300300.jpg) | 300 × 300 | 52,574 | 0.99923 | 3.531 |
+| 右 · [放大图，直接缩放](https://www.company7.com/orion/graphics/Orion80EDFocuser500476.jpg) | 500 × 476 | 88,227 | 0.83442 | 30.295 |
+| 右 · 同一放大图，上方补 24 行白边后再缩放 | 500 × 500 | 同上 | 0.99924 | 5.825 |
+
+- **左幅。** 两图的像素差都很小，分幅表用与网页内嵌图一致的小图作对照。源代码的 `img` 标签中另有 `56,374 Bytes` 字样，带英寸符号的描述里引号不成对。可见图说写 61,288，后者与实得小图相符。不能将标签中的另一数字当成第五份取图证据。
+- **右幅。** 直接把长方形放大图拉成正方形会使上轮、侧螺丝和锁紧旋钮错位。保持原比例，先把差的 24 行分配到上下两边。枚举 25 种整行位置，以网页小图作参照，全放在上方时相关最高，达到 0.99997，每通道平均差 1.884。再将这一方形构图与二稿分幅比较，得到末行。计算只用于辨认画面，未改原图。不能据此断言制图者下载了哪一个尺寸。
+- **旁证。** [Cloudy Nights 第 839507 串](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/)可检索正文中，2022 年 9 月 3 日第 18 帖的 Jon Isaacs 并列右侧放大图和 100ED 页。第 20 帖引用上述地址，不重复计证。第 22 帖另提换件猜想。二手镜经历和网页配图另记。
+
+## 复核办法
+
+在仓库根目录用 Pillow 运行 `python -B tools/check_panels.py --company DIR`。把两份 HTML 原响应分别按下表保存，四份 JPEG 原样命名。程序检查摘要、原链接、尺寸，在内存中复算表内的两种差异和白边位置。[通用分幅方法](panels.md)另列。这里只公布核对记录。
+
+| 本地核对名 | SHA-256 |
+|---|---|
+| p100.html | `d8983411293cd54edc79d1269aac55848e99fb6ab683849c5e0c2d2fc17ccdc8` |
+| p80.html | `95e0ae960877cc3f4b35126bba9afa1c68d215af0110df00b2acbea5f918db8b` |
+| 14-1.img | `c2886b2c7c14544049716ebe662da4b052b419bd3d08ca4957a1aac11bde54a4` |
+| 14-1-large.img | `b70a2896ba9a3b0dc9677150928cafab8bda24329c2037089749068e062fd03c` |
+| 14-2.img | `67a031da2c3e28f4a4ca65518d6f6887338c425eba2b3527a66390b8f658d17e` |
+| 14-2-large.img | `24c08abaa32f0a247643c051fc2c62275be11c7a8e08f2886ec914b6d6f4f64b` |
 
 ## 公开存档的边界
 
@@ -25,4 +46,6 @@
 |[小图地址](https://archive.org/wayback/available?url=www.company7.com%2Forion%2Fgraphics%2FOrion80EDFocuser300300.jpg&timestamp=20100101)|2010-09-24 17:10:46|[小图](https://web.archive.org/web/20100924171046/http://company7.com/orion/graphics/Orion80EDFocuser300300.jpg)|
 |[大图地址](https://archive.org/wayback/available?url=www.company7.com%2Forion%2Fgraphics%2FOrion80EDFocuser500476.jpg&timestamp=20100101)|2010-12-29 02:59:25|[大图](https://web.archive.org/web/20101229025925/http://company7.com/orion/graphics/Orion80EDFocuser500476.jpg)|
 
-后续先取 100ED 商品页对应日期的 HTML，分开记录左幅、右幅的 `src` 和放大图 `href`。再按实得单图的摘要、构图和灰度读数核[旧图 16](../../originals/images/F-0242ae0c5ba3.jpg)。两幅暂留“未对图”。正文第 15 页第 6 段的口径、焦距和出瞳可独立复算，不依赖照片。
+现行网页和四张 JPEG 的比对不能证明 2010 年的网页已使用同一版本。如需追溯首次使用，仍须查同一时期的存档正文与原图。
+
+**English** · Both current catalog pages link to the same two focuser images. For each panel of figure 14 we checked both the inline JPEG and the linked enlargement. A 24-pixel white top margin explains the difference in framing. Exact file choice, part interchangeability and publication permission remain open.

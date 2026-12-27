@@ -45,8 +45,8 @@ def addresses(lookup, folder):
     locations = {row["网址"]: int(n) for n, row in lookup.items()}
     require(len(locations) == 85 and list(lookup) == list(map(str, range(1, 86))), "sources")
     require(Counter(row["直接访问"] for row in lookup.values()) ==
-            Counter(HTML=54, PDF=12, TLS=5, **{"403": 13, "406": 1}), "retrieval summary")
-    require(sum(bool(r["归档原件"]) for r in lookup.values()) == 11, "originals")
+            Counter(HTML=57, PDF=13, TLS=5, **{"403": 10}), "retrieval summary")
+    require(sum(bool(r["归档原件"]) for r in lookup.values()) == 12, "originals")
     for n, row in lookup.items():
         uri, key, kind = row["网址"], row["书目或另查键"], row["直接访问"]
         parsed = urlsplit(uri)

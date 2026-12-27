@@ -66,7 +66,7 @@ def captions(uses, pieces, original, active):
     require(all(len(v) <= 2 for v in grouped.values()), "extra options")
     for f, fragments in {
             "10": ("调焦轮", "轴", "支架"), "13": ("Canon D60", "Joe Bruessow", "ST-8"),
-            "14": ("文件大小相同",), "16": ("M1", "75 秒", "M42", "0.85", "45 秒"),
+            "14": ("80ED", "100ED", "共用的调焦座配图"), "16": ("M1", "75 秒", "M42", "0.85", "45 秒"),
             "27": ("Sidara", "ED102 CF"), "29": ("TV-76",), "45": ("Equinox 120ED",),
             "69": ("FC-100DZ", "130/1200"), "70": ("115/805", "130/1200"),
             "75": ("预告", "低于 3,000"), "93": ("印刷页 2、3",),

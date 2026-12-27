@@ -228,7 +228,7 @@ const pdf=p=>data.pdf+'#page='+p;
 const changed=r=>refs[r.loc].original!==refs[r.loc].reading;
 const flags={
   all:['全部图版',()=>true],
-  gaps:['分幅未对图',r=>r.parts.some(p=>p.pending)],
+  boxes:['可核分幅位置',r=>r.parts.some(p=>p.box.length)],
   fix:['图源链接待修',r=>!['单址','另核封面'].includes(r.status)],
   written:['另核书面许可',r=>!!r.warning],
   charts:['图内读数',r=>!!r.chart.range],

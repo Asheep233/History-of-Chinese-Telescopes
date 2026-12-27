@@ -213,7 +213,7 @@ def validate(data):
                 boxes += 1
             if p["pending"]:
                 pending.append(p["ref"].split()[0])
-    require(boxes == 98 and pending == ["14-1", "14-2"], (boxes, pending))
+    require(boxes == 100 and not pending, (boxes, pending))
     require(rows[102]["parts"][1]["links"][0][1] == bibliography()["P/RC71"] and
             rows[102]["parts"][1]["box"] == [700, 38, 1392, 400], "RedCat 71")
     require(rows[0]["img"] == rows[7]["img"] and rows[0]["loc"] != rows[7]["loc"], "cover")
@@ -249,7 +249,7 @@ def main():
             with dest.open("x", encoding="utf8", newline="\n") as stream:
                 stream.write(html)
             require(dest.read_text(encoding="utf8") == html, dest)
-    print("PASS 110 plates, 135 parts, 98 frames, 430 locations, 162 linked to the reader. No writeback.")
+    print("PASS 110 plates, 135 parts, 100 frames, 430 locations, 162 linked to the reader. No writeback.")
 
 
 if __name__ == "__main__":

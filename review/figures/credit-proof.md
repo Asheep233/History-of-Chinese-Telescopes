@@ -14,11 +14,11 @@
 
 ## 本轮可查到哪里
 
-2026-12-27 对原表整理出的 81 个不同网址逐个请求。51 个返回网页，12 个返回 PDF，12 个返回 403，1 个返回 406，5 个遇到 TLS 错误。另列的 4 个地址为两篇查证材料和两款英文参数页，其中 RedCat 71 与两款参数页可读，同号报告讨论返回 403。**共 85 址，66 个保存了本次响应的摘要，19 个直取受限。** 再计同一 PDF 内的不同页，校样共 98 个不同跳转目标。27 个带星号的链接分布在 19 处用图。
+2026-12-27 对原表整理出的 81 个不同网址逐个请求。计入复取成功的四项后，54 个返回网页，13 个返回 PDF，9 个返回 403，5 个遇到 TLS 错误。另列的 4 个地址为两篇查证材料和两款英文参数页，其中 RedCat 71 与两款参数页可读，同号报告讨论返回 403。**共 85 址，70 个保存了本次响应的摘要，15 个直取受限。** 再计同一 PDF 内的不同页，校样共 98 个不同跳转目标。21 个带星号的链接分布在 15 处用图。
 
-1. 12 份 PDF 中 11 份与[仓内原件](../../inventory/originals.csv)逐字节相同。另 1 份是 [OHARA 2025 合集第 39 页](https://oharacorp.com/wp-content/uploads/2025/04/all-detailed-data-20250418.pdf#page=39)所在文件，151 页。摘要按整个响应记。URL 中的页码不改变摘要。
+1. 13 份 PDF 中 12 份与[仓内原件](../../inventory/originals.csv)逐字节相同。另 1 份是 [OHARA 2025 合集第 39 页](https://oharacorp.com/wp-content/uploads/2025/04/all-detailed-data-20250418.pdf#page=39)所在文件，151 页。摘要按整个响应记。URL 中的页码不改变摘要。
 2. 顺序 53 的终址只把 `%3A%3A` 写成两个冒号。产品网站的 HTML 可能因会话、语言和更新变化。HTML 摘要相同或不同都不代替[图片版本核对](versions.md)。
-3. 直取受限只描述本次请求。例如 [会刊](https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf)可另查 T07-C015，[托兰斯报道](https://skyandtelescope.org/astronomy-news/celestron-sold-again/)可读公开收录内容。[Company Seven](company-seven.md) 仍缺两张单图的对应。天虎五个旧网址保留原协议，先前 HTTP 读数另见[四款短管](short-tubes.csv)和[115 毫米档案](../../research/cases/H02-115.md)。
+3. 初次直取受限的四项在同日复取成功。顺序 1 的[会刊](https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf)与 T07-C015 相同，8 的 [100ED 页](company-seven.md)已核两组图址，17 的[锐星企业页](https://gb.sharpstar-optics.com/about.html)可查公司自述。59 的[托兰斯报道](https://skyandtelescope.org/astronomy-news/celestron-sold-again/)整页在 `fw_attachment_1719312` 下署摄影 Rick Fienberg，放大图地址与 T07-F0087 一致。页面可读不代表使用获准。天虎五个旧网址保留原协议，先前 HTTP 读数另见[四款短管](short-tubes.csv)和[115 毫米档案](../../research/cases/H02-115.md)。
 
 ## 离线复查与校样
 
@@ -29,7 +29,7 @@ python -B -X utf8 tools/check_credit_targets.py --captures ../captures
 python -B -X utf8 tools/check_credit_targets.py --proof ../credit-proof.pdf --font /path/to/NotoSansSC-VF.ttf
 ```
 
-第一条只用标准库。第二条需 PyMuPDF。按二稿各页内容流中的绘制指令找资源名、图框与图片摘要，独立按署名定位找链接区域，避免将共享资源字典当作逐页用图清单。该方法针对已核定的这份二稿。第三条可选，需保存的 66 个响应，依一开始的顺序号用两位数文件名，如 `02.pdf`、`03.html`。空号不补。程序不会联网。
+第一条只用标准库。第二条需 PyMuPDF。按二稿各页内容流中的绘制指令找资源名、图框与图片摘要，独立按署名定位找链接区域，避免将共享资源字典当作逐页用图清单。该方法针对已核定的这份二稿。第三条可选，需保存的 70 个响应，依一开始的顺序号用两位数文件名，如 `02.pdf`、`03.html`。空号不补。程序不会联网。
 
 最后一条需 ReportLab、fontTools、PyMuPDF 和本地可嵌入的 Noto Sans SC 可变 TTF。在仓库外新建一份[不带原图的审读校样](../../tools/credit_proof.py)。本次实测 9 页，逐页回读标题、来源、备注、书签和跳转顺序。校样的图题为查阅简记，署名据台账，未据此认定权属。使用目的、撤留、图注和实际写回仍待处理。未改书稿。
 

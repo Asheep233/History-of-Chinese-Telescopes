@@ -9,13 +9,12 @@ from html.parser import HTMLParser
 from io import BytesIO
 from pathlib import Path
 import re
-from urllib.parse import urlsplit
+from urllib.parse import urljoin, urlsplit
 
 from check_components import F, INDEX, correlation, down, local
 from check_supplement import ROOT, SCREEN, read, require, table
 
 PHOTOS = ROOT / "research/images/F-e58566967f92.csv"
-UNMATCHED = {"14-1", "14-2"}
 TRIPLES = {"04", "09", "15", "23", "33", "38", "39", "73", "77", "92", "101"}
 OTHER_DOCS = {"01", "02", "07", "08", "10", "11", "12", "13", "81", "93", "97"}
 # Alternate file, grayscale correlation and RGB mean absolute error in the SAME crop.
@@ -32,6 +31,71 @@ RC_PHOTO = "https://astrobackyard.com/wp-content/uploads/2021/11/cat71-review.jp
 
 
 SID_PHOTO = "https://explorescientific.com/cdn/shop/files/sidara-lineup-river.jpg?v=1791841405&width=1000"
+
+
+def check_company(folder, rows, plates):
+    """Match both src and enclosing href before comparing alternate framings."""
+    from PIL import ImageOps
+
+    class Pairs(HTMLParser):
+        def __init__(self, page):
+            super().__init__()
+            self.page, self.link, self.tags = page, None, set()
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == "a" and "href" in a:
+                self.link = (urljoin(self.page, a["href"]), a.get("width"), a.get("height"))
+            elif tag == "img" and self.link:
+                self.tags.add((urljoin(self.page, a.get("src", "")), a.get("width"),
+                               a.get("height"), *self.link))
+
+        def handle_endtag(self, tag):
+            if tag == "a":
+                self.link = None
+
+    page = bibliography()["E/19"]
+    small = [rows["14-1"], rows["14-2"]]
+    names = ("Orion100edota828187.jpg", "Orion80EDFocuser500476.jpg")
+    enlarged = [urljoin(r["原图址"], n) for r, n in zip(small, names, strict=True)]
+    left = (small[0]["原图址"], "650", "146", enlarged[0], "828", "187")
+    right = (small[1]["原图址"], "300", "300", enlarged[1], "500", "476")
+    for name, addr, digest in (
+            ("p100", page, "d8983411293cd54edc79d1269aac55848e99fb6ab683849c5e0c2d2fc17ccdc8"),
+            ("p80", urljoin(page, "orion80EDf7.5.html"),
+             "95e0ae960877cc3f4b35126bba9afa1c68d215af0110df00b2acbea5f918db8b")):
+        raw = (folder / (name + ".html")).read_bytes()
+        require(sha256(raw).hexdigest() == digest, name)
+        parser = Pairs(addr)
+        parser.feed(raw.decode("latin1"))
+        parser.close()
+        require(right in parser.tags and (left in parser.tags) == (name == "p100"), name)
+
+    master = image(local(table(INDEX, "file_id"), plates["14"]["文件编号"]))
+    for i, (r, big_hash, sizes, direct) in enumerate((
+            (small[0], "b70a2896ba9a3b0dc9677150928cafab8bda24329c2037089749068e062fd03c",
+             (61288, 99351), (0.99948, 2.418)),
+            (small[1], "24c08abaa32f0a247643c051fc2c62275be11c7a8e08f2886ec914b6d6f4f64b",
+             (52574, 88227), (0.83442, 30.295)))):
+        key = r["分幅号"]
+        raw, large = [(folder / (key + suffix)).read_bytes() for suffix in (".img", "-large.img")]
+        require((len(raw), len(large)) == sizes and sha256(raw).hexdigest() == r["对照件SHA256"]
+                and sha256(large).hexdigest() == big_hash, key)
+        thumb, full = image(raw), image(large)
+        require((thumb.size, full.size) == (((650, 146), (828, 187)), ((300, 300), (500, 476)))[i], key)
+        part = master.crop(tuple(map(int, r["左上右下px"].split())))
+        compare(part, thumb, float(r["灰度相关"]), float(r["通道平均绝对差"]), key)
+        compare(part, full, *direct, "unmodified large file")
+        if i == 1:
+            # Match the width without stretching. Test every whole-pixel vertical offset.
+            scores = []
+            for top in range(25):
+                square = ImageOps.expand(full, (0, top, 0, 24-top), fill="white")
+                scores.append(correlation(down(thumb), down(square)))
+            require(scores.index(max(scores)) == 24, "square composition")
+            compare(thumb, square, 0.99997, 1.884, "padded large vs small")
+            compare(part, square, 0.99924, 5.825, "padded large vs draft")
+    print("Verified Company Seven HTML pairs, 4 JPEGs and 25 square alignments.")
 
 
 def check_menu(path):
@@ -121,9 +185,8 @@ def records():
                 for i, side in enumerate("左中右" if f in TRIPLES else "左右", 1)
                 if (i != 1 or f not in {"36", "89"})}
     require(len(figures) == 36 and list(rows) == list(expected) and len(rows) == 81, "panel order")
-    require(Counter(r["比对"] for r in rows.values()) == {"T07": 31, "网页": 48, "未对图": 2}, "split")
-    require(len({r["来源键"] for r in rows.values()}) == 32 and
-            {k for k, r in rows.items() if r["比对"] == "未对图"} == UNMATCHED, "gaps")
+    require(Counter(r["比对"] for r in rows.values()) == {"T07": 31, "网页": 50}, "split")
+    require(len({r["来源键"] for r in rows.values()}) == 32, "sources")
     seen = set()
     for key, r in rows.items():
         f, side = expected[key]
@@ -146,10 +209,6 @@ def records():
             require(r["原图址"] == SID_PHOTO and r["对照件SHA256"] ==
                     "259daa07ab9e51c94ab527a64568071f9a827b292e926f3c8bc76aedd3d33928" and
                     r["左上右下px"] == "68 0 624 370" and "Sidara" in u["核对要点"], key)
-        if key in UNMATCHED:
-            require(not any(r[k] for k in ("另件号", "原图址", "对照件SHA256", "对照宽高",
-                                            "左上右下px", "灰度相关", "通道平均绝对差", "核对日")), key)
-            continue
         locator = urlsplit(r["原图址"])
         require(locator.scheme == "https" and locator.hostname and not locator.username and
                 not locator.password and r["核对日"] == "2026-12-27", key)
@@ -235,7 +294,7 @@ def verify(rows, plates, photos, folder, controls=False):
 
     checked = 0
     for key, r in rows.items():
-        if key in UNMATCHED or (r["比对"] == "网页" and not folder):
+        if r["比对"] == "网页" and not folder:
             continue
         master = image(local(index, plates[r["图号"]]["文件编号"]))
         part = master.crop(tuple(map(int, r["左上右下px"].split())))
@@ -276,14 +335,15 @@ def verify(rows, plates, photos, folder, controls=False):
     resampled = compare(a, b, 0.99572, 8.695, "resize")
     for x, corr, mad in ((0, 0.99430, 10.023), (1, 0.99546, 9.009), (2, 0.99419, 9.932)):
         require(resampled < compare(a, b.crop((x, 0, x + a.width, 680)), corr, mad, x), x)
-    require(checked == (79 if folder else 31), checked)
+    require(checked == (81 if folder else 31), checked)
     print(f"Compared {checked} panels, 7 alternatives and 2 Equinox versions.")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pixels", action="store_true", help="compare archive files with Pillow")
-    parser.add_argument("--external", type=Path, help="also check 49 local responses with Pillow")
+    parser.add_argument("--external", type=Path, help="also check 51 local responses with Pillow")
+    parser.add_argument("--company", type=Path, help="two Company Seven HTML files and four JPEGs")
     parser.add_argument("--article", type=Path, help="check the local RedCat 71 article snapshot")
     parser.add_argument("--menu", type=Path, help="check the Explore Scientific menu snapshot")
     parser.add_argument("--controls", action="store_true", help="also compare 27-wide.img and 102-og.img")
@@ -295,9 +355,11 @@ def main():
     if args.article:
         check_article(args.article)
     result = records()
+    if args.company:
+        check_company(args.company, *result[:2])
     if args.pixels or args.external:
         verify(*result, args.external, args.controls)
-    print("PASS 36 figures, 81 panel entries, 32 source keys. Two panels unresolved.")
+    print("PASS 36 figures, 81 panel entries with comparison images, 32 source keys.")
 
 
 if __name__ == "__main__":
