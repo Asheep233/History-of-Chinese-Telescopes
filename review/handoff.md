@@ -20,6 +20,8 @@
 
 - [已有的审阅](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10#pullrequestreview-6515393094)关联 fd90aa7。后续提交须另核。
 - [98fe5a0](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/98fe5a0d4c173a40bd789698ddfa96252cdf93ee)在干净检出中通过 51 项离线检查。[该版线上工作流](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52012982355)在 12 月 26 日 UTC 查询时为 `action_required`。请按 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 当前头提交重查，版本不同不可沿用。
+- 2026-12-27 UTC 又查到 [aad6aa4](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/aad6aa41c516bab9ccd381614024447b5607d4bc) 的[线上运行](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52015058710)为 `action_required`，查询时没有启动作业。[外部分支工作流的批准说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks)供有权限的维护者核对。已获审阅、可干净试合、已运行检查要分别记录。
+- 同次从主库 `refs/pull/10/merge` 取到临时试合 `238de97bb9ae525da9d766f0fdc6454a94dcff85`，父提交按顺序为 `9ac9327b38ebd555bbc14b1bf4a7a2203637b105` 与 `aad6aa41c516bab9ccd381614024447b5607d4bc`。试合与后一提交的树均为 `a0129cfc6ac360e06afd0e5419d1833f49b7f913`，干净检出下通过当时 52 项离线检查。该引用会滚动，以上仅记录这对版本。若旧试合对象已回收，仍可用 `git rev-parse 'aad6aa4^{tree}'` 对照内容。最终验收另记实际头提交、主线版本及线上结果。
 - 交接版另增[总表检查](../tools/check_handoff.py)。在含主线历史的检出中运行 `python -B tools/check_handoff.py --base`，核编号、保留勾选、增量与条目文字。BASE-01 已将去重待合并更新为 #12 合入。下载包可省略 `--base`，核表内 332 个本地目标及其标题或行范围。11 个外部链接仅统计引用，不联网判断可访问性。
 - 全套离线检查用 `python -B tools/check_roadmap.py`。按问题追证据可先读[第 139 页示例](README.md)。离线检查不验证在线权限、专业结论或编辑许可。
 

@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · PR-10 登记 [GitHub 试合快照](review/handoff.md)的两份父提交、文件树和 52 项离线复测。该次线上工作流仍待维护者处理，验收版本未定。 / Recorded the tested merge tree and its parents separately from workflow approval.
+
 2026-12-27 · BASE-06 补算[片间距、相对离焦和镜座接触](review/calculations/cross-focus.md)，核两条文献题录与 205 个 D 命题的关联，另读五份原件。S-C 与专业审定仍待落实。 / Checked optical spacing, first contact and source limits. Review remains open.
 
 2026-12-27 · [第 41 至 42 页的过渡](review/decisions/priority.md)对照图 31、32 四种保留组合，区分书页指代和外部资料页。接句仅供复排时考虑，ED-04 仍待写回。 / Checked the transition on pages 41–42 against four figure selections. The optional question has not been applied.
