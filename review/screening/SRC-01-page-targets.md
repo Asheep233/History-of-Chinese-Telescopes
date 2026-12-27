@@ -4,17 +4,24 @@
 
 2026-12-27 UTC，Asheep233，Codex / GPT-6 辅助，未评级整理。基线 `137b1bdda982c47486eebcd4bb1ad69d519bfcb5`，待独立复核和总编裁定。
 
-附录 10 的 592 条书目中有 23 条指定 `#page=`。[#43](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/43) 已核带 T07 文献键的 5 条。余下 18 条的 **PDF 注释均与来源表原址一致**。143.30 和 159.29 同址，合计 17 个地址。6 个读到 PDF 图文，6 个读到网页提取文字，1 个仅见页数，4 个原址未读到正文。另有两项可用库内已登记的对读网址查页，见下文。
+附录 10 的 592 条书目中有 23 条指定 `#page=`。[#43](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/43) 已核带 T07 文献键的 5 条。余下 18 条的 **PDF 注释均与来源表原址一致**。143.30 和 159.29 同址，合计 17 个地址。首轮 6 个读到 PDF 图文，6 个读到网页提取文字，1 个仅见页数，4 个原址未读到正文。另有两项可用库内已登记的对读网址查页，见下文。
 
 ## 先核三处
 
 | 二稿书目 | 原跳页及查到的内容 | 建议 |
 |---|---|---|
-| 146.17 · T05-S009 | [博物馆战后史](https://www.telescope-museum.com/wp-content/uploads/2017/02/8a4b2f58c56a0101e787fcd887d86414.pdf#page=18)跳到 18。来源表第 1075 行指定「昭和 40 年代以后」第 2 项，网页文字层把该项列在物理页 **21**。 | 请并看原件第 18、21 页，查昭和 61 年、哈雷彗星热退潮与日元升值。若图面相符，再把此项定位补到 21。保留 20.7、119.18 的行业背景与 S037 的分工，不下单厂结论。 |
+| 146.17 · T05-S009 | [博物馆战后史](https://www.telescope-museum.com/wp-content/uploads/2017/02/8a4b2f58c56a0101e787fcd887d86414.pdf#page=18)跳到 18。来源表第 1075 行指定「昭和 40 年代以后」第 2 项，网页文字层把该项列在物理页 **21**。 | 建议 20.7、119.18（T05-E012）的需求背景改引[物理页 21 下半第 2 项](https://www.telescope-museum.com/wp-content/uploads/2017/02/8a4b2f58c56a0101e787fcd887d86414.pdf#page=21)。此处把 1986 年哈雷彗星热退潮和日元升值并列。20.7 年均汇率另见 [T05-S037](https://fred.stlouisfed.org/data/AEXJPUS)，不下单厂结论。 |
 | 146.26 · T05-S018 | [Miotti 目录](https://www.specola.altervista.org/alterpages/files/CATALOGOMEADE1992VENTENNALE1972_1992LISTINOMIOTTIGIUGNO1992.pdf#page=2)跳到 2。HTTPS 证书验证失败。[Q08](price-sources.csv) 旧核用 HTTP，记第 2 页为简史，含税表头在 **33**，四款 Vixen 价目在 **37**。 | 129.11–14 的报价与 1972 年回顾分开引。比对版本后再加两页，本次未改用 HTTP，未确认两份文件相同。 |
 | 155.22 · A/N61 与 160.19 · D/R61 | [旧商店入口](https://www.schott.com/shop/medias/schott-tie-41-large-optical-glass-blanks-eng.pdf?context=bWFzdGVyfHJvb3R8NDk4MTU2fGFwcGxpY2F0aW9uL3BkZnxoY2MvaDk1Lzg4MTc0MTAxMTM1NjYucGRmfGE2ZmYyNjQyOTAxNTI2ZGJjNGFmZTMyODgzZGYwODllMzc3ZTM2ZGZkOWYzM2RhZjU5M2IxZGMyYzhjNzJhYTI#page=6)从 301 转入错误页并返回 503。来源表第 62 行记 2006 年 9 月版第 6 页。[可读版本](https://media.schott.com/api/public/content/982f584171b541b189c3976f897e005a?v=81f700a1#page=3)末页标 2022 年 12 月，第 3 页右栏及图 4 谈厚度、温差和 N-BK7 快慢退火模拟。 | 79.9 的检测成本可另引下表 tieAZ 第 6 页。80.2 可补新版版次，均匀性检测另见 4，析晶限制另见 10–11。83.2 只引通用机制，不据此估具体厂商工时或良率。 |
 
-物理页从文件第一页数起。网页提取器从零计数，博物馆文件中相关段落标在第 20 号页，换算为 21。原跳页所在区间的文字被合并抽取，未拿到可逐页比对的图面。此处给出候选页，不直接改锚。
+### 博物馆两份 PDF 的复测
+
+物理页从 1 起算。我复读网页提取文字，战后史的第 20 号页（从零计数）确有昭和 61 年和两项背景。第 18 页附近的文字合并提取，无法凭它辨图。2026-12-27 UTC 22:46:29–22:46:44 用 urllib 依次复取两址均遇 TLS-EOF，22:47:17–22:47:25 用 curl 复取战后史也在握手阶段中断。
+
+[独立复核人取得两份 PDF 并核图](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/54#pullrequestreview-6524159760)。以下是复核人报告的文件信息和观察，未填入我的直取栏。
+
+- **146.17 · T05-S009**　26 页，2,719,778 字节，SHA-256 `d392fb28bd3c498a90c85f3b2a2e0888a5d7962e4db00d00646c4f8c524ee078`。物理页 21 下半与上表定位相合。第 18 页为生产额图，图注说明缺天体望远镜专数，改用望远镜统计，1950–1955 年还用望远镜和双筒合计数估算。不能用它表示天文镜出口量。未见单独印页号。
+- **146.16 · T05-S008**　17 页，4,823,406 字节。复核人报告与[存量登记第 2 行](candidate-documents.csv#L2)同摘要。物理页 17 左上为 AE-80，右上为 AE-106、AE-105，下方是多品牌铭牌。保留原跳页。该图不足以确认 Sears 菱形标识的归属。
 
 ## 旧站打不开时，哪两份对读件可用
 
@@ -45,7 +52,7 @@
 | 书目 | 本次观察 | 可沿用的边界 |
 |---|---|---|
 | 146.10 · T05-S002 | [Pedro Ré](https://pedroreastrophotography.com/UNITRON_POLAREX_WELTBLICK_TELESCOPES_20221117_PRE.pdf#page=1)直取 415，标为 PDF，复取响应体为空。网页文字第一页见 Nihon Seiko 与多个品牌。 | 20.4 中涉及藏品 5、6、10 的部分仍须分别回查。开篇还提到四英寸物镜有不同来源。 |
-| 146.16 · T05-S008 | [博物馆演示](https://www.telescope-museum.com/wp-content/uploads/2017/02/6f79020b5c97b33a8bc52d3cb2d8e267.pdf#page=17)文字层末段合并多页，只辨出山本制作所出口镜标题。 | 20.9 的 AE-80 规格与 6×30 沿用 [CAND-P020-L009](candidate-checks.csv) 第 17 页旧核。本轮未辨读铭牌。 |
+| 146.16 · T05-S008 | [博物馆演示](https://www.telescope-museum.com/wp-content/uploads/2017/02/6f79020b5c97b33a8bc52d3cb2d8e267.pdf#page=17)文字层末段合并多页，只辨出山本制作所出口镜标题。 | 20.9 的 AE-80 规格与 6×30 沿用 [CAND-P020-L009](candidate-checks.csv) 第 17 页旧核。版面见上文复测，铭牌未由我另行辨认。 |
 | 146.19 · T05-S011 | [双筒代码](https://manuals.plus/m/c13ec2f5cc85caa9304640b6d9858c1bf468531415010ffdf8d90895ccbe4022.pdf#page=1)直取去掉 .pdf 后为 403。提取文字开头带 HTML 标记，首段区分 JB 成品与 JE 镜体。 | 20.9 可保留首段提示，未验证跳页行为，不能移用于天文镜认厂。 |
 | 146.22 · T05-S014 | [Tasco 收藏资料](https://www.astrotreff.de/index.php?attachment%2F137037-der-ewige-klassiker-pdf%2F=#page=1)握手中断。Q07 旧核位置为第 1 页图 1 下段。 | 129.7–8 应说明所见为收藏者转述。未见其所据百货价表，图 2 本次也未核。 |
 | 146.24 · T05-S016 | [Meade 目录](https://www.microscopemuseum.eu/catalogues/Meade_Instruments_1985_Telescopes.pdf#page=1)的第 1 页提取文字列 226、291、300，下一页可见 PG 字样，部分错码。 | 留作型号入口。不能拿 291 代替 129.9 中另一年份的 289，也不能移用整组价格。 |
@@ -69,4 +76,4 @@ CSV 每行对应一条书目。原表行含表头，关联定位含正文、[附
 
 网页文字和页数可来自缓存，不能证明当前下载成功。部分失败或错误路线不足以断言永久失效或需要登录。后续拿到相同版本的可读原件，或站点变更页数、重定向、关键字段时，再核对应条目。未上传外站文件，引用和转载权另核。
 
-在仓库根目录运行 `python -B -X utf8 tools/check_src01_page_targets.py`，核对范围、来源表、关联定位、旧核记录与请求字段。另核两个对读入口与已记摘要，复算不访问外件。加 `--pdf` 后检查本批二稿书目页的文字、链接矩形、对象号及完整 URI，另核 23、79、80 页的二稿文字。两种模式均离线，不验证外站当前响应或替代人工读图。
+在仓库根目录运行 `python -B -X utf8 tools/check_src01_page_targets.py`，核对范围、来源表、关联定位、旧核记录与请求字段。另核博物馆原跳页与建议页、T05-E012 两个来源键、两个对读入口与已记摘要，复算不访问外件。加 `--pdf` 后检查本批二稿书目页的文字、链接矩形、对象号及完整 URI，另核 20、23、79、80、119 页的二稿文字。两种模式均离线，不验证外站当前响应或替代人工读图。

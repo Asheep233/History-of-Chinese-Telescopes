@@ -181,13 +181,36 @@ def check_alternates(rows, records):
                 records[loc]["原文合行"].endswith("｜" + price), loc)
 
 
+def check_museum(rows, records):
+    """Keep the printed link and the proposed page distinct."""
+    by_key = {r["模块内键"]: r for r in rows}
+    slides, history = by_key["T05-S008"], by_key["T05-S009"]
+    require(slides["跳页"] == "17" and history["跳页"] == "18", "museum draft links")
+    proposal = urldefrag(history["原址"]).url + "#page=21"
+    report = REPORT.with_suffix(".md").read_text(encoding="utf-8-sig")
+    require(any("146.17" in line and history["原址"] in line and
+                "](" + proposal + ")" in line for line in report.splitlines()), "museum proposal")
+    pair = "T05-S009 T05-S037"
+    event = next(r for r in read(ROOT / "research/editorial/F-101426e4f440.csv")
+                 if r["ID"] == "T05-E012")
+    annex = next(r for r in read(OUT.with_name("annex.csv")) if r["索引键"] == event["ID"])
+    require(event["来源键及原件位置"] == annex["对读键"] == pair and
+            event["事件日期"] == "1986" and event["主体"] == "行业", "T05-E012 sources")
+    passage, timeline = history["关联定位"].split("|")
+    require(annex["定位ID"] == timeline and records[timeline]["原文合行"].startswith("1986｜行业｜"),
+            "T05-E012 timeline")
+    require("哈雷彗星热退潮与日元升值" in records[passage]["原文合行"], "20.7 demand")
+    rate = next(r for r in read(SOURCE) if r["模块内键"] == "T05-S037")
+    require("](" + rate["原址"] + ")" in report, "20.7 exchange rates")
+
+
 def check_pdf(rows, records):
     from pdf_layers import groups, open_book, page_links, text_lines
     pages = groups(records)
     links = {}
     with open_book() as book:
         targets = {int(records[r["首定位"]]["PDF页"]) for r in rows}
-        for p in sorted(targets | {23, 79, 80}):
+        for p in sorted(targets | {20, 23, 79, 80, 119}):
             page = book[p - 1]
             text_lines(page, pages[p])
             links.update(page_links(page, pages[p]))
@@ -207,6 +230,7 @@ def main():
     check_observations(rows)
     check_crossrefs(rows)
     check_alternates(rows, records)
+    check_museum(rows, records)
     if args.pdf:
         check_pdf(rows, records)
     print("PASS tieAZ and EPA lookup references, five advertised prices. Original GETs unchanged.")
