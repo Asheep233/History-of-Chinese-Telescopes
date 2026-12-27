@@ -31,6 +31,21 @@
 
 **REV-0023、REV-0088 补证。** 已按[原网址索引](https://archive.org/wayback/available?url=oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf&timestamp=20241101)取回 24-01 的 [S-FPL53 单页](https://web.archive.org/web/20240526100816if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf)。两次快照内容相同。−30 至 +70 ℃ 的栏值 145 支持旧例的 25.5 μm。图 86 的 14.3 则与 25-04 相符。见[图面与五份单页核对方法](../calculations/S01-T.md#ohara)。[逐段意见](second-pass.md)中“尚未取回”记录的是当时的证据状态。此处补的是版本依据，实际镜座性能和编辑取舍仍待审。
 
+<a id="rev-0085"></a>
+## 81.1 · REV-0085　同一天测两支镜，哪一支提到约 20 分钟？
+
+建议沿用 [OBS-006](../screening/science-extra.csv) 的“据收录的2023年12月8日发帖”，删去[二稿第 81 页](../../originals/draft-2.pdf#page=81)把这一天当成测试日的说法。Jeff B 在 [CFF 首楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13117836)说，Paul 带来 CFF 185 f/6.8 **009 号**和 AP 110GTX。[第 20 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13121985)明说同日星测，先 CFF，后 AP。另一篇 [AP 首楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13109388)早在 12 月 4 日就写到 Paul 周六带两支镜来测，点名 AP **013 号**，暂未点名另一支。两帖合读支持测试早于 12 月 8 日。确切日历日仍留空。
+
+|次序|据原作者能确定的时间及对象|
+|---|---|
+|室内上台|[AP 第 2 楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13109501)的约两小时是 AP 上台前的估计，期间还测了另一支镜。CFF 首楼只说退罩后等了一会儿再上台。|
+|CFF 户外星测|CFF 第 20 楼把户外准备的一个多小时与星测的约一小时分开。前一段包括给 AP 做双程自准直及对准 CFF 与人工星。星测初期仍见轻微筒内气流。人与镜筒的照片拍于测试之后。|
+|AP 户外星测|[AP 第 10 楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13111379)也记地下室约 66 °F、室外 52 至 55 °F，退罩在外放了一个多小时。星测约 45 分钟。作者判断测到约 20 分钟时已冷却，所指是 AP 013 号。|
+
+两篇都是同一人的记录。没有 CFF 物镜的连续测温或同一支镜保留遮光罩的对照。[第 26 楼](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/page/2/#findComment-13123059)转引第 20 楼，[第 33 楼](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/page/2/#findComment-13126014)另用 015 号与 009 号比图，均未提供这组对照。若有同镜两种罩位、相近初温及同一判稳标准下的测温和星像记录，再估计退罩的影响。
+
+2026-12-27 核 [CFF185 存档](../../research/cases/forum-versions.csv)及 [D110-02](claims.md) 的 [AP 原页回放](https://web.archive.org/web/20250516143334id_/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/)（195582 字节，SHA-256 `362c89f072367910cb094885f2fbd161dcaca13979c8273404de566388582204`）。楼号与评论号对读，发帖日按 UTC。第 26、33 楼据论坛现页。待独立复核。
+
 ## 81.1 与 82.3　三个样品怎样分开读？
 
 2026-12-27 重核[二稿第 161 页第 11 至 13 行](../../originals/draft-2.pdf#page=161)的三处论坛记录。两篇 SW 主题直取返回 403。已从[三份存档](../../research/cases/forum-versions.csv)复看正文、发言时间和楼序。未据此核齐原始试验数据、完整编辑史或拍摄环境。沿用[试读 OBS-006、007、009](../screening/science-extra.csv)，旧建议及两轮意见仍按原版保存。
