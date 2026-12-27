@@ -39,6 +39,31 @@
 3. **93.8。** [视频简介](https://www.bilibili.com/video/BV16A411M7pn/)可追到出行、同伴评价和 17.1 kg。未据此对完整视频作否定判断。目录列约 100 mm 的可拆管，不能抵作所有双目装置的光程。另查[155 GPS 的中英文参数图和附件](../calculations/field-limits.md)与[双目手册定位](priority.md)。
 4. **95.2。** [设计图原件](../../originals/images/F-01d4fc7665e6.jpg)所用 180 APO PRO 配 0.8 倍附件。由 $22^2+16.5^2=27.5^2$ 可核角点。图中各格的光斑半径另按微米读。无论是否采用这张图，都要连查第 115 页 SC-117，不能套用到原焦。图权状态见[许可清单](../figures/permissions.md)。
 
+## 第 92 至 95 页，怎样用这些证据
+
+**92.10、92.14 与 81.1　先核型号，再核零件。** [中文 316](http://www.sky-rover.com/showproject.asp?ProdNum=316)的 [102 GPS 长图](http://www.sky-rover.com/kindeditor/attached/image/20260626/20260626100696929692.jpg)自顶端约 6740–7470 像素列货号 98637。镜身一项说铝合金，前文说物镜一端有迷你法兰。两处都没指明物镜座用料。反过来，130 GPS 同样写铝合金镜身，中文 315 正文却明确说这款沿用特殊钢制物镜座，调整玻璃校准工艺和固定方法。可据此保留 SC-046 的厂方说法，SC-078 仍须待查。
+
+另对照英国经销商 First Light Optics 的 [102GPS-98637](https://www.firstlightoptics.com/sky-rover-telescopes/sky-rover-102-gps-apo-f7-triplet-refractor-telescope.html) 和 [130GPS-98639](https://www.firstlightoptics.com/sky-rover-telescopes/sky-rover-130-gps-apo-f7-triplet-apo-refractor-telescope.html)。后者正文说 450 mm Losmandy 兼容板，规格表的 Included 又列 Vixen。两页规格表各有 14 行，其中 8 行字面相同，随附件整行也相同。仅凭这些重合，不能判定谁抄错了哪一行，也不能把经销商复述当作又一箱实物。
+
+|按货号对照|收拢后最短长度|镜身连抱箍、板、转接件的标重|
+|---|---|---|
+|98637，中文图与英国表|均约 590 mm|中文图 4.6 + 1.4 = 6 kg，英国表 5.8 kg|
+|98639，中文图与英国表|均约 800 mm|中文图 8.7 + 2.3 = 11 kg，英国表 11 kg|
+
+因此 800 mm 有两处可读依据。英文厂方图的 8000 mm 照录在异文栏。两页标重与包装描述也需分地区查。同号不能保证附件相同。请按批次核发货单上板的品号与实物截面，量板长时另记孔位，勿把提手的接口算进去。
+
+**93.8　先选测量端面。** [MaxBright II 手册第 22–23 页](https://www.baader-planetarium.com/media/mageworx/downloads/attachment/file/1614/EN_MaxBright-II-manual_0324.pdf#page=22)把调焦座收到底的端面到焦点的距离作为起点。若测量时已装天顶镜，改从天顶镜出口量余量，再查直通行，避免扣两次。若从调焦座端面起算，就查第 23 页表 1 的组合行。以下数字均为近似值，单位毫米。
+
+|接法|无光路补偿镜|配 T-2 1.25 倍补偿镜|
+|---|---:|---:|
+|直通，仅接插筒|110|92|
+|2456005，32 mm 棱镜天顶镜|148|131|
+|2456100，反射式天顶镜|153|135|
+
+举例，若从未装天顶镜的调焦座端面量得 160 mm，按手册建议的 5 至 10 mm 取 10 mm 作余量，还可用 150 mm。不加补偿镜，按组合表分别余 2 mm、欠 3 mm。第 7 页单件表的棱镜为 35 mm，简单加到直通的 110 mm 得 145 mm，与组合行的 148 mm 相差 3 mm。原表没有分解这个差值，不能自行归因于某个接头。两种结果都离边界很近，仍需实装。补偿镜还会改变焦点与倍率。本例没有认定崇明岛那支镜子装过这些附件。
+
+**95.2　用一个反例读 27.5 mm。** 假定 44 × 33 mm 感光面与光轴垂直，中心沿长边偏移 0.5 mm，则远侧两角像高为 $\sqrt{22.5^2+16.5^2}\approx27.902$ mm，近侧两角为 $\sqrt{21.5^2+16.5^2}\approx27.102$ mm。对角线仍是 55 mm，角点却分居最大标示像高两侧。偏移只用于检验推论，未测量样机偏心。SC-085 建议在换算前补“若画幅中心落在光轴上且像面无倾斜”，撤图时 ALT-040 后也适用。不要把超出最后一个采样点写成已经测到暗角。
+
 ## 复验
 
 ```sh
@@ -48,4 +73,14 @@ python -B tools/check_changes.py --packet p1
 
 第一行核问题号、交接关系、表中历史判断和算例。积分另用 16,384 个等面积中点求和。第二行输出不带判断的二稿片段，供另行独立复核。未评级，无已知厂商利益关系。以上程序不替人读来源或授予许可。
 
-**English summary** · Eight priority issues refer to six passages. The options preserve the independent objections, separate the two repeated handoffs, and test the distinction between a visual description and a measured intensity. Source conflicts and all final decisions stay open.
+另可加 `--gps-dir DIR` 比较同版两张长图的文件摘要和英国站两张规格表。加 `--maxbright FILE` 用 PyMuPDF 核手册第 23 页表 1 的行列。2026-12-27 读本如下。整页 HTML 随库存等信息变化，摘要不一致时须重新核表。两幅长图按图面人工读数。来源见上文，原件自行留在库外。
+
+|本地文件名|字节数|SHA-256|
+|---|---:|---|
+|GPS102I0.jpg|3051780|`7314a2499d699d66620dcdcc5c2f54176e6005adb1946e98e8a2a1728ca7fe4d`|
+|GPS130I0.jpg|3583976|`5aaabd0c128bcdf4e128ef52384e180da896042acdb36f159e95ff1e9b38a5c5`|
+|flo102.html|81462|`52edb65d620f2e621b5c3ae893a40cd4a3e39bdcdf0c9eb955a6986004fb76e1`|
+|flo130.html|83901|`0ba5ef6ec626622db32d99867c8dcdac4cfa46d2cd38158a6269c9638e1d3c3c`|
+|EN_MaxBright-II-manual_0324.pdf|2131873|`795a61470f8d12b9b4759de9d631dcd6e69f42335d991392eaff8ec51097ef94`|
+
+**English summary** · Eight priority issues refer to six passages. The options preserve the independent objections, separate the two repeated handoffs, and test the distinction between a visual description and a measured intensity. Two retailer tables repeat an accessory description. A worked example distinguishes the available focus travel from the path a particular combination requires. A sensor offset illustrates the centring assumption. Final decisions stay open.

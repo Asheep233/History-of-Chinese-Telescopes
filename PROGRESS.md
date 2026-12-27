@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-01 补核[第 92 至 95 页](review/decisions/priority-options.md)。同货号安装板资料互异，双目组合需按测量端面查表，点列图的四角换算须限定居中。未作选片和编辑裁定。 / Checked mounting plate descriptions, binoviewer focus requirements and the sensor centring assumption. Decisions pending.
+
 2026-12-27 · BASE-06 补核[第 81 页两版系数与图 86](review/calculations/S01-T.md#ohara)。两次存档的 24-01 原单页相同，145 和新版 143 各有依据。补列五份单页和图面核法，保留原意见，未审定。 / Two captures confirm the earlier S-FPL53 value. Figure 86 uses the later edition. Review remains open.
 
 2026-12-27 · BASE-06　[81.1 与 82.3](review/decisions/cross-checks.md)核三支样品的楼层记录，修订 OBS-006、007、009，分开像散与彗差、激光落点与全照明场。80.4 联读 81.1，旧表这三处须核新摘要。 / Revised three proposed readings at two locations. The linked reading at 80.4 also changed. Original decisions and manuscript retained.

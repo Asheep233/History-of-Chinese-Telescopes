@@ -1,7 +1,11 @@
-"""Trace the eight P1 records and verify the two star-test counterexamples."""
+"""Trace the eight P1 records and check examples, catalog versions and focus requirements."""
+import argparse
 from cmath import exp as phasor
 from collections import Counter, defaultdict
-from math import exp as decay, isclose, pi, sin
+from hashlib import sha256
+from math import exp as decay, hypot, isclose, pi, sin
+from pathlib import Path
+import re
 
 from check_bibliography import ROOT, read, require
 from check_rehearsal import P1
@@ -91,7 +95,67 @@ def timing():
     require(isclose(27.5**2, 22**2 + 16.5**2), "field radius")
 
 
+def systems(gps, manual):
+    """Optional source matches, restricted to the recorded captures."""
+    notes = (FOLDER/"priority-options.md").read_text("utf-8").splitlines()
+    files = {name: (int(size), digest.strip("`"))
+             for name, size, digest in (s.strip("|").split("|") for s in notes if "|`" in s
+                                        and s.startswith(("|GPS", "|flo", "|EN_MaxBright")))}
+    require(len(files) == 5, "GPS and MaxBright source records")
+
+    def verified(name, path):
+        raw = path.read_bytes()
+        require(files[name] == (len(raw), sha256(raw).hexdigest()), "different version " + name)
+        return raw
+
+    if gps:
+        tables = []
+        for model, sku, length, mass in (("102", "98637", "590", "5.8"), ("130", "98639", "800", "11")):
+            jpg, html = "GPS"+model+"I0.jpg", "flo"+model+".html"
+            verified(jpg, gps/jpg)
+            page = verified(html, gps/html).decode("latin1")
+            require(f'"mpn":"{model}GPS-{sku}"' in page, model)
+            # These two captures use plain two-cell rows for their product specifications.
+            pairs = re.findall(r"<tr><td>([^<]+)</td><td>([^<]+)</td></tr>", page)
+            cells = dict(pairs)
+            require(len(pairs) == len(cells) == 14 and cells["Model"].startswith(model+"GPS") and
+                    cells["Size"] == length+" mm (shortest)" and cells["Weight"].startswith(mass+"kg ") and
+                    "Vixen style dovetail" in cells["Included"], html)
+            if model == "130":
+                require("450mm-long Losmandy-compatible" in page, "98639 plate")
+            tables.append(cells)
+        a, b = tables
+        require(a.keys() == b.keys() and {k for k in a if a[k] != b[k]} ==
+                {"Model", "Aperture", "Focal Length", "Focuser", "Size", "Weight"}, "retailer rows")
+        print("PASS Two GPS images by hash, eight of fourteen retailer rows shared.")
+
+    rows = [s.strip("|").split("|") for s in notes if s.startswith(("|直通", "|2456005", "|2456100"))]
+    require([r[1:] for r in rows] == [["110", "92"], ["148", "131"], ["153", "135"]], "GPC table")
+    require([160-10-int(r[1]) for r in rows[1:]] == [2, -3] and 148-110-35 == 3, "back-focus")
+    require([round(hypot(x, 16.5), 3) for x in (22.5, 21.5)] == [27.902, 27.102], "off-centre")
+    if manual:
+        import pymupdf
+        data = verified("EN_MaxBright-II-manual_0324.pdf", manual)
+        with pymupdf.open(stream=data, filetype="pdf") as doc:
+            words = doc[22].get_text("words")
+
+        def text(x, y):
+            (word,) = [w[4] for w in words if abs(w[0]-x) < 3 and abs(w[1]-y) < 3]
+            return "".join(word.split())
+
+        require(text(214, 131) == "No" and text(237, 140) == "1,25x", "GPC headings")
+        for row, label, x, y in zip(rows, ("Straight-through", "#2456005", "#2456100"),
+                                    (122, 50, 50), (164, 185, 245)):
+            require(text(x, y) == label and [text(213, y), text(242, y)] == row[1:], label)
+        print("PASS MaxBright II manual p. 23, three configurations and two columns.")
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--gps-dir", type=Path, help="verify two catalog images and two retailer pages")
+    parser.add_argument("--maxbright", type=Path, help="verify the optional manual with PyMuPDF")
+    args = parser.parse_args()
+    systems(args.gps_dir, args.maxbright)
     star()
     timing()
     trace()
