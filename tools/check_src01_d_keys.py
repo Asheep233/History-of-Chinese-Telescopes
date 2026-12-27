@@ -58,6 +58,19 @@ def check_sources(rows, refs, records):
         require((r["楼号"], r["回复编号"]) == POSTS.get(line, ("", "")), loc)
 
 
+def check_post_links(rows, text):
+    # Compare the recorded bookmarks only. A matching fragment cannot verify the post.
+    expected = [(no, r["原址"], post) for r in rows[2:4]
+                for no, post in zip(r["楼号"].split("|"), r["回复编号"].split("|"))]
+    links = re.findall(r"\[[^\]\n]*第 (\d+) 楼\]\(([^#)\s]+)#findComment-(\d+)\)", text)
+    require(links == expected and text.count("#findComment-") == len(links), "post links")
+    orion = rows[3]["原件定位"]
+    for no, label, subject in [("7", "星测", "装回 Orion"), ("8", "软件图", "分析对象为 Celestron")]:
+        marker = f"第 {no} 楼〔{label}〕"
+        require(orion.count(marker) == 1 and subject in orion.split(marker)[1].split("。")[0], marker)
+        require(text.count(f"**{label}**　[第 {no} 楼]") == 1, marker)
+
+
 def check_targets(rows, records):
     glass = read(ROOT / "research/science/F-2d7183dea68d.csv")
     old = read(D / "F-c5d1a00c523e.csv")
@@ -65,9 +78,17 @@ def check_targets(rows, records):
                              (1, old, "CaF2"), (4, glass, "CaF2")]:
         require([a["URL"] for a in table if a["牌号"] == name] == [rows[idx]["原址"]], name)
     cases = read(D / "F-8401fe55075b.csv")
-    for r, key in zip(rows[2:4], ("D72-01", "D100-02")):
-        found = [(a["来源ID"], a["URL"]) for a in cases if a["ID"] == key]
-        require(found == [(r["模块内键"].split("/")[1], r["原址"])], key)
+    parallel = read(D / "F-be5bb7abdb0d.csv")
+    require(cases[:2] == parallel[:2], "compare rows 2 and 3 field by field")
+    for i, (key, post) in enumerate([("D72-01", "#1及软件作者当日回复"), ("D100-02", "#1、#3")]):
+        case, r = cases[i], rows[i + 2]
+        require(case["ID"] == key and not case["序列号"] and case["位置"] == post, key)
+        require(case["来源ID"] == r["模块内键"].split("/")[1] and case["URL"] == r["原址"], key)
+        require(all(sum(a["ID"] == key for a in table) == 1 for table in (cases, parallel)), key)
+    band = read(D / "F-40340b5488d4.csv")[1]
+    require(band["口径档mm"] == "90–102" and
+            band["v3核见的选定实物记录ID（非随机、非全库）"] == "D100-02;D102-TSA", "two IDs")
+    check_post_links(rows, REPORT.with_suffix(".md").read_text(encoding="utf-8"))
     old_book = read(ROOT / "research/editorial/F-868cd35d8e9a.csv")
     require([(a["全书号"], a["网址"]) for a in old_book if a["分稿键"] == "D142"]
             == [("113", rows[2]["原址"])], "D142")

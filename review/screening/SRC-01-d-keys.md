@@ -18,11 +18,15 @@
 
 ## 两篇主题应引到哪一楼
 
-[03c 原帖核验](../../research/topics/F-8401fe55075b.csv)第 2、3 行分列 D72-01 和 D100-02。Python 直取两址均为 403，浏览器在原址读到正文。以下日期按网页显示。
+[03c 原帖核验](../../research/topics/F-8401fe55075b.csv)第 2、3 行分列 D72-01 和 D100-02。这两行与[另一份记录](../../research/topics/F-be5bb7abdb0d.csv)第 2、3 行逐字段相同，序列号都为空。两表没有多出一名观察者或一支样镜。[分档汇总](../../research/topics/F-40340b5488d4.csv)第 3 行列 D100-02、D102-TSA 两项，只有前者是这条 Orion 记录。
+
+本次直取两个论坛原址均为 403，以下楼层以整理时的浏览器阅读为据，日期按网页显示。独立复核也遇到 403，尚待复读正文和图片。
 
 - **161.6**　2023-04-06，[dec12252 第 1 楼](https://www.cloudynights.com/forums/topic/870904-getting-my-feet-wet-with-dpac-testing-and-aos-analysis/#findComment-12612494)写的是同一支 AT72EDII 的绿光分析。初估约 0.95，同一焦内图改用考虑环带和边缘的算法后约 0.88。[Maciek_Cz 第 10 楼](https://www.cloudynights.com/forums/topic/870904-getting-my-feet-wet-with-dpac-testing-and-aos-analysis/#findComment-12612974)补的是模拟边宽 2–2.5 mm。该楼标为当日编辑。两次估计只涉及一支镜。[旧全书号 113](../../research/editorial/F-868cd35d8e9a.csv)经 D142 和网址回到这里。
 - **133.9 与 133.10**　[03a 第 30、31 行](../../research/topics/F-4e1f163a48b4.csv)是 4 月 6 日和 4 月 23 日两个目录入口。只给前者补上面的原帖定位。保留[四列原空位](pdf-columns.csv)，不得把估计值分给两行，亦不能据两个日期认定两支实物。
-- **161.7**　2022-09-02，Jeff B [第 1 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12123593)述镜间凝结处理和调焦座校准。[第 3 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12123659)报告 DPAC，末句预告星测。要引星测，建议在 03c 原记的第 1、3 楼之外补[第 7 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12123977)。起初见像散，中途换上 Celestron C100ED 物镜，装回 Orion 后像散时现时消，最后消失。[第 8 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12124010)说明当时软件分析用的是 Celestron 物镜。不能把该楼软件图署给 Orion，也无法单独归因于温度。
+- **161.7**　2022-09-02，Jeff B [第 1 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12123593)述镜间凝结处理和调焦座校准。[第 3 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12123659)报告 DPAC，末句预告星测。03c 虽在方法栏写了星测，位置栏只列上述两楼。
+  - **星测**　[第 7 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12123977)另记换镜经过。起初见像散，中途换上 Celestron C100ED 物镜，装回 Orion 后像散时现时消，最后消失。这次换镜不能多计一支 Orion，也无法仅凭此帖判定热因。
+  - **软件图**　[第 8 楼](https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/#findComment-12124010)说明当时软件分析用的是 Celestron 物镜。不能把该楼软件图署给 Orion。
 
 ## 两次命中的材料页
 
@@ -33,4 +37,4 @@
 
 Python urllib 按五个原 HTTPS 地址依次请求，未附账号，默认验证证书。CSV 只列 200 响应的正文摘要，403 只记直取结果，另列浏览器楼号和回复编号。未新增外站存档、图像或测量值。后续若原件、跳转或楼层变化，需据该次版本重新定位。
 
-在仓库根目录运行 `python -B -X utf8 tools/check_src01_d_keys.py`，核对两组重号、五条来源链、旧全书号、目录字段及请求记录的一致性。加 `--pdf` 后复核二稿第 161 页文字、注释矩形、对象号和 URI。程序离线，不重放网络，不验证原帖图片或光学结论。
+在仓库根目录运行 `python -B -X utf8 tools/check_src01_d_keys.py`，核对两组重号、五条来源链、旧全书号、两表重复行、目录字段、六个楼层链接及请求记录的一致性。加 `--pdf` 后复核二稿第 161 页文字、注释矩形、对象号和 URI。程序离线，不重放网络，不验证原帖图片或光学结论。
