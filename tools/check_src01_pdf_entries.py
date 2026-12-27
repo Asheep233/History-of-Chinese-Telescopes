@@ -15,7 +15,7 @@ FIELDS = ("首定位 模块内键 原表行 PDF对象号 题名 原址 同址组
 OBS = {
     358: ("200", "图文", "21", "12|14", "Q25|Q24", "7.6 9.5 69.9 69.10"),
     446: ("403", "网页文本", "7", "2|3", "", "58.6 96.6"),
-    535: ("404", "未读", "", "", "CAND-P021-L009|T05-E022", "21.9 22.1 120.7"),
+    535: ("404", "同址索引文本", "", "", "CAND-P021-L009|T05-E022", "21.9 22.1 120.7"),
     552: ("200", "图文", "7", "4|7", "Q13|T05-E061",
           "23.14 24.5 24.12 122.10 130.11 130.12 130.17"),
     555: ("200", "图文", "167", "26|27", "T01/S02|CAND-P028-L002|T01-01|T01-05|T01-18",
@@ -105,7 +105,7 @@ def check_observations(rows):
         if obj in DIRECT:
             require((r["响应字节"], r["响应SHA256"]) == DIRECT[obj], loc)
     require(Counter(r["本次读到"] for r in rows) ==
-            {"图文": 5, "网页文本": 2, "仅页数": 1, "未读": 1}, "reading levels")
+            {"图文": 5, "网页文本": 2, "仅页数": 1, "同址索引文本": 1}, "reading levels")
 
 
 def check_crossrefs(rows):
@@ -159,12 +159,35 @@ def check_crossrefs(rows):
                         ref["对读键"].split(), name)
 
 
+def check_zeiss(rows, records):
+    """The search result fragments do not establish the PDF pagination."""
+    row = next(r for r in rows if r["模块内键"] == "T05-S053")
+    note = row["原件定位"]
+    require("#page=7 指向 1991" in note and "#page=9 指向 1995-02-16" in note, "ZEISS notes")
+    left, right, timeline = row["关联定位"].split("|")
+    candidate = next(r for r in read(OUT.with_name("candidates.csv"))
+                     if r["候选号"] == "CAND-P021-L009")
+    require(records[left]["后项"] == right and records[right]["前项"] == left, "21.9-22.1")
+    require(candidate["关联定位"] == f"{left}|{right}" and
+            candidate["依据与追查入口"] == row["模块内键"], "ZEISS candidate")
+    require(candidate["原文连读"] == " ".join(records[k]["原文合行"] for k in (left, right)),
+            "ZEISS split passage")
+    event = next(r for r in read(ROOT / "research/editorial/F-101426e4f440.csv")
+                 if r["ID"] == "T05-E022")
+    require(event["来源键及原件位置"] == row["模块内键"] and event["型号"] == "五大业务",
+            "T05-E022 source")
+    prefix = "｜".join(event[k] for k in ("事件日期", "主体", "工序或事件"))
+    require(event["事件日期"] == "1995" and records[timeline]["原文合行"].startswith(
+            prefix + "｜公司层面"), "120.7")
+
+
 def check_pdf(rows, records):
     from pdf_layers import groups, open_book, page_links, text_lines
     pages = groups(records)
     links = {}
     with open_book() as book:
-        for p in sorted({int(records[r["首定位"]]["PDF页"]) for r in rows}):
+        targets = {int(records[r["首定位"]]["PDF页"]) for r in rows}
+        for p in sorted(targets | {21, 22, 120}):
             page = book[p - 1]
             text_lines(page, pages[p])
             links.update(page_links(page, pages[p]))
@@ -183,8 +206,10 @@ def main():
     check_scope(rows, read(OUT), records)
     check_observations(rows)
     check_crossrefs(rows)
+    check_zeiss(rows, records)
     if args.pdf:
         check_pdf(rows, records)
+    print("PASS ZEISS: split passage and timeline checked. External page hints only.")
     print("PASS 70 PDF paths at 51 URLs = 46 T07 + 15 other page links + 9 entries. "
           + ("9 draft links checked." if args.pdf else "Offline records only."))
 
