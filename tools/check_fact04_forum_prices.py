@@ -10,16 +10,30 @@ from pdf_layers import inspect
 HERE = ROOT / "review/screening"
 FILE = HERE / "FACT-04-forum-prices.csv"
 FIELDS = ("原键 交叉键 定位ID 二稿主张或待核片段 楼层 回复编号 页面时间UTC 页面署名 对象 "
-          "金额原序 金额性质 读到的内容 可信度与限制 建议 原楼 读取日UTC").split()
-# Manual control points: original posts, corrections and later quotations are different.
+          "金额原序 更正前金额 更正后金额 金额性质 读到的内容 可信度与限制 建议 原楼 读取日UTC").split()
+# Per reply: rank, ID, original UTC, displayed name, subject, amount order and role.
 POINTS = {
-    "P04": (4, 7, [(28, 134839, "429|499")]),
-    "Q36": (68, 10, [(1, 3462914, ""), (3, 3463934, "499.00"),
-                     (8, 3464655, "499"), (9, 3464811, "599.00|499.00")]),
-    "Q37": (68, 11, [(6, 7048947, "750"), (8, 7050957, "386"),
-                     (11, 7051508, "649|579"), (12, 7052359, "")]),
-    "Q09": (129, 16, [(9, 10582731, "近500"), (10, 10583876, "")]),
+    "P04": (4, 7, [
+        (28, 134839, "2004-08-10T05:51:56Z", "Guest", "Orion 80ED", "429|499", "购买标价回忆"),
+    ]),
+    "Q36": (68, 10, [
+        (1, 3462914, "2010-05-20T04:31:11Z", "Gregk", "SW 100 ED Pro", "", "问题对象"),
+        (3, 3463934, "2010-05-20T17:57:26Z", "Gregk", "SW 100 ED Pro", "499.00", "更正前"),
+        (8, 3464655, "2010-05-21T00:45:13Z", "Drew35", "SW 100 ED Pro 对比新 ED80", "499", "粗比"),
+        (9, 3464811, "2010-05-21T02:33:05Z", "Gregk", "SW 100 ED Pro", "599.00|499.00", "更正"),
+    ]),
+    "Q37": (68, 11, [
+        (6, 7048947, "2016-02-11T06:02:25Z", "Thwin Oo", "SW Pro 80ED", "750", "询价背景"),
+        (8, 7050957, "2016-02-12T13:56:17Z", "Greyhaven", "SW Pro 80ED 退货品", "386", "退货品"),
+        (11, 7051508, "2016-02-12T19:35:44Z", "Greyhaven", "SW Pro 80ED", "649|579", "常规与促销"),
+        (12, 7052359, "2016-02-13T06:24:26Z", "Thwin Oo", "SW Pro 80ED", "", "引文复用"),
+    ]),
+    "Q09": (129, 16, [
+        (9, 10582731, "2020-10-14T21:34:55Z", "skygazer66WA", "Meade 390 经纬架", "近500", "购买回忆"),
+        (10, 10583876, "2020-10-15T11:58:38Z", "jiblet65", "Meade 390 经纬架", "", "引文复用"),
+    ]),
 }
+OPTIONAL = {"金额原序", "更正前金额", "更正后金额"}
 
 
 def sources():
@@ -66,11 +80,15 @@ def verify(rows, records, pdf=None):
         loc = f"B2-P{page:03}-L{line:03}"
         old, url = root[key]
         prev = None
-        for rank, num, amounts in posts:
+        for rank, num, utc, author, subject, amounts, role in posts:
             require(num in ids, num)
             r = ids[num]
-            require(list(r) == FIELDS and all(r[f] and r[f].strip() for f in FIELDS if f != "金额原序"),
+            require(list(r) == FIELDS and all(r[f] and r[f].strip() for f in FIELDS if f not in OPTIONAL),
                     num)
+            require((r["页面时间UTC"], r["页面署名"], r["对象"], r["金额性质"]) ==
+                    (utc, author, subject, role), num)
+            if role != "更正":
+                require(r["更正前金额"] == r["更正后金额"] == "", num)
             require((r["原键"], r["交叉键"], r["定位ID"]) == (key, old, loc), num)
             require(r["二稿主张或待核片段"] in records[loc]["原文合行"], loc)
             require(r["楼层"] == str(rank) and r["原楼"] == url + "#findComment-" + str(num), num)
@@ -78,21 +96,19 @@ def verify(rows, records, pdf=None):
             t = datetime.strptime(r["页面时间UTC"], "%Y-%m-%dT%H:%M:%SZ")
             require(prev is None or prev < t, num)
             when[num] = prev = t
-    require(when[134839].date().isoformat() == "2004-08-10" and
-            ids[134839]["页面署名"] == "Guest", "P04")
-    require([when[i].day for i in (3462914, 3463934, 3464655, 3464811)] == [20, 20, 21, 21]
-            and when[3462914].strftime("%Y-%m") == when[3464811].strftime("%Y-%m") == "2010-05",
-            "Q36 UTC dates")
-    require({ids[i]["对象"] for i in (3462914, 3463934, 3464811)} == {"SW 100 ED Pro"} and
-            ids[3464655]["金额性质"] == "粗比", "Q36 subject")
-    require({ids[i]["页面署名"] for i in [3462914, 3463934, 3464811]} == {"Gregk"}, "Q36 author")
-    require(ids[3464655]["页面署名"] == "Drew35" and
-            when[3464811] - when[3464655] == timedelta(hours=1, minutes=47, seconds=52), "Q36")
-    require(ids[7050957]["页面署名"] == ids[7051508]["页面署名"] == "Greyhaven", "Q37 author")
-    require(ids[7050957]["金额性质"] == "退货品" and ids[7051508]["金额性质"] == "常规与促销"
-            and when[7050957].date() == when[7051508].date(), "Q37 roles")
-    require(ids[10582731]["页面署名"] == "skygazer66WA" and
-            ids[10582731]["对象"] == "Meade 390 经纬架", "Q09 author and model")
+    # Reply 9 states the corrected figure first. Link its old value back to reply 3.
+    correction = ids[3464811]
+    old_value, new_value = correction["更正前金额"], correction["更正后金额"]
+    require(old_value == ids[3463934]["金额原序"] and
+            [new_value, old_value] == correction["金额原序"].split("|"), "Q36 before and after")
+    direction = f"将 {old_value} 更正为 {new_value}。"
+    require(correction["读到的内容"] == "第 3 楼的作者" + direction, "Q36 correction summary")
+    report = FILE.with_suffix(".md").read_text(encoding="utf-8-sig")
+    require(any(correction["原楼"] in line and "Gregk " + direction in line
+                for line in report.splitlines()), "Q36 correction in report")
+    require(when[3464811] - when[3463934] == timedelta(hours=8, minutes=35, seconds=39)
+            and when[3464811] - when[3464655] == timedelta(hours=1, minutes=47, seconds=52),
+            "Q36 elapsed times")
     for n, quote, label in [(7051508, 7052359, "2016-02-13 03:35"),
                             (10582731, 10583876, "2020-10-15 05:34")]:
         require(ids[quote]["金额性质"] == "引文复用" and str(n) in ids[quote]["读到的内容"], quote)
