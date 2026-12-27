@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-01 [独立审读材料](review/decisions/blind.md)。按 S00 重新取 350 条重大及 32 条分层样本，合为 181 段。另抽查 33 章暂列排除的 55 处，只提供原页入口。两份离线表分别存草稿和锁定稿，管理对照另存。未派发或代签。 / Prepared two separate offline review forms and a coordinator key. No formal decisions recorded.
+
 2026-12-27 · S-C-01 [追查原派发表](review/dispatch.md)。296 行候选、508 行转交按底本与命题对齐，六处 P1 可反查原派发号。328 个 CSV 表头、21 份带规范命题号的文件与五份摘要清单未显出另一套 S-C 实交记录。仍待原分派人确认。 / Reconciled the dispatches, specialist transfers and manifests. S-C remains open.
 
 2026-12-27 · ED-03、ED-04　[图源逐项核查及独立校样](review/figures/credit-proof.md)分开图像与链接对象，改正图 102 的旧笔记。核 85 址，66 份响应记摘要，19 址直取受限。未写回或放行。 / The link proof separates 161 references and corrects the image object number for figure 102. No manuscript edits or rights decisions.

@@ -17,7 +17,7 @@ JOBS = (
     "check_uses", "check_115", "check_charts", "check_manuals", "check_panels", "check_permissions", "check_withdrawals", "check_captions", "check_atlas", "check_rehearsal",
     "check_cross_focus", "check_field_limits", "check_edition_diff", "check_priority_evidence",
     "check_focus_map", "check_plot_proofs", "check_cross_decisions", "check_credit_targets",
-    "check_dispatch", "check_handoff",
+    "check_dispatch", "check_blind", "check_handoff",
 )
 
 
