@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06 补算[片间距、相对离焦和镜座接触](review/calculations/cross-focus.md)，核两条文献题录与 205 个 D 命题的关联，另读五份原件。S-C 与专业审定仍待落实。 / Checked optical spacing, first contact and source limits. Review remains open.
+
 2026-12-27 · [第 41 至 42 页的过渡](review/decisions/priority.md)对照图 31、32 四种保留组合，区分书页指代和外部资料页。接句仅供复排时考虑，ED-04 仍待写回。 / Checked the transition on pages 41–42 against four figure selections. The optional question has not been applied.
 
 2026-12-27 · [分派记录补查](review/S-C.md)覆盖新增 20 次提交、文档附加字段和 2,069 个图像输入。未定位派发单。[四图的 OHARA 版本](review/figures/metadata.md)核同三张单页与合订本，保留旧版权利标记及适用限制。 / Checked later upstream records, document fields and 2,069 more images. Three OHARA sheets match the 25-04 compilation. Assignment and permission remain unresolved.
