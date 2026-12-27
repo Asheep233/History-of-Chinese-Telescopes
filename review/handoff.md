@@ -1,14 +1,41 @@
 # PR-10　折射镜篇交接与验收
 
-[总表](../tasks/BOARD.md) · [#9](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/9) · [#10 草稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) · [后续进度](../PROGRESS.md)
+[当前阶段](../tasks/BOARD.md#stage) · [#9](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/9) · [#10 已合并](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) · [后续进度](../PROGRESS.md)
+
+## PR-10 合入后交接
+
+**维护者核收记录 · 基线 f46d342**　项目方 Codex 对 70a07f8 独立核对。ef1b0ec 双亲及树与下表相符，进度差异为 +223/−0，二稿 PDF 的 SHA-256 与下表一致。已保留 #18 与主线两条进度记录。验收限于分支交接与记录完整性，未批准正文或图片。PR-10 勾选后为 303/309。下文保留协作者提交时点的状态。
+
+**2026-12-27 · P0 · 协作者核对，待维护者登记验收。** 本轮基线 [ff78423](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/ff78423f3964759b1ab7c1696cce644eeeacf297)。原分支 1a2d658 相对该版主线独有 **0** 个提交，主线独有 **3** 个。合并后的两次提交 7862f06、ff78423 合计只改 `AGENTS.md`、`README.md` 和 `tasks/BOARD.md`。没有旧分支差异需要重交。
+
+本轮核对正式合入的两个父提交、文件树、检查结果和 #9 的进度。合并记录与任务验收分开登记。独立复核人、验收结论和总编处置均待补。S-C 与编辑关口按下表另查。
+
+|可复核事实|固定版本与结果|
+|---|---|
+|实际合入|2026-12-27 09:19:49 UTC，[ef1b0ec](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/ef1b0ec63fbe3ccbdc978fb553cd5f2f6235e2d7) 的第一父提交为 `5b95e3ef4d84c1a483929906ac74dcb314fb8ecd`，第二父提交为 `1a2d658db22dc07dc5190a58289d349add52eee9`。合入树和第二父提交的树同为 `a02486aa25acab5176e31bba6c38e4831c30cd1e`。|
+|线上检查|[1a2d658 的 PR 作业](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52086305318/job/161056132275)在合入前成功。[合入主线](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52087186854)及[后续 ff78423](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52088160285)的 push 检查也成功。线上仅执行 `python3 tools/check.py`。此前 fd90aa7 的审阅仍只对应旧版。|
+|#9 与 #10 进度|与 9ac9327 相比，ef1b0ec 的进度增加 223 行、删除 0 行。[第 226 行](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/ef1b0ec63fbe3ccbdc978fb553cd5f2f6235e2d7/PROGRESS.md#L226)保留 #9 原记录。[第 220 行](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/ef1b0ec63fbe3ccbdc978fb553cd5f2f6235e2d7/PROGRESS.md#L220)的 32 楼对应早期对读，[第 144 行](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/ef1b0ec63fbe3ccbdc978fb553cd5f2f6235e2d7/PROGRESS.md#L144)核合入版为 34 楼。#9 案例文件对象仍为 `f06386f87c4b786ab66332ebe0ff5d5cd3138ae9`。|
+|原件|从 9ac9327 到 ff78423 的 `originals` 树相同。二稿 PDF 共 12,313,115 字节，SHA-256 为 `0a02dc5d524ec6b0323140979d2ffd60be103b33691db2853aab4acf5eae19fc`。旧笔记的“未见原件”限于当时的取样，当前可以核 PDF。|
+
+在含合入历史的检出中复核。前两条分别应为 `0 3` 和空输出。第三条列出父提交和两棵树。第四条只计 #10 正式合入时的进度增量。
+
+```shell
+git rev-list --left-right --count 1a2d658...ff78423
+git diff --exit-code 1a2d658 ef1b0ec
+git rev-parse 'ef1b0ec^1' 'ef1b0ec^2' 'ef1b0ec^{tree}' '1a2d658^{tree}'
+git diff --numstat 9ac9327 ef1b0ec -- PROGRESS.md
+python -B tools/check_handoff.py --base
+```
+
+**总表校验。** 在 ff78423 上，普通检查通过，`--base` 却把 PR-10 的新状态当成改动任务。修订后仅替换基线中 BASE-01 和 PR-10 的两段状态文字，仍核原行其余要求、全部编号和已勾项。基线有 9 项，新增 293 项。请维护者核定是否接受上述记录，再按[现阶段规则](../tasks/BOARD.md#stage)处理 PR-10。后续更换合入版本须重查差异。
 
 ## 七项待办与复核入口
 
-**截至 2026-12-27**　[主线总表](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9ac9327b38ebd555bbc14b1bf4a7a2203637b105/tasks/BOARD.md)写的 8 项是初次统计。逐行数，主线已有 9 项。本草稿保留全部 309 个编号和 9 个勾，增加 293 条交付记录，其中 178 处逐段复读、82 批补漏、11 批图件、22 项其他工作。**共 302 项有记录，7 项待办**。勾选只表示有材料可查。二稿和原始档案未改，未启动第三稿。
+**截至 2026-12-27**　[主线总表](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9ac9327b38ebd555bbc14b1bf4a7a2203637b105/tasks/BOARD.md)写的 8 项是初次统计。逐行数，主线已有 9 项。#10 保留全部 309 个编号和 9 个勾，增加 293 条交付记录，其中 178 处逐段复读、82 批补漏、11 批图件、22 项其他工作。**共 302 项有记录，7 项待办**。勾选只表示有材料可查。二稿和原始档案未改，未启动第三稿。
 
 |编号|由谁接手|交接时核什么|
 |---|---|---|
-|PR-10|仓库维护者|核当前头提交、工作流和 [#9 合入后的楼层差异](../research/cases/L07-guides.md#分开保留两个版本的楼层统计)，登记实际验收版本。可与 S-C 追溯并行。|
+|PR-10|仓库维护者|核上述合入版本、工作流和 [#9 合入后的楼层差异](../research/cases/L07-guides.md#分开保留两个版本的楼层统计)，登记实际验收版本。可与 S-C 追溯并行。|
 |S-C-01|原分派人或持有原始记录者|核[已检索范围](S-C.md)。补任务原文、日期及来源，或由原分派人明确回复查无记录。公开回复可略去身份、地址等无关信息。|
 |S-C-02|该项负责人及编辑|有交付包则登记路径、摘要、范围和验收依据。经上一步仍无法确认，由编辑记录是否重派。|
 |BASE-06|各组审定人|在 S-C 处置后，沿[72 处交集](decisions/cross-review.csv)逐条核涉及哪些组、各自依据、分歧去向和审定人。可先查[四处保留意见与审读表](decisions/cross-checks.md)。另查 [112.8 返厂原帖](../research/cases/L07-use.md)与[三组开光图](../research/cases/L07-379932.md)。|
@@ -16,20 +43,20 @@
 |ED-03|编辑及图权负责人|核史实与科学审定、[逐图来源和许可](figures/permissions.md)、[按保留范围区分的图注](figures/retained.md)，明确可写回版本与范围。另查[第 112 页四幅星图](../research/cases/L07-fields.md)、[八处归因](screening/attribution.md)、[十处图表校样](figures/proofs.md)及[图源链接](figures/credit-proof.md)。撤图也要复查文内指代。|
 |ED-04|实际写回者与复核人|在获准版本上改稿并登记前后版本、复核人和结果。按定位查数字、公式、跨页、图注与链接。[内存试读](decisions/reading.md)只供选读。收到实际新版后可运行[只读 PDF 比对](decisions/regression.md)，再核差异与重新分页。[换页后找图与图注](decisions/regression.md#换页后找图与图注)可区分移位、重图和画面变化。|
 
-### 哪个版本经过了什么检查
+### 合入前各版的检查记录
 
-**2026-12-27 · #17 之后。** 主库[合入 #17](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/17)时，主线从 9ac9327 到 [5b95e3e](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/5b95e3ef4d84c1a483929906ac74dcb314fb8ecd) 只变动了 `actions/checkout` 的版本。两版总表的 Git 对象同为 `f7bb04f783b47d12af9b18cf9e7c51a0c174fd55`。下列总表增量可沿用。[主线 push 检查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52055795648)已成功。此前本草稿 d52b157 的 [pull_request 检查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52055514684)查询结果为 `action_required`。同步 #17 后应按本草稿最新头提交另查。
+**2026-12-27 · #17 之后。** 主库[合入 #17](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/17)时，主线从 9ac9327 到 [5b95e3e](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/5b95e3ef4d84c1a483929906ac74dcb314fb8ecd) 只变动了 `actions/checkout` 的版本。两版总表的 Git 对象同为 `f7bb04f783b47d12af9b18cf9e7c51a0c174fd55`。下列总表增量可沿用。[主线 push 检查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52055795648)已成功。此前本草稿 d52b157 的 [pull_request 检查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52055514684)查询结果为 `action_required`。同步 #17 后的最终结果见本页开头。
 
 用 `git diff --exit-code 5b95e3e HEAD -- .github/workflows/check.yml tools/check.py originals` 检查边界。继承主线工作流，检出用 v7.0.1，仍只运行 `python3 tools/check.py`。下文的旧运行和旧试合按各自提交留档。
 
 - [已有的审阅](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10#pullrequestreview-6515393094)关联 fd90aa7。后续提交须另核。
-- [98fe5a0](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/98fe5a0d4c173a40bd789698ddfa96252cdf93ee)在干净检出中通过 51 项离线检查。[该版线上工作流](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52012982355)在 12 月 26 日 UTC 查询时为 `action_required`。请按 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 当前头提交重查，版本不同不可沿用。
+- [98fe5a0](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/98fe5a0d4c173a40bd789698ddfa96252cdf93ee)在干净检出中通过 51 项离线检查。[该版线上工作流](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52012982355)在 12 月 26 日 UTC 查询时为 `action_required`。该结果限于 98fe5a0。
 - 2026-12-27 UTC 又查到 [aad6aa4](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/aad6aa41c516bab9ccd381614024447b5607d4bc) 的[线上运行](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52015058710)为 `action_required`，查询时没有启动作业。[外部分支工作流的批准说明](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks)供有权限的维护者核对。已获审阅、可干净试合、已运行检查要分别记录。
 - 同次从主库 `refs/pull/10/merge` 取到临时试合 `238de97bb9ae525da9d766f0fdc6454a94dcff85`，父提交按顺序为 `9ac9327b38ebd555bbc14b1bf4a7a2203637b105` 与 `aad6aa41c516bab9ccd381614024447b5607d4bc`。试合与后一提交的树均为 `a0129cfc6ac360e06afd0e5419d1833f49b7f913`，干净检出下通过当时 52 项离线检查。该引用会滚动，以上仅记录这对版本。若旧试合对象已回收，仍可用 `git rev-parse 'aad6aa4^{tree}'` 对照内容。最终验收另记实际头提交、主线版本及线上结果。
-- 交接版另增[总表检查](../tools/check_handoff.py)。在含主线历史的检出中运行 `python -B tools/check_handoff.py --base`，核编号、保留勾选、增量与条目文字。BASE-01 已将去重待合并更新为 #12 合入。下载包可省略 `--base`，核表内 332 个本地目标及其标题或行范围。11 个外部链接仅统计引用，不联网判断可访问性。
+- 交接版另增[总表检查](../tools/check_handoff.py)。在含主线历史的检出中运行 `python -B tools/check_handoff.py --base`，核编号、保留勾选、增量与条目文字。BASE-01 已记录 #12 合入，PR-10 已记录 #10 合入。下载包可省略 `--base`，核表内 332 个本地目标及其标题或行范围。11 个外部链接仅统计引用，不联网判断可访问性。
 - 全套离线检查用 `python -B tools/check_roadmap.py`。按问题追证据可先读[第 139 页示例](README.md)。离线检查不验证在线权限、专业结论或编辑许可。
 
-**English**　The draft adds 293 delivery records to nine already marked upstream. Seven items remain open. The maintainer can review the current head while the original S-C assignment is traced. Editorial decisions, image permissions and checks on a revised manuscript are still pending.
+**English**　PR #10 merged at ef1b0ec with the same tree as 1a2d658. Both the PR check and the push check passed. The board retains nine prior records and adds 293. Seven items remain open, including maintainer acceptance of the handoff.
 
 ## 主线合入 #9 后
 
@@ -64,4 +91,4 @@ python -B tools/check_pilots.py --pr9
 
 - [可下载的二稿](../originals/draft-2.pdf)已经与 S00 核对。49 处表栏边界和 39 处空栏见[版面对读](screening/pdf.md)，18 条书目和候选另址见[实际链接](screening/pdf-links.csv)。附录和书目两条进度已补上后验结果。
 - 初次盲读、冻结笔记与原问题单保留当时能看到的材料。后来对照过的 109 个图号和封面见[逐图表](figures/plates.md)。能读到排版不能代替取得底层测量、相机原片或逐图许可。
-- #10 仍须以当前头提交重查线上工作流，并由维护者另记验收提交及裁定。上述快照供复核，不替代外部验收。此处不勾选 PR-10。#9 由主线接纳，#10 仍按草稿交付。
+- 主线已接纳 #9 和 #10。两份材料的合入状态与逐项审定分开，PR-10 保持待核。

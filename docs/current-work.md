@@ -27,7 +27,7 @@
 | [0036](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/25#issuecomment-8119091577) | 两处 3–4 mm 指不同量。仍可补 SW1 第 31、35、50 楼原文，勿重测照片 |
 | [0130](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/24#issuecomment-8119091575) | 以 1620 mm 为分母才有小于 162 μm 的换算。原厂取差定义仍缺 |
 
-#19 已有基线回报，待维护者核收。#20 等原分派人回复。#22 仅限授权整理既有候选。以上均不授权开新专题。
+#19 的基线回报与交接记录已核收。#20 等原分派人回复。#22 仅限授权整理既有候选。以上均不授权开新专题。
 
 ## #21 原始问题与复核依据
 

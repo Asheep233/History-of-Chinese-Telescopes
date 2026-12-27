@@ -1,0 +1,12 @@
+{
+  "project": "telescope_demo",
+  "mode": "offline",
+  "seeds": ["https://telescope.invalid/index.html"],
+  "max_depth": 2,
+  "max_tasks": 15,
+  "pages": {
+    "https://telescope.invalid/index.html": "index.html",
+    "https://telescope.invalid/thread.html": "thread.html",
+    "https://telescope.invalid/catalog.html": "catalog.html"
+  }
+}

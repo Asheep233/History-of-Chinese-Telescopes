@@ -1,6 +1,6 @@
 """Offline handoff audit for the 309 entries in the refractor board.
 
-Use --base with this PR's git history to verify the delta from 9ac9327.
+Use --base with the upstream git history to verify the delta from 9ac9327.
 External targets are counted, not fetched. The check grants no approval.
 """
 import argparse
@@ -20,6 +20,15 @@ REFERENCES = {
     "L02-01": "issues/4#issuecomment-7695969025",
     "L07-01": "issues/5#issuecomment-7723520479",
     "M01-01": "issues/6#issuecomment-7772339188",
+}
+# Only the status phrases changed. Keep the rest of the two original tasks
+# (including the three PR-10 checks and the #11 alternative) under comparison.
+STATUS_UPDATES = {
+    "BASE-01": (
+        "80 对重复文件已在本分支去重，主分支待合并；另有备选方案",
+        f"主分支已随 [#12]({GITHUB}pull/12) 去重 80 对文件，无需叠加备选方案",
+    ),
+    "PR-10": ("等待 BASE-02、PR-09 和最新工作流。", "已核收合并与交接记录。"),
 }
 
 
@@ -97,18 +106,22 @@ def check_row(key, details):
     return local, len(targets) - local
 
 
-def compare(rows):
-    old = parse(subprocess.check_output(["git", "show", f"{BASE}:tasks/BOARD.md"],
-                                        cwd=ROOT).decode("utf-8"))
+def compare_rows(old, rows):
     require(old.keys() == rows.keys(), old.keys() ^ rows.keys())
-    changed = []
     for key, (marked, text) in old.items():
         current, description = rows[key]
         require(not marked or current, f"reopened {key}")
-        if not description.startswith(text):
-            changed.append(key)
-    # The status of the deduplication PR in BASE-01 was updated after merge.
-    require(changed == ["BASE-01"] and "/pull/12)" in rows["BASE-01"][1], changed)
+        if key in STATUS_UPDATES:
+            previous, updated = STATUS_UPDATES[key]
+            require(text.count(previous) == 1, f"unexpected baseline for {key}")
+            text = text.replace(previous, updated, 1)
+        require(description.startswith(text), f"changed task {key}")
+
+
+def compare(rows):
+    old = parse(subprocess.check_output(["git", "show", f"{BASE}:tasks/BOARD.md"],
+                                        cwd=ROOT).decode("utf-8"))
+    compare_rows(old, rows)
     before = sum(flag for flag, _ in old.values())
     after = sum(flag for flag, _ in rows.values())
     print(f"PASS {BASE[:7]} retained {before} checked, added {after-before}, total {after}.")

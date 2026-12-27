@@ -8,6 +8,8 @@
 
 ## P0 · 交接与阻塞
 
+A1–A3 已完成核收，保留为历史流程。当前只跟进 C1、C2。
+
 | 原帖及编号 | 执行者与动作 | 完成依据 |
 |---|---|---|
 | [#19](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) A1 | 维护者核对 #18 的 #9 重叠记录、旧 PDF 说法与 #10 的合并 SHA | 在 #18 列出核对结果和未决差异，不再要求协作者重复报告基线 |
