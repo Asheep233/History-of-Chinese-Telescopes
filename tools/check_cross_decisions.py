@@ -21,6 +21,58 @@ HEADER = [KEY, "组", "审读内容SHA256"] + ENTRY + ["试读提案", "逐段�
                                               "联读定位", "可核对的差别", "复核条件"]
 
 
+def edt(pixels=False, catalogs=None):
+    """Read the published table, with optional checks against local manufacturer scans."""
+    lines = (ROOT/"review/calculations/edt.md").read_text("utf-8").splitlines()
+    rows = [s.strip("|").split("|") for s in lines if s.startswith("|") and s[1].isdigit()]
+    points = [r for r in rows if len(r) == 4]
+    require([int(r[0]) for r in points] == [700, 650, 600, 550, 500, 430, 410], "EDT wavelengths")
+    for nm, x, y, percent in points:
+        column = round(Fraction(467, 2) + Fraction((700-int(nm))*617, 300))
+        require(column == int(x) and 495 <= int(y) <= 546 and
+                f"{(548.5-int(y))*.05/254:.4f}" == percent, "EDT scale " + nm)
+    require([round(1016*f/100, 1) for f in (.01, .05)] == [.1, .5] and
+            Fraction(1620*1000, 10000) == 162 and round(2.44*.546*9, 2) == 11.99 and
+            [round(i*2.54) for i in (68, 64)] == [173, 163] and 60*25.4 == 1524, "EDT units")
+    single = "F-3c6de3bbaf88.pdf"
+    files = [s.strip("|").split("|") for s in lines if ".pdf|" in s]
+    require([r[0] for r in files] == ["911023.pdf", "920801.pdf", "960731.pdf", single], "EDT files")
+    for name, size, digest in files:
+        if name != single and not catalogs:
+            continue
+        data = ((ROOT/"originals/research" if name == single else catalogs)/name).read_bytes()
+        require(len(data) == int(size) and sha256(data).hexdigest() == digest.strip("`"), name)
+    if not pixels:
+        return
+    import pymupdf
+    with pymupdf.open(ROOT/"originals/research"/single) as doc:
+        page = doc[1]
+        (image,) = page.get_images()
+        ((_, m),) = page.get_image_rects(image[0], transform=True)
+        pix = pymupdf.Pixmap(doc, image[0])
+        require(m.a < 0 and m.d < 0 and m.b == m.c == 0 and
+                (pix.width, pix.height, pix.stride, pix.n) == (1075, 1532, 1075, 1), "EDT orientation")
+        grey = pix.samples[::-1]  # 180 degrees
+
+    def dark(x, y):
+        return sum(grey[y*1075+x-1:y*1075+x+2])
+
+    # Check the full scale outside the plotted lines. Allow one pixel for JPEG decoders.
+    for a, b, ticks, step, trace in (
+        (210, 876, [233.5, 336.5, 439.5, 542, 644.5, 746.5, 850.5], 10,
+         lambda x: sum(grey[y*1075+x] for y in range(552, 562))),
+        (281, 557, [294.5, 345.5, 395.5, 446.5, 497.5, 548.5], 12,
+         lambda y: sum(grey[y*1075+169:y*1075+181]))):
+        marks = [j for j in range(a, b) if trace(j) < 205*step]
+        require(all(any(abs(i-j) <= 1 for j in marks) for i in ticks) and
+                all(any(abs(i-j) <= 1 for i in ticks) for j in marks), "EDT ticks")
+    for nm, col, row, _ in points:
+        x = int(col)
+        best = min(range(495, 547), key=lambda y: dark(x, y))
+        require(abs(best-int(row)) <= 1 and dark(x, best) < 180*3, "EDT trace " + nm)
+    print("PASS 13 axis marks and 7 selected points from T07-C003 p. 2.")
+
+
 def validate_examples():
     # Numerical examples use the units explicitly stated in cross-tests.csv.
     for got, want, digits in (
@@ -236,7 +288,10 @@ def main():
     group.add_argument("--out", type=Path, help="create a new directory outside the checkout")
     group.add_argument("--check-copy", type=Path, help="compare an exported UTF-8 CSV with this checkout")
     parser.add_argument("--ohara", type=Path, help="verify the optional 2026 OHARA PDF by digest")
+    parser.add_argument("--edt-pixels", action="store_true", help="read the T07-C003 plot with PyMuPDF")
+    parser.add_argument("--edt-catalogs", type=Path, help="verify three local brochure PDFs named in edt.md")
     args = parser.parse_args()
+    edt(args.edt_pixels, args.edt_catalogs)
     if args.ohara:
         digest = sha256(args.ohara.read_bytes()).hexdigest()
         require(digest == "5a2eb0ab029ce46399cfb577e66b541100356cda60c802dad6c5eb09dde8c213",
