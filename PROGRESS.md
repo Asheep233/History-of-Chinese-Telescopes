@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [第 92 页 130 GPS](research/cases/GPS-130.md)按地区区分 98639 与带减焦镜的套装，核 26 个孔位、11 kg 的两种含义及同一商品英法两版的 8000、800 mm。 / Checked the pictured plate against the drawing, with 22 holes outside the fit. Kept the conflicting descriptions and the specific shipment open.
+
 2026-12-27 · [第 17 页 Vine 评测](research/cases/V100.md)七版对读。星测段未变，结语从 FS-102 换到 FC-100DL。同场另比的是两支高桥。图 16 两幅照片各对上 62 颗星，另核 HIP 26241。 / Matched six passages across seven 100ED captures, distinguished the two comparisons and checked the M1 and M42 fields. Proposed readings await review.
 
 2026-12-27 · 第 48 页[TS 305 毫米标注](review/figures/ts70.md)核回。TS 侧视图与仓库原件、论坛代理图逐字节相合，德英商品页区分收回 305 与拉出 390 毫米。TSD-001 替代旧试读 SC-019，四种留撤方案仍与图 47、48 分开。 / Matched the archived TS side view to the gallery and forum copy. The new reading preserves both dew shield positions across all four figure choices. It awaits review.

@@ -6,6 +6,7 @@
 
 | 键 | 定位入口 | 支持范围 |
 |---|---|---|
+| GPS130 | [98639 的板型、称重范围及背照孔位](../../research/cases/GPS-130.md) | 2026-12-27 补核。商品清单与出货分开，提手孔距与底板螺钉位置分开 |
 | P1-VINE | [100ED 评测的版次及两幅星图](../../research/cases/V100.md) | 2026-12-27 补核。原有星测与 2018 年增写的比较对象分开。另核图 15、16 和 HIP 26241 |
 | TS70DIM | [图 47、48 与 TS 侧视图](../figures/ts70.md) · [两幅图的公开测评](https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1087897) | 2026-12-27 补核。TS 商品页的两态长度、T07-F0296 标注与天虎图版分开 |
 | A | [S-A](../calculations/S-A.md) · [独立核对](../independent/A-review.md) | 双片与谱线取值、目录版次、材料附录末列 |
