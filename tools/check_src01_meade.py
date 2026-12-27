@@ -53,6 +53,9 @@ def check(rows):
         require(filename.endswith({"8-K": "8k.htm", "EX-2.1": "dex21.htm",
                                    "EX-99.2": "dex992.htm", "EX-99.3": "dex993.htm"}[form]) and
                 r["表单或附件"] == form and r["参照日期"] == date, key + " document")
+        if pos and form.startswith("EX-"):
+            exhibits = re.findall(r"附件\s*(\d+(?:\.\d+)*)", r["缺失影响与建议"])
+            require(exhibits == [form[3:]], key + " exhibit number")
         refs = r["关联页段"].split("|")
         require(len(set(refs)) == len(refs) and all(k in lines for k in refs) and
                 locator(annex) in refs and lines[locator(annex)]["原文合行"].startswith(date + "｜") and
@@ -73,8 +76,17 @@ def check(rows):
             raw = data.decode("utf-8-sig")
             require("<FILENAME>" + filename in raw and "<TYPE>" + form in raw, stored + " header")
             text = " ".join(unescape(re.sub("<[^>]+>", " ", raw)).split())
-            terms = (["January 27, 2009", "January 29, 2009", "February 2, 2009", "at least one year"]
-                     if form == "8-K" else ["May 17, 2013", "$3.45", "end of July 2013", "shareholder approval"])
+            if form == "8-K":
+                terms = ["January 27, 2009", "January 29, 2009", "February 2, 2009", "at least one year",
+                         "Meade Instruments Europe Corp., a California corporation", "Bresser GmbH",
+                         "MIEC, a wholly-owned subsidiary of the Company, sold all of its shares "
+                         "in Meade Europe to Bresser"]
+                title = r["缺失影响与建议"]
+                require(0 <= title.find("MIEC") < title.find("Bresser GmbH"), key + " seller and buyer")
+            else:
+                terms = ["May 17, 2013", "$3.45", "end of July 2013", "shareholder approval",
+                         "JOC North America LLC (“JOCNA”)", "wholly-owned merger subsidiary"]
+                require("JOC North America LLC" in r["原文可支持"], key + " JOCNA in the release")
             require(all(t in text for t in terms), key + " archived passages")
         require(r["同址阅读日UTC"] == "2026-12-27" and r["同址正文"] == "原址公开文本可读" and
                 [r[k] for k in HEADER[15:20]] == (GET if key == "JJUL" else [""] * 5),
