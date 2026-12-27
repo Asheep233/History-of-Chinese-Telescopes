@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06 以[九区同帧穿焦](review/calculations/focus-map.md)复核 107、108 页的七处交集。模拟逐区温漂、偏心和回转复位，附 15 帧的分区读数导出。 / Tested focus sweeps against drift, decentring and repeatable mounting errors using 135 synthetic measurements.
+
 2026-12-27 · ED-01 列[六段 P1 的取舍建议](review/decisions/priority-options.md)，回查八份首轮或追加判据，核同一参数图内的随箱板分歧，另算轴上强度与冷却次序。最终取舍仍待编辑。 / Traced eight priority issues and tested optical counterexamples. Editorial decisions are pending.
 
 2026-12-27 · ED-04 增加[只读 PDF 比对](review/decisions/regression.md)，复验 2,318 个文字定位、110 个图框、757 个链接与 229 个书签，单测 1,270 组局部组合。尚无获准写回的新版。 / Checked the PDF comparison tool with the original and negative tests. Post-edit review remains open.
