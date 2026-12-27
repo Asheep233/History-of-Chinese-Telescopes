@@ -4,7 +4,7 @@
 
 2026-12-27 UTC，Asheep233，Codex / GPT-6 辅助，未评级整理。基线 `137b1bdda982c47486eebcd4bb1ad69d519bfcb5`，待独立复核和总编裁定。
 
-附录 10 的 592 条书目中有 23 条指定 `#page=`。[#43](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/43) 已核带 T07 文献键的 5 条。余下 18 条的 **PDF 注释均与来源表原址一致**。143.30 和 159.29 同址，合计 17 个地址。6 个读到 PDF 图文，6 个读到网页提取文字，1 个仅见页数，4 个本次未读到正文。
+附录 10 的 592 条书目中有 23 条指定 `#page=`。[#43](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/43) 已核带 T07 文献键的 5 条。余下 18 条的 **PDF 注释均与来源表原址一致**。143.30 和 159.29 同址，合计 17 个地址。6 个读到 PDF 图文，6 个读到网页提取文字，1 个仅见页数，4 个原址未读到正文。另有两项可用库内已登记的对读网址查页，见下文。
 
 ## 先核三处
 
@@ -12,9 +12,22 @@
 |---|---|---|
 | 146.17 · T05-S009 | [博物馆战后史](https://www.telescope-museum.com/wp-content/uploads/2017/02/8a4b2f58c56a0101e787fcd887d86414.pdf#page=18)跳到 18。来源表第 1075 行指定「昭和 40 年代以后」第 2 项，网页文字层把该项列在物理页 **21**。 | 请并看原件第 18、21 页，查昭和 61 年、哈雷彗星热退潮与日元升值。若图面相符，再把此项定位补到 21。保留 20.7、119.18 的行业背景与 S037 的分工，不下单厂结论。 |
 | 146.26 · T05-S018 | [Miotti 目录](https://www.specola.altervista.org/alterpages/files/CATALOGOMEADE1992VENTENNALE1972_1992LISTINOMIOTTIGIUGNO1992.pdf#page=2)跳到 2。HTTPS 证书验证失败。[Q08](price-sources.csv) 旧核用 HTTP，记第 2 页为简史，含税表头在 **33**，四款 Vixen 价目在 **37**。 | 129.11–14 的报价与 1972 年回顾分开引。比对版本后再加两页，本次未改用 HTTP，未确认两份文件相同。 |
-| 155.22 · A/N61 与 160.19 · D/R61 | [旧商店入口](https://www.schott.com/shop/medias/schott-tie-41-large-optical-glass-blanks-eng.pdf?context=bWFzdGVyfHJvb3R8NDk4MTU2fGFwcGxpY2F0aW9uL3BkZnxoY2MvaDk1Lzg4MTc0MTAxMTM1NjYucGRmfGE2ZmYyNjQyOTAxNTI2ZGJjNGFmZTMyODgzZGYwODllMzc3ZTM2ZGZkOWYzM2RhZjU5M2IxZGMyYzhjNzJhYTI#page=6)从 301 转入错误页并返回 503。来源表第 62 行记 2006 年 9 月版第 6 页。[可读版本](https://media.schott.com/api/public/content/982f584171b541b189c3976f897e005a?v=81f700a1#page=3)末页标 2022 年 12 月，第 3 页右栏及图 4 谈厚度、温差和 N-BK7 快慢退火模拟。 | 79.9 保留旧版待核，尤其是检测成本。80.2 可补新版版次，均匀性检测另见 4，析晶限制另见 10–11。83.2 只引通用机制，不据此估具体厂商工时或良率。 |
+| 155.22 · A/N61 与 160.19 · D/R61 | [旧商店入口](https://www.schott.com/shop/medias/schott-tie-41-large-optical-glass-blanks-eng.pdf?context=bWFzdGVyfHJvb3R8NDk4MTU2fGFwcGxpY2F0aW9uL3BkZnxoY2MvaDk1Lzg4MTc0MTAxMTM1NjYucGRmfGE2ZmYyNjQyOTAxNTI2ZGJjNGFmZTMyODgzZGYwODllMzc3ZTM2ZGZkOWYzM2RhZjU5M2IxZGMyYzhjNzJhYTI#page=6)从 301 转入错误页并返回 503。来源表第 62 行记 2006 年 9 月版第 6 页。[可读版本](https://media.schott.com/api/public/content/982f584171b541b189c3976f897e005a?v=81f700a1#page=3)末页标 2022 年 12 月，第 3 页右栏及图 4 谈厚度、温差和 N-BK7 快慢退火模拟。 | 79.9 的检测成本可另引下表 tieAZ 第 6 页。80.2 可补新版版次，均匀性检测另见 4，析晶限制另见 10–11。83.2 只引通用机制，不据此估具体厂商工时或良率。 |
 
 物理页从文件第一页数起。网页提取器从零计数，博物馆文件中相关段落标在第 20 号页，换算为 21。原跳页所在区间的文字被合并抽取，未拿到可逐页比对的图面。此处给出候选页，不直接改锚。
+
+## 旧站打不开时，哪两份对读件可用
+
+2026-12-27 UTC，沿[独立核查记录](../independent/pass2-first.csv)的 tieAZ 和[价格复核记录](../independent/prices-first.md)的 EPA 网址补查。按原地址去掉页码片段请求，两件均直接返回 200、`application/pdf`。下表时间为 UTC，页码和摘要只属这两件，**不回填原址列，不计作独立证据**。
+
+| 查阅入口 | 请求起止 | 字节 | PDF 总页数与本次读图页 | SHA-256 |
+| --- | --- | ---: | --- | --- |
+| [tieAZ · SCHOTT 第 6 页](https://wp.optics.arizona.edu/optomech/wp-content/uploads/sites/53/2016/10/tie-41_large_optical_glass_blanks_us.pdf#page=6) | 22:21:03–22:21:04 | 497927 | 17 页，读 1、6、17 | `d781b67491b0d4372a9b1c1e8503d290ce88154f8e7a78842cf79f54b09f7399` |
+| [EPA · 2004 年 11 月号第 67 页](https://epa.oszk.hu/03000/03054/00318/pdf/EPA03054_meteor_2004_11.pdf#page=67) | 22:21:04–22:21:07 | 5087663 | 76 页，读 1、67 | `7a0f7a9925fee7fa7bb72871690344cfc03d9f46d3ae6f28f3deca6fdeb31a4e` |
+
+- **155.22 → 79.9**　亚利桑那大学所存 TIE-41 的首页、第 6 页及末页均标 2006 年 9 月。第 6 页页眉标 6/17，前三段依次涉及初检与精退火、板内温差与厚度平方、退火后的检验。第三段说明当时 SCHOTT 的均匀性测量口径上限为 500 mm，更大口径的干涉仪实现困难且昂贵。建议在 155.22 另列该版入口，保留[既有判断](../independent/pass2-rows.csv)的适用条件。不能把该数值推广为现行行业上限，也未证实与旧商店下载件逐字节相同。
+- **148.18 → 23.4、23.6–10**　EPA 版《Meteor》封面标 2004/11，物理页 67 下方印 61。ÉG-BOLT 广告右上是四款高桥，左中是宾得 75 SDHF。二稿按金额升序列五款，可依次按右一、左中、右二、右三、右四复读。右二为 FS 78/630 的 435,000 福林，左中为 348,000 福林。保留广告价限定。
+- **两份摘要的对象不同。** EPA 本次摘要与价格复核记录相同。[Q12](price-sources.csv)记的是杂志站的另一份文件，31,172,723 字节，摘要以 `b4bdf0b82d86` 开头。书目可保留原址，注明 EPA 为查阅副本，不能把两者标作同一字节流。本次未取到原站文件做逐页比较。
 
 ## 可保留的入口与补充页
 
@@ -37,7 +50,7 @@
 | 146.22 · T05-S014 | [Tasco 收藏资料](https://www.astrotreff.de/index.php?attachment%2F137037-der-ewige-klassiker-pdf%2F=#page=1)握手中断。Q07 旧核位置为第 1 页图 1 下段。 | 129.7–8 应说明所见为收藏者转述。未见其所据百货价表，图 2 本次也未核。 |
 | 146.24 · T05-S016 | [Meade 目录](https://www.microscopemuseum.eu/catalogues/Meade_Instruments_1985_Telescopes.pdf#page=1)的第 1 页提取文字列 226、291、300，下一页可见 PG 字样，部分错码。 | 留作型号入口。不能拿 291 代替 129.9 中另一年份的 289，也不能移用整组价格。 |
 | 147.2 · T05-S023 | [SEC 扫描件](https://www.sec.gov/Archives/edgar/vprr/0302/03021076.pdf#page=18)直取 403，网页仅报 64 页。第 18 页与来源表所记印页 7–8 的对应未明。 | [MW10](../../research/cases/M01-395.csv) 另有 HTML 采购段，可对 26.7。不能据此断定扫描件落页、121.20 的巡厂位置或 35.1 的工装去向。 |
-| 148.18 · T05-S069 | [Meteor](https://meteorarchiv.mcse.hu/2004/Meteor-2004-11.pdf#page=67)直取 403，浏览器未显示可核页。 | 23.4–10 沿用 Q12 的 PDF 67、印页 61 两栏。五款均属广告标价。 |
+| 148.18 · T05-S069 | [Meteor](https://meteorarchiv.mcse.hu/2004/Meteor-2004-11.pdf#page=67)直取 403，浏览器未显示可核页。 | 23.4–10 沿用 Q12 的 PDF 67、印页 61 两栏，另可由 EPA 读图。五款均属广告标价。 |
 
 ## 不同文件摘要怎么核
 
@@ -56,4 +69,4 @@ CSV 每行对应一条书目。原表行含表头，关联定位含正文、[附
 
 网页文字和页数可来自缓存，不能证明当前下载成功。部分失败或错误路线不足以断言永久失效或需要登录。后续拿到相同版本的可读原件，或站点变更页数、重定向、关键字段时，再核对应条目。未上传外站文件，引用和转载权另核。
 
-在仓库根目录运行 `python -B -X utf8 tools/check_src01_page_targets.py`，核对范围、来源表、关联定位、旧核记录与请求字段。加 `--pdf` 后检查本批二稿书目页的文字、链接矩形、对象号及完整 URI。两种模式均离线，不验证外站当前响应或替代人工读图。
+在仓库根目录运行 `python -B -X utf8 tools/check_src01_page_targets.py`，核对范围、来源表、关联定位、旧核记录与请求字段。另核两个对读入口与已记摘要，复算不访问外件。加 `--pdf` 后检查本批二稿书目页的文字、链接矩形、对象号及完整 URI，另核 23、79、80 页的二稿文字。两种模式均离线，不验证外站当前响应或替代人工读图。

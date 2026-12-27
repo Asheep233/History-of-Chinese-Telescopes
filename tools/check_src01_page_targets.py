@@ -147,12 +147,47 @@ def check_crossrefs(rows):
     require(cross == Counter(expected.split()), "cross references")
 
 
+def check_alternates(rows, records):
+    """Check the two lookup copies against their own keys, separate from first GETs."""
+    alt = ROOT / "review/independent"
+    by_key = {r["模块内键"]: r for r in rows}
+    first = next(r for r in read(alt / "pass2-first.csv") if r["定位ID"] == "B2-P079-L009")
+    sources = dict(zip(first["证据键"].split("｜"), first["对应来源"].split("｜"), strict=True))
+    old, new = by_key["A/N61"], by_key["D/R61"]
+    require(urldefrag(new["原址"]).url == sources["154002"] and
+            urldefrag(old["原址"]).url != sources["tieAZ"], "TIE-41 editions")
+    require(old["跳页"] == "6" and new["跳页"] == "3" and "tieAZ" in old["影响与建议"],
+            "TIE-41 page links")
+    require("2006年9月" in records["B2-P079-L009"]["原文合行"], "TIE-41 old reference")
+
+    history = (alt / "prices-first.md").read_text(encoding="utf-8-sig")
+    report = REPORT.with_suffix(".md").read_text(encoding="utf-8-sig")
+    issue = by_key["T05-S069"]
+    epa = "https://epa.oszk.hu/03000/03054/00318/pdf/EPA03054_meteor_2004_11.pdf#page=67"
+    digest = "7a0f7a9925fee7fa7bb72871690344cfc03d9f46d3ae6f28f3deca6fdeb31a4e"
+    q12 = next(r for r in read(OUT.with_name("price-sources.csv")) if r["键"] == "Q12")
+    require(issue["原址"] == q12["网址"] != epa and digest != q12["SHA256"], "EPA vs Q12")
+    require(any(epa in s and digest in s for s in history.splitlines()), "EPA evidence")
+    require("EPA" in issue["影响与建议"] and issue["跳页"] == "67", "EPA page")
+    for url, sha in [
+        (epa, digest),
+        (sources["tieAZ"] + "#page=6",
+         "d781b67491b0d4372a9b1c1e8503d290ce88154f8e7a78842cf79f54b09f7399"),
+    ]:
+        require(any(url in s and sha in s for s in report.splitlines()), url)
+    for n, price in enumerate(("217,500", "348,000", "435,000", "638,500", "667,000"), 6):
+        loc = f"B2-P023-L{n:03d}"
+        require(loc in issue["关联定位"].split("|") and
+                records[loc]["原文合行"].endswith("｜" + price), loc)
+
+
 def check_pdf(rows, records):
     from pdf_layers import groups, open_book, page_links, text_lines
     pages = groups(records)
     links = {}
     with open_book() as book:
-        for p in sorted({int(records[r["首定位"]]["PDF页"]) for r in rows}):
+        targets = {int(records[r["首定位"]]["PDF页"]) for r in rows}
+        for p in sorted(targets | {23, 79, 80}):
             page = book[p - 1]
             text_lines(page, pages[p])
             links.update(page_links(page, pages[p]))
@@ -171,8 +206,10 @@ def main():
     check_scope(rows, read(OUT), records)
     check_observations(rows)
     check_crossrefs(rows)
+    check_alternates(rows, records)
     if args.pdf:
         check_pdf(rows, records)
+    print("PASS tieAZ and EPA lookup references, five advertised prices. Original GETs unchanged.")
     print("PASS 23 page targets = 5 T07 + 18 entries at 17 URLs. "
           + ("18 draft links checked." if args.pdf else "Offline records only."))
 
