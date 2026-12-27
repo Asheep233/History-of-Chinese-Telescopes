@@ -1,5 +1,6 @@
 """Read only the hash-verified draft. This module needs PyMuPDF only at run time."""
 from collections import Counter, defaultdict
+from hashlib import sha256
 
 from check_bibliography import ROOT, read, require
 from check_originals import draft
@@ -8,6 +9,24 @@ from check_originals import draft
 def compact(text):
     # Only remove whitespace. Preserve case, digits, punctuation and mathematical symbols.
     return "".join(text.split())
+
+
+def rect_key(rect):
+    return tuple(round(v, 2) for v in rect)
+
+
+def region_hash(pixels, coords):
+    # Hash the visible portion of a rectangle in rendered page coordinates.
+    import pymupdf as fitz
+    area = fitz.Rect(coords).irect & pixels.irect
+    if area.is_empty:
+        return "outside"
+    data = pixels.samples_mv
+    h = sha256()
+    for y in range(area.y0, area.y1):
+        start = (y - pixels.y)*pixels.stride + (area.x0 - pixels.x)*pixels.n
+        h.update(data[start:start+area.width*pixels.n])
+    return h.hexdigest()
 
 
 def open_book():

@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-04 在[二稿与独立样页](review/decisions/regression.md#换页后找图与图注)分核图位、图注和画面。实测 105 处位图、5 幅矢量图，封面与图 07 的同图复用分别保留。尚待获准改稿和实际复核。 / Trace 110 placements after reflow and flag ambiguous repeats. Edited pages still await approval and review.
+
 2026-12-27 · PR-10 同步 [#17 的工作流变更](review/handoff.md)。主线 5b95e3e 的检查成功，与 9ac9327 共有同一版任务总表。工作流、二稿与原始档案均跟随主线。本草稿的最新检查与验收仍须单列。另核[星表两份存本](research/cases/L07-fields.md)的 135 组坐标和自行。 / Synced the upstream checkout update. Verified the identical board and 135 catalogue matches. Draft approval remains open.
 
 2026-12-27 · BASE-06、ED-03 [70SA 四幅发布图](research/cases/L07-fields.md)。核 135 个 HIP 星点，其中 44 个留验，彗星位置另对 JPL 星历。7 月 27 日两帖的 NGC 6960 与厂站三幅 QHY8L 图分开。第 112 页 CAM-002、003 试读区分标称采样与发布图比例，未写回。 / Measured four plate scales and checked the comet against Horizons. Two readings updated. Camera settings, precise exposure times and rights remain open.

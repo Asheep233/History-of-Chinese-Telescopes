@@ -14,7 +14,7 @@ from urllib.parse import unquote, urlsplit
 
 from check_bibliography import ROOT, S00, read, require
 from check_originals import BASE, draft
-from pdf_layers import compact, groups, page_links, text_lines
+from pdf_layers import compact, groups, page_links, text_lines, rect_key, region_hash
 from review_map import uniq
 
 PLATES = ROOT / "review/figures/plates.csv"
@@ -102,10 +102,6 @@ def link_type(link):
     return "页内" if link.get("page", -1) >= 0 else "未解析"
 
 
-def rect_key(rect):
-    return tuple(round(v, 2) for v in rect)
-
-
 def destination(link):
     target = {key: link.get(key) for key in ("kind", "file", "uri", "page", "nameddest", "zoom")}
     if link.get("to") is not None:
@@ -132,6 +128,7 @@ class Snapshot:
     outline: list
     render: list
     frames: dict
+    figures: list | None = None
 
 
 class Reference:
@@ -175,24 +172,13 @@ def extract_page(page, total):
     return body, running
 
 
-def region_hash(pixels, coords):
-    # Compare the original physical rectangle, even when text or a figure moved.
-    import pymupdf as fitz
-    area = fitz.Rect(coords).irect & pixels.irect
-    if area.is_empty:
-        return "outside"
-    data = pixels.samples_mv
-    h = sha256()
-    for y in range(area.y0, area.y1):
-        start = (y - pixels.y)*pixels.stride + (area.x0 - pixels.x)*pixels.n
-        h.update(data[start:start+area.width*pixels.n])
-    return h.hexdigest()
-
-
-def capture(book, version, ref, original=False):
+def capture(book, version, ref, original=False, figures=False):
     import pymupdf as fitz
     require(book.is_pdf and not book.needs_pass and len(book), "need a readable PDF")
     result = Snapshot(version, [], [], [], [], [], {})
+    if figures:
+        from edition_figures import placements
+        result.figures = []
     for level, title, number, dest in book.get_toc(simple=False):
         result.outline.append((level, digest(title), number, destination(dest)))
     for page in book:
@@ -220,6 +206,8 @@ def capture(book, version, ref, original=False):
         # RGB, one pixel per PDF point. Include both vector graphics and bitmap figures.
         pixels = page.get_pixmap(colorspace=fitz.csRGB, alpha=False, annots=True)
         result.render.append((rect_key(page.rect), page.rotation, sha256(pixels.samples_mv).hexdigest()))
+        if figures:
+            result.figures.extend(placements(page, pixels))
         for key, box in ref.boxes.get(number, {}).items():
             result.frames[key] = region_hash(pixels, box)
     if original:
@@ -282,26 +270,30 @@ def changes(ref, old, new, excerpts=False):
                 link_warnings=warnings, review="待逐项复核，未作验收判断")
 
 
-def read_pdf(path, ref, original=False):
+def read_pdf(path, ref, original=False, figures=False):
     import pymupdf as fitz
     content = path.read_bytes()
     require(b"%PDF-" in content[:1024], "expected PDF")
     with fitz.open(stream=content, filetype="pdf") as book:
-        return capture(book, sha256(content).hexdigest(), ref, original)
+        return capture(book, sha256(content).hexdigest(), ref, original, figures)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("after", type=Path, help="local PDF to compare against the pinned draft two")
     parser.add_argument("--proposals", action="store_true", help="also match pending text choices")
+    parser.add_argument("--figures", action="store_true", help="also trace moved images and captions")
     parser.add_argument("--reviewer", help="optional reviewer identifier, copied verbatim as supplied")
     parser.add_argument("--excerpts", action="store_true", help="include changed text and local context")
     args = parser.parse_args()
     try:
         ref = Reference()
-        old = read_pdf(draft(), ref, True)
-        new = read_pdf(args.after, ref)
+        old = read_pdf(draft(), ref, True, args.figures)
+        new = read_pdf(args.after, ref, figures=args.figures)
         result = changes(ref, old, new, args.excerpts)
+        if args.figures:
+            from edition_figures import compare_figures
+            result["figure_matches"] = compare_figures(ref, read(PLATES), old.figures, new.figures)
         if args.proposals:
             from edition_readings import match_readings
             result["reading_matches"] = match_readings(ref, "".join(new.pages))
