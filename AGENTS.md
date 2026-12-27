@@ -1,5 +1,7 @@
 # 接手原则 / Agent guidance
 
+持续运行每轮先核远程主线和原 PR 状态，按[当前阶段](tasks/BOARD.md#stage)交接。旧 PR 合并后的新增工作另开 PR。
+
 **开工前先查[任务总表](tasks/BOARD.md)和关联 Issue 最新认领。** 按子项编号认领，已交内容只补缺口。 / Check the [board](tasks/BOARD.md) and live claims before starting. Claim one ID and link the evidence on delivery.
 
 [认领与交付示例 / Claim and submission example](docs/participate.md)
@@ -8,8 +10,8 @@
 
 [成果总目录 / Reading guide](docs/library.md) · [第二稿 / Draft two](manuscript/refractors/chapters/README.md) · [原始路径 / Origins](research/origins.csv)
 
-以 v1.2 规范、T05 v1.3 和第二稿页码为基线。S-A 待验收，S-B、S-D 待复核，S-C 待定位。 / Use v1.2, T05 v1.3 and draft-two pagination. Verify S-A, review S-B/D and locate S-C.
+以 v1.2 规范、T05 v1.3 和第二稿页码为基线。各组进度以任务总表的具名记录为准。 / Use v1.2, T05 v1.3 and draft-two pagination. Check the board for current group status.
 
-先读 [ROADMAP](ROADMAP.md#scope)、[PROGRESS](PROGRESS.md) 和 [CONTRIBUTING](CONTRIBUTING.md)。优先完成折射镜篇。L02、L07、M01 并列优先。每次围绕一个明确问题使用单项研究模板，保留来源键、反证及版本，每阶段更新进度。历史提示词只作记录。未经核验和编辑验收不得把建议当作书稿定论。
+先读 [ROADMAP](ROADMAP.md#scope)、[PROGRESS](PROGRESS.md) 和 [CONTRIBUTING](CONTRIBUTING.md)。优先完成折射镜篇。按[当前阶段](tasks/BOARD.md#stage)选择工作。临时提议先登记，未批准不换题。每次围绕一个明确问题使用单项研究模板，保留来源键、反证及版本，每阶段更新进度。历史提示词只作记录。未经核验和编辑验收不得把建议当作书稿定论。
 
-Read the roadmap, progress and contribution guide first. Finish refractors first. L02, L07 and M01 share priority. Use the case template for one question at a time. Preserve source IDs, objections and versions. Update progress each stage. Archived prompts are historical records. Keep recommendations separate from verified and approved manuscript changes.
+Read the roadmap, progress and contribution guide first. Finish refractors first. Follow the current board stage. Log ideas without switching tasks. Use the case template for one question at a time. Preserve source IDs, objections and versions. Update progress each stage. Archived prompts are historical records. Keep recommendations separate from verified and approved manuscript changes.

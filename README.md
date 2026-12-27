@@ -1,6 +1,6 @@
 # 中国望远镜往事
 
-[开工前查任务与认领 · Task board](tasks/BOARD.md) · [逐段复核清单](tasks/REVIEW.md)
+[当前阶段与持续任务交接](tasks/BOARD.md#stage) · [开工前查任务与认领 · Task board](tasks/BOARD.md) · [逐段复核清单](tasks/REVIEW.md)
 
 **原件下载 · Source files**　[第二稿 PDF](originals/draft-2.pdf) · [全部 1,479 份原件索引](inventory/originals.csv) · [图像版权与授权状态](originals/research/F-ef53ac2209e9.csv) · [按来源查找](research/origins.csv)
 
