@@ -13,10 +13,14 @@
 |S-C-02|该项负责人及编辑|有交付包则登记路径、摘要、范围和验收依据。经上一步仍无法确认，由编辑记录是否重派。|
 |BASE-06|各组审定人|在 S-C 处置后，沿[72 处交集](decisions/cross-review.csv)逐条核涉及哪些组、各自依据、分歧去向和审定人。可先查[四处保留意见与审读表](decisions/cross-checks.md)。|
 |ED-01|编辑与独立复核者|前项完成后对[六段 P1](decisions/priority.md)逐段记录决定和理由。旧意见不覆盖新措辞。协调人可先[分开生成独立审读材料](decisions/blind.md)，锁定后再对照[逐段选择与反例](decisions/priority-options.md)。|
-|ED-03|编辑及图权负责人|核史实与科学审定、[逐图来源和许可](figures/permissions.md)、[按保留范围区分的图注](figures/retained.md)，明确可写回版本与范围。另查[八处归因](screening/attribution.md)、[十处图表校样](figures/proofs.md)及[图源链接](figures/credit-proof.md)。撤图也要复查文内指代。|
+|ED-03|编辑及图权负责人|核史实与科学审定、[逐图来源和许可](figures/permissions.md)、[按保留范围区分的图注](figures/retained.md)，明确可写回版本与范围。另查[第 112 页四幅星图](../research/cases/L07-fields.md)、[八处归因](screening/attribution.md)、[十处图表校样](figures/proofs.md)及[图源链接](figures/credit-proof.md)。撤图也要复查文内指代。|
 |ED-04|实际写回者与复核人|在获准版本上改稿并登记前后版本、复核人和结果。按定位查数字、公式、跨页、图注与链接。[内存试读](decisions/reading.md)只供选读。收到实际新版后可运行[只读 PDF 比对](decisions/regression.md)，再核差异与重新分页。|
 
 ### 哪个版本经过了什么检查
+
+**2026-12-27 · #17 之后。** 主库[合入 #17](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/17)时，主线从 9ac9327 到 [5b95e3e](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/5b95e3ef4d84c1a483929906ac74dcb314fb8ecd) 只变动了 `actions/checkout` 的版本。两版总表的 Git 对象同为 `f7bb04f783b47d12af9b18cf9e7c51a0c174fd55`。下列总表增量可沿用。[主线 push 检查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52055795648)已成功。此前本草稿 d52b157 的 [pull_request 检查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52055514684)查询结果为 `action_required`。同步 #17 后应按本草稿最新头提交另查。
+
+用 `git diff --exit-code 5b95e3e HEAD -- .github/workflows/check.yml tools/check.py originals` 检查边界。继承主线工作流，检出用 v7.0.1，仍只运行 `python3 tools/check.py`。下文的旧运行和旧试合按各自提交留档。
 
 - [已有的审阅](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10#pullrequestreview-6515393094)关联 fd90aa7。后续提交须另核。
 - [98fe5a0](https://github.com/jcy13220675751-png/History-of-Chinese-Telescopes/commit/98fe5a0d4c173a40bd789698ddfa96252cdf93ee)在干净检出中通过 51 项离线检查。[该版线上工作流](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/52012982355)在 12 月 26 日 UTC 查询时为 `action_required`。请按 [#10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 当前头提交重查，版本不同不可沿用。
