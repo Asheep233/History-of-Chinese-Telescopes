@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-01、ED-04 · [六段短版与 192 组正文行数](review/decisions/copyfit.md)按三种栏宽试排。核 195 个活动正文定位、10 个同一行的相邻定位和九处接页。六段短版在原宽下行数与二稿一致，均待另审。 / Checked the paragraph joins and line counts with both embedded fonts. No change to the list of proposals, manuscript or approvals. Actual regression review awaits an authorised edition.
+
 2026-12-27 · ED-03 · [AstroBackyard 的 18 处用图](review/figures/astrobackyard.md)追至五篇评测和四个相册页，图 101 中为同件重用。图 104 右有两张同天区对照，不能据局部相似移录器材或时长。 / Checked 54 evidence entries and tested the two Eagle Nebula matches against eight shifted samples. Updated one proposed caption. Rights and writeback pending.
 
 2026-12-27 · ED-03 · [Scope Views](review/figures/scopeviews.md)核 31 处和 28 个输入，24 件与旧图字节相同。图 99 原评测另有供图致谢，修订六条留图备选，未写回。 / Mapped three reused photographs and two changes of image numbering. Verified 41 evidence records. No image clearance assumed.

@@ -1,6 +1,6 @@
 # 六处 P1 怎样复看，哪些地方必须连读
 
-[六段取舍、首轮判据与反例](priority-options.md) · [逐段处置建议](remaining.md) · [问题原表](queue.csv) · [同段的改动顺序](linked-edits.csv) · [二稿原件](../../originals/draft-2.pdf) · [可逆试算](../../tools/check_rehearsal.py)
+[六段整段短版与三种行宽](copyfit.md) · [六段取舍、首轮判据与反例](priority-options.md) · [逐段处置建议](remaining.md) · [问题原表](queue.csv) · [同段的改动顺序](linked-edits.csv) · [二稿原件](../../originals/draft-2.pdf) · [可逆试算](../../tools/check_rehearsal.py)
 
 **2026-12-27 · ED-01 备料**　8 个 P1 集中在 6 段。初次问题意见为 4 项同意、4 项保留。逐段复读认可了 8 个问题，但退回了 SC-016 的写法。后补的改句和下列试算仍须另审。S-C 尚待定位，BASE-06 未审定，未替编辑作出取舍。
 

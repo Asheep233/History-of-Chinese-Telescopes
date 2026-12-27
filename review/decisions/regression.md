@@ -1,6 +1,6 @@
 # 获准写回后怎样对读新 PDF
 
-[七项交接](../handoff.md) · [二稿的表栏和链接](../screening/pdf.md) · [图源异常](../figures/credit-links.csv) · [逐定位对读](reading.md) · [比对程序](../../tools/compare_edition.py) · [试读匹配](../../tools/edition_readings.py) · [测试](../../tools/check_edition_diff.py)
+[七项交接](../handoff.md) · [二稿的表栏和链接](../screening/pdf.md) · [图源异常](../figures/credit-links.csv) · [逐定位对读](reading.md) · [192 组正文的行数与接页](copyfit.md) · [比对程序](../../tools/compare_edition.py) · [试读匹配](../../tools/edition_readings.py) · [测试](../../tools/check_edition_diff.py)
 
 **ED-04 准备，2026-12-27。** 现在有原件和待审的改句，尚无获准写回的新版。下文记录程序实测结果，编辑验收、写回人和复核人仍待落实。工具只读本机文件，报告写到标准输出，不打开文中链接。
 
