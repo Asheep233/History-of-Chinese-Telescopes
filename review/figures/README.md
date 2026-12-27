@@ -26,7 +26,7 @@
 | 图 45 | T07-F0145 与 F0133 有同画面提示。两条记录具有不同文件摘要 | 核是否同一底片。图注中的内部选片说明移至工作记录。 |
 | 图 78 | T07-F0087。Dennis Di Cicco，2005-04-07，[Celestron Sold (Again)](https://skyandtelescope.org/astronomy-news/celestron-sold-again/)收录文字将摄影署名归给 Rick Fienberg，建筑在加州托兰斯。首查时报道直开 403，后已[核三版原图说及网页小图取景](permissions.md#图-78-实际要核哪张照片)，[640×480 原图](https://skyandtelescope.org/wp-content/uploads/celestron_bldg_l.jpg)可读，SHA-256 与 F-7de2d19ec2a6 一致 | 留意撰稿、摄影和刊物是三个不同字段。画面不能证明苏州的制造工序。 |
 | 图 95，REV-0129 | 署名旧图 66 → T07-F0066（F-e858b83da353，1392×461）。[厂方公告](https://skyroveroptics.com/blogs/blog/coming-soon-sky-rover-180apo-pro-astronomical-telescope)的[点列图](https://cdn.shopify.com/s/files/1/0661/3873/4829/files/180dian.jpg?v=1702546955)与 T07-F0121 所存网址相同，1080×820。现版 SHA-256 为 `48a28e19bec755fcb72329d7bbbd7ece7c4b12775baf49cbc87eb100fd4727e3`，不同于旧档 F-01d4fc7665e6 | 原件下角标有 180 APO PRO 加 0.8 倍专用减焦镜，六格 IMA 从 0 到 27.500 mm。55 mm 从径向像高换算。不能用图版排布测量像圈，也不能从点列图证明口径照度。三个文件不能按字节等同或重复计证。 |
-| 图 108 | B09、稿内署名和海报说明指向 T07-F0083（768×1851）。[2026 年 7 月相关讨论](https://www.cloudynights.com/forums/topic/1004573-sky-rover-180saw-announced/)收录文字含[外链](https://www.facebook.com/photo/?fbid=1023750686700151&set=a.186728710402357)，图页未能打开 | 不能当作与存档海报相同的文件。仍待核原始发布、日期、作者和授权。预告不证明交货。 |
+| [图 108](180SAW.md) | B09、稿内署名和海报说明指向 T07-F0083（768×1851）。[2026 年 7 月相关讨论](https://www.cloudynights.com/forums/topic/1004573-sky-rover-180saw-announced/)收录文字含[外链](https://www.facebook.com/photo/?fbid=1023750686700151&set=a.186728710402357)，图页未能打开 | 不能当作与存档海报相同的文件。仍待核原始发布、日期、作者和授权。预告不证明交货。 |
 | 图 109 | 旧图 76 指向 T07-F0076。2016 年参数附件另有 [T07-F0096 的核对](../../research/cases/L07-70sa.md) | 现款细节只用于对应版本。不可倒推一代镜组或沿用工艺。 |
 
 ## 交付时的权利记录
