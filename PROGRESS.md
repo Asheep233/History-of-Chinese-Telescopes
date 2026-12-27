@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06、ED-03 [70SA 四幅发布图](research/cases/L07-fields.md)。核 135 个 HIP 星点，其中 44 个留验，彗星位置另对 JPL 星历。7 月 27 日两帖的 NGC 6960 与厂站三幅 QHY8L 图分开。第 112 页 CAM-002、003 试读区分标称采样与发布图比例，未写回。 / Measured four plate scales and checked the comet against Horizons. Two readings updated. Camera settings, precise exposure times and rights remain open.
+
 2026-12-27 · ED-03 补核[货号 9895 的两张价表](research/cases/H01-ed80.md#prices)与[9 月号原页](research/cases/H01-issues.md#verify)。第 10 页 HI-006 分开价表署期与实际成交。新增[25 份目录、图件及会刊记录](research/cases/catalog-versions.csv)，含[裕众四款目录](research/cases/L02-clone-wars.md#kuo)。论坛存档增至 20 份、60 楼。未改正文。 / Matched two price lists by product number and checked the September page layout. Added 25 source records and rechecked 60 forum entries. The proposed dates remain qualified.
 
 2026-12-27 · BASE-06、ED-03 补核[19 份论坛存档的 51 处楼文](research/cases/L02-batches.md#versions)。改正 AP12 链接，核到[4 月的 180 mm，早于 8 月样镜](research/cases/M01-140.md#dated)，更新第 58 页 AP-008 试读。2019 年 31 项报价中所选的十笔均相符。 / Checked 51 post anchors and ten selected offers, corrected the reader-summary link and dated the 180 mm statement. No changes to the manuscript.

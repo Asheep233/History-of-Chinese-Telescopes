@@ -15,7 +15,7 @@
 | H01 | [ED80](../../research/cases/H01-ed80.md) · [第二次查源](../independent/H01.md) | 观测、目录、刊期和付款的证据强度 |
 | H02 | [115 mm](../../research/cases/H02-115.md) | 不同版次和装配差异 |
 | L02 | [AT130 与 Meade](../../research/cases/L02-clone-wars.md) | 2015 年报价、样机与供应链猜想 |
-| L07 | [牧夫事件表](../../research/cases/L07-events.csv) · [时间线](../../research/cases/L07-70sa.md) | 2014 至 2016 年发言与原帖关系 |
+| L07 | [牧夫事件表](../../research/cases/L07-events.csv) · [时间线](../../research/cases/L07-70sa.md) | 2014 至 2016 年发言与原帖关系，另查 [J1 至 J4 的图像比例及彗星位置](../../research/cases/L07-fields.md) |
 | M01 | [分工证据](../../research/cases/M01-70sa.md) | 70SA 改版的八项分工、反证及缺口 |
 | SR70 | [历代行程及通知图](../../research/cases/SR-70.md) | 规格、尺寸线、编辑时间与政策变化 |
 | SR180 | [公告、预告和产品页](../../research/cases/SR-180.md) · [图面复读](../independent/SkyRover.md) | 截止日期、设计图和实物交付的界线 |
