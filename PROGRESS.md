@@ -35,6 +35,8 @@
 
 2026-12-27 · S-C-02 用[四组公开材料](review/S-C.md#先在本地核候选-zip)试验本地收件核对。分开外壳、原路径和改名成员，保留重复次数，按表内主键核同号异文。尚未取得可归属 S-C 的派发或验收记录。 / Tested read-only receipt checks against four re-packed sets. No S-C assignment inferred.
 
+2026-12-27 · BASE-06 · [REV-0019，偏心时两侧的间隙](review/calculations/cross-focus.md#rev-0019)。对读 LW2 设计下移量和 DESI 装座实测中心，补圆心距不变、改变和单侧先接触三例。 / Compared design and measured offsets. Opposing gaps can change equally even when their initial values differ.
+
 2026-12-27 · BASE-06、ED-01 对回[217 处提出方与主责的区别](review/dispatch.md)，逐条核[9 条明列前提](review/decisions/prerequisites.md)。第 81 页分列旧值和替换值的算式，第 82 页区分电机步数、往返行程和卡尺差值。尚待专业复核。 / Trace 217 alias and lead differences, nine explicit prerequisites and separate travel units. No change to original findings.
 
 2026-12-27 · BASE-06、ED-03 补[五帖 21 楼及返厂消息](research/cases/L07-use.md)，对读[振旺开光三图](research/cases/L07-379932.md)的 53 颗星与 18 个留验位置。11 颗与前次发布图重合，未作返修复测。 / Trace the service thread and three ZWO fields, separating quoted counts from retained exposures.
