@@ -117,6 +117,71 @@ def identifiers(paths, packages, claims):
     print("PASS", len(files), "public files with formatted claim IDs, all in the 614 known IDs.")
 
 
+def roles_and_issues(paths, tables, index, incoming, outgoing):
+    """Compare both directions of the handovers. A local alias names its proposer."""
+    matrix = {r["编号"] for r in read(paths["de0fbefae484"])}
+    require(matrix == {f"S{n:02}" for n in range(1, 17)}, "S00 responsibility matrix")
+    queue = {r["命题ID"]: r for r in read(ROOT / "review/decisions/queue.csv")}
+    require(len(queue) == 149, "review queue")
+    different = Counter()
+    priority, blank = {}, set()
+    for i, script in enumerate(("e00c35e8b30a", "8864c6cbbdad")):
+        claims, issues, evidence, calcs = (group[i] for group in tables[:4])
+        aliases = {r["命题ID"]: k for k, r in issues.items()}
+        require(len(aliases) == len(issues) and aliases.keys() ==
+                {k for k, r in claims.items() if r["判定等级"] != "P4"}, "04/05 coverage")
+        for key, row in claims.items():
+            loc, proposed, lead, other = row["定位ID"], key[:3], row["主责"], row["跨专项关联"]
+            orig = index[loc]
+            around = "|".join(filter(None, (orig["前项"], orig["后项"])))
+            require(re.fullmatch(r"S\d{2}-" + re.escape(loc) + r"-\d{3}", key)
+                    and {proposed, lead, other} <= matrix and lead != other
+                    and (row["章节"], row["小节"], row["上下文ID"]) ==
+                    (orig["章节"], orig["小节或标题"], around), key)
+            if proposed != lead:
+                require(not i and proposed == other, key)
+                different[lead, row["判定等级"]] += 1
+                if row["判定等级"] == "P1":
+                    priority[queue[key]["统一编号"]] = lead
+            if key not in aliases:
+                require(key not in queue, key)
+                continue
+            issue, q = issues[aliases[key]], queue[key]
+            require(all(issue[col] == row[col] for col in ("定位ID", "PDF页", "原文", "主责"))
+                    and issue["等级"] == row["判定等级"] and issue["错误原因"] == row["错误原因或成立理由"]
+                    and issue["证据ID"] == row["证据来源ID及位置"]
+                    and all(k in evidence for k in issue["证据ID"].split("|"))
+                    and (q["原问题ID"], q["定位ID"], q["原等级"], q["主责"]) ==
+                    (issue["问题ID"], loc, issue["等级"], lead), key)
+            if issue["可替换文字"]:
+                require(issue["可替换文字"] == row["修改建议"], key)
+            else:
+                require(issue["等级"] == "PX" and issue["修改建议"] == row["修改建议"], key)
+                blank.add(aliases[key])
+        # Same filename in two archives. Never execute the supplied scripts.
+        expected = "check.py " + sha256(paths[script].read_bytes()).hexdigest()
+        require(all(c["脚本路径及SHA256"] == expected and not c["独立复算人"]
+                    for c in calcs.values()), script)
+        if not i:
+            for entry in incoming:
+                k = entry["初审别名"]
+                r = claims[k]
+                require(entry["提出方"] == k[:3] and entry["主责"] == r["主责"]
+                        and {entry["提出方"], entry["协作方"]} == {r["主责"], r["跨专项关联"]}
+                        and entry["输入条件"] == r["适用条件"]
+                        and entry["关联问题"] == aliases.get(k, ""), k)
+        else:
+            for entry in outgoing:
+                r = claims[entry["命题"]]
+                require((entry["提供"], entry["接收"]) == (r["主责"], r["跨专项关联"]), entry["命题"])
+    require(different == {("S10", "P4"): 112, ("S14", "P4"): 64, ("S11", "P4"): 22,
+                          ("S15", "P4"): 16, ("S01", "P1"): 1, ("S06", "P1"): 1,
+                          ("S07", "P1"): 1}
+            and priority == {"REV-0141": "S01", "REV-0143": "S06", "REV-0127": "S07"}
+            and blank == {"IS03-0025", "IS04-0033"}, "specialist routing")
+    print("PASS 217 proposer/lead differences, 149 issue joins, 305 in-package script references.")
+
+
 def dispatch(paths, tables):
     b, d = tables[0][:2]
     bi, di = tables[1][:2]
@@ -149,6 +214,7 @@ def dispatch(paths, tables):
     require(Counter((r["命题"], r["定位"]) for r in outgoing) ==
             Counter((r["命题ID"], r["定位ID"]) for r in di.values()) and
             all(r["期限"] == "合稿前" and role.fullmatch(r["接收"]) for r in outgoing), "D transfers")
+    roles_and_issues(paths, tables, index, incoming, outgoing)
     return b.keys() | d.keys()
 
 

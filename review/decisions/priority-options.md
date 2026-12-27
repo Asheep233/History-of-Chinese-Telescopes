@@ -1,6 +1,6 @@
 # 六段 P1，哪些改句可以一起看？
 
-[问题号原表](queue.csv) · [原文范围与选图](priority.md) · [各段的逐次意见](second-pass.md) · [试读入口](reading.md) · [复算程序](../../tools/check_priority_evidence.py)
+[问题号原表](queue.csv) · [原文范围与选图](priority.md) · [各段的逐次意见](second-pass.md) · [试读入口](reading.md) · [复算程序](../../tools/check_priority_evidence.py) · [核 103.1 与 93.8 的前提关系](prerequisites.md) · [S-B 三条 P1 的主责](../dispatch.md)
 
 **ED-01 待审建议，2026-12-27。** 本表把问题是否成立、现有改句能否用、仍缺什么分开写。八个问题初次四项同意、四项保留，逐段复读均认可问题。80.10 和 92.14 各有一条跨组转交，不能算两份独立的实物证据。下表是提交者的取舍建议，未签署编辑决定。最终仍须完成 S-C 处置、BASE-06 和新措辞复核。
 
