@@ -95,8 +95,3 @@ if __name__=='__main__':
             raise SystemExit(2)
     finally:
         lock.unlink()
-
-
-
-
-

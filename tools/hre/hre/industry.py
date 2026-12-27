@@ -193,4 +193,3 @@ if __name__=='__main__':
         print(build(a.root))
     for x in audit(a.root,a.model):
         print(x['model'],x['action'],x['date'],x['paragraph'],x['offset'],x['sha'][:12])
-

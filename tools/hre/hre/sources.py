@@ -56,4 +56,3 @@ def search_rows(db,query):
         raise ValueError('invalid search model')
     return db.execute('SELECT ident,origin,description FROM model_index WHERE model_index MATCH ? ORDER BY ident',
                       ('model:"'+model+'"',)).fetchall()
-

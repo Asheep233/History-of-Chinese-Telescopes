@@ -60,4 +60,3 @@ class Candidate(unittest.TestCase):
         with patch('hre.watch.shutil.disk_usage') as space:
             space.return_value.free=1
             self.assertEqual(watch.supervise(self.root,2,1,1,0,False,128,1),1)
-

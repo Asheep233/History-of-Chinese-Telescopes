@@ -87,4 +87,3 @@ class Formats(unittest.TestCase):
             self.assertFalse(flow.search_rows(db,'FRA400C'))
         finally:
             db.close()
-

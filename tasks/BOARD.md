@@ -15,11 +15,11 @@
 <a id="stage"></a>
 ## 当前阶段 · 折射镜二稿交接
 
-[PR #10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 已合并，主线 ef1b0ec 包含 1a2d658。合入时 302 项有交付记录。PR-10 的验收留档仍按原行核对。合并不改变科学裁定和图权。
+[PR #10](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10) 已合并，主线 ef1b0ec 包含 1a2d658。合入时 302 项有交付记录。PR-10 交接核收后为 303/309，余 6 项。合并不改变科学裁定和图权。
 
 ### 当前只执行 P0、P1
 
-**P0 · 同步与交接**　维护者核对 #10 的合并记录（检查 1/1 通过）。[协作者已确认](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19#issuecomment-8117768799)同步至 8df5c0b，原分支无遗留增量。#18 交接记录待维护者验收。后续每轮仍须核对最新基线。S-C 原分派仍由原分派人追查，不能由研究 Agent 猜测。
+**P0 · 同步与交接**　维护者核对 #10 的合并记录（检查 1/1 通过）。[协作者已确认](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19#issuecomment-8117768799)同步至 8df5c0b，原分支无遗留增量。#18 交接记录已核收。后续每轮仍须核对最新基线。S-C 原分派仍由原分派人追查，不能由研究 Agent 猜测。
 
 **P1 · 只处理下列存量问题**　下方角色表说明依赖，不自动授权新任务。暂停 OEM、采购、新型号、口碑及其他扩展调查。临时提议只登记。
 
@@ -70,9 +70,9 @@
 
 **示例**　WO 181 的 3.731 μm 先核印图中的波长和实际焦比，再按圆孔首暗环半径 1.22 λ N 复算。核对主光线与质心标签。条件缺失列待查，不从数值相同推断代工关系。
 
-**退出条件**　七行分别留有可追溯处置，完成写回复查后再定下一阶段。遇长期阻塞，总编可按变更规则另开明确范围，原项不自动关闭。
+**退出条件**　剩余六行分别留有可追溯处置，完成写回复查后再定下一阶段。遇长期阻塞，总编可按变更规则另开明确范围，原项不自动关闭。
 
-**阶段依赖（按上方 P0、P1 范围执行）**　请原分派人先查 S-C-01，维护者按 PR-10 留存合并与检查记录。编辑可先读[优先六段及图注联动](../review/decisions/priority.md)。后续裁定与勾选分开登记。
+**阶段依赖（按上方 P0、P1 范围执行）**　请原分派人先查 S-C-01，维护者已留存 PR-10 合并与检查记录。编辑可先读[优先六段及图注联动](../review/decisions/priority.md)。后续裁定与勾选分开登记。
 
 **先查再领。** 勾选表示该行所述产物已有记录，不代表合并、科学裁定或出版许可。空框也可能正在做，最新认领以关联 Issue 或 PR 的留言为准。评论不会自动同步到 Markdown。
 
@@ -94,7 +94,7 @@
 - [x] CI-01　删除 80 份重复文本，索引复用已有路径。保留严格查重和 1,479 个原件摘要。[线上检查通过](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/actions/runs/51970274641)。
 - [x] CI-02　[下载与恢复记录](../review/ci02-public-copy.md) · 9c53e16 全量恢复，f197234 复核主线。保留严格查重。
 - [x] PR-09　等待 L07-03。复核 #9 的独有证据，记录保留路径和处置理由。 · [七处原帖、引用目标和保留位置](../research/cases/L07-review.md)
-- [ ] PR-10　已合并，待核验收记录。核对与 #9 重合的进度条目、修正旧 PDF 缺失表述，留存验收版本。 · [进度冲突复现及修正、原件更新和待验版本](../review/handoff.md)
+- [x] PR-10　已核收合并与交接记录。核对与 #9 重合的进度条目、修正旧 PDF 缺失表述，留存验收版本。 · [进度冲突处置、原件更新和验收记录](../review/handoff.md)
 - [x] BASE-03　逐项对照 [A 复查](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/independent/A-review.md) 和 [计算底稿](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/9c7c15d3b67e46645bc4927fee09277fa4843755/review/calculations/S-A.md)，标明 142 个重算值、21 个谱线值的接受范围及未决项。 · [163 项接受范围与未决点](../review/decisions/a-scope.csv)
 - [x] BASE-04　统计 S-B 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。 · [B 命题与问题](../review/decisions/scopes.md) · [逐号比对](../review/decisions/bd-scope.csv)
 - [x] BASE-05　统计 S-D 的复核意见和退回项，列缺证编号，引用逐段记录，不重复计算。 · [D 的退回条目](../review/decisions/scopes.md#七条原退回问题的去向) · [受限证据编号](../review/decisions/evidence-gaps.csv)

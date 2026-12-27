@@ -65,4 +65,3 @@ class Industry(unittest.TestCase):
         self.assertNotEqual(plan['event'],price['event'])
         doc['paragraphs'][0]='Seestar S50'
         self.assertFalse(list(candidates(doc)))
-

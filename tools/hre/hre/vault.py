@@ -88,4 +88,3 @@ def public_queue(root,rows):
               if x['state']=='公开候审' and allowed(x['url'])]
     (folder/'links.jsonl').write_text(''.join(json.dumps(x)+'\n' for x in approved),encoding='utf8')
     return len(approved)
-

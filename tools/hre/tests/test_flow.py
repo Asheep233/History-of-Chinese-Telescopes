@@ -160,4 +160,3 @@ class Flow(unittest.TestCase):
         self.assertEqual(other.execute('select origin,status from jobs order by rowid').fetchall(),
                          [('seed','done'),('discovered','done')])
         self.assertEqual(len(f.report(root,other)),2)
-

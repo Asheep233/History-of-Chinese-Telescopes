@@ -88,4 +88,3 @@ class RefractorTests(unittest.TestCase):
         path.write_bytes(b'broken')
         with self.assertRaises(ValueError):
             report(self.root,self.db)
-
