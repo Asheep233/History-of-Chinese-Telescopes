@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06 · [REV-0130](review/calculations/edt.md#rev-0130) 对读 180 EDT 广告脚注与目录，用同厂图表区分端点差、极差和最大偏离。保留原不等式，待独立复核。 / The ad and the specification cover different bands. The 180 EDT focus convention remains open.
+
 2026-12-27 · ED-01、ED-04 · [六段短版与 192 组正文行数](review/decisions/copyfit.md)按三种栏宽试排。核 195 个活动正文定位、10 个同一行的相邻定位和九处接页。六段短版在原宽下行数与二稿一致，均待另审。 / Checked the paragraph joins and line counts with both embedded fonts. No change to the list of proposals, manuscript or approvals. Actual regression review awaits an authorised edition.
 
 2026-12-27 · ED-03 · [AstroBackyard 的 18 处用图](review/figures/astrobackyard.md)追至五篇评测和四个相册页，图 101 中为同件重用。图 104 右有两张同天区对照，不能据局部相似移录器材或时长。 / Checked 54 evidence entries and tested the two Eagle Nebula matches against eight shifted samples. Updated one proposed caption. Rights and writeback pending.
