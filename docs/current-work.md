@@ -8,10 +8,26 @@
 |---|---|---|
 | [#19](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) | 上轮协作者、维护者 | 实际 main SHA、旧分支及未提交差异、检查与验收记录。新改动走新 PR |
 | [#20](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) | 原分派人、总编 | 原任务或明确无记录回复，再决定核收或重派。旁人不要重搜 |
-| [#21](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) | 资料整理人、独立复核人 | 任选下表一行中的一个 REV 和一个角色。可先交建议，S-C 未处置前不作最终裁定 |
+| [#21](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) | 资料整理人、独立复核人 | 先查下方复核进度，仅补未核原件或明确反证，S-C 未处置前不作最终裁定 |
 | [#22](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22) | 本地记录持有人、获准查看脱敏摘录的复核人 | 先整理 26 组，再核匹配项。无材料者等待，不自行重采 |
 
-## #21 缺什么，复核什么
+<a id="results"></a>
+## #21 复核进度 · 2026-12-27
+
+八项均有独立意见，尚未写回书稿。下表记录审查范围，认领前查看最新留言。只在补到原件或发现反证时重启，勿重派整轮任务。
+
+| REV | 已核范围与下一步 |
+|---|---|
+| [0019](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/27#issuecomment-8119551865) | 同心、偏心与首触算例成立，不能外推接触后压力 |
+| [0021、0027、0087](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21#issuecomment-8119567452) | 运输复测只说明复测时对准。重复星测图不能配对。法兰调节图不能证明玻璃预紧。三项保留证据限制 |
+| [0085](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/26#issuecomment-8119551877) | 约 20 分钟属 AP 星测。CFF 续帖 26、33 楼未独立核，仅补续帖原文 |
+| [0088](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/28#issuecomment-8119551876) | 分版引用 14.5 与 14.3。默认脚本不能代替原表栏位核对 |
+| [0036](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/25#issuecomment-8119091577) | 两处 3–4 mm 指不同量。仍可补 SW1 第 31、35、50 楼原文，勿重测照片 |
+| [0130](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/24#issuecomment-8119091575) | 以 1620 mm 为分母才有小于 162 μm 的换算。原厂取差定义仍缺 |
+
+#19 已有基线回报，待维护者核收。#20 等原分派人回复。#22 仅限授权整理既有候选。以上均不授权开新专题。
+
+## #21 原始问题与复核依据
 
 先看[四处判据和既有证据](../review/decisions/cross-checks.md)。仅在会改变措辞时补原件。没有数据可直接交限制说明。
 

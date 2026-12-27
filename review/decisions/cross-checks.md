@@ -34,6 +34,8 @@
 <a id="rev-0085"></a>
 ## 81.1 · REV-0085　同一天测两支镜，哪一支提到约 20 分钟？
 
+> 复核范围　独立复核确认两支镜的时序区别。续帖第 26、33 楼未独立核实。
+
 建议沿用 [OBS-006](../screening/science-extra.csv) 的“据收录的2023年12月8日发帖”，删去[二稿第 81 页](../../originals/draft-2.pdf#page=81)把这一天当成测试日的说法。Jeff B 在 [CFF 首楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13117836)说，Paul 带来 CFF 185 f/6.8 **009 号**和 AP 110GTX。[第 20 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13121985)明说同日星测，先 CFF，后 AP。另一篇 [AP 首楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13109388)早在 12 月 4 日就写到 Paul 周六带两支镜来测，点名 AP **013 号**，暂未点名另一支。两帖合读支持测试早于 12 月 8 日。确切日历日仍留空。
 
 |次序|据原作者能确定的时间及对象|
@@ -60,6 +62,8 @@
 
 <a id="rev-0036"></a>
 ### 82.3 · REV-0036　激光对准的“中心”在哪里？
+
+> 复核范围　第 31、35、50 楼的转罩方法、时间及转引关系仍属整理者记录，独立复核仅确认首帖页与附件。
 
 建议把 [OBS-009](../screening/science-extra.csv) 的“光斑有时居中，有时偏离物镜中心约3至4毫米”限定为“**按 Jeff B 的估计，装夹和紧固方式不同，激光有时对准物镜端遮罩的中心孔，有时偏离约 3 至 4 毫米。**”这个数描述落点，只据作者自述。未改试读表及二稿。
 

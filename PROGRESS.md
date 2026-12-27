@@ -1,4 +1,6 @@
 # 续作记录 · Progress
+
+2026-12-27 · BASE-06　[八项独立意见](docs/current-work.md#results)已汇总。#24–28 为审查材料，保留两组续帖核验限制。S-C 与最终编审仍待处理。
 ## 折射镜篇复核 · Refractor review
 
 2026-12-27 · BASE-06 · [REV-0130](review/calculations/edt.md#rev-0130) 对读 180 EDT 广告脚注与目录，用同厂图表区分端点差、极差和最大偏离。保留原不等式，待独立复核。 / The ad and the specification cover different bands. The 180 EDT focus convention remains open.
