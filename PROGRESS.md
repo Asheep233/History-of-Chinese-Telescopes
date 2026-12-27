@@ -47,6 +47,8 @@
 
 2026-12-27 · PR-10 同步 [#17 的工作流变更](review/handoff.md)。主线 5b95e3e 的检查成功，与 9ac9327 共有同一版任务总表。工作流、二稿与原始档案均跟随主线。本草稿的最新检查与验收仍须单列。另核[星表两份存本](research/cases/L07-fields.md)的 135 组坐标和自行。 / Synced the upstream checkout update. Verified the identical board and 135 catalogue matches. Draft approval remains open.
 
+2026-12-27 · BASE-06 · [REV-0088，两个 145 的引用](review/calculations/S01-T.md#rev-0088)。按 CAL-T-006 至 013 的来源键核算，增核 2023 年目录跨页表。着色栏的 330 不能移到硬度栏。 / Checked the cited editions against the calculation rows. The 2023 catalog and 24-01 sheet share an expansion coefficient but list different hardness values.
+
 2026-12-27 · BASE-06、ED-03 [70SA 四幅发布图](research/cases/L07-fields.md)。核 135 个 HIP 星点，其中 44 个留验，彗星位置另对 JPL 星历。7 月 27 日两帖的 NGC 6960 与厂站三幅 QHY8L 图分开。第 112 页 CAM-002、003 试读区分标称采样与发布图比例，未写回。 / Measured four plate scales and checked the comet against Horizons. Two readings updated. Camera settings, precise exposure times and rights remain open.
 
 2026-12-27 · ED-03 补核[货号 9895 的两张价表](research/cases/H01-ed80.md#prices)与[9 月号原页](research/cases/H01-issues.md#verify)。第 10 页 HI-006 分开价表署期与实际成交。新增[25 份目录、图件及会刊记录](research/cases/catalog-versions.csv)，含[裕众四款目录](research/cases/L02-clone-wars.md#kuo)。论坛存档增至 20 份、60 楼。未改正文。 / Matched two price lists by product number and checked the September page layout. Added 25 source records and rechecked 60 forum entries. The proposed dates remain qualified.

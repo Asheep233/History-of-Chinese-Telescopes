@@ -79,21 +79,29 @@ def ohara_sheets(paths):
     sources = table(calc/"material-sources.csv", "source_id")
     thermal = table(calc/"T-values.csv", "id")
     lines = (calc/"S01-T.md").read_text("utf-8").splitlines()
-    rows = [s.strip("|").split("|") for s in lines if s.startswith(("|24-01|", "|25-04|"))]
-    keys = ["A-O24-51", "A-O24", "A-O51", "A-O53", "A-O55"]
-    require([r[:2] for r in rows] == [["24-01" if i < 2 else "25-04", "S-FPL" + tag]
-                                       for i, tag in enumerate(("51", "53", "51", "53", "55"))],
-            "OHARA rows")
-    for key, (edition, name, theta, alpha, ppm, hardness, abrasion) in zip(keys, rows):
+    rows = [s.strip("|").split("|") for s in lines
+            if s.startswith(("|2023-05|", "|24-01|", "|25-04|"))]
+    expected = {
+        "A-O23": ("2023-05", "S-FPL53"),
+        "A-O24-51": ("24-01", "S-FPL51"), "A-O24": ("24-01", "S-FPL53"),
+        "A-O51": ("25-04", "S-FPL51"), "A-O53": ("25-04", "S-FPL53"),
+        "A-O55": ("25-04", "S-FPL55"),
+    }
+    require([tuple(r[:2]) for r in rows] == list(expected.values()), "OHARA rows")
+    # The pocket catalog and the archived sheet agree on expansion, not hardness.
+    by_key = dict(zip(expected, rows, strict=True))
+    require(by_key["A-O23"][3] == by_key["A-O24"][3], "S-FPL53 older coefficients")
+    for key, (edition, name, theta, alpha, ppm, hardness, abrasion) in by_key.items():
         require(edition in sources[key]["edition"] and Fraction(alpha) / 10 == Fraction(ppm),
                 key + " edition and units")
-        if name == "S-FPL53":
+        if key in ("A-O23", "A-O53"):
             # 150 mm in micrometres. Cooling by 20 K. Old and new coefficient rows.
             glass = -150000*20*Fraction(int(alpha), 10**7)
             bore = -150000*20*Fraction(23, 10**6)
-            start = 6 if key == "A-O24" else 10
+            start = 6 if key == "A-O23" else 10
             for i, v in enumerate((glass, bore, bore-glass, (bore-glass)/2), start):
                 item = thermal[f"CAL-T-{i:03d}"]
+                require(item["source"] == key + "|铝环假设", item["id"] + " source")
                 require(item["delta_T_K"] == "-20" and Fraction(item["first_order_um"]) == v,
                         item["id"] + " vs " + edition)
     if not paths:
@@ -101,19 +109,34 @@ def ohara_sheets(paths):
     import pymupdf
 
     external = dict(zip(("A-O24", "A-O24-51", "A-O51"), paths))
-    for key, (edition, name, theta, alpha, ppm, hardness, abrasion) in zip(keys, rows):
+    for key, (edition, name, theta, alpha, ppm, hardness, abrasion) in by_key.items():
         src = sources[key]
         path = external.get(key, ROOT/"originals/research"/(src["catalog_exact_match"]+".pdf"))
         data = path.read_bytes()
         require(len(data) == int(src["bytes"]) and sha256(data).hexdigest() == src["sha256"], key)
         with pymupdf.open(stream=data, filetype="pdf") as doc:
-            require(len(doc) == 1, key)
-            words = doc[0].get_text("words")
+            if key == "A-O23":
+                require(len(doc) == 118, key)
+                facing = doc[25].get_text("words")
+                words = doc[26].get_text("words")
+            else:
+                require(len(doc) == 1, key)
+                words = doc[0].get_text("words")
 
         # Group by the start of each word, allowing for the spacing in 25-04 decimals.
-        def cell(left, top, right):
-            return "".join(w[4] for w in sorted(words) if left <= w[0] < right and abs(w[1]-top) < 3)
+        def cell(left, top, right, page=words):
+            return "".join(w[4] for w in sorted(page) if left <= w[0] < right and abs(w[1]-top) < 3)
 
+        if key == "A-O23":
+            # Printed pp. 24–25 repeat the glass name at opposing edges of the spread.
+            require([cell(45, 71, 78, facing), cell(183, 71, 205, facing)] == [name, theta],
+                    "A-O23 glass and dispersion")
+            require([cell(210, 33, 245), cell(203, 43, 227), cell(203, 51, 227)] ==
+                    ["α[10–7/K]", "–30°~", "+70°C"], "A-O23 expansion heading")
+            got = [cell(355, 71, 410), cell(205, 71, 226), cell(230, 71, 253),
+                   cell(254, 71, 276), cell(280, 71, 300), cell(302, 71, 320)]
+            require(got == [name, alpha, "169", hardness + "/3", abrasion, "330"], (key, got))
+            continue
         if edition == "24-01":
             got = [cell(470, 713, 485), cell(266, 27, 300), cell(315, 337, 355),
                    cell(295, 580, 360), cell(231, 591, 256), cell(152, 581, 170), cell(165, 591, 185)]
@@ -129,7 +152,7 @@ def ohara_sheets(paths):
     with pymupdf.open(ROOT/"originals/draft-2.pdf") as doc:
         require(len(doc[78].get_image_rects(1430)) == 1 and doc.xref_stream_raw(1430) == jpeg,
                 "p. 79, Fig. 86")
-    print("PASS Five OHARA sheets and Fig. 86 JPEG. Figure readings are manual.")
+    print("PASS OHARA 2023-05 catalog, five sheets and Fig. 86 JPEG. Figure readings are manual.")
 
 
 def validate_examples():
@@ -357,7 +380,7 @@ def main():
     group.add_argument("--check-copy", type=Path, help="compare an exported UTF-8 CSV with this checkout")
     parser.add_argument("--ohara", type=Path, help="verify the optional 2026 OHARA PDF by digest")
     parser.add_argument("--ohara-sheets", type=Path, nargs=3, metavar=("OLD53", "OLD51", "NEW51"),
-                        help="compare two 24-01 and three 25-04 sheets and the Fig. 86 stream")
+                        help="check the 2023-05 catalog, two 24-01 and three 25-04 sheets and Fig. 86")
     parser.add_argument("--edt-pixels", action="store_true", help="read the T07-C003 plot with PyMuPDF")
     parser.add_argument("--edt-catalogs", type=Path, help="verify three local brochure PDFs named in edt.md")
     args = parser.parse_args()
