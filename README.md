@@ -17,6 +17,11 @@
 
 我们把旧广告、产品目录、实物记录和玩家回忆放在一起，写成了折射镜篇 **《从 80ED 到 180SAW》**。第二稿共 **5 篇、19 章、166 页**，正在科学审校。这里可以读到全部 19 章的文字，图表和公式仍需对照原稿。
 
+
+## 研究辅助工具 / Research utility
+
+[HRE 0.1.0a10 历史资料采集与复核工具 / Historical Research Engine](tools/hre/README.md)：Python 源码、使用说明、离线测试；仅用于发现和整理候选资料，须独立核查后才能成为项目证据。 / Source, instructions and offline tests; harvested candidates require independent review before use as historical evidence.
+
 ## [从第一章开始读](manuscript/refractors/chapters/01.md)　·　[看全书目录](manuscript/refractors/chapters/README.md)
 
 | 我想知道 | 推荐先读 |
