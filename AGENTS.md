@@ -1,5 +1,9 @@
 # 接手原则 / Agent guidance
 
+**研究深度与停止条件（所有参与者及持续运行的 Agent）**　当前仅执行 [P0、P1](tasks/BOARD.md#stage)。请避免钻研边际收益已经很低的细节。开查前写明「还缺什么证据，得到后会改哪一句、哪项计算或哪项授权决定」。如果新增材料只会增加转载、采样点、末位小数或措辞版本，且不会改变结论、置信程度或处理决定，就在原任务记下现有依据、局限和重启条件，停止该方向。关键反证、事实错误及权利风险即使未解决也必须显式保留。无可推进项就结束本轮，不自行扩题。
+
+Work only on P0/P1. Stop when more detail cannot change a claim, confidence, calculation or rights decision. Record uncertainty and what would reopen the question. Never infer approval from a stop.
+
 持续运行每轮先核远程主线和原 PR 状态，按[当前阶段](tasks/BOARD.md#stage)交接。旧 PR 合并后的新增工作另开 PR。
 
 **开工前先查[任务总表](tasks/BOARD.md)和关联 Issue 最新认领。** 按子项编号认领，已交内容只补缺口。 / Check the [board](tasks/BOARD.md) and live claims before starting. Claim one ID and link the evidence on delivery.
