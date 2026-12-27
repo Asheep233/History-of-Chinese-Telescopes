@@ -57,6 +57,14 @@ Asheep233，2026-12-27 UTC，Codex / GPT-6 辅助，未评级存量整理。基�
 | 155.2 · A/N41 | [成都光明 H-FK61 单页](https://www.cdgmgd.com/webapp/pdf/H-FK61.pdf)表头代码 497816，nd 1.497000、νd 81.61、nF−nC 0.006090。中栏相对部分色散 Pg,F 0.5379。 | 74.9 和 131.9 按牌号查。[原图空栏](pdf-columns.csv)与 [SC-122 补栏建议](../decisions/second-pass.md#b2-p131-l009)分开。单页不提供 2023 年版页码。旧核全目录第 65 页为本牌号，第 66 页 H-FK61B 为 0.5378。 |
 | 162.11 · D/D50 | [高桥 FC-100DZ 英文手册](https://takahashi-europe.com/assets/uploads/INSTRUCTION-MANUALS/FC-100DZ_instruction_manual_EN.pdf)第 22 页右栏上部建议至少提前 30 分钟适温、每变 3 °C 重新调焦。中图比较 10 mm 未镀膜 CaF₂ 和 BK7 的透射，下图比较色差。 | 81.3 限本机使用建议，82.5 引中图，不能推出整镜镀膜效率。字节数和 SHA-256 同[记录 BF7、BF8](../calculations/Borg-sources.csv)，含一份存档，合计同一版本。BF9 为另件日文版。 |
 
+### 148.23 同一地址返回两种内容
+
+[独立复测记录](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/55#pullrequestreview-6524140634)报同址两次 HTTP 200，分别收到 988、987 字节。响应标为 `application/pdf`，正文以 `script` 标签开头，未见 PDF 文件头。复核人未执行脚本，未据此确认三段履历。应记作该次未取得 PDF，不能仅凭状态码判定可读或永久失效。
+
+2026-12-27 22:40:24 UTC，我用 Python urllib 匿名复取同址，未跳转。HTTP 200，文件以 `%PDF-` 开头，2,882,417 字节，SHA-256 为 `82b216a0b438dae157b0b53b489c6d6a49b557f8944a79a7450cf76614966e8d`。PyMuPDF 解析出 167 页，按相同参数渲染第 26、27 页，两个 PNG 均与首轮各自对应的图像逐字节一致。与 [既有记录第 4 行](candidate-documents.csv#L4) 同版，仍只算一个来源。表中状态和时间保留首轮观测。
+
+如已持有该版本，可在仓库根运行 `python tools/check_src01_pdf_entries.py --s02 本地文件路径`。先验文件头、字节数、摘要，再用 PyMuPDF 核页数、姓名和三段任职单位。此项只读指定本地文件，不下载或保存外件。其他版本需另核版面。另于当日 22:42:17 UTC 用同址同摘要的响应在内存中验证此项。
+
 ## 取样与复算
 
 附录 10 共 592 条。对书目首址用 `urlsplit`，取路径转小写后以 `.pdf` 结尾的 70 条，按完整网址去重得 51 个。这个筛选不涵盖所有可下载 PDF 的入口。

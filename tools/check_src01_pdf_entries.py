@@ -2,6 +2,8 @@
 import argparse
 from collections import Counter
 from datetime import datetime
+from hashlib import sha256
+from pathlib import Path
 from urllib.parse import urlsplit
 
 from check_bibliography import OUT, ROOT, S00, SOURCE, read, require
@@ -132,7 +134,8 @@ def check_crossrefs(rows):
                         == (key, url, size, digest), loc)
             elif name == "T01/S02":
                 ref = docs[name]
-                require(key == name and ref["查阅地址"] == url and ref["页数或像素"] == r["总页数"]
+                require(key == name and ref["格式"] == "PDF" and ref["查阅地址"] == url
+                        and ref["页数或像素"] == r["总页数"]
                         and ref["PDF页或纵向像素行"] == r["本次核对物理页"].replace("|", ",")
                         and (ref["字节"], ref["SHA256"]) == (size, digest), loc)
             elif name.startswith("BF"):
@@ -181,6 +184,26 @@ def check_zeiss(rows, records):
             prefix + "｜公司层面"), "120.7")
 
 
+def check_s02(rows, path):
+    """Only parse the registered file. A PDF media type can accompany an HTML response."""
+    row = next(r for r in rows if r["模块内键"] == "T01/S02")
+    size = int(row["响应字节"])
+    with path.open("rb") as source:
+        data = source.read(size + 1)
+    require(data.startswith(b"%PDF-"), "T01/S02 missing PDF header")
+    require(len(data) == size, "T01/S02 unexpected size")
+    require(sha256(data).hexdigest() == row["响应SHA256"], "T01/S02 different edition or content")
+    import pymupdf
+    with pymupdf.open(stream=data, filetype="pdf") as doc:
+        require(len(doc) == int(row["总页数"]), "T01/S02 page count")
+        first, second = map(int, row["本次核对物理页"].split("|"))
+        name = "".join(doc[first - 1].get_text().split())
+        jobs = "".join(doc[second - 1].get_text().split())
+        require("1-1-25" in name and "沈达忠" in name, "T01/S02 director")
+        require(all(s in jobs for s in ("1-1-26", "中山科学院", "台湾幸达科技有限公司",
+                                        "苏州信达光电科技有限公司")), "T01/S02 continuation")
+
+
 def check_pdf(rows, records):
     from pdf_layers import groups, open_book, page_links, text_lines
     pages = groups(records)
@@ -200,6 +223,7 @@ def check_pdf(rows, records):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pdf", action="store_true", help="also verify the local draft 2 annotations")
+    parser.add_argument("--s02", type=Path, metavar="FILE", help="verify a local copy of T01/S02 (PyMuPDF)")
     args = parser.parse_args()
     rows = read(REPORT)
     records = {r["定位ID"]: r for r in read(S00)}
@@ -209,9 +233,12 @@ def main():
     check_zeiss(rows, records)
     if args.pdf:
         check_pdf(rows, records)
+    if args.s02:
+        check_s02(rows, args.s02)
+        print("PASS T01/S02: local edition, 167 pages and director entry on PDF pages 26-27.")
     print("PASS ZEISS: split passage and timeline checked. External page hints only.")
     print("PASS 70 PDF paths at 51 URLs = 46 T07 + 15 other page links + 9 entries. "
-          + ("9 draft links checked." if args.pdf else "Offline records only."))
+          + ("9 draft links checked." if args.pdf else "Draft link check not requested."))
 
 
 if __name__ == "__main__":
