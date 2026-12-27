@@ -54,10 +54,30 @@ def book_links():
     pages = groups(index(read(S00), "定位ID"))
     links = {}
     with open_book() as book:
-        for n in range(142, 163):
+        for n in range(142, len(book) + 1):
             for key, link in page_links(book[n - 1], pages[n]).items():
-                links[key] = link["uri"]
+                links[key] = link.get("uri", "")
     return links
+
+
+def credit_links(plates, links, urls):
+    """Separate complete URI targets, concatenated addresses and the ledger-only patent."""
+    single, combined = set(), set()
+    for plate in plates:
+        fig, loc = plate["figure"], plate["credit_loc"]
+        expected = {address(u) for u in plate["source"].split("；")} & urls
+        if fig == "19":
+            require(loc == "B2-P163-L009" and loc not in links and plate["image_id"] == "T07-F0084"
+                    and len(expected) == 1 and next(iter(expected)).endswith("/CN2658763Y.pdf"),
+                    "figure 19 is a ledger match only")
+            continue
+        uri = links.get(loc, "")
+        # Decode the separator only. Keep escaped parts of individual file names intact.
+        parts = uri.replace("%EF%BC%9B", "；").split("；")
+        require({address(u) for u in parts} & urls == expected, (fig, "credit sources"))
+        if expected:
+            (single if len(parts) == 1 else combined).add(fig)
+    require(len(single) == 12 and len(combined) == 11 and not single & combined, "credit counts")
 
 
 def render(path, doc_id, count, checked):
@@ -110,6 +130,8 @@ def verify(rows, pdf=False):
     require(len(urls) == 40 and
             set(documents) - set(old) == {"T07-C039", "T07-C040"} and len(old) == 38, "versions")
     links = book_links() if pdf else {}
+    if pdf:
+        credit_links(plates, links, urls)
     locations, missing, unlinked, image_ids, numbers = set(), set(), set(), set(), set()
     total = checks = 0
     for r in rows:
@@ -180,6 +202,7 @@ def verify(rows, pdf=False):
     require(image_ids - used_ids == {"T07-F0069", "T07-F0085", "T07-F0086"}, "unassigned")
     print("PASS 40 T07 files, 46 bibliography locations, 27 image files and 24 numbered figures.")
     if pdf:
+        print("PASS 12 direct and 11 composite credit links, plus figure 19 from the ledger.")
         print("PASS 46 PDF targets, 892 pages rendered, 4 white pages, 174 selected pages.")
 
 
