@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-01、ED-03 对读[第 92 至 93 页的五条发布记录](review/screening/155-previews.md)。分开安装方法、光学适配和两次称量。两段开箱预览有六对画面相近，暂不作两次独立见证。 / Check five public records and sparse previews. Treat possible reuse cautiously. No edits accepted.
+
 2026-12-27 · ED-04 在[二稿与独立样页](review/decisions/regression.md#换页后找图与图注)分核图位、图注和画面。实测 105 处位图、5 幅矢量图，封面与图 07 的同图复用分别保留。尚待获准改稿和实际复核。 / Trace 110 placements after reflow and flag ambiguous repeats. Edited pages still await approval and review.
 
 2026-12-27 · PR-10 同步 [#17 的工作流变更](review/handoff.md)。主线 5b95e3e 的检查成功，与 9ac9327 共有同一版任务总表。工作流、二稿与原始档案均跟随主线。本草稿的最新检查与验收仍须单列。另核[星表两份存本](research/cases/L07-fields.md)的 135 组坐标和自行。 / Synced the upstream checkout update. Verified the identical board and 135 catalogue matches. Draft approval remains open.

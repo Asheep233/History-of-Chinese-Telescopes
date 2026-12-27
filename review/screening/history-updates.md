@@ -39,7 +39,7 @@
 
 - [130 GPS v2023](http://www.sky-rover.com/showproject.asp?ProdNum=315)正文末段自称 130 APO PRO，写 450 mm Losmandy 宽板。[货号 98639 参数图](http://www.sky-rover.com/kindeditor/attached/image/20260626/20260626100799949994.jpg)在抱箍行列 Vixen，另谈兼容两种接口的提手。既未核准两份资料的适用批次，也未取得实物装箱单。SER-001 不替厂方消除异文。机械问题仍按 SC-080 处理。
 - [155 GPS 中文说明](http://www.sky-rover.com/showproject.asp?ProdNum=314)同时提到两种板，[参数图](http://www.sky-rover.com/kindeditor/attached/image/20260626/20260626101162476247.jpg)的标配行只点名 Vixen。[英文商品页](https://skyroveroptics.com/products/155mm-f-8-gps-telescope)标题和说明分别用了 GPS 与 APO PRO，[英文参数图](../independent/catalog-result.md) EN155 的型号行将两者并列。[系列调整通知](http://www.sky-rover.com/kindeditor/attached/image/20250801/20250801113272687268.jpg)写从 2024 年起陆续使用新系列标识。款年和系列名启用年未必一致。SER-004、006 据此修正 93.7、114.3 对更名文件的说法。
-- [2020 年公告](https://bbs.imufu.cn/thread-798939-1-1.html)的 13.25 kg、参数图上的 11.8＋2.6＋0.4＝14.8 kg 与[开光视频简介](https://www.bilibili.com/video/BV16A411M7pn/)的 17.1 kg 称量项目不齐。没有证据把 1.55 kg 写成产品改款增重，或把 3.85 kg 写成相机重量。SER-003、005 用可读的发布页收录文字，区分发布于 2021-02-25、年初出行与回忆。GPY 的月面评价是镜主转述。未通看全片，不推断整片没有对照。
+- [2020 年公告](https://bbs.imufu.cn/thread-798939-1-1.html)的 13.25 kg、参数图上的 11.8＋2.6＋0.4＝14.8 kg 与[开光视频简介](https://www.bilibili.com/video/BV16A411M7pn/)的 17.1 kg 称量项目不齐。没有证据把 1.55 kg 写成产品改款增重，或把 3.85 kg 写成相机重量。SER-003、005 用可读的发布页收录文字，区分发布于 2021-02-25、年初出行与回忆。GPY 的月面评价是镜主转述。[按预览格位补查](155-previews.md)后仍未通看全片，不推断整片没有对照。
 
 ## 保留两条 8×42，补回一条 70SA V4
 

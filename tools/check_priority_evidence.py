@@ -154,7 +154,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--gps-dir", type=Path, help="verify two catalog images and two retailer pages")
     parser.add_argument("--maxbright", type=Path, help="verify the optional manual with PyMuPDF")
+    parser.add_argument("--previews", type=Path, help="verify local metadata and preview sheets with Pillow")
     args = parser.parse_args()
+    from clip_evidence import previews
+    previews(args.previews)
     systems(args.gps_dir, args.maxbright)
     star()
     timing()
