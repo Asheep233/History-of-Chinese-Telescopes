@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06　[72 处审读表与反例](review/decisions/cross-checks.md)分列 27 条初次保留命题与 8 个逐段保留问题，补核 OHARA 分温区系数、三片合格率和拖线方差。旧页原件及 S-C 仍待核。 / A local review sheet connects all 72 intersections to source opinions and testable conditions. Decisions remain open.
+
 2026-12-27 · ED-03　[十处图表校样](review/figures/proofs.md)补七幅排绘与两个独立附例，合用图 87、90、107 旧校样。核图 37 单售件、图 98 量距起点和图 106 截线方向，图注联改待审。未改原件与权限。 / Eleven SVG sheets cover ten figure positions and two examples. No rights or adoption status changed.
 
 2026-12-27 · BASE-06 以[九区同帧穿焦](review/calculations/focus-map.md)复核 107、108 页的七处交集。模拟逐区温漂、偏心和回转复位，附 15 帧的分区读数导出。 / Tested focus sweeps against drift, decentring and repeatable mounting errors using 135 synthetic measurements.

@@ -1,6 +1,6 @@
 # 跨组保留意见，哪些仍影响试读？
 
-[20 处逐项记录](cross-notes.csv) · [原 72 处交集](cross-review.csv) · [科学补句](../screening/paired-science.csv) · [第 97 页三段联读](../screening/paired-history.csv) · [14 条原始出处与限制](../screening/askar-observations.csv) · [离线对读](reading.md)
+[72 处核对条件与审读表](cross-checks.md) · [20 处逐项记录](cross-notes.csv) · [原 72 处交集](cross-review.csv) · [科学补句](../screening/paired-science.csv) · [第 97 页三段联读](../screening/paired-history.csv) · [14 条原始出处与限制](../screening/askar-observations.csv) · [离线对读](reading.md)
 
 **ED-02 补证，2026-12-27。** 72 处交集中，20 处有 B、D 初次命题保留意见，共 27 条。这里核的是试读有没有漏掉相关条件。原来的逐段意见、提案号和 S-C 状态均不覆盖。没有为未到场的组补投意见，BASE-06 仍须等 S-C 处置和独立审定。
 
