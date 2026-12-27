@@ -1,4 +1,4 @@
-"""Offline consistency of the non-SEC PDF-01 readings. No network access."""
+"""Check the non-SEC PDF-01 readings and Sharpstar citations. No network access."""
 import argparse
 from collections import Counter
 from datetime import date, datetime
@@ -85,6 +85,38 @@ def verify_dates(unique, source, records):
     require(current["2024-03-15"][:2] == ("T04-12", 5) and
             "2024-03-15 FRA500 回归" in current["2024-03-15"][2], "FRA500")
 
+    for key, loc, day, model in [
+        ("T04-E32", "B2-P125-L022", "2025-09-08", "SQA106"),
+        ("T04-E33", "B2-P125-L023", "2025-11-21", "SQA130"),
+    ]:
+        event = events[key]
+        require(annex[key]["定位ID"] == loc and
+                (event["事件日期"], event["型号"]) == (day, model), key)
+        require(event["来源键及原件位置"] == annex[key]["对读键"] == "B/N13 新闻索引含日期", key)
+        fields = ("事件日期", "主体", "工序或事件", "可写结论")
+        require(records[loc]["原文合行"] == "｜".join(event[field] for field in fields), loc)
+
+
+def verify_followup(unique, source, records, bib, links):
+    """Cross-check the event citations and four English targets, not live page contents."""
+    feb = unique["https://gb.sharpstar-optics.com/news/p-24-6.html"]
+    require("2024-02-04" in source[int(feb["原表行"])]["核验记录与限制"] and
+            "2024-02-04 收录 185APO 评测" in feb["影响与建议"], "T04-12 follow-up")
+
+    for loc, line, key, address, xref in [
+        ("B2-P152-L019", 1037, "T04/B/N13", "news/p-6-6.html", 673),
+        ("B2-P157-L003", 156, "B/N13", "news/p-6-6.html", 810),
+        ("B2-P152-L020", 1038, "T04/B/N14", "Products_1/SQA130.html", 674),
+        ("B2-P157-L004", 157, "B/N14", "Products_1/SQA130.html", 811),
+    ]:
+        row = bib[loc]
+        url = "https://www.sharpstar-optics.com/" + address
+        require(row["原表行"] == str(line) and row["模块内键"] == source[line]["模块内键"] == key, loc)
+        require(row["网址"] == source[line]["原址"] == url, loc)
+        require(records[loc]["原文合行"].startswith(source[line]["题名"] + " "), loc)
+        if links is not None:
+            require(links[loc]["uri"] == url and links[loc]["xref"] == xref, loc)
+
 
 def verify(rows, records, links=None):
     source = dict(enumerate(read(SOURCE), 2))
@@ -136,6 +168,7 @@ def verify(rows, records, links=None):
             secondary)
     verify_access(unique)
     verify_dates(unique, source, records)
+    verify_followup(unique, source, records, bib, links)
 
 
 if __name__ == "__main__":
@@ -146,5 +179,6 @@ if __name__ == "__main__":
     links = inspect(records)[0] if args.pdf else None
     verify(read(FILE), records, links)
     print("PASS 14 entries, 3 secondary links, 15 addresses, 9 indexed dates and 7 events.")
+    print("PASS Sharpstar follow-up: T04-12, two more events and four English references.")
     if args.pdf:
         print("PASS PDF-01: 24 exact bibliography matches, one figure credit and three secondary checks.")
