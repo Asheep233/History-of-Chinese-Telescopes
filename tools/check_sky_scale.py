@@ -42,7 +42,7 @@ def tangent(ra, dec, pole):
     return (648000/pi) * complex(cos(b)*sin(a), cos(b0)*sin(b) - sin(b0)*cos(b)*cos(a)) / den
 
 
-def hipparcos(path, ids):
+def hipparcos(path, ids, epoch=2014.57):
     """The HEASARC RA_Deg and Dec_Deg columns refer to J1991.25."""
     columns, stars = [], {}
     with gzip.open(path, "rt", encoding="latin-1") as f:
@@ -58,12 +58,14 @@ def hipparcos(path, ids):
                 break
             parts = line.split("|", max(idx)+1)
             key = parts[idx[0]]
-            if key in ids:
+            if ids is None and not all(parts[i].strip() for i in idx):
+                continue
+            if ids is None or key in ids:
                 require(key not in stars, "duplicate HIP")
                 a, b, ma, mb = (float(parts[i]) for i in idx[1:])
-                dt = (2014.57-1991.25)/3600000
+                dt = (epoch-1991.25)/3600000
                 stars[key] = (a + ma*dt/cos(radians(b)), b + mb*dt)
-    require(stars.keys() == ids, "missing reference stars")
+    require(ids is None or stars.keys() == ids, "missing reference stars")
     return stars
 
 

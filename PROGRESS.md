@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06、ED-03 补[五帖 21 楼及返厂消息](research/cases/L07-use.md)，对读[振旺开光三图](research/cases/L07-379932.md)的 53 颗星与 18 个留验位置。11 颗与前次发布图重合，未作返修复测。 / Trace the service thread and three ZWO fields, separating quoted counts from retained exposures.
+
 2026-12-27 · ED-01、ED-03 对读[第 92 至 93 页的五条发布记录](review/screening/155-previews.md)。分开安装方法、光学适配和两次称量。两段开箱预览有六对画面相近，暂不作两次独立见证。 / Check five public records and sparse previews. Treat possible reuse cautiously. No edits accepted.
 
 2026-12-27 · ED-04 在[二稿与独立样页](review/decisions/regression.md#换页后找图与图注)分核图位、图注和画面。实测 105 处位图、5 幅矢量图，封面与图 07 的同图复用分别保留。尚待获准改稿和实际复核。 / Trace 110 placements after reflow and flag ambiguous repeats. Edited pages still await approval and review.
