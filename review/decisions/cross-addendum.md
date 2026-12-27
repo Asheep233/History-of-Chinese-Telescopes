@@ -16,6 +16,10 @@
 
 其余 15 处原有试读不另起提案。第 81 页一处六条保留意见，既涉及两版 OHARA 数据，也涉及退罩、重新装配和温度曲线。第 107 页 SC-110 把场曲与像散分成两行，连同倾斜、跟踪两行，对应 SC-108 的四种异常。[图 95 的资料](../figures/README.md)补到了第 115 页的使用条件，原焦和带 0.8 倍减焦镜的像圈仍须分开。
 
+## 第 115 页　轮形手柄和三张设计图
+
+[B2-P115-L006 的补证](../../research/cases/WO-181.md)与 FH-004、前两段的 SC-117 联读。WO 设计图的六个像高和十二项半径均与天虎两张图一致，但三图的参考点、外场颜色相对次序并不全同。调焦座规格在 WO 商品页和支持页分两次出现不同记载，不能据此推定换料年份。第 3、9 项还须分别对读[图 108](../figures/180SAW.md)的镜尾和上方提手。原审读意见仍保留，补证未写入试读表。
+
 ## 第 97 页　同一帖子里的镜子能否合并计数？
 
 **样品与退镜。** 在 [908975 第 3 页](https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/3/)第 64 帖，peleuba 把过校正的判断指向 Joe G 的那支。主题开于 2024 年，[第 18 页的欠校正讨论](https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/18/)却在 2025 年 1 月 16 日。[第 19 页](https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/19/)有与 AP155 对比并决定退回的记录，更新及引用中提到可能的退货费。

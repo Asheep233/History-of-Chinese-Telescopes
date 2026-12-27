@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06、ED-01 · [第 95、115 页与 WO 181 的存档图](research/cases/WO-181.md)核三份印图、三款摄影组合及 16 份历史网页。三图的六个像高和十二个半径相同，未据此推断处方或供应关系。 / Compared 18 values and traced two separate changes to the focuser descriptions. Flagged the 3.731 μm radius for review.
+
 2026-12-27 · ED-03 · [图 108 的五幅侧视图](review/figures/180SAW.md)分清镜尾后组和调焦座前的 100 mm 管节，区分两个提手与两项提手尺寸。首发及授权待查。 / Compared five profiles at 25 points with nine sampling settings. Kept the preview separate from the later assembly guide.
 
 2026-12-27 · ED-03 · [图 78 的全幅与网页局部](review/figures/permissions.md#图-78-实际要核哪张照片)分查三版报道和两对文件。图 14 另核两份同版条款。39 条依据均有摘要，图权仍待落实。 / Matched the 640 × 480 photo to the archive and the visible page. Added verifiable source and request information for figures 14 and 78. No clearance inferred.
