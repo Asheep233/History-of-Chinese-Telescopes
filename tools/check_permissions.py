@@ -106,7 +106,7 @@ def evidence():
             require(host.hostname and not host.username and not host.password and
                     host.scheme == ("http" if k == "B09-2" else "https"), k)
             require(version in ("网页快照", "配图快照") and re.fullmatch("[a-f0-9]{64}", digest), k)
-    require(types == {"archive": 9, "网页快照": 26, "配图快照": 4}, types)
+    require(types == {"archive": 9, "网页快照": 28, "配图快照": 4}, types)
     verify_versions(sources)
     return groups, pieces, uses, sources
 
@@ -121,6 +121,10 @@ def verify_versions(sources):
     prefix = "https://web.archive.org/web/"
     old = "http://www.skyandtelescope.com"
     event = "/astronomy-news/celestron-sold-again/"
+    fsq = table(F / "credit-sources.csv", "顺序")["77"]
+    require((addr("VNE-2"), digest("VNE-2")) == (fsq["网址"], fsq["SHA256"]) and
+            addr("VNE-3") == prefix+"20231206171130id_/http://scopeviews.co.uk/TakFSQ-85.htm" and
+            digest("VNE-2") != digest("VNE-3"), "FSQ-85 two versions")
     credit = table(F / "credit-sources.csv", "顺序")["59"]
     require(addr("C07-2") == prefix+"20260306050136id_/"+addr("C07-1").replace("https:", "http:")
             and digest("C07-2") == digest("C07-1"), "terms capture")
@@ -214,6 +218,8 @@ def check_web(sources, directory):
         "WOP-1": ["not to reproduce", "express written permission"], "WOP-2": ["William Optics", "WIFD"],
         "B09-2": ["天虎光学微信公众号", "SKYROVER天虎"],
     }
+    for k in ("VNE-2", "VNE-3"):
+        checks[k] = ["Richard Lynch", "some of the images", "FS-60Q without its extender"]
     c7 = ["in whole", "non-profit organization", "in advance", "prior written permission"]
     article = ["Dennis Di Cicco", "April 7, 2005", "Torrance, California", "S&T photo by Rick Fienberg"]
     checks.update({"C07-1": c7, "C07-2": c7, "SNT-1": article, "SNT-3": article, "SNT-4": article,
@@ -222,13 +228,17 @@ def check_web(sources, directory):
     for k, phrases in checks.items():
         blob = (directory / (k + ".html")).read_bytes()
         require(sha256(blob).hexdigest() == sources[k]["SHA256"], ("response changed", k))
-        encoding = {"B09-2": "gb18030", "ALT-1": "latin1"}.get(k, "utf-8")
+        encoding = {"B09-2": "gb18030", "ALT-1": "latin1", "VNE-3": "cp1252"}.get(k, "utf-8")
         parser = Visible()
         parser.feed(blob.decode(encoding, errors="replace"))
         parser.close()
         text = " ".join(" ".join(parser.words).split()).casefold()
         for phrase in phrases:
             require(phrase.casefold() in text, (k, phrase))
+        if k in ("VNE-2", "VNE-3"):
+            require(text.index("richard lynch") < text.index("some of the images") <
+                    text.index("fs-60q without its extender") and all(
+                        f"TakFSQ-85_files/image{i}.jpg".encode() in blob for i in ("006", "016")), k)
         if k == "MUF-1":
             require(parser.pictures.get("243626") == "70ED碳纤.gif" and
                     parser.pictures.get("243627") == "80白珠光.gif" and b"postmessage_1544708" in blob, k)
@@ -244,7 +254,7 @@ def check_web(sources, directory):
             data[k] = (directory / (k + ".jpg")).read_bytes()
             require(sha256(data[k]).hexdigest() == r["SHA256"], k)
     check_crops(data)
-    print("Checked 26 local HTML files and four JPEGs against the listed captures.")
+    print("Checked 28 local HTML files and four JPEGs against the listed captures.")
 
 
 def check_archive(sources):

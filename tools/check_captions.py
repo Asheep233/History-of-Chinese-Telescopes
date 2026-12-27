@@ -12,7 +12,7 @@ from check_uses import trial
 PARTIAL = {"08": "左", "13": "左", "27": "右", "89": "右", "102": "左"}
 FIXES = set("10 14 16 27 29 39 40 45 47 69 70 71 75 93 97 102".split())
 PROOF = {"panels.md", "charts.md", "components.md", "redcat.md", "manuals.md",
-         "permissions.md", "company-seven.md", "readings.md", "../../research/cases/H02-TS.md"}
+         "permissions.md", "scopeviews.md", "company-seven.md", "readings.md", "../../research/cases/H02-TS.md"}
 
 
 def captions(uses, pieces, original, active):
@@ -74,6 +74,12 @@ def captions(uses, pieces, original, active):
         require(all(s in grouped[f][0]["text"] for s in fragments), f)
     for f, forbidden in {"08": "Trusock", "13": "M33", "27": "Sidara", "89": "Ronchi", "102": "RedCat"}.items():
         require(forbidden not in grouped[f][1]["text"] and len(grouped[f][1]["sources"]) == 1, f)
+    for f in ("04", "18", "29", "45", "70", "99"):
+        cap = grouped[f][0]["text"]
+        require("摄影 Roger" not in cap and "Vine 拍摄" not in cap and "Vine 用" not in cap, f)
+    item = grouped["99"][0]
+    require(all(s in item["text"] for s in ("Scope Views", "FSQ-106ED", "FSQ-85ED", "FS-60Q")) and
+            "Richard Lynch" in item["note"] and "摄影者" in item["note"], "99 credit")
     return grouped
 
 

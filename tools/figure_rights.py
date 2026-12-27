@@ -116,6 +116,9 @@ def build():
                 why += "F0133 同画面，勿重复授权计数。"
             if n == 95:
                 why += "F0121 同源线索，三版字节不等。"
+            if n == 99:
+                credit = "Scope Views（摄影另核）"
+                why += "评测提及 Richard Lynch 提供部分照片，图 99 左右两幅各核归属。"
             if n == 109:
                 why += "只能说明现款，勿回投到 2014 年。"
         else:

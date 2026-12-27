@@ -15,7 +15,7 @@ JOBS = (
     "check_pilots", "check_passages", "check_scopes", "check_screening", "check_editions",
     "check_addenda", "check_catalog_proofs", "check_sky_scale", "check_zwo", "check_vine", "check_supplement",
     "check_readings", "check_claim_notes", "check_candidates", "check_paired", "check_reader", "check_components",
-    "check_uses", "check_115", "check_charts", "check_manuals", "check_panels", "check_permissions", "check_withdrawals", "check_captions", "check_atlas", "check_rehearsal",
+    "check_uses", "check_115", "check_charts", "check_manuals", "check_panels", "check_scopeviews", "check_permissions", "check_withdrawals", "check_captions", "check_atlas", "check_rehearsal",
     "check_cross_focus", "check_field_limits", "check_edition_diff", "check_edition_figures", "check_priority_evidence",
     "check_gps_plate", "check_gps_155",
     "check_focus_map", "check_plot_proofs", "check_cross_decisions", "check_credit_targets",
