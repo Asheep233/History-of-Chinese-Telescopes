@@ -50,7 +50,7 @@ $$
 以 FCD1 为例，两个表值 1.50122765 和 1.49513754 相减得 0.00609011，先用系数计算得到约 0.00609011749，显示为 0.00609012。对接近的量先取整再相减会放大相对误差。下列建议与[图 82 的材料区别](../../research/topics/F-b7ae50bc82d1.md)一起查。
 
 - **S-FPL51**　[A-O23，PDF 26，印页 24](https://oharacorp.com/wp-content/uploads/2023/06/ohara-pocket-catalog-2023-05.pdf#page=26)、[A-O25，PDF 39](https://oharacorp.com/wp-content/uploads/2025/04/all-detailed-data-20250418.pdf#page=39)与[A-O51 单页](https://oharacorp.com/wp-content/uploads/2025/04/esfpl51.pdf)均列 0.5375。A/05 的 2023 年文字引注与 2025 年链接可分开保留。B2-P131-L004 可把“约0.538（按目录五位折射率估）”改为“0.5375（OHARA，2023-05，印页24）”。“约 0.538”可以由目录直接值取整得到。但若全用五位折射率，(1.50451−1.50123)/(1.50123−1.49514) ≈ 0.538588，取三位为 0.539。若只将分母换为目录主色散 0.006095，又得到约 0.538146。应注明计算路径。
-- **S-FPL53 和 S-FPL55**　[A-O53](https://oharacorp.com/wp-content/uploads/2025/04/esfpl53.pdf) 与 [A-O55](https://oharacorp.com/wp-content/uploads/2025/04/esfpl55.pdf) 的 $n_d$ 同为 1.43875，$\theta_{g,F}$ 同列 0.5340，主色散分别为 0.004622 和 0.004635。两行温度数据须按各自版本另查。05a 的 24-01 旧单页无法直开。
+- **S-FPL53 和 S-FPL55**　[A-O53](https://oharacorp.com/wp-content/uploads/2025/04/esfpl53.pdf) 与 [A-O55](https://oharacorp.com/wp-content/uploads/2025/04/esfpl55.pdf) 的 $n_d$ 同为 1.43875，$\theta_{g,F}$ 同列 0.5340，主色散分别为 0.004622 和 0.004635。05a 用的是两个版次。2026-12-27 从存档取回 [S-FPL53 的 24-01 原单页](https://web.archive.org/web/20240526100816if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf)，上述三项与 25-04 相同，线膨胀系数有别。另一份 [S-FPL51 的 24-01 单页](https://web.archive.org/web/20240526095159if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl51.pdf)也直接列出 0.5375。见[图 86 与两版单页逐格对照](S01-T.md#ohara)。
 - **H-FK61**　[A-C23，成都光明 2023 年 PDF 第 65 页](https://www.cdgmgd.com/accessory/2023-09-01/client/www.cdgmgd.com/456361a8-7b3f-448a-b759-7e157b6279cc.pdf#page=65)左上型号 H-FK61，右上主色散 0.006090，中栏 $P_{g,F}=0.5379$。建议给 B2-P131-L009 的末列补“0.5379（CDGM，2023）”。勿套用下一页的 H-FK61B 或其他厂商同名牌号。渲染库对该文件报对象引用警告，所核表头及数字已在页面图像中读出。
 - **OK-4**　[A-OK，Acuitik 采样表](https://www.acuitik.com/en/materials/ok4lzos.html)写的是 0.4358、0.4861、0.5876、0.6563 μm。四个折射率与旧表一致。未核 LZOS 原目录和环境，保留转录标记。不能按 05c 列头的全部小数位解释这四个波长。
 
@@ -75,4 +75,4 @@ $$
 
 [独立核算与保留意见](../independent/A-review.md) · [另一套复算程序](../../tools/verify_a_independent.py)。两条路线对 142 个输出和 21 个系数复原值的核对一致。新增的材料版本旁证及温度定义仍需专业审定。
 
-**English** · All 142 archived recomputations reproduce. Evaluating dispersion before rounding resolves six apparent discrepancies. Sixteen model rows match two draft tables. The material and field calculations do not verify production batches, real image coverage or publication rights.
+**English** · All 142 archived recomputations reproduce. Evaluating dispersion before rounding resolves six apparent discrepancies. Sixteen model rows match two draft tables. Archived 24-01 sheets corroborate the two dispersion ratios for S-FPL51 and S-FPL53. The material and field calculations do not verify production batches, real image coverage or publication rights.

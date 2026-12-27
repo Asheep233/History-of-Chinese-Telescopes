@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06 补核[第 81 页两版系数与图 86](review/calculations/S01-T.md#ohara)。两次存档的 24-01 原单页相同，145 和新版 143 各有依据。补列五份单页和图面核法，保留原意见，未审定。 / Two captures confirm the earlier S-FPL53 value. Figure 86 uses the later edition. Review remains open.
+
 2026-12-27 · BASE-06　[81.1 与 82.3](review/decisions/cross-checks.md)核三支样品的楼层记录，修订 OBS-006、007、009，分开像散与彗差、激光落点与全照明场。80.4 联读 81.1，旧表这三处须核新摘要。 / Revised three proposed readings at two locations. The linked reading at 80.4 also changed. Original decisions and manuscript retained.
 
 2026-12-27 · BASE-06　[99.2 焦移图](review/calculations/edt.md)核了单行本与三份合册。130 EDT 两版标尺支持按焦距换算的解释，180 EDT 的参考色、取差规则仍待核。分开箱长与收罩镜长，保留 REV-0130。 / Checked the scales and seven plot readings. The 162 μm limit remains conditional.

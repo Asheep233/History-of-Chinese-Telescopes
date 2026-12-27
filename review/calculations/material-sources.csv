@@ -1,5 +1,7 @@
 source_id,edition,accessed,url,locator,bytes,sha256,catalog_exact_match,rights
 A-O23,OHARA 2023-05,2026-12-26,https://oharacorp.com/wp-content/uploads/2023/06/ohara-pocket-catalog-2023-05.pdf,PDF 26–27，印页 24–25,1635686,7d4f5f0cde7a1f65b12f47572b694324f10c10498dd9fdf01ec33819bda13f09,F-7d4f5f0cde7a,仅查阅
+A-O24,OHARA 24-01 S-FPL53,2026-12-27,https://web.archive.org/web/20240526100816if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf,PDF 1，2024-05-26 存档，与 2024-04-23 同字节,127961,888080c0e4bea4762f6f95c0c137878273297ebdd2b8b08232f16159e478b1e0,,仅查阅
+A-O24-51,OHARA 24-01 S-FPL51,2026-12-27,https://web.archive.org/web/20240526095159if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl51.pdf,PDF 1，2024-05-26 存档,128007,950a9bcf3ffc2415ddfd8f1f390b4aba4d405a828665f7599ed75e733f3cfbae,,仅查阅
 A-O25,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/all-detailed-data-20250418.pdf,PDF 39，S-FPL51,10943860,f8eae2eaddc7f91ce7327b1f51b6934520d914977477dac80c376296c4951725,,仅查阅
 A-O51,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/esfpl51.pdf,PDF 1，S-FPL51,246956,834912e8809a9e2c217f9e127ded14c8efa3b69339149b5e6f143ed194e725bc,,仅查阅
 A-O53,OHARA 25-04,2026-12-26,https://oharacorp.com/wp-content/uploads/2025/04/esfpl53.pdf,PDF 1，S-FPL53,246947,437b17d797bc5d117ef4b5670abfc3ecaad13f364c86825086058695201bc4b7,F-437b17d797bc,仅查阅

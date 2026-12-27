@@ -73,6 +73,65 @@ def edt(pixels=False, catalogs=None):
     print("PASS 13 axis marks and 7 selected points from T07-C003 p. 2.")
 
 
+def ohara_sheets(paths):
+    """Check the transcribed sheet rows and the diameter example before any optional PDF work."""
+    calc = ROOT / "review/calculations"
+    sources = table(calc/"material-sources.csv", "source_id")
+    thermal = table(calc/"T-values.csv", "id")
+    lines = (calc/"S01-T.md").read_text("utf-8").splitlines()
+    rows = [s.strip("|").split("|") for s in lines if s.startswith(("|24-01|", "|25-04|"))]
+    keys = ["A-O24-51", "A-O24", "A-O51", "A-O53", "A-O55"]
+    require([r[:2] for r in rows] == [["24-01" if i < 2 else "25-04", "S-FPL" + tag]
+                                       for i, tag in enumerate(("51", "53", "51", "53", "55"))],
+            "OHARA rows")
+    for key, (edition, name, theta, alpha, ppm, hardness, abrasion) in zip(keys, rows):
+        require(edition in sources[key]["edition"] and Fraction(alpha) / 10 == Fraction(ppm),
+                key + " edition and units")
+        if name == "S-FPL53":
+            # 150 mm in micrometres. Cooling by 20 K. Old and new coefficient rows.
+            glass = -150000*20*Fraction(int(alpha), 10**7)
+            bore = -150000*20*Fraction(23, 10**6)
+            start = 6 if key == "A-O24" else 10
+            for i, v in enumerate((glass, bore, bore-glass, (bore-glass)/2), start):
+                item = thermal[f"CAL-T-{i:03d}"]
+                require(item["delta_T_K"] == "-20" and Fraction(item["first_order_um"]) == v,
+                        item["id"] + " vs " + edition)
+    if not paths:
+        return
+    import pymupdf
+
+    external = dict(zip(("A-O24", "A-O24-51", "A-O51"), paths))
+    for key, (edition, name, theta, alpha, ppm, hardness, abrasion) in zip(keys, rows):
+        src = sources[key]
+        path = external.get(key, ROOT/"originals/research"/(src["catalog_exact_match"]+".pdf"))
+        data = path.read_bytes()
+        require(len(data) == int(src["bytes"]) and sha256(data).hexdigest() == src["sha256"], key)
+        with pymupdf.open(stream=data, filetype="pdf") as doc:
+            require(len(doc) == 1, key)
+            words = doc[0].get_text("words")
+
+        # Group by the start of each word, allowing for the spacing in 25-04 decimals.
+        def cell(left, top, right):
+            return "".join(w[4] for w in sorted(words) if left <= w[0] < right and abs(w[1]-top) < 3)
+
+        if edition == "24-01":
+            got = [cell(470, 713, 485), cell(266, 27, 300), cell(315, 337, 355),
+                   cell(295, 580, 360), cell(231, 591, 256), cell(152, 581, 170), cell(165, 591, 185)]
+            interval = "(-30~+70℃)"
+        else:
+            got = [cell(495, 779, 510), cell(270, 16, 300), cell(220, 316, 250),
+                   cell(475, 159, 540), cell(428, 170, 454), cell(118, 564, 140), cell(128, 575, 147)]
+            interval = "(-30℃~70℃)"
+        require(got == [edition, name, theta, interval + alpha, "(10-7K-1)", hardness, abrasion],
+                (key, got))
+
+    jpeg = (ROOT/"originals/images/F-cdb2992a163f.jpg").read_bytes()
+    with pymupdf.open(ROOT/"originals/draft-2.pdf") as doc:
+        require(len(doc[78].get_image_rects(1430)) == 1 and doc.xref_stream_raw(1430) == jpeg,
+                "p. 79, Fig. 86")
+    print("PASS Five OHARA sheets and Fig. 86 JPEG. Figure readings are manual.")
+
+
 def validate_examples():
     # Numerical examples use the units explicitly stated in cross-tests.csv.
     for a, z, expected in ((15, 250, Fraction(20, 3)), (20, 250, 20), (15, 125, 20)):
@@ -297,10 +356,13 @@ def main():
     group.add_argument("--out", type=Path, help="create a new directory outside the checkout")
     group.add_argument("--check-copy", type=Path, help="compare an exported UTF-8 CSV with this checkout")
     parser.add_argument("--ohara", type=Path, help="verify the optional 2026 OHARA PDF by digest")
+    parser.add_argument("--ohara-sheets", type=Path, nargs=3, metavar=("OLD53", "OLD51", "NEW51"),
+                        help="compare two 24-01 and three 25-04 sheets and the Fig. 86 stream")
     parser.add_argument("--edt-pixels", action="store_true", help="read the T07-C003 plot with PyMuPDF")
     parser.add_argument("--edt-catalogs", type=Path, help="verify three local brochure PDFs named in edt.md")
     args = parser.parse_args()
     edt(args.edt_pixels, args.edt_catalogs)
+    ohara_sheets(args.ohara_sheets)
     if args.ohara:
         digest = sha256(args.ohara.read_bytes()).hexdigest()
         require(digest == "5a2eb0ab029ce46399cfb577e66b541100356cda60c802dad6c5eb09dde8c213",

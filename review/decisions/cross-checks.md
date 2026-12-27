@@ -27,9 +27,9 @@
 |从 20 降至 0 ℃|142、140|42.30|69.00|13.35|
 |从 40 降至 20 ℃|146、144|43.50|69.00|12.75|
 
-温降相同，后两行单边结果仍相差 0.60 μm。两行是对照算例，未另给铝的分档系数或实镜温度。建议保留二稿试读的 13.05 μm 并明说采用宽温区平均值。最后一行与 2023 年旧值算例碰巧相等，不能据数字相等判定引用版本。
+温降相同，后两行单边结果仍相差 0.60 μm。两行是对照算例，未另给铝的分档系数或实镜温度。建议保留二稿试读的 13.05 μm 并明说采用宽温区平均值。最后一行与 2023-05 和 24-01 的宽温区算例碰巧相等，不能据数字相等判定引用版本。
 
-另查 [24-01 旧网址的 2024 年存档索引](https://archive.org/wayback/available?url=oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf&timestamp=20241101)返回[五月记录](https://web.archive.org/web/20240526100816/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf)，本次未取回该快照字节。旧网址直读 404。2024 年 [OHARA 更新说明](https://www.ohara-inc.co.jp/en/news/2024/0219/13653/)所列着色、透过率等项目没有补出该版的膨胀系数。保留旧页待核。
+**REV-0023、REV-0088 补证。** 已按[原网址索引](https://archive.org/wayback/available?url=oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf&timestamp=20241101)取回 24-01 的 [S-FPL53 单页](https://web.archive.org/web/20240526100816if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf)。两次快照内容相同。−30 至 +70 ℃ 的栏值 145 支持旧例的 25.5 μm。图 86 的 14.3 则与 25-04 相符。见[图面与五份单页核对方法](../calculations/S01-T.md#ohara)。[逐段意见](second-pass.md)中“尚未取回”记录的是当时的证据状态。此处补的是版本依据，实际镜座性能和编辑取舍仍待审。
 
 ## 81.1 与 82.3　三个样品怎样分开读？
 
@@ -70,4 +70,4 @@ python -B -X utf8 tools/check_cross_decisions.py --check-copy ../cross-reading/r
 
 可另传 `--ohara 路径` 验证所读合集的 SHA-256，`5a2eb0ab029ce46399cfb577e66b541100356cda60c802dad6c5eb09dde8c213`。表格按图面读数。未转载外部图表，未评级，无已知厂商利益关系。
 
-**English** · The offline review copy traces 72 intersections to 112 calculations and 248 claims. Eight of 58 issue decisions retain objections at four locations. The three sample histories distinguish laser displacement from field size, reassembly from cooling and setup time from measured temperatures. The 180 EDT plot supports the order of magnitude only. Review fields remain blank.
+**English** · The offline review copy traces 72 intersections to 112 calculations and 248 claims. Eight of 58 issue decisions retain objections at four locations. The recovered 24-01 sheet confirms the earlier coefficient. The three sample histories distinguish laser displacement from field size, reassembly from cooling and setup time from measured temperatures. The 180 EDT plot supports the order of magnitude only. Review fields remain blank.
