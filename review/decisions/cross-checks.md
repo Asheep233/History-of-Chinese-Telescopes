@@ -43,6 +43,23 @@
 
 **按评论号复读。** [SW1 第 3 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12674671)与[第 8 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12674920)两处 3 至 4 mm 分别指激光落点和全照明场。[SW2 首楼](https://web.archive.org/web/20250516141645/https://www.cloudynights.com/topic/875910-dpac-test-sw150ed-sample-no2/#entry12691494)机器时间为 2023-05-14 04:46 UTC，回放页的当地显示为 5 月 13 日深夜。第 10 楼又提及第二支彗差的消退。[CFF 第 3 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13117908)说明光栅，[第 20 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13121985)记人工星和两段时间。可按[版本核法](../../research/cases/L02-batches.md#versions)对回。没有把发帖日改记为实验日。
 
+<a id="rev-0036"></a>
+### 82.3 · REV-0036　激光对准的“中心”在哪里？
+
+建议把 [OBS-009](../screening/science-extra.csv) 的“光斑有时居中，有时偏离物镜中心约3至4毫米”限定为“**按 Jeff B 的估计，装夹和紧固方式不同，激光有时对准物镜端遮罩的中心孔，有时偏离约 3 至 4 毫米。**”这个数描述落点，只据作者自述。未改试读表及二稿。
+
+[SW1 第 25 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12678123)追问怎样找中心。[第 31 楼](https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/page/2/#findComment-12678716)引用该问，Jeff B 说遮罩靠物镜压圈内缘的摩擦固定。他会转动遮罩，检查孔相对激光是否移动，若有移动就重做。续帖于 2023-05-07 19:02:28 UTC 发表，19:04:14 编辑。第 35、50 楼转引同一答复。这里说的是制罩和检查方法，未给这支镜每次转动的读数。即便孔位随转动保持不变，仍缺压圈中心与光轴的独立标定。
+
+|SW1 原帖附件|能核到什么|不能据此量什么|
+|---|---|---|
+|第 3 楼 [激光](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-23559100-1683303078.jpg)与[台架](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-48349100-1683303088.jpg)|同一张照片里有两个亮点。作者描述光束穿孔并由双程自准直平面镜反射。|两点间距不能当成两次装夹的位移，也不能从台架照片读出载荷、仰角和调焦管伸出量。|
+|第 8 楼 [通光](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-60793600-1683311954.jpg)|换上准直盖检查通光。此处约 3 至 4 mm 是作者对全照明视场的另一个估计。|单个视点没有离轴照度序列，不能据图反算渐晕百分比。|
+|第 31 楼 [制罩工具](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-19950700-1683486144.jpg)|可见圆规、直尺和画圆的纸。|工具照没有给出中心孔的定位误差。|
+
+2026-12-27 查阅。第 3、8、25 楼据 SW1 存档，第 31、35、50 楼据论坛现页，附件只链接。SW2 首楼描述的是另一支装有 MoonLite 的镜子。若要归因，仍需固定载荷、仰角及伸出量的重复装夹记录和轴线基准，或同一镜筒等光程换座的平场对照。下例只说明通光解释不唯一。
+
+**English**　The author checks the mask by rotating it in the retaining ring. The two spots in one photo do not measure reclamping displacement. Neither the laser offset nor the separate field estimate establishes objective decentring.
+
 **怎样区分两种通光解释？** 设理想薄物镜焦距 $f$、口径 $D$，光阑半径 $a$，光阑在焦前 $z$，且 $0<z<f$。假定同轴、无其他孔径限制。焦面像高 $h$ 的一束光在光阑面上半径为 $Dz/(2f)$，束心距轴为 $|h|(1-z/f)$。两者之和不超过 $a$ 才能全通。取 $D=100$、$f=1000$，以下全用毫米。
 
 |光阑半径|距焦面|轴上光束半径|全照明场直径|
