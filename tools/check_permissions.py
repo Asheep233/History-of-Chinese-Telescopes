@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
+import astrobackyard
 from check_components import DOCS, F, INDEX, correlation, down, local
 from check_panels import PHOTOS
 from check_supplement import read, require, table, tokens
@@ -106,8 +107,9 @@ def evidence():
             require(host.hostname and not host.username and not host.password and
                     host.scheme == ("http" if k == "B09-2" else "https"), k)
             require(version in ("网页快照", "配图快照") and re.fullmatch("[a-f0-9]{64}", digest), k)
-    require(types == {"archive": 9, "网页快照": 28, "配图快照": 4}, types)
+    require(types == {"archive": 9, "网页快照": 37, "配图快照": 8}, types)
     verify_versions(sources)
+    astrobackyard.check_uses(sources, groups)
     return groups, pieces, uses, sources
 
 
@@ -204,7 +206,7 @@ class Visible(HTMLParser):
             self.words.append(data)
 
 
-def check_web(sources, directory):
+def check_web(sources, directory, panels=None):
     checks = {
         "VNE-1": ["Roger Vine", "All rights reserved"], "SKR-1": ["SECTION 2", "General Conditions"],
         "JOC-1": ["关于我们", "晶华"], "BRS-1": ["Impressum", "Bresser GmbH"],
@@ -214,10 +216,11 @@ def check_web(sources, directory):
         "APM-1": ["Urheber-", "ausdrückliche Zustimmung"], "SWU-1": ["Copyright", "Sky-Watcher"],
         "SWU-2": ["Terms of service"], "BIN-1": ["Diritti d'autore", "Docter"],
         "BIN-2": ["Diritti d'autore", "fotografici"], "TKS-1": ["Impressum"],
-        "SWG-1": ["personal, non-commercial", "Copyrights"], "ASK-1": ["sample Zygo test report"],
+        "SWG-1": ["personal, non-commercial", "Copyrights"],
         "WOP-1": ["not to reproduce", "express written permission"], "WOP-2": ["William Optics", "WIFD"],
         "B09-2": ["天虎光学微信公众号", "SKYROVER天虎"],
     }
+    checks.update(astrobackyard.phrases())
     for k in ("VNE-2", "VNE-3"):
         checks[k] = ["Richard Lynch", "some of the images", "FS-60Q without its extender"]
     c7 = ["in whole", "non-profit organization", "in advance", "prior written permission"]
@@ -235,6 +238,7 @@ def check_web(sources, directory):
         text = " ".join(" ".join(parser.words).split()).casefold()
         for phrase in phrases:
             require(phrase.casefold() in text, (k, phrase))
+        astrobackyard.check_links(k, blob, sources)
         if k in ("VNE-2", "VNE-3"):
             require(text.index("richard lynch") < text.index("some of the images") <
                     text.index("fs-60q without its extender") and all(
@@ -254,7 +258,9 @@ def check_web(sources, directory):
             data[k] = (directory / (k + ".jpg")).read_bytes()
             require(sha256(data[k]).hexdigest() == r["SHA256"], k)
     check_crops(data)
-    print("Checked 28 local HTML files and four JPEGs against the listed captures.")
+    if panels:
+        astrobackyard.compare(data, panels)
+    print("Checked 37 local HTML files and eight JPEGs against the listed captures.")
 
 
 def check_archive(sources):
@@ -319,7 +325,10 @@ def main():
     parser.add_argument("--show", help="display a source group such as SWG or CNR")
     parser.add_argument("--archive", action="store_true", help="also use PyMuPDF and Pillow")
     parser.add_argument("--web", type=Path, help="directory with the listed HTML and JPEG captures (Pillow)")
+    parser.add_argument("--panels", type=Path, help="compare 18 review photos with --web (Pillow)")
     args = parser.parse_args()
+    if args.panels and not args.web:
+        parser.error("--panels requires --web")
     verified = evidence()
     if args.show:
         if args.show not in verified[0]:
@@ -328,7 +337,7 @@ def main():
     if args.archive:
         check_archive(verified[-1])
     if args.web:
-        check_web(verified[-1], args.web)
+        check_web(verified[-1], args.web, args.panels)
     print("PASS 79 photo/document placements, 135 parts, 26 source groups. None cleared.")
 
 

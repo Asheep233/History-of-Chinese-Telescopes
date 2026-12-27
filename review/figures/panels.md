@@ -29,7 +29,7 @@
 
 1. **同画面有异版。** [80ED 评测](https://www.scopeviews.co.uk/SWEq80ED.htm)写明中途举例的正是 120ED，所用 F0133 为 1024 × 680。[120ED 评测](https://www.scopeviews.co.uk/SW120ED.htm)首图 F0145 为 1022 × 680。将前者缩到后者宽高，每通道平均差 8.695。若只从左边裁 0、1、2 列，右边补裁至同宽，差值依次为 10.023、9.009、9.932。图 17 左幅也更贴近 F0145。按图库选 F0145 回查，不据此推断转存顺序或母片。
 2. **同图址跨商品页。** 图 91 左幅的 RS1672 同时见于 [150DX 停产商品页](https://www.skywatcherusa.com/products/evostar-150dx-apo-refractor)和[二手商品页](https://www.skywatcherusa.com/products/used-evostar-150dx-apo-refractor)。两页均列 F0255 的 1024x 图址，响应实际为 800 × 800。新取 14,718 字节的文件与旧件摘要不同，解码后每通道平均差 0.182。与书中左幅相比分别是 0.361、0.366。这不足以识别用图时的页面、买卖批次或某支二手镜的成色。图 63、64 用了同系列的其他视角，另核文件。
-3. **同一天区有不同构图。** 图 34 右幅在 [ED102 CF 评测](https://astrobackyard.com/explore-scientific-ed102/)对到面纱星云，图 100 左幅在 [Esprit 100 评测](https://astrobackyard.com/sky-watcher-esprit-100-review/)对到东面纱。两幅的星点和丝状结构可在旋转、缩放后局部吻合。按两篇评测分别登记，保留各自用图语境，不判断是否共用曝光素材或后期数据。
+3. **同一天区有不同构图。** 图 34 右幅在 [ED102 CF 评测](https://astrobackyard.com/explore-scientific-ed102/)对到面纱星云，图 100 左幅在 [Esprit 100 评测](https://astrobackyard.com/sky-watcher-esprit-100-review/)对到东面纱。两幅的星点和丝状结构可在旋转、缩放后局部吻合。按两篇评测分别登记，保留各自用图语境，不判断是否共用曝光素材或后期数据。图 104 右另做了[同一星区的两次对照](astrobackyard.md)，图 101 中另核到一图两用。
 
 ## 图 14 两幅均已找到网页对照件
 

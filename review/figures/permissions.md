@@ -1,6 +1,6 @@
 # 编辑核图时先找谁，带哪几个图号？
 
-[按查证对象列出分项](permissions.csv) · [41 条查验依据](permission-sources.csv) · [四图的 OHARA 资料与两版权利标记](metadata.md) · [逐图权利台账](rights.csv) · [图 47、48 与 TS 另存的两张参考照](ts70.md) · [撤图时要连读的正文](alternatives.md) · [离线核对](../../tools/check_permissions.py)
+[按查证对象列出分项](permissions.csv) · [54 条查验依据](permission-sources.csv) · [四图的 OHARA 资料与两版权利标记](metadata.md) · [逐图权利台账](rights.csv) · [图 47、48 与 TS 另存的两张参考照](ts70.md) · [撤图时要连读的正文](alternatives.md) · [离线核对](../../tools/check_permissions.py)
 
 **截至 2026-12-27，未确认任何一处获得本次出版许可。** 本页说明联系哪一方、要核哪一件以及现有文字能证明到哪里。未联系权利人，未判断任何法定例外是否适用。公开可读、存有原图、标了摄影者或站方许可某种用途，都不能单独回答本书这一版能否刊用。
 
@@ -21,7 +21,7 @@
 
 - **图 77**　左和中出自[全球站](https://www.skywatcher.com/about/)，右侧出自[美国站](https://www.skywatcherusa.com/pages/about-us)。[全球站声明](https://skywatcher.com/LegalAndPrivacyNotices/)涉及第三方获许可内容，下载限个人非商业使用。两个站和手册分成 SWG、SWU、SWM。图 93、97 用的 PDF 即使存放在经销商域名下，也按封面出版标记另查。
 - **图 78**　最初直取报道遇到 403。本轮可在[2005 年 4 月 7 日的原报道](https://skyandtelescope.org/astronomy-news/celestron-sold-again/)核对 Dennis Di Cicco 的文章署名和 Rick Fienberg 的摄影署名。配图指向加州托兰斯。照片标有 S&T，依[刊方指引](https://skyandtelescope.org/using-sky-telescope-content-faq/)先找刊方核实。已补到[指引存档](https://web.archive.org/web/20261002225625id_/https://skyandtelescope.org/using-sky-telescope-content-faq/)。建议署“Rick Fienberg / Sky & Telescope”，以最终确认的指定署名为准。
-- **图 89**　左半是 Trusock 横评整页。右半为 [Jones 评测](https://astrobackyard.com/askar-sqa130-review/)转引的厂方报告示例。后者单列 ASK，不能只找网页作者。图 103 的界面截图与图 104、105 的天体照片也须分别说明内容。
+- **图 89**　左半是 Trusock 横评整页。右半为 [Jones 评测](https://astrobackyard.com/askar-sqa130-review/)转引的厂方报告示例。后者单列 ASK，不能只找网页作者。图 103 的界面截图与图 104、105 的天体照片也须分别说明内容。[Jones 的 18 处用图](astrobackyard.md)中，图 104 右有两幅星区相合的相册作品，其中一幅明确写了其他设备。
 - **图 38、39、101**　[Altair 第 1.3 条](https://www.altairastro.com/terms)和 [William Optics 的 General Conditions](https://williamoptics.com/pages/policies)提到复制所需的书面同意。逐幅看来源。前两图的右侧来自 [Astronomics](https://astronomics.com/pages/fine-print)，图 101 左和中来自 [Jones 评测](https://astrobackyard.com/william-optics-redcat-51/)。一家的回复不能直接填满三栏。
 
 ## 三处档案旁证
@@ -53,4 +53,4 @@
 
 把实际拟印文件的摘要、图号、分幅、来源和预期署名放在一起。说明打算用在封面还是内文，是否截取、拼排或翻译图说，以及语种、媒介、地区、印数或传播范围。分别记载许可方、权限依据、准许范围、有效期和限制。未确定事项留待编辑，不以假设补齐。书面凭证在获准范围内留档，公开记录可只给凭证号及适用范围。没有适用依据时查 [逐图备选](uses.csv)和[相关段落](dependencies.csv)。
 
-离线检查核对 135 项各归一处，原台账的许可凭证字段仍为空。若新增凭证，须回到具体版位复核和更新状态。可选 `--archive` 用 PyMuPDF 和 Pillow 重读存档、图面与专利页。`--web 目录` 另需 Pillow。按 `依据号.html` 和 `依据号.jpg` 读取 28 个网页和 4 份配图，核摘要、页面文字、链接字段和取景。文件名如 `ALT-1.html`、`SNT-5.jpg`。同一动态网页的不同响应可能有不同摘要。9 条档案引用包含同一篇 C014 的两个不同查证对象。程序不联网，不向外发送任何材料。
+离线检查核对 135 项各归一处，原台账的许可凭证字段仍为空。若新增凭证，须回到具体版位复核和更新状态。可选 `--archive` 用 PyMuPDF 和 Pillow 重读存档、图面与专利页。`--web 目录` 另需 Pillow。按 `依据号.html` 和 `依据号.jpg` 读取 37 个网页和 8 份配图，核摘要、页面文字、链接字段和取景。文件名如 `ALT-1.html`、`SNT-5.jpg`。加 `--panels 分幅目录` 另查 [18 个评测分幅和四个相册预览](astrobackyard.md)。同一动态网页的不同响应可能有不同摘要。9 条档案引用包含同一篇 C014 的两个不同查证对象。程序不联网，不向外发送任何材料。

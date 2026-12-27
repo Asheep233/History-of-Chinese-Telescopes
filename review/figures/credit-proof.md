@@ -2,7 +2,7 @@
 
 [110 处逐图安排](credit-plan.csv) · [85 个来源与访问记录](credit-sources.csv) · [二稿署名页](../../originals/draft-2.pdf#page=162) · [原标注异常](credit-links.csv) · [分幅](panels.csv) · [使用范围](permissions.md) · [核查程序](../../tools/check_credit_targets.py)
 
-**图 102 的图片对象为 1443，链接对象为 1088。** 旧版[分幅笔记](redcat.md)把两个编号混用了。第 106 页绘出的 JPEG 为 1392 × 438，提取字节与 F-9f21d1551735 相同。第 166 页的 1088 只跳到 [Jones 的 SQA130 评测](https://astrobackyard.com/askar-sqa130-review/)。右侧另据 [RedCat 71 评测](https://astrobackyard.com/william-optics-redcat-71/)。若决定撤去一侧，还须同时更改图注和链接。原署名表保留用于追溯。
+**图 102 的图片对象为 1443，链接对象为 1088。** 旧版[分幅笔记](redcat.md)把两个编号混用了。第 106 页绘出的 JPEG 为 1392 × 438，提取字节与 F-9f21d1551735 相同。第 166 页的 1088 只跳到 [Jones 的 SQA130 评测](https://astrobackyard.com/askar-sqa130-review/)。右侧另据 [RedCat 71 评测](https://astrobackyard.com/william-optics-redcat-71/)。若决定撤去一侧，还须同时更改图注和链接。原署名表保留用于追溯。另核到[图 101 中的同一文件在两篇评测出现](astrobackyard.md)，仍保留原评测作为出处。
 
 **图 99 的网页作者和摄影署名分开读。** 第 77 项是 Scope Views 评测，开篇另有供图致谢。两幅选图仍须[逐一确认摄影者](scopeviews.md)。
 

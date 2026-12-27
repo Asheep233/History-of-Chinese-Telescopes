@@ -1,6 +1,6 @@
 # 第二稿 109 幅图的来源与使用条件
 
-[图源校样](credit-proof.md) · [十处图表校样](proofs.md) · [留图时的 57 条图注备选](retained.md) · [图 102 与图 27 的错配](redcat.md) · [本地图版核对与撤图预演](atlas.md) · [135 项使用条件](permissions.md) · [Scope Views 与图 99 的署名](scopeviews.md) · [36 幅合成图的 81 处分幅](panels.md) · [七处说明书与参数页](manuals.md) · [31 幅图的引文与比例](charts.md) · [110 个使用位置与撤图备选](alternatives.md) · [合成图分项与 12 组三版本对照](components.md) · [11 幅图的读数和来源比对](readings.md) · [逐图台账](rights.csv) · [30 条直接链接与站点使用要求](versions.md) · [第二稿署名](../../research/science/F-b1909189c094.csv) · [T07 总索引](../../research/images/F-e58566967f92.csv) · [原权利表](../../research/images/F-ef53ac2209e9.csv) · [复跑脚本](../../tools/figure_rights.py)
+[图源校样](credit-proof.md) · [十处图表校样](proofs.md) · [留图时的 57 条图注备选](retained.md) · [图 102 与图 27 的错配](redcat.md) · [本地图版核对与撤图预演](atlas.md) · [135 项使用条件](permissions.md) · [Scope Views 与图 99 的署名](scopeviews.md) · [AstroBackyard 的 18 处用图和鹰状星云](astrobackyard.md) · [36 幅合成图的 81 处分幅](panels.md) · [七处说明书与参数页](manuals.md) · [31 幅图的引文与比例](charts.md) · [110 个使用位置与撤图备选](alternatives.md) · [合成图分项与 12 组三版本对照](components.md) · [11 幅图的读数和来源比对](readings.md) · [逐图台账](rights.csv) · [30 条直接链接与站点使用要求](versions.md) · [第二稿署名](../../research/science/F-b1909189c094.csv) · [T07 总索引](../../research/images/F-e58566967f92.csv) · [原权利表](../../research/images/F-ef53ac2209e9.csv) · [复跑脚本](../../tools/figure_rights.py)
 
 **截至 2026-12-26，未找到可以据以放行的逐图授权文件。** 109 条图注与 109 条署名均可回到第二稿。已将[原 PDF 图版逐图对回](plates.md) 104 份 T07 档案和 5 份 SVG，封面与图 07 分开记用途。这里记录的比对只涉及出处、内容及现有权限证据，不作法律认定。
 

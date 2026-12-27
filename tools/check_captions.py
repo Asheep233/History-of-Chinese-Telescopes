@@ -12,7 +12,7 @@ from check_uses import trial
 PARTIAL = {"08": "左", "13": "左", "27": "右", "89": "右", "102": "左"}
 FIXES = set("10 14 16 27 29 39 40 45 47 69 70 71 75 93 97 102".split())
 PROOF = {"panels.md", "charts.md", "components.md", "redcat.md", "manuals.md",
-         "permissions.md", "scopeviews.md", "company-seven.md", "readings.md", "../../research/cases/H02-TS.md"}
+         "permissions.md", "scopeviews.md", "astrobackyard.md", "company-seven.md", "readings.md", "../../research/cases/H02-TS.md"}
 
 
 def captions(uses, pieces, original, active):
