@@ -1,6 +1,6 @@
 # 封面及 109 幅图如何回到原件
 
-[图版逐项对照](plates.csv) · [署名链接修复清单](credit-links.csv) · [图权与替代方案](rights.csv) · [原件路径和摘要](../../inventory/originals.csv) · [第二稿](../../originals/draft-2.pdf)
+[分幅图源校样与跳转](credit-proof.md) · [图版逐项对照](plates.csv) · [署名链接修复清单](credit-links.csv) · [图权与替代方案](rights.csv) · [原件路径和摘要](../../inventory/originals.csv) · [第二稿](../../originals/draft-2.pdf)
 
 **每个图号都找到了对应的归档版本。出版放行仍为零。** 核对日为 2026-12-26。编号按 [S00 图注表](../../research/science/F-b1909189c094.csv)，图版按 PDF 物理页。`plates.csv` 中“批次”对应 FIG-001 至 FIG-101 的 11 批。查到“文件编号”后按原件索引的 `repo_path` 取件，用同一图号查 `rights.csv` 的署名、证据限制和撤图办法。封面有独立用途，另占一行。此处不复制图件，不沿 PDF 的本机地址取文件。
 
