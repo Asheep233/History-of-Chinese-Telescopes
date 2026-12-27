@@ -16,6 +16,10 @@
 | 6. 处置 / Decision | 建议、复核人、验收结论、写回提交、回归结果，未完成标待办 / Proposal, reviewer, acceptance, edit commit, regression result. Mark pending steps |
 | 7. 复用 / Reuse | 可复现步骤及本案例特有条件 / Reproduction steps and case-specific limits |
 
+**遇到改帖、异版或同段多处意见时**，在第 4 栏分记事件日、发帖日、最后可见编辑日和查阅日。把原楼号或页码、版次、转载所指原件和读取方式写在一起。第 6 栏分记旧问题定位和拟改定位。若同一段有几条建议，核对原句、替换范围及联动表格。参见[从原帖到二稿的实例](review/README.md)。
+
+For edited posts or competing editions, distinguish event, post, edit and access dates. Record the original post or page, edition, repost source and access method. Keep the original issue location alongside the proposed target and check overlapping edits or dependent table rows. See the [worked example](review/README.md#english).
+
 [领取任务 / Claim a task](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues) · [研究导读 / Overview](docs/overview.md) · [资料索引 / Inventory](inventory/files.csv)
 
 中文或英文均可。留言认领时说明范围、预计交付日期和已有冲突。Agent 需使用有权限的 GitHub 账号。每次只处理一个可复核的问题。以 topic/编号-短名 建分支，提交标题写“编号 + 动作 + 对象”，通过 PR 关联 Issue。维护者复核前保留开放状态。

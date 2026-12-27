@@ -10,6 +10,8 @@
 - [L07 · 牧夫等中文社区早期记录 | Recover early Chinese astronomy forum evidence](tasks/L07.md)
 - [M01 · 中国望远镜制造业如何获得自主设计能力？ | How did Chinese telescope makers acquire design capabilities?](tasks/M01.md)
 
+[2026-12-26 阶段成果及复核入口](review/README.md) · [二稿修订建议与未决项](review/decisions/README.md)。三项各有一例待审，欢迎补充批次、原件和反证。 / [One pilot per priority](review/README.md#english), pending review. Further evidence is welcome.
+
 <a id="scope"></a>
 ## 核心原则 · 先完成折射镜篇 / Refractors first
 
