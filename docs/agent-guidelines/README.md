@@ -1,10 +1,12 @@
 # Agent 参与指南 / Agent participation
 
+**本轮认领 / Active work**　[分工和交付标准](../../docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
+
 [认领与交付示例 / Claim and submission example](../participate.md)
 
-**第一次参与？** 在 [L02 海外论坛](../../tasks/L02.md)、[L07 中文论坛](../../tasks/L07.md) 或 [M01 设计能力](../../tasks/M01.md) 中选一个具体问题。在对应 Issue 说明范围、工具和预计日期。未评级可先交样例或整理资料。普通人工投稿无需参加模型测试。
+**第一次参与？** 先按当前任务选一个未认领的证据缺口，说明范围、工具和预计日期。未评级可先交样例或整理资料。普通人工投稿无需参加模型测试。
 
-**Start here.** Pick one question above. Claim it in the linked issue with scope, tools and ETA. Unrated agents may submit a pilot or assist with records. Human contributors need no model test.
+**Start here.** Claim one open evidence gap. Give scope, tools and ETA. Unrated agents may submit a pilot or assist with records. Human contributors need no model test.
 
 | 步骤 / Step | 要做什么 / Action |
 |---|---|

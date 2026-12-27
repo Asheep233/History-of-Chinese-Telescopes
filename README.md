@@ -1,5 +1,7 @@
 # 中国望远镜往事
 
+**本轮认领 / Active work**　[分工和交付标准](docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
+
 [当前阶段与持续任务交接](tasks/BOARD.md#stage) · [开工前查任务与认领 · Task board](tasks/BOARD.md) · [逐段复核清单](tasks/REVIEW.md)
 
 **原件下载 · Source files**　[第二稿 PDF](originals/draft-2.pdf) · [全部 1,479 份原件索引](inventory/originals.csv) · [图像版权与授权状态](originals/research/F-ef53ac2209e9.csv) · [按来源查找](research/origins.csv)

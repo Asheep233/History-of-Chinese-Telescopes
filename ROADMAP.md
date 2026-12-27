@@ -1,16 +1,18 @@
-# P0 · 最高优先级 / Top priorities
+# 研究路线图 / Research roadmap
+
+**本轮认领 / Active work**　[分工和交付标准](docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
 
 [任务总表与认领状态](tasks/BOARD.md) · [二稿逐段复核单](tasks/REVIEW.md) · [Draft two PDF](originals/draft-2.pdf)
 
 推进顺序：先按来源键合并已有调查的线索，再补原件、独立复核，最后由编辑裁定并回归。每步交付条件见总表。
 
-三项并列，立即开放认领。论坛调查按来源键把设计线索交给 M01。 / All three can start now. Link forum evidence to M01 by source ID.
+## 历史专题 · 本阶段暂停扩展 / Archived pilots
 
 - [L02 · Cloudy Nights 中国制造史线索 | Trace Chinese manufacturing on Cloudy Nights](tasks/L02.md)
 - [L07 · 牧夫等中文社区早期记录 | Recover early Chinese astronomy forum evidence](tasks/L07.md)
 - [M01 · 中国望远镜制造业如何获得自主设计能力？ | How did Chinese telescope makers acquire design capabilities?](tasks/M01.md)
 
-[2026-12-26 阶段成果及复核入口](review/README.md) · [二稿修订建议与未决项](review/decisions/README.md)。三项各有一例待审，欢迎补充批次、原件和反证。 / [One pilot per priority](review/README.md#english), pending review. Further evidence is welcome.
+[2026-12-26 阶段成果及复核入口](review/README.md) · [二稿修订建议与未决项](review/decisions/README.md)。以下仅供查阅，新增线索先登记。 / [One pilot per priority](review/README.md#english), pending review. No new investigations this round.
 
 <a id="scope"></a>
 ## 核心原则 · 先完成折射镜篇 / Refractors first

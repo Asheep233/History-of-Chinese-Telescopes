@@ -1,5 +1,7 @@
 # 协作任务总表 · Task board
 
+**本轮认领 / Active work**　[分工和交付标准](../docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
+
 首次汇总于 2026-12-26，以下为历史快照。主分支基线 5f9d9f1，研究快照 [#9 · fb27a6f](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/9) 和 [#10 · 9c7c15d](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/10)。[逐段复核](REVIEW.md) · [路线图](../ROADMAP.md) · [进度记录](../PROGRESS.md)
 
 **从这里开始**　[交付与验收](#交付与验收) · [L02](#l02) · [L07](#l07) · [M01](#m01) · [底本与审校](#二稿复核与交接) · [图件](#逐图核对) · [优先六段](#优先六段) · [逐章补漏](#逐章补漏) · [编辑关口](#编辑关口)
