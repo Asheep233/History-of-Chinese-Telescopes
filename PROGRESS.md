@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [图 95](research/cases/SR-180.md#图-95-的外场光斑朝哪一边)重核中文首帖、英文公告、拼图和后出的 180SAW。外场色块上下相反，按型号分开，未推实镜色差。 / Rechecked the two PRO images and the printed plate against the SAW sheet at 13 outer positions, 18 settings each.
+
 2026-12-27 · [第 92 页 130 GPS](research/cases/GPS-130.md)按地区区分 98639 与带减焦镜的套装，核 26 个孔位、11 kg 的两种含义及同一商品英法两版的 8000、800 mm。 / Checked the pictured plate against the drawing, with 22 holes outside the fit. Kept the conflicting descriptions and the specific shipment open.
 
 2026-12-27 · [第 17 页 Vine 评测](research/cases/V100.md)七版对读。星测段未变，结语从 FS-102 换到 FC-100DL。同场另比的是两支高桥。图 16 两幅照片各对上 62 颗星，另核 HIP 26241。 / Matched six passages across seven 100ED captures, distinguished the two comparisons and checked the M1 and M42 fields. Proposed readings await review.

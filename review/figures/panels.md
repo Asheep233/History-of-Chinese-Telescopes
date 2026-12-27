@@ -1,6 +1,6 @@
 # 合成图拆开后，哪些画面能对回原页？
 
-[81 处分幅表](panels.csv) · [图 15、16 的版本和 124 个星点](../../research/cases/V100.md) · [说明书和数据页](manuals.md) · [会刊及评测 PDF](components.md) · [逐图台账](rights.csv) · [核查脚本](../../tools/check_panels.py)
+[81 处分幅表](panels.csv) · [图 95 两种光斑方向](../../research/cases/SR-180.md#图-95-的外场光斑朝哪一边) · [图 15、16 的版本和 124 个星点](../../research/cases/V100.md) · [说明书和数据页](manuals.md) · [会刊及评测 PDF](components.md) · [逐图台账](rights.csv) · [核查脚本](../../tools/check_panels.py)
 
 2026-12-27 核第二稿实际用图。36 幅合成图的原稿图件与 PDF 嵌图逐件字节一致。图 36 左侧说明书及图 89 左侧横评页已单列 PDF 记录。余下 **81 个分幅中，31 个与 T07 另存图件相符，50 个与网页图件相符**。网页分幅中有 5 项沿用[前次取框](reading-sources.csv)。这里统计的是画面位置，既不按独立摄影者计数，也不认定已取得出版许可。
 

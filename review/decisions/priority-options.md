@@ -37,7 +37,7 @@
 1. **92.14 的分歧就在同一张图内。** [天虎中文 315](http://www.sky-rover.com/showproject.asp?ProdNum=315)的[参数长图](http://www.sky-rover.com/kindeditor/attached/image/20260626/20260626100799949994.jpg)宽 690、高 12051 像素。自顶端量，约 5811–6130 处介绍 450 mm Losmandy 宽板。8310–9240 处先标 130 GPS、货号 98639，抱箍项又列 Vixen 标准板。提手兼容范围另起一项，不能把提手当作第二块随箱板。
 2. [英文产品页](https://skyroveroptics.com/products/130-mm-f-7-gps-telescope)也有两处。[宽板说明图](https://cdn.shopify.com/s/files/1/0661/3873/4829/files/1d.png?v=1774025108)约 5705–5970 处写宽板。[规格图](https://cdn.shopify.com/s/files/1/0661/3873/4829/files/D1_5f2fca69-09bf-4229-968a-f63580139d65.jpg?v=1774025158)约 1620–2572 处列 Vixen，还把最短镜长印为 8000 mm，中文图作约 800 mm。前面的孔位图只给螺孔示意，不能证明出货。两语言版本同源，仍需该批装箱单或同批实物记录。见[先期独立意见](../independent/catalog-result.md)。
 3. **93.8。** [视频简介](https://www.bilibili.com/video/BV16A411M7pn/)可追到出行、同伴评价和 17.1 kg。[两次称量和五组预览](../screening/155-previews.md)可另核两种装接演示、相近的开箱画面和称重范围。未据此对完整视频作否定判断。目录列约 100 mm 的可拆管，不能抵作所有双目装置的光程。另查[155 GPS 的中英文参数图和附件](../calculations/field-limits.md)与[双目手册定位](priority.md)。
-4. **95.2。** [设计图原件](../../originals/images/F-01d4fc7665e6.jpg)所用 180 APO PRO 配 0.8 倍附件。由 $22^2+16.5^2=27.5^2$ 可核角点。图中各格的光斑半径另按微米读。无论是否采用这张图，都要连查第 115 页 SC-117，不能套用到原焦。图权状态见[许可清单](../figures/permissions.md)。
+4. **95.2。** [设计图原件](../../originals/images/F-01d4fc7665e6.jpg)所用 180 APO PRO 配 0.8 倍附件。由 $22^2+16.5^2=27.5^2$ 可核角点。图中各格的光斑半径另按微米读。无论是否采用这张图，都要连查第 115 页 SC-117，不能套用到原焦。[三份 PRO 图与 SAW 的外场比较](../../research/cases/SR-180.md#图-95-的外场光斑朝哪一边)显示色块上下相反。数字相同仍要分开署名。图权状态见[许可清单](../figures/permissions.md)。
 
 ## 第 92 至 95 页，怎样用这些证据
 
