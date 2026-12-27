@@ -28,6 +28,32 @@ def kind(f):
     return "拼接" if "|" in f["依次查来源"] else "单址"
 
 
+def check_sample(row, report, lines):
+    """Compare the three manual JPEG readings to the draft, without OCR."""
+    archive = {r["file_id"]: r for r in read(ROOT / "inventory/originals.csv")}
+    require("SN31958612" in row["同页查找线索"] and
+            "SN31958612" in lines["B2-P094-L009"]["原文合行"], "figure 94 sample")
+    table = [s.split("|") for s in report.splitlines() if "../../originals/images/" in s and "94." in s]
+    samples = [
+        ("635959c90c33", "厂方图", "厂方（波长未列）", "0.966"),
+        ("9cdf77228094", "绿光图", "fgor 532 nm", "0.980"),
+        ("dd6951b6c7d1", "红光图", "fgor 632.8 nm", "0.883"),
+    ]
+    require(len(table) == len(samples), "figure 94 rows")
+    for n, (file_id, label, source, value), cells in zip((11, 13, 15), samples, table):
+        item = archive["F-" + file_id]
+        path = item["repo_path"]
+        require(path == f"originals/images/F-{file_id}.jpg" and
+                sha256((ROOT / path).read_bytes()).hexdigest() == item["sha256"], label)
+        require([s.strip() for s in cells[1:5]] ==
+                [f"[{label}](../../{path})", f"94.{n}–{n+1}", source, value], label + " table")
+        require([lines[f"B2-P094-L{j:03d}"]["原文合行"] for j in (n, n + 1)] ==
+                [source, value], label + " draft")
+        wavelength = "波长未列" if n == 11 else source.split(" ", 1)[1]
+        require(f"{label} {value}（{wavelength}）" in row["影响及建议"], label + " credit note")
+    require("0,883" in table[-1][5] and "0,056" in table[-1][5], "red screenshot notation")
+
+
 def check(rows):
     src = {r["顺序"]: r for r in read(FIG / "credit-sources.csv")}
     limited = [k for k, s in src.items() if s["直接访问"] == "403" and
@@ -69,6 +95,8 @@ def check(rows):
                     r["评论号"] == old["评论号"] and "|".join(x[:10] for x in dates) == old["发言日UTC"],
                     i + " AP05/AP19")
         if i == "83":
+            check_sample(r, AUDIT.with_suffix(".md").read_text(encoding="utf-8"),
+                         {s["定位ID"]: s for s in read(S00)})
             q = parse_qs(urlsplit(url).query)
             require(q == {"comment": [post_ids[2]], "do": ["findComment"]} and
                     r["浏览器末址"] == url.split("?")[0] + "#comment-" + post_ids[2] and
@@ -89,6 +117,11 @@ def check_pdf(rows, src, figures):
     require(sha256(data).hexdigest() == draft["sha256"], "draft hash")
     with pymupdf.open(stream=data, filetype="pdf") as pdf:
         links = {p.number + 1: p.get_links() for p in pdf}
+        for n in range(9, 17):
+            item = lines[f"B2-P094-L{n:03d}"]
+            rect = pymupdf.Rect(*map(float, item["左上右下pt"].split()))
+            text = pdf[93].get_text(clip=rect + (-0.8, -0.8, 0.8, 0.8))
+            require("".join(text.split()) == "".join(item["原文合行"].split()), f"94.{n} sample text")
 
     def at(pos):
         s = lines[pos]
@@ -121,7 +154,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     rows = read(AUDIT)
     src, figures = check(rows)
-    print("PASS 9 URLs, 16 post IDs, AP05 and AP19, 19 bibliography entries, 12 credit rows. Offline.")
+    print("PASS 9 URLs, 16 post IDs, AP05 and AP19, 19 bibliography entries, 12 credit rows, 3 JPEGs. Offline.")
     if args.pdf:
         check_pdf(rows, src, figures)
         print("PASS 19 title boxes, 5 single and 5 combined links, one local file and one unlinked credit.")
