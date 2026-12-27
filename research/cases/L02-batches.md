@@ -18,7 +18,7 @@
 <a id="versions"></a>
 ## 现在的楼号和存档对不上，怎样复查？
 
-**2026-12-27 补核。** 保留上表初查的页面楼号。另在[20 页论坛版本表](forum-versions.csv)按存档页的可见序号登记评论号与发言日期。日期取页面的机器时间 UTC。页面上给读者看的当地时间可能跨日。楼号有差异时先找评论号，再看署名、内容和前后楼，不用一组固定偏移量改全帖。
+**2026-12-27 补核。** 保留上表初查的页面楼号。另在[23 页论坛版本表](forum-versions.csv)按存档页的可见序号登记评论号与发言日期。日期取页面的机器时间 UTC。页面上给读者看的当地时间可能跨日。楼号有差异时先找评论号，再看署名、内容和前后楼，不用一组固定偏移量改全帖。
 
 |主题和存档|原调查的定位|本次按网页内容复查|
 |---|---|---|
@@ -40,7 +40,9 @@ python -B -X utf8 tools/check_forum_versions.py
 python -B -X utf8 tools/check_forum_versions.py --sources ../forum-pages
 ```
 
-第一条核 20 行摘要字段与 60 条定位、AP12 的楼号纠正、APM 来源表的版本。第二条另用本地网页，按键名加 `.html` 保存，如 `AT-17.html`。先比文件，再比每一处网页显示的楼号及发言时间，核回引目标，并从 AP19 首帖抽取十项报价与原表比对。重定向回首页或回放模板时，不可拿状态码当作目标页已核。程序不联网。
+第一条核 23 行摘要字段与 71 条定位、AP12 的楼号纠正、APM 来源表的版本。新增 [110 毫米镜的转述、更正与换件](L02-110.md)。第二条另用本地网页，按键名加 `.html` 保存，如 `AT-17.html`。先比文件，再比每一处网页显示的楼号及发言时间，核回引目标，并从 AP19 首帖抽取十项报价与原表比对。重定向回首页或回放模板时，不可拿状态码当作目标页已核。程序不联网。
+
+**嵌套引用。** 第 7 楼的裕众入口由该楼给出，第 8 楼把它带进了引文。核原作者时从最外层引文开始，直到同层结束才恢复计入本楼。第 7、8、360 楼及新增的 K06-E45 第 19 楼、K06-LEV 第 28 楼均有多层引用。旧的截法会保留部分上楼文字。这五条复查后，目录链接仍归存档第 7 楼，首批余量仍以第 359 楼为准。
 
 **English** · Archived post numbers differ from later displays. Two links point to the same AT130 evaluation in entry 6777265. Ordering, shipment and receipt statements concern different writers. No serial numbers tie a test unit to the retail batch.
 

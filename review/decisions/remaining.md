@@ -22,7 +22,7 @@
 | 原段及 P1 | 建议取舍 | 依据和仍需核对的事 |
 |---|---|---|
 | [17.3](second-pass.md#b2-p017-l003)　0109 | 建议采纳 SC-007 的术语修订 | [Vine 的星测记录](https://www.scopeviews.co.uk/SW100EDPro.htm)把合焦艾里斑与焦内外环纹分开。重载滑移限该样本，仰角、预紧只作条件，不补造载荷曲线。 |
-| [41.8](second-pass.md#b2-p041-l008)　0141 | 建议驳回 SC-016 的配对顺序，按 OPT-002 改写 | 按[图 32 和两张规格表](../calculations/addenda.md)点名 Megrez 110 为 655 mm、天虎 110ED 为 770 mm。差 115 mm 是原焦有效焦距之差，两镜并无共同的机械零点。 |
+| [41.8](second-pass.md#b2-p041-l008)　0141 | 建议驳回 SC-016 的配对顺序，按 OPT-002 改写 | 按[图 32 和两张规格表](../calculations/addenda.md)点名 Megrez 110 为 655 mm、天虎 110ED 为 770 mm。差 115 mm 是原焦有效焦距之差，两镜并无共同的机械零点。[第 42、49 页联读](../../research/cases/L02-110.md)时另分 Premium 和 EON。 |
 | [80.10](second-pass.md#b2-p080-l010)　0022、0143 | 建议采纳 SC-044 的算例，搁置实际离焦数值 | [700 mm 铝管计算](../calculations/S01-T.md)给出降温 10 K 时的长度变化 −161 μm。实际须另计各光学面、间隔、温度历程和相机机械链。 |
 | [92.14](second-pass.md#b2-p092-l014)　0052、0127 | 建议采纳 SC-080 的结构限定，板型按 SER-001 改写 | 普通后端调焦移动相机。带光焦度的后组随动须另算。[目录对读](../screening/history-updates.md)发现同一商品页文图分列宽板和 Vixen，实物待查。 |
 | [93.8](second-pass.md#b2-p093-l008)　0053 | 建议采纳 SC-081 的光路解释，现场记录按 SER-005 改写 | [双目手册第 22 页](https://www.baader-planetarium.com/media/mageworx/downloads/attachment/file/1614/EN_MaxBright-II-manual_0324.pdf#page=22)支持另查向内余量。裸镜基准不变。观测仅按已读的简介转述。 |

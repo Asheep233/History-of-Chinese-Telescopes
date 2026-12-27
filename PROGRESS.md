@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-01 / K06 · [第 41、42、49 页的 110 毫米镜怎样对号](research/cases/L02-110.md)。WO 目录并列双片 655、三片 770，裕众 2012 年已列两种调焦座。Orion Premium 的玩家归属、EON 的比较与后期换件分查。增 20 份目录或图件等记录与 3 份论坛存档。修正嵌套转引，45 份目录等存本和 23 页 71 楼按原件复查。未认定订单或改稿。 / Two nominal focal lengths can share the same rounded focal ratio. Corrected nested quotations and traced the earlier customer questions. Editorial review pending.
+
 2026-12-27 · BASE-06、ED-03 用[1995 年德国广告和十个 Meade 网页存本](research/cases/M01-interfaces.md)复查 M01 的 395 销售条款。285 的 0.965 英寸座可经天顶镜接 1.25 英寸目镜。澳新合同配置仍无批次归属。 / Separate eyepiece and focuser diameters. Compare five dated SEC entries, catalogue columns and kit prices. No shipment inferred.
 
 2026-12-27 · S-C-02 用[四组公开材料](review/S-C.md#先在本地核候选-zip)试验本地收件核对。分开外壳、原路径和改名成员，保留重复次数，按表内主键核同号异文。尚未取得可归属 S-C 的派发或验收记录。 / Tested read-only receipt checks against four re-packed sets. No S-C assignment inferred.

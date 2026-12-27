@@ -40,6 +40,6 @@
 
 [存本索引](catalog-versions.csv)里的回放网址含 14 位 UTC 时间，末尾 `id_` 或 `if_` 后是当年网址。以实际响应体核对，不含回放工具栏。网页链接和图件可在不同日期被抓取，不把相邻抓取日当作同一次发布。另列一份 Meade 英国站直接地址供比对。
 
-1. 运行 `python -B -X utf8 tools/check_catalog_versions.py` 核清单、提案依据、同版关系与仓内原件。复验已保存的 25 份文件时，加 `--sources ../catalog-copies`，按表中“本地核对文件”命名。此时需 PyMuPDF。程序不会下载或分发存本。
+1. 运行 `python -B -X utf8 tools/check_catalog_versions.py` 核清单、提案依据、同版关系与仓内原件。复验目录中 45 份文件（含后来补入的 [110 mm 案例](L02-110.md)）时，加 `--sources ../catalog-copies`，按表中“本地核对文件”命名。此时需 PyMuPDF。程序不会下载或分发存本。
 2. 价表找不含架台的小表、同一行的 9895 与美元数，并核产品链接。9 月号核卷期、试用与广告、金额所在行。原图的尺寸与拼排另查[图 14](../../review/figures/company-seven.md)。[裕众四款目录](L02-clone-wars.md#kuo)、[天虎和 Meade](../../review/figures/credit-proof.md)查各自的来源和版次。
 3. 论坛楼层和回引另跑[论坛版本核对](L02-batches.md#versions)。只对相同内容的适用范围作判断，未以回放成功推定交易成立。

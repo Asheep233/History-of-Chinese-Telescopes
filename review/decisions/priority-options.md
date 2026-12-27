@@ -16,7 +16,7 @@
 ## 两句需再分清归属
 
 - **17.3，涉及 REV-0093。** [Vine 评测](https://www.scopeviews.co.uk/SW100EDPro.htm)的调焦器段记接相机时调焦管曾突然滑出，星测段另谈衍射像。建议试读“接着相机时，Vine 遇到过一次调焦管突然滑出的情况。星测时，焦点两侧的衍射环不完全相同，合焦的艾里斑却很规整。”原段随后仍保留作者的定性估计。另列载荷、仰角、预紧和重装重复性为复测条件。
-- **41.8。** [首批公告](https://www.cloudynights.com/forums/topic/94224-megrez-110-doublet-apo/)与 [WO 后来的规格页](https://support.williamoptics.com/products/megrez-110)都列 655。[天虎原参数图](http://www.sky-rover.com/kindeditor/attached/image/20140509/20140509171136953695.jpg)列 770。建议试读“两支镜子的口径都是 110 毫米。Megrez 110 的标称原焦焦距为 655 毫米，天虎 110ED 为 770 毫米，相差 115 毫米。只看这两份规格，不能说两支镜子只是换了涂装。由谁生产，还要另查。”用 110 乘 5.95 得 654.5，勿用已经舍入的焦比反改规格。图 31、32 取舍影响第 42 页起句，另按[跨页记录](priority.md)查。
+- **41.8。** [五款 110 毫米镜的同名、焦距与来源](../../research/cases/L02-110.md)复看 41.4、41.6、41.8、42.1 和 49.6–7。两款 Orion 分别为 770、660 mm，不能挪入图 32。下列数字仍按原图顺序。[首批公告](https://www.cloudynights.com/forums/topic/94224-megrez-110-doublet-apo/)与 [WO 后来的规格页](https://support.williamoptics.com/products/megrez-110)都列 655。[天虎原参数图](http://www.sky-rover.com/kindeditor/attached/image/20140509/20140509171136953695.jpg)列 770。建议试读“两支镜子的口径都是 110 毫米。Megrez 110 的标称原焦焦距为 655 毫米，天虎 110ED 为 770 毫米，相差 115 毫米。只看这两份规格，不能说两支镜子只是换了涂装。由谁生产，还要另查。”用 110 乘 5.95 得 654.5，勿用已经舍入的焦比反改规格。图 31、32 取舍影响第 42 页起句，另按[跨页记录](priority.md)查。
 
 这两句是比较用的新选项，未覆盖旧提案，也未加入 328 项活动试读。若选用，须按新文字再审，再核字符区间。
 

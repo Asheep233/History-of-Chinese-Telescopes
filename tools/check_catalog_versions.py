@@ -82,15 +82,107 @@ def issue(data):
         require(price < month < ota and "$" not in lines[ota], "advertisement rows")
 
 
+def wo_110(data):
+    """Compare the two catalog transcriptions before interpreting the market table."""
+    import pymupdf
+    texts = {k: words(v.decode("latin1")) for k, v in data.items()
+             if k.startswith("WO-110-") and k != "WO-110-DE"}
+    menu = texts["WO-110-MENU"]
+    require("FLT 110 Triplet APO F/7.0 Megrez 110 Doublet ED APO F/5.95" in menu, "WO menu")
+    end = "Case Weight 5.3kg"
+    tables = []
+    for key in ("WO-110-08", "WO-110-12"):
+        raw = texts[key]
+        start = raw.index("Aperture 110mm")
+        table = raw[start:raw.index(end, start)+len(end)]
+        require(all(token in table for token in (
+            "F/5.95 Focal Length 655mm Objective Type 2 elements",
+            'Focuser 2.5"', "1:10 dual speed", '21.5" (546.1mm) Fully Retracted',
+            "Tube Weight 9.9lbs. (4.5kg)")), key)
+        tables.append(table)
+    require(tables[0] == tables[1], "WO specification table")
+    alt = texts["WO-110-ALT"]
+    require("F/7 Focal Length 770mm Objective Type 3 elements" in alt and
+            'Focuser 4"' in alt and "14.5lbs. (6.55kg)" in alt, "FLT 110")
+    for key, prefix in (("WO-110-ACC", "TMB "), ("WO-110-ACC12", "")):
+        require("Accessories Photos "+prefix+"Field Flattener for FLT" in texts[key] and
+                "Promotional packages vary" in texts[key], key)
+
+    with pymupdf.open(stream=data["WO-110-DE"], filetype="pdf") as doc:
+        header = " ".join(doc[35].get_text().split())
+        require("THEMA • 1/2008" in header and "Gewicht (kg), Preisklasse" in header and
+                "Stand September 2008" in header, "German catalog edition and columns")
+        # Stay in the right column, excluding the vertical imprint at x=567.
+        lines = {}
+        for x, y, _, _, word, *_ in doc[39].get_text("words"):
+            if 330 <= x < 554 and 500 < y < 524:
+                lines.setdefault(round(y), []).append((x, word))
+        require([" ".join(w for _, w in sorted(lines[y])) for y in sorted(lines)] ==
+                ["Megrez 110 110 655 2-ED nur Optik 5,3 4",
+                 "FLT-110 110 770 3-FL nur Optik 6,6 5"], "THEMA page 40")
+
+
+def compare_110(data):
+    """Check the options within one model and inconsistencies within one listing."""
+    src = {k: v.decode("gb18030", errors="replace") for k, v in data.items()
+           if k.startswith("UO-") and k != "UO-110-GIF"}
+    for k in ("UO-110-09", "UO-110-12"):
+        text = words(src[k])
+        require(all(phrase in text for phrase in (
+            "110mm F-7 ED", "Doublet air spaced design", "Two speed 2'' highest quality crayford",
+            "Aluminum case is optional", "design the exclusive styles")), k)
+    file2 = "110ED f-7/43-7-110ED-2'.gif"
+    file3 = "110ED f-7/43-8-110ED 3.gif"
+    require('src="110.jpg"' in src["UO-ED-09"] and 'src="P5233403r1.jpg"' in src["UO-110-09"]
+            and "110ED f-7 with" not in src["UO-110-09"], "early listing")
+    link = '<a href="110mm_F-7_ED.html"><img src="'+file3+'" width="246" height="170"'
+    require(link in src["UO-ED-12"], "catalog thumbnail")
+    detail = unescape(src["UO-110-12"])
+    for file, height, caption in ((file2, 148, '2" focuser'), (file3, 129, '3" focuser')):
+        pick = f'src="{file}" width="200" height="{height}"'
+        remainder = detail.split(pick, 1)[1].split("<img ", 1)[0]
+        require("110ED f-7 with "+caption in words(remainder), caption)
+    gif = data["UO-110-GIF"]
+    require(gif[:6] in {b"GIF87a", b"GIF89a"} and int.from_bytes(gif[6:8], "little") == 400 and
+            int.from_bytes(gif[8:10], "little") == 271, "GIF logical screen")
+    require([round((w*271/(h*400)-1)*100, 2) for w, h in ((246, 170), (200, 129))] ==
+            [-1.96, 5.04], "thumbnail aspect ratios")
+    for k, fields in (
+        ("WO-110-SUP", ("Aug 21, 2025", "Focal Length 655 mm", '2.5" Crayford Focuser',
+                        "OTA Weight 4.5 kg", "Tube Length 546 mm")),
+        ("OPT-EON-110", ("OR-10031", "air-spaced doublet", "Focal Length 660 mm",
+                         "Optical Design Triplet Refractor", "Tube Diameter 135.2mm",
+                         "Tube Length 546mm Tube Weight 11.5 lbs"))):
+        raw = data[k].decode("utf-8")
+        text = words(re.sub(r"<(script|style)\b[^>]*>.*?</\1>", "", raw, flags=re.S | re.I))
+        require(all(s in text for s in fields), k)
+    for key in ("LEV-15", "LEV-22"):
+        raw = data[key].decode("utf-8")
+        text = words(raw)
+        require("50901" in text and "FPL 53" in text and "Focal length, mm 770" in text, key)
+        for i, date, question, answer in (
+            (5, "2013-11-15", "glass types", "glass type is FPL-53"),
+            (4, "2014-01-11", "Kunming United Optics", "made in the PRC under Levenhuk control"),
+            (3, "2014-01-14", "Kunming United Optics", "manufactured by Levenhuk"),
+            (2, "2014-01-15", "Kunming City", "several manufacturing facilities in China")):
+            require(raw.count("qa_"+str(i)) == 1, (key, i))
+            qa = words(raw.split("qa_"+str(i), 1)[1].split("qa_"+str(i+1), 1)[0])
+            q, a = qa.split("Levenhuk Customer Service:")
+            require(date in q and question in q and answer in a and "Kunming" not in a, (key, i))
+
+
 def verify(folder):
     rows = read(CASES/"catalog-versions.csv")
     rec = {r["键"]: r for r in rows}
-    require(len(rec) == len(rows) == 25, "catalog addresses")
+    require(len(rec) == len(rows) == 45, "catalog addresses")
     for key, r in rec.items():
-        require(r["本地核对文件"] in {key+suffix for suffix in (".pdf", ".html", ".jpg")} and
+        require(r["本地核对文件"] in {key+suffix for suffix in (".pdf", ".html", ".jpg", ".gif")} and
                 re.fullmatch("[A-Za-z0-9-]+", key) and len(bytes.fromhex(r["SHA256"])) == 32
                 and int(r["字节"]) > 0 and r["核对位置"], key)
-        if key != "MEA-UK":
+        if key == "WO-110-DE":
+            require(r["回放或原件网址"] ==
+                    "https://www.interstellarum.de/wp-content/uploads/2020/01/isthema2008-1.pdf", key)
+        elif key != "MEA-UK":
             require(re.match(r"https://web\.archive\.org/web/\d{14}(?:id|if)_/https?://",
                              r["回放或原件网址"]), key)
 
@@ -98,6 +190,22 @@ def verify(folder):
         return all(rec[a][k] == rec[b][k] for k in ("字节", "SHA256"))
 
     require(match("C7-P1", "C7-P2") and not match("C7-P3", "C7-P4"), "capture identity")
+    for a, b, leaf in [("WO-110-08", "WO-110-12", "spec"), ("WO-110-ACC", "WO-110-ACC12", "accessories")]:
+        require(not match(a, b) and all(rec[k]["回放或原件网址"].endswith(
+            "/telescopes/megrez110_"+leaf+".php") for k in (a, b)), leaf)
+    require(rec["WO-110-ALT"]["回放或原件网址"].endswith("/telescopes/flt110_spec.php") and
+            rec["WO-110-MENU"]["回放或原件网址"].endswith("/telescopes/telescopes_110.php"), "WO names")
+    for prefix, leaf in (("UO-ED-", "ED_Telescope.html"), ("UO-110-", "110mm_F-7_ED.html")):
+        require(not match(prefix+"09", prefix+"12") and match(prefix+"12", prefix+"13") and
+                match(prefix+"12", prefix+"16"), prefix)
+        for yr in ("09", "12", "13", "16"):
+            url = rec[prefix+yr]["回放或原件网址"]
+            require("/web/20"+yr in url and url.endswith("/ED_Telescope/"+leaf), url)
+    require(rec["UO-110-GIF"]["回放或原件网址"].endswith("/110ED%20f-7/43-8-110ED%203.gif"),
+            "UO-110-GIF")
+    require(not match("LEV-15", "LEV-22") and all(rec[key]["回放或原件网址"].endswith(
+        "/catalogue/telescopes/levenhuk-ra-r110-ed-doublet-ota/") for key in ("LEV-15", "LEV-22")),
+        "Levenhuk product Q&A snapshots")
     note = (ROOT/"review/figures/company-seven.md").read_text("utf-8")
     for key, name in (("TS", "14-1"), ("TL", "14-1-large"), ("FS", "14-2"), ("FL", "14-2-large")):
         require("| "+name+".img | " + "`" + rec["C7-"+key]["SHA256"] + "`" in note, key)
@@ -121,11 +229,13 @@ def verify(folder):
     images(data)
     catalogs(data)
     issue(data["FAAC09"])
-    print("PASS Five price pages, archived image links, six catalog models and FAAC page layout.")
+    wo_110(data)
+    compare_110(data)
+    print("PASS Prices, image links, catalogs, WO and UO versions, EON listing and periodicals.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, help="local files named in catalog-versions.csv")
     verify(parser.parse_args().sources)
-    print("PASS 25 catalog capture records and the archived manual identity.")
+    print("PASS 45 catalog capture records and the archived manual identity.")
