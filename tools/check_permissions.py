@@ -105,12 +105,73 @@ def evidence():
             host = urlsplit(url)
             require(host.hostname and not host.username and not host.password and
                     host.scheme == ("http" if k == "B09-2" else "https"), k)
-            if version == "网页快照":
-                require(re.fullmatch("[a-f0-9]{64}", digest), k)
-            else:
-                require(not digest and k in ("C07-1", "SNT-1", "SNT-2"), k)
-    require(types == {"archive": 9, "网页快照": 20, "网页正文": 2, "检索收录": 1}, types)
+            require(version in ("网页快照", "配图快照") and re.fullmatch("[a-f0-9]{64}", digest), k)
+    require(types == {"archive": 9, "网页快照": 26, "配图快照": 4}, types)
+    verify_versions(sources)
     return groups, pieces, uses, sources
+
+
+def verify_versions(sources):
+    def addr(k):
+        return sources[k]["入口"]
+
+    def digest(k):
+        return sources[k]["SHA256"]
+
+    prefix = "https://web.archive.org/web/"
+    old = "http://www.skyandtelescope.com"
+    event = "/astronomy-news/celestron-sold-again/"
+    credit = table(F / "credit-sources.csv", "顺序")["59"]
+    require(addr("C07-2") == prefix+"20260306050136id_/"+addr("C07-1").replace("https:", "http:")
+            and digest("C07-2") == digest("C07-1"), "terms capture")
+    require((addr("SNT-1"), digest("SNT-1")) == (credit["网址"], credit["SHA256"])
+            and addr("SNT-1").endswith(event)
+            and addr("SNT-2") == prefix+"20261002225625id_/https://skyandtelescope.org/using-sky-telescope-content-faq/"
+            and addr("SNT-3") == prefix+"20150912043650id_/"+old+event
+            and addr("SNT-4") == prefix+"20240615023026id_/"+addr("SNT-1"), "three articles, one FAQ")
+    for i, ext, stamp in ((5, "m", "20150910081418"), (7, "l", "20151015154730")):
+        filename = f"/wp-content/uploads/celestron_bldg_{ext}.jpg"
+        live, archive = "SNT-"+str(i), "SNT-"+str(i+1)
+        require(addr(live) == "https://skyandtelescope.org"+filename and
+                addr(archive) == prefix+stamp+"id_/"+old+filename and digest(live) == digest(archive), live)
+    plate = table(F / "plates.csv", "图号")["78"]
+    item, = [r for r in read(F / "fetch.csv") if r["图号"] == "78"]
+    require(plate["提取字节SHA256"] == digest("SNT-7") == item["二次同一SHA256"] != digest("SNT-5")
+            and item["原图或原文献网址"] == addr("SNT-7") and plate["PDF页"] == "62"
+            and plate["版面规格"] == "640×480" and plate["嵌入比对"] == "字节一致", "figure 78")
+
+
+def check_photo_link(blob, key):
+    # The earlier page wraps the image with a link. The later pages
+    # store the large image in an extra attribute of the same image tag.
+    small = b'/wp-content/uploads/celestron_bldg_m.jpg'
+    large = b'/wp-content/uploads/celestron_bldg_l.jpg'
+    tag, = [s for s in re.findall(rb"<img\b[^>]+>", blob) if b'src="'+small+b'"' in s]
+    require(b'alt="Celestron Headquarters"' in tag, key)
+    if key == "SNT-3":
+        link = rb'<a href="' + re.escape(large) + rb'"[^>]*>\s*' + re.escape(tag) + rb'\s*</a>'
+        require(re.search(link, blob), key)
+    else:
+        require(b'url_large="'+large+b'"' in tag and b'id="fw_attachment_1719312"' in blob, key)
+
+
+def check_crops(photos):
+    from PIL import Image, ImageChops, ImageStat
+    small, large = (Image.open(BytesIO(photos[k])).convert("L") for k in ("SNT-5", "SNT-7"))
+    require((small.size, large.size) == ((225, 175), (640, 480)), "photo dimensions")
+
+    def score(box):
+        q = large.resize(small.size, Image.Resampling.LANCZOS, box=box)
+        return correlation(q.tobytes(), small.tobytes()), ImageStat.Stat(ImageChops.difference(q, small)).mean[0]
+
+    bounds = (176, 93, 600, 423)
+    crop, whole = score(bounds), score((0, 0, 640, 480))
+    nearby = [score(tuple(x+v if i == j else x for i, x in enumerate(bounds)))
+              for v in (-1, 1) for j in range(4)]
+    require(abs(crop[0]-.99235) < .0002 and abs(crop[1]-4.81) < .05 and
+            abs(whole[0]-.14721) < .0002 and abs(whole[1]-46.05) < .05 and
+            all(s < .985 and d > 5.7 for s, d in nearby), "small version is a crop")
+    print(f"Figure 78 preview: estimated crop {crop[0]:.5f}, full sheet {whole[0]:.5f}.")
 
 
 class Visible(HTMLParser):
@@ -153,6 +214,10 @@ def check_web(sources, directory):
         "WOP-1": ["not to reproduce", "express written permission"], "WOP-2": ["William Optics", "WIFD"],
         "B09-2": ["天虎光学微信公众号", "SKYROVER天虎"],
     }
+    c7 = ["in whole", "non-profit organization", "in advance", "prior written permission"]
+    article = ["Dennis Di Cicco", "April 7, 2005", "Torrance, California", "S&T photo by Rick Fienberg"]
+    checks.update({"C07-1": c7, "C07-2": c7, "SNT-1": article, "SNT-3": article, "SNT-4": article,
+                   "SNT-2": ["Check the credit", "provide permission", "distribution:", "market:"]})
     require(set(checks) == {k for k, r in sources.items() if r["查验版本"] == "网页快照"}, "web list")
     for k, phrases in checks.items():
         blob = (directory / (k + ".html")).read_bytes()
@@ -167,7 +232,19 @@ def check_web(sources, directory):
         if k == "MUF-1":
             require(parser.pictures.get("243626") == "70ED碳纤.gif" and
                     parser.pictures.get("243627") == "80白珠光.gif" and b"postmessage_1544708" in blob, k)
-    print("Checked 20 local HTML files against hash and text anchors.")
+        if k in ("SNT-1", "SNT-3", "SNT-4"):
+            check_photo_link(blob, k)
+            require(text.index("dennis di cicco") < text.index("torrance, california")
+                    < text.index("s&t photo by rick fienberg"), k)
+        elif k == "SNT-2":
+            require(all(b'id="'+key+b'"' in blob for key in (b"images", b"request")), k)
+    data = {}
+    for k, r in sources.items():
+        if r["查验版本"] == "配图快照":
+            data[k] = (directory / (k + ".jpg")).read_bytes()
+            require(sha256(data[k]).hexdigest() == r["SHA256"], k)
+    check_crops(data)
+    print("Checked 26 local HTML files and four JPEGs against the listed captures.")
 
 
 def check_archive(sources):
@@ -194,7 +271,22 @@ def check_archive(sources):
             scores.append(correlation(target, sample))
         require(len(scores) == 7 and abs(scores[-1] - 0.99884) < 0.001 and
                 abs(max(scores[:-1]) - 0.17567) < 0.002, scores)
-    print("Checked archive evidence and patent plate against seven PDF pages.")
+    # Rendering catches a clipped full-size object. Check the four strips
+    # missing from the web preview in addition to the whole frame.
+    picture = local(index, "F-" + sources["SNT-7"]["SHA256"][:12])
+    with pymupdf.open(F.parents[1] / "originals/draft-2.pdf") as pdf:
+        page = pdf[61]
+        obj, = page.get_image_info(xrefs=True)
+        require(pdf.extract_image(obj["xref"])["image"] == picture, "embedded original")
+        matrix = ~pymupdf.Matrix(*obj["transform"]) * pymupdf.Matrix(640, 480)
+        pix = page.get_pixmap(matrix=matrix, clip=pymupdf.Rect(obj["bbox"]), colorspace=pymupdf.csRGB, annots=False)
+        require(pix.irect == pymupdf.IRect(0, 0, 640, 480), "photo frame")
+        shown = Image.frombytes("RGB", (640, 480), pix.samples).convert("L")
+        full = Image.open(BytesIO(picture)).convert("L")
+        for rect in [(0, 0, 640, 480), (0, 0, 126, 480), (610, 0, 640, 480),
+                     (0, 0, 640, 70), (0, 430, 640, 480)]:
+            require(correlation(shown.crop(rect).tobytes(), full.crop(rect).tobytes()) > .999, rect)
+    print("Checked archive evidence, seven patent pages and four outer strips of figure 78.")
 
 
 def show(e, key):
@@ -216,7 +308,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--show", help="display a source group such as SWG or CNR")
     parser.add_argument("--archive", action="store_true", help="also use PyMuPDF and Pillow")
-    parser.add_argument("--web", type=Path, help="directory of original HTML responses")
+    parser.add_argument("--web", type=Path, help="directory with the listed HTML and JPEG captures (Pillow)")
     args = parser.parse_args()
     verified = evidence()
     if args.show:

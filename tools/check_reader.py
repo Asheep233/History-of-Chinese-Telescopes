@@ -52,6 +52,11 @@ def priority(issues):
 
 def web_address(url):
     """Never turn a local path, unparsed list or active content into an outbound link."""
+    # A dated Wayback replay wraps one ordinary source address. Validate
+    # the latter under the same rules, including the ban on address lists.
+    replay = re.fullmatch(r"https://web\.archive\.org/web/[0-9]{14}(?:id_|if_)?/(https?://.+)", url)
+    if replay:
+        url = replay[1]
     if re.search(r"[\x00-\x20\\<>\"｜|]", url) or url.count("://") != 1:
         return False
     try:
@@ -383,6 +388,11 @@ def validate(data):
     require(all(web_address(url) for group in urls.values() for url, _ in group), "unsafe URL")
     require(not any(web_address(s) for s in ("file:///local", "javascript:alert(0)",
                                               "https://a/b|https://a/c", "https://a@b/")), "link filter")
+    prefix = "https://web.archive.org/web/20261002225625id_/"
+    require(web_address(prefix + "https://skyandtelescope.org/") and
+            not any(web_address(prefix + v) for v in ("https://a@b/x", "file:///x", "https://a/|http://b/",
+                                                       "http://a/https://b/")) and
+            not web_address("https://example.org/" + "http://a/"), "archive source filter")
 
 
 def render(data):

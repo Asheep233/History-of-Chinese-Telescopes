@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · ED-03 · [图 78 的全幅与网页局部](review/figures/permissions.md#图-78-实际要核哪张照片)分查三版报道和两对文件。图 14 另核两份同版条款。39 条依据均有摘要，图权仍待落实。 / Matched the 640 × 480 photo to the archive and the visible page. Added verifiable source and request information for figures 14 and 78. No clearance inferred.
+
 2026-12-27 · [第 81 页两次调焦](review/calculations/Borg.md)分查 20 点、67 点和英日手册。第一图复算 36.168 步/°C，第二图红点温跨与帖文有异。BFT-001 替代试读 SC-049，后两处不动，待复核。 / Rechecked five posts, two focus plots and both FC-100DZ manuals. The new proposed passage attributes the second count and omits the disputed span.
 
 2026-12-27 · [第 93、101、141 页 155](research/cases/GPS-155.md)按货号核三种后截距起点，辨 31958600、31958612。67 星中最远一对超过 1240 mm 单幅模型。 / Matched 30 records, compared the two tube configurations and checked 2211 star pairs. Kept the NGC 281 setup separate from the lunar account.
