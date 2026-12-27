@@ -75,6 +75,15 @@ def edt(pixels=False, catalogs=None):
 
 def validate_examples():
     # Numerical examples use the units explicitly stated in cross-tests.csv.
+    for a, z, expected in ((15, 250, Fraction(20, 3)), (20, 250, 20), (15, 125, 20)):
+        # 100 mm clear entrance pupil at 1000 mm focal length.
+        edge = Fraction(2*a*1000 - 100*z, 1000-z)
+        require(edge == expected and edge/2*(1000-z) + 50*z == 1000*a, "full field")
+    star = degrees(2*atan(25e-6/(252*.3048)))*3600
+    ratio = star/(degrees(1.22*.00055/185)*3600)
+    require(round(star, 3) == .134 and (round(100*ratio), round(50*ratio)) == (18, 9),
+            "bare source and first dark ring")
+    require([round((f-32)*5/9) for f in (66, 52, 55)] == [19, 11, 13], "air temperature")
     for got, want, digits in (
         (900/3.5, 257, 0), (900/6, 150, 0), (50/5/(2.44*.55*5), 1.49, 2),
         (50/9/(2.44*.55*9), .46, 2), (0.96**2, .9216, 4), (.995**2, .990025, 6),

@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06　[81.1 与 82.3](review/decisions/cross-checks.md)核三支样品的楼层记录，修订 OBS-006、007、009，分开像散与彗差、激光落点与全照明场。80.4 联读 81.1，旧表这三处须核新摘要。 / Revised three proposed readings at two locations. The linked reading at 80.4 also changed. Original decisions and manuscript retained.
+
 2026-12-27 · BASE-06　[99.2 焦移图](review/calculations/edt.md)核了单行本与三份合册。130 EDT 两版标尺支持按焦距换算的解释，180 EDT 的参考色、取差规则仍待核。分开箱长与收罩镜长，保留 REV-0130。 / Checked the scales and seven plot readings. The 162 μm limit remains conditional.
 
 2026-12-27 · ED-03 [图 14 的两页和四张照片](review/figures/company-seven.md)均已核到。80ED 与 100ED 商品页共用调焦座照片。重跑 81 处分幅，31 处对到图库，50 处对到网页。[图版核对](review/figures/atlas.md)现有 100 个可核图框。[图源校样](review/figures/credit-proof.md)补四个网页或 PDF 响应，余 15 址直取受限。未改书稿与许可状态。 / Matched both panels of figure 14 and rechecked the full panel set. No publication clearance implied.

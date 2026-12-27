@@ -8,7 +8,7 @@
 |---|---|---|
 |[80.4](second-pass.md#b2-p080-l004)|0019、0021|直径差幅度的数值可复现，径向间隙还要交代同心与接触条件。防止搬运后错位没有要求镜片在所有温度下零间隙。见[首触计算](../calculations/cross-focus.md)。|
 |[81.1](second-pass.md#b2-p081-l001)|0027、0085、0087、0088|重装与热适应、退罩动作与冷却效果、钢座与接触压力、旧值与旧版文件分别核。下节只补最后一项的数值条件。|
-|[82.3](second-pass.md#b2-p082-l003)|0036|调焦座与通光限制一起改变，照明差的来源未隔离。补看 [OBS-009](cross-notes.csv) 仍不能取代相同光阑下的前后测量。|
+|[82.3](second-pass.md#b2-p082-l003)|0036|两支样品的调焦组件、通光孔和长度不同。下文分开核激光落点与全照明视场。仅凭 [OBS-009](../screening/science-extra.csv) 不能确定是哪一处光阑限制了视场。|
 |[99.2](second-pass.md#b2-p099-l002)|0130|[180 EDT 目录第 2 页](https://www.astro-physics.info/products/telescopes/180edt/180edt.pdf#page=2)能核波段和百分比。[三份合册与七点读图](../calculations/edt.md)支持焦距分母的解释。若按 1620 mm 折算，小于 0.01% 对应小于 162 μm。参考色和取差规则未定。|
 
 **计数按层分开。** 在 55 处 BD、16 处 AB 和 1 处 ABD，共查 112 个 A 复算键、161 条 B 命题与 87 条 D 命题。初次命题意见中 27 条保留，分布在 20 处。58 个 REV 另计，28 个两轮同意，20 个保留转同意，2 个退回转同意，6 个两轮保留，2 个同意转保留。最后两项是 0087 与 0130。原证据含 EX 的 6 条命题落在 81.1、99.2、112.3 和 139.3。证据性质、阅读进度、命题意见与段落是否可用是四个问题。
@@ -31,6 +31,28 @@
 
 另查 [24-01 旧网址的 2024 年存档索引](https://archive.org/wayback/available?url=oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf&timestamp=20241101)返回[五月记录](https://web.archive.org/web/20240526100816/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf)，本次未取回该快照字节。旧网址直读 404。2024 年 [OHARA 更新说明](https://www.ohara-inc.co.jp/en/news/2024/0219/13653/)所列着色、透过率等项目没有补出该版的膨胀系数。保留旧页待核。
 
+## 81.1 与 82.3　三个样品怎样分开读？
+
+2026-12-27 重核[二稿第 161 页第 11 至 13 行](../../originals/draft-2.pdf#page=161)的三处论坛记录。下表依据检索收录的楼层文字。SW 两帖直取返回 403，未核原图、完整编辑史和仪器记录。此次只调整[试读 OBS-006、007、009](../screening/science-extra.csv)，旧建议及两轮意见仍按原版保存。
+
+|实物与位置|作者记述|还不能确定什么|
+|---|---|---|
+|[SW1 第一支 SW150ED](https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/)，2023-05-05 第 3、8 楼|第 3 楼用物镜端的中心孔和 Glatter 激光器看装夹，落点可居中，也可偏约 3 至 4 mm。另谈配两英寸天顶镜时的通光，提到调焦管或主镜筒的光阑。第 8 楼改谈用准直盖看通光，轴上能用足口径，全照明场估计也只有约 3 至 4 mm。|两处数字没有换算关系。光斑落点受夹持影响，不能据此量出物镜偏心。轴上能看全口径也不保证离轴全照明。|
+|[SW2 第二支 SW150ED](https://www.cloudynights.com/forums/topic/875910-dpac-test-sw150ed-sample-no2/)，2023-05-14 首楼编辑版|这支配两英寸 MoonLite。作者把全照明场较大归于调焦座少了内部遮光环，也说组件比原装座加过渡件短。另记螺纹错扣，装正镜座后像散随即消失。其后星测看见的少量彗差过了一段时间才消退。|同一台镜子的前后次序只适用于重装和随后的星测。没有同筒换座平场，也没有在固定镜座姿态下同步记录镜温，不能把两种像差都归于热适应。|
+|[CFF 185 f/6.8，009 号](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/)，2023-12-08 开头、光栅说明，12-10 户外星测续帖|退罩越过物镜座，双程自准直用每英寸 133 线光栅。续帖给出地下室约 66 °F、户外约 52 至 55 °F，退罩后在外放了一个多小时，期间还在测另一台镜子和对准人工星。正式星测另用约一小时。|空气温度约 19 ℃ 与 11 至 13 ℃，没有物镜的连续测温或留罩对照。准备和正式星测时间不能相加当成冷却常数。发帖日期不替代试验日期。|
+
+**怎样区分两种通光解释？** 设理想薄物镜焦距 $f$、口径 $D$，光阑半径 $a$，光阑在焦前 $z$，且 $0<z<f$。假定同轴、无其他孔径限制。焦面像高 $h$ 的一束光在光阑面上半径为 $Dz/(2f)$，束心距轴为 $|h|(1-z/f)$。两者之和不超过 $a$ 才能全通。取 $D=100$、$f=1000$，以下全用毫米。
+
+|光阑半径|距焦面|轴上光束半径|全照明场直径|
+|---:|---:|---:|---:|
+|15|250|12.5|6.67|
+|20|250|12.5|20|
+|15|125|6.25|20|
+
+从第一行出发，单独放宽孔径或单独移动光阑都能得到同一个较大的视场。这个反例没有使用 SW150ED 的处方。若要分辨两种解释，需在同一镜筒固定合焦位置、过渡件、天顶镜和传感器，分别记录各光阑内径与位置，逐项变化，用同光源、同曝光的线性平场比较离轴照度。另把激光器绕接口转动并重复装夹，在两处截面记录光斑，才有依据分开横移和指向变化。
+
+**人工星尺度另算。** CFF 续帖还写约 252 英尺外的 50 μm 人工星。若只取裸孔，距离为 76.8096 m，角直径约 0.134″。取 550 nm 和 185 mm 口径，第一暗环半径约 0.748″，裸孔约占该半径的 18%，占直径的 9%。原帖另提光源端有巴罗镜，未给完整共轭距离。这个裸孔算例只说明“约一成”须交代分母，不用来反算实测光斑。
+
 ## 两个可以推翻过强判断的算例
 
 - **83.3**　假设三片的边际合格率均为 $p$。至少一片失败的概率至多为 $3(1-p)$，三片都合格的概率上界为 $p$。当三种失败互斥或完全重合，分别达到本例的下界和上界。$p=0.9$ 时为 0.7 到 0.9，$p=0.7$ 时为 0.1 到 0.7。在独立假设下按乘积算出 0.729 与 0.343。没有工厂统计，不能从这些假设反推实际合格率。
@@ -48,4 +70,4 @@ python -B -X utf8 tools/check_cross_decisions.py --check-copy ../cross-reading/r
 
 可另传 `--ohara 路径` 验证所读合集的 SHA-256，`5a2eb0ab029ce46399cfb577e66b541100356cda60c802dad6c5eb09dde8c213`。表格按图面读数。未转载外部图表，未评级，无已知厂商利益关系。
 
-**English** · The offline review copy traces 72 intersections to 112 calculations and 248 claims. Eight of 58 issue decisions retain objections at four locations. Review fields are blank. Numeric examples distinguish temperature intervals, shared failure modes and motion during exposure. No editorial decision or S-C outcome is inferred.
+**English** · The offline review copy traces 72 intersections to 112 calculations and 248 claims. Eight of 58 issue decisions retain objections at four locations. The three sample histories distinguish laser displacement from field size, reassembly from cooling and setup time from measured temperatures. The 180 EDT plot supports the order of magnitude only. Review fields remain blank.
