@@ -584,6 +584,8 @@
 
 **仍需留意**　未证所称 TS 尺寸图。宜直写“未找回 TS 尺寸图”。TS70 另列 INED70 碳管缩回 305、伸出 390 mm，不能反标两图或认定同件。
 
+**2026-12-27 补查**　[TS 另存的侧视图](../figures/ts70.md)已找到。305 mm 是 TS 70/420 遮光罩收回时的标称长度，拉出为 390 mm。图 47、48 仍为另两张天虎照片。旧判保留，[TSD-001](../screening/TS-70.csv#L2) 待另审。
+
 ### B2-P050-L011
 
 [PDF 第 50 页](../../originals/draft-2.pdf#page=50) · [光机、玻璃与图表](../independent/pass1.md) · [对读记录](../independent/pass1-rows.csv)

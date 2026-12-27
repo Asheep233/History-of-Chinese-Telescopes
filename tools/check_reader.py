@@ -7,11 +7,12 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from check_115 import LOCATIONS as TS, SEE_ALSO, revise
+from check_115 import LOCATIONS as TS, SEE_ALSO
 from check_candidates import ADDITIONAL, CORPORATE, assess
 from check_claim_notes import followup
 from check_paired import HISTORY, OPTS, paired
 from check_supplement import CASES, DEC, IND, INDEX, ROOT, SCREEN, Review, read, require, table, tokens
+from trial_catalog import TS70, revise
 
 PDF = ROOT / "originals/draft-2.pdf"
 BOOK = ROOT / "research"
@@ -157,6 +158,7 @@ def worklist():
     further, live = revise(x, extra, live)
     older = {k: fresh[k][0] for k in further if k in fresh}
     require(set(older) == {TS[0]}, "TS supersession")
+    revised["SC-019"] = further[TS70][0]["提案号"]
     fresh.update(further)
     lookup = {code: k for k, codes in live.items() for code in codes}
     require(INDEX.read_text(encoding="utf8") == x.index(), "stale original index")
@@ -250,7 +252,8 @@ def worklist():
             require(aliases.setdefault(alias, loc) == loc, alias)
         if loc in x.old:
             group, _, r, decisions = x.old[loc]
-            block("逐段意见", PASSES[group] + " · " + r["独立判断"], r["依据与边界"],
+            prefix = "旧版，尺寸图已找回，见 TSD-001 · " if loc == TS70 else ""
+            block("逐段意见", prefix + PASSES[group] + " · " + r["独立判断"], r["依据与边界"],
                   "遗留　" + r["遗留问题"], "逐段意见　" + "　".join(k + " " + v for k, v in decisions.items()))
         for r in issues[loc]:
             block("问题", r["统一编号"] + " · " + r["原等级"] + " · " + r["协调建议"],
@@ -344,6 +347,9 @@ def validate(data):
             aliases["XAS-003"] == aliases["97.5"], "later evidence")
     require(aliases["XH-006"] == aliases["TSP-001"] == aliases["44.6"] and
             aliases["TSP-004"] == aliases["45.4"] and "XH-006" not in keyed[TS[0]]["active"], "TS evidence")
+    require(aliases["TSD-001"] == aliases["SC-019"] == aliases["REV-0008"] == aliases["48.9"] == TS70
+            and keyed[TS70]["active"] == ["TSD-001"] and "TS70DIM" in keyed[TS70]["keys"]
+            and any(url.endswith("/ts70.md") for _, url in keyed[TS70]["links"]), "TS 70 evidence")
     require(aliases["REV-0022"] == aliases["REV-0143"] == PICK, "joint P1")
     require(sum(len(r["codes"]) for r in rows) == 149 and
             sum(len(r["active"]) for r in rows) == 328, "proposals")
@@ -352,7 +358,7 @@ def validate(data):
     for k, n in counts.items():
         require(sum(bool(r[k]) for r in rows) == n, k)
     blocks = Counter(b[0] for r in rows for b in r["blocks"])
-    require(blocks["B、D 命题"] == 614 and blocks["逐段意见"] == 178 and blocks["历史版本"] == 52,
+    require(blocks["B、D 命题"] == 614 and blocks["逐段意见"] == 178 and blocks["历史版本"] == 53,
             "review counts")
     require(blocks["A 组复算"] == 251 and blocks["候选复读"] == 187 and blocks["后补判断"] == 39,
             "linked references")

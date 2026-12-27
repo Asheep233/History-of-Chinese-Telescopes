@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from itertools import permutations
 from math import atan, degrees, hypot
 
-from check_115 import revise
+from trial_catalog import revise
 from check_candidates import assess
 from check_claim_notes import followup
 from check_paired import paired
@@ -55,7 +55,7 @@ def layers(x):
     active = [code for codes in live.values() for code in codes]
     require(len(final) == 289 and final.keys() == live.keys(), "trial coverage")
     require(len(active) == len(set(active)) == 328 and
-            not (set(active) & (x.next.keys() | x.retired.keys() | {"SC-041", "XH-006"})), "inactive codes")
+            not (set(active) & (x.next.keys() | x.retired.keys() | {"SC-041", "XH-006", "SC-019"})), "inactive codes")
     for k, codes in live.items():
         raw = x.lines[k]["原文合行"]
         selected = []

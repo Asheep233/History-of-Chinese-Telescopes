@@ -141,6 +141,10 @@ def render(records):
             quote(r["独立判断"]) + " " + quote(r["依据与边界"]),
             "**仍需留意**　" + quote(r["遗留问题"]),
         ]
+        if loc == "B2-P048-L009":
+            blocks.append("**2026-12-27 补查**　[TS 另存的侧视图](../figures/ts70.md)已找到。"
+                          "305 mm 是 TS 70/420 遮光罩收回时的标称长度，拉出为 390 mm。"
+                          "图 47、48 仍为另两张天虎照片。旧判保留，[TSD-001](../screening/TS-70.csv#L2) 待另审。")
         if loc == "B2-P080-L010":
             blocks.append("**S01-T-01**　[独立核算](../independent/T-review.md)及"
                           "[S7-F3 至 F5](../independent/seven-first.csv)。"

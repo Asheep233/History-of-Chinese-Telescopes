@@ -6,6 +6,7 @@
 
 | 键 | 定位入口 | 支持范围 |
 |---|---|---|
+| TS70DIM | [图 47、48 与 TS 侧视图](../figures/ts70.md) · [两幅图的公开测评](https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1087897) | 2026-12-27 补核。TS 商品页的两态长度、T07-F0296 标注与天虎图版分开 |
 | A | [S-A](../calculations/S-A.md) · [独立核对](../independent/A-review.md) | 双片与谱线取值、目录版次、材料附录末列 |
 | B | [光学问题](../independent/B-comparison.csv) · [命题](../independent/B-claims.csv) · [原始判读](../independent/B-lock.md) | 按 REV 或命题 ID 查波前、衍射、取样与图表 |
 | D | [光机问题](../independent/D-comparison.csv) · [命题](../independent/D-claims.csv) · [来源表](../independent/D-lock.md) | 含厂册、试用、专利、版次和机械条件。补核不更改早先判断 |
@@ -39,6 +40,6 @@
 - **第 90、104–105、141 页**　[ESPRIT，V2 规格和脚注](https://astronomics.com/cdn/shop/files/Esprit_150ED_manual_V2.pdf?v=18080916501684107484#page=15)同时列 74 mm 和三英寸，不能据此确定测径部位。印页 15 的双星号连到前页 98 与 90 两行。[FSQ，第 6 页图 2](https://takahashi-europe.com/assets/uploads/INSTRUCTION-MANUALS/FSQ-106ED_instruction_manual_EN.pdf#page=6)重读后，横轴末端像高 44 mm，曲线落在 60 与 70 之间，约 66%。第 7 页分列裸镜 178 mm 和 0.73 倍附件。图 2 是手册图，未测实物。
 - **第 96、98 页**　[ASK185CN](https://gb.sharpstar-optics.com/Products_1/73.html)和 [ASK203CN](https://gb.sharpstar-optics.com/Products_1/203APO.html)介绍都提及提手，规格表的总重只括注抱箍、鸠尾板。[ASK203 英文页](https://www.sharpstar-optics.com/Products_1/203APO.html)介绍写净重 14.9 kg，表内 OTA 18.5 kg。中英文表一致，仍不猜冲突成因。总重 23.5 kg 另列。实际秤量及零件范围待核。
 - **第 40、41、81、82、92、93 页**　天虎旧站按 HTTP 读取，网页与参数图分记，不能靠路径推定发布日期。ED-SR86G、ED-SR58G、ED-SR87G、P1-SR57G 依次用于 70、80、102、110 mm。SR315 末段另用 130 APO PRO 名称，不能无条件改写成 GPS。SR319 与 SR314 另指 80、155 两种口径。
-- **第 29、48、50、55 页**　FIG19 见[图证说明](../figures/README.md)。FIG47、FIG48 与图录字节相合，FIG56 只读到现行斜视图。VINE-130 的延长筒属于评测者那套相机接法。
+- **第 29、48、50、55 页**　FIG19 见[图证说明](../figures/README.md)。FIG47、FIG48 与图录两张 GIF 的解码 RGB 逐像素相合，FIG56 只读到现行斜视图。VINE-130 的延长筒属于评测者那套相机接法。
 
 **English** · Resolve the short codes above or use the matching raw source ID. Manufacturer statements, forum observations and independent work have different scopes. The later readings leave the locked findings intact.

@@ -171,10 +171,66 @@ def compare_110(data):
             require(date in q and question in q and answer in a and "Kunming" not in a, (key, i))
 
 
+TS70_BASE = "http://www.teleskop-express.de/shop/"
+TS70_DIR = "Bilder/shop/tsoptics/Refraktor/Individual_ED_70/"
+TS70_PHOTOS = (("P", "T07-F0295", "InED70c.jpg", 600, 459),
+               ("S", "T07-F0296", "InED70c_seite.jpg", 400, 179))
+
+
+def check_70(rec):
+    """The two supplementary photos in K04 are not either of the printed figures."""
+    photos = {r["图片编号"]: r for r in read(ROOT / "research/images/F-e58566967f92.csv")}
+    k04, = [r for r in read(ROOT / "research/editorial/F-ab240cdec928.csv") if r["组"] == "K04"]
+    keys = [s for s in k04["已有资料"].split() if s.startswith("T07-F")]
+    require(keys == ["T07-F0025", "T07-F0093", "T07-F0094", "T07-F0295", "T07-F0296"], "K04")
+    used = {r["figure"]: r["image_id"] for r in read(ROOT / "review/figures/rights.csv")}
+    require([used["47"], used["48"]] == keys[1:3] and not set(keys[3:]) & set(used.values()), "47/48")
+    for side, photo, name, w, h in TS70_PHOTOS:
+        r = photos[photo]
+        record, proxy = rec["TS70-" + side], rec["TS70-F" + side]
+        digest = r["SHA256"]
+        image = (ROOT / "originals/images" / ("F-" + digest[:12] + ".jpg")).read_bytes()
+        require(digest == sha256(image).hexdigest() == record["SHA256"] == proxy["SHA256"]
+                and str(len(image)) == record["字节"] == proxy["字节"], photo)
+        require(r["品牌"] == "TS" and r["关联组"] == "K04" and "未取得出版许可" in r["版权或授权状态"]
+                and (r["图像宽度"], r["图像高度"]) == (str(w), str(h)), photo)
+        require(record["回放或原件网址"].endswith("id_/" + TS70_BASE + TS70_DIR + name)
+                and proxy["回放或原件网址"] == r["原图地址"]
+                and rec["TS70-FR"]["回放或原件网址"] == r["来源网页"]
+                and r["网页发布日期或文献日"] == "2011-04-12", photo)
+
+
+def ts_70(data, rec):
+    cases = {"DE": ("20110319093935", "eingeschobene Taukappe: 305mm",
+                    "ausgezogene Taukappe: 390mm", "Verstellweg des Okularauszuges: 85mm"),
+             "EN": ("20131123162832", "(retracted dewcap): 305mm",
+                    "(extended dewcap): 390mm", "Focuser travel: 85mm")}
+    for lang, (stamp, *spec) in cases.items():
+        key = "TS70-" + lang
+        html = data[key].decode("iso8859-15")
+        url = rec[key]["回放或原件网址"]
+        require("/web/" + stamp + "id_/" in url and "/p1151_TS-Individual-ED-APO-70-420mm-" in url
+                and '<base href="' + TS70_BASE + '"' in html, key)
+        text = words(html)
+        require(all(text.count(v) == 1 for v in spec), key)
+        for _, _, name, w, h in TS70_PHOTOS:
+            tag = f'src="{TS70_DIR}{name}" width="{w}" height="{h}"'
+            require(html.count(tag) == 1, (key, name))
+    page = data["TS70-FR"].decode("utf8")
+    post = page.split('id="elComment_1087897"', 1)[-1].split("</article>", 1)[0]
+    en = rec["TS70-EN"]["回放或原件网址"].split("id_/")[1].replace(".de:80/", ".de/")
+    require('id="elComment_1087897"' in page and "2011-04-12T13:13:03Z" in post
+            and 'href="' + en + '"' in post and "31 cm" in words(post), "Webastro first post")
+    for side, _, name, _, _ in TS70_PHOTOS:
+        key = "TS70-F" + side
+        require('src="' + rec[key]["回放或原件网址"] + '" alt="' + name + '"' in post
+                and data[key] == data["TS70-" + side], key)
+
+
 def verify(folder):
     rows = read(CASES/"catalog-versions.csv")
     rec = {r["键"]: r for r in rows}
-    require(len(rec) == len(rows) == 45, "catalog addresses")
+    require(len(rec) == len(rows) == 52, "catalog addresses")
     for key, r in rec.items():
         require(r["本地核对文件"] in {key+suffix for suffix in (".pdf", ".html", ".jpg", ".gif")} and
                 re.fullmatch("[A-Za-z0-9-]+", key) and len(bytes.fromhex(r["SHA256"])) == 32
@@ -182,6 +238,8 @@ def verify(folder):
         if key == "WO-110-DE":
             require(r["回放或原件网址"] ==
                     "https://www.interstellarum.de/wp-content/uploads/2020/01/isthema2008-1.pdf", key)
+        elif key in ("TS70-FR", "TS70-FS", "TS70-FP"):
+            require(r["回放或原件网址"].startswith("https://www.webastro.net/"), key)
         elif key != "MEA-UK":
             require(re.match(r"https://web\.archive\.org/web/\d{14}(?:id|if)_/https?://",
                              r["回放或原件网址"]), key)
@@ -218,6 +276,7 @@ def verify(folder):
         r, = [r for r in records if r["source_id"] == "H01-"+key]
         require(r["amount_USD"] == price and r["origin"] == "C7" and "9895" in r["locator"] and
                 r["url"] == rec[key]["回放或原件网址"].replace("id_/", "/"), key)
+    check_70(rec)
     if not folder:
         return
     data = {}
@@ -231,11 +290,12 @@ def verify(folder):
     issue(data["FAAC09"])
     wo_110(data)
     compare_110(data)
-    print("PASS Prices, image links, catalogs, WO and UO versions, EON listing and periodicals.")
+    ts_70(data, rec)
+    print("PASS Prices, catalogs, TS, WO and UO versions, EON listing, images and periodicals.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, help="local files named in catalog-versions.csv")
     verify(parser.parse_args().sources)
-    print("PASS 45 catalog capture records and the archived manual identity.")
+    print("PASS 52 catalog capture records and the archived manual identity.")

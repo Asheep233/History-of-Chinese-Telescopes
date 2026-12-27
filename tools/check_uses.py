@@ -2,11 +2,11 @@
 import argparse
 from collections import Counter, defaultdict
 
-from check_115 import revise
 from check_candidates import assess
 from check_claim_notes import followup
 from check_paired import paired
 from check_supplement import ROOT, Review, read, require, table, tokens
+from trial_catalog import revise
 
 HERE = ROOT / "review/figures"
 SVG = {"94", "96", "98", "106", "107"}

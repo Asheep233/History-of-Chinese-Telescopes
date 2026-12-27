@@ -94,6 +94,14 @@ def checked():
         _, changes = simulate(uses, plans, {f})
         phrase = changes["B2-P048-L009"]
         require(good in phrase and bad not in phrase and "305毫米" in phrase, f)
+    loc = "B2-P048-L009"
+    for removed in (set(), {"47"}, {"48"}, {"47", "48"}):
+        _, changes = simulate(uses, plans, removed)
+        trial = changes.get(loc, current[loc])
+        require(plans["ALT-021"]["active"] == "TSD-001" and trial.count("TS另有") == 1
+                and trial.split("TS另有")[1] == current[loc].split("TS另有")[1]
+                and all(s in trial for s in ("305毫米", "遮光罩收回", "拉出后为390毫米"))
+                and "另查原件" not in trial, ("TS length", removed))
     _, mixed = simulate(uses, plans, {"35", "54", "87", "95"})
     require(len(mixed) == 6 and "1799美元" in mixed["B2-P044-L003"] and
             "Altair" in mixed["B2-P050-L006"] and "表中80ED" in mixed["B2-P086-L002"] and
