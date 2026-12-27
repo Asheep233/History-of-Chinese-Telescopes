@@ -982,6 +982,8 @@ F4.87 可按原报价记载，单列名义复算的差异。 A19 的 SST 107 两
 
 **仍需留意**　相对折射率、曲率、间距和整链位移的补充成立，净量抵消例只说可能。Borg 与 Christen 单镜数据见收录正文，原测量与模拟拆分、温度场、参考面仍缺。支持正文移走 40、60 μm/K 两个数，未验证实际分解。FC 手册及同星重复观测可留。
 
+**2026-12-27 补查**　[两张调焦图](../calculations/Borg.md)已取回。第二图红点可见温跨不足 30°C，原帖写超过 30°C。旧判保留，[BFT-001](../calculations/Borg-trial.csv#L2) 待另审。
+
 ### B2-P082-L001
 
 [PDF 第 82 页](../../originals/draft-2.pdf#page=82) · [产品、论坛及其余段落](../independent/pass2.md) · [对读记录](../independent/pass2-rows.csv)

@@ -34,7 +34,7 @@
 | SW1 | [2023-05-05，874851，第 3 楼](https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/) | Jeff B 说夹持状态影响激光落点，配两英寸天顶时全照明视场很小。没有全画幅平场曲线 |
 | SW2 | [2023-05-14，875910，首楼编辑版](https://www.cloudynights.com/forums/topic/875910-dpac-test-sw150ed-sample-no2/) | 第二支已有两英寸 MoonLite。发言者重装镜座，比较过全照明范围，也谈及星测彗差消退。没有同一支镜的调焦座互换试验或控温对照 |
 | CFF | [2023-12-08，902635，开头及光栅说明](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/) | Jeff B 介绍 009 号 CFF 185，取下限位环、后推遮光罩，另记每英寸 133 线。未量化节省几分钟 |
-| BORG | [2019-06-18 至 19，665283，第 1、9 楼](https://www.cloudynights.com/forums/topic/665283-deep-dive-temperature-compensation-for-focusing/) | airscottdenning 的焦位记录及 jhayes_tucson 的讨论。实测相关性无法分摊光学、机械各自贡献 |
+| BORG | [2019-06-18 至 19，665283，第 1、9 楼](https://www.cloudynights.com/forums/topic/665283-deep-dive-temperature-compensation-for-focusing/) | [两图复算与高桥手册](../calculations/Borg.md) · [2021 存档](https://web.archive.org/web/20210526133113id_/https://www.cloudynights.com/topic/665283-deep-dive-temperature-compensation-for-focusing/)。核第 1、8、9、11、13 帖。第二图温跨与帖文有异，焦位相关性无法分摊光学、机械各自贡献 |
 | SLIP | [2021-04-06、07，764960，第 14、19 楼](https://www.cloudynights.com/forums/topic/764960-focuser-position-drift-or-________/) | D 来源表 FTX。sperho 第 14 楼有编辑标记，约五个往返后 14.57 到 14.95 mm。mfarrell 第 19 楼的 0.04%、0.27%、0.78% 乘 1000 得 0.4、2.7、7.8 μm/mm，与括号 4、27、78 不合。两套设备和日期分开，原测量与分母待核 |
 
 ## 补读的原件

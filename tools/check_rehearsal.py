@@ -55,7 +55,7 @@ def layers(x):
     active = [code for codes in live.values() for code in codes]
     require(len(final) == 289 and final.keys() == live.keys(), "trial coverage")
     require(len(active) == len(set(active)) == 328 and
-            not (set(active) & (x.next.keys() | x.retired.keys() | {"SC-041", "XH-006", "SC-019"})), "inactive codes")
+            not (set(active) & (x.next.keys() | x.retired.keys() | {"SC-041", "XH-006", "SC-019", "SC-049"})), "inactive codes")
     for k, codes in live.items():
         raw = x.lines[k]["原文合行"]
         selected = []
