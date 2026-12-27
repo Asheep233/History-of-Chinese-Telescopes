@@ -190,6 +190,15 @@ def check_museum(rows, records):
     report = REPORT.with_suffix(".md").read_text(encoding="utf-8-sig")
     require(any("146.17" in line and history["原址"] in line and
                 "](" + proposal + ")" in line for line in report.splitlines()), "museum proposal")
+    # Check the recorded scope of the figure separately from the proposed deep link.
+    note = [line for line in report.splitlines() if line.startswith("- **146.17 · T05-S009**")]
+    advice = history["影响与建议"]
+    require(len(note) == 1 and all("第 18 页为生产额图" in t and t.count("出口量") == 1
+                                   for t in (note[0], advice)), "museum production value")
+    require("。不能由生产额推出天文镜出口量。" in advice and
+            "。不能用它表示天文镜出口量。" in note[0], "museum export limitation")
+    require("缺天体望远镜专数" in note[0] and
+            "1950–1955 年还用望远镜和双筒合计数估算" in note[0], "museum estimate")
     pair = "T05-S009 T05-S037"
     event = next(r for r in read(ROOT / "research/editorial/F-101426e4f440.csv")
                  if r["ID"] == "T05-E012")
