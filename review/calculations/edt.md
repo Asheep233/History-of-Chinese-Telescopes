@@ -15,6 +15,23 @@
 
 **辨认版本的反例。** 920801 第 8 页箱体外长列 68 英寸，960731 和单行本列 64 英寸，公制均写 173 cm。按 2.54 cm/英寸分别得 172.72、162.56 cm。后者与 173 cm 不能靠取整互得。箱体外长与同页所列的收罩镜长 60 英寸分栏，后者才是二稿用的 1524 mm。箱长矛盾不据此订正，也不据此推断硬件换代。
 
+<a id="rev-0130"></a>
+## REV-0130　广告的“零”和规格的上限能否互换？
+
+**不能。** [原厂广告刊次表](https://astro-physics.info/about_us/adhistory/pages/1992aprilst.htm)列出《Sky & Telescope》1992 年 2、4 月等期。[广告原图](https://astro-physics.info/about_us/adhistory/images/1992aprilst.jpg)左起第一支标为 180 StarFire EDT f9。标题称二级色差为零，左下角 *Tech Talk* 却明说仍有三级光谱残差，比较波段为 4000–7000 Å（400–700 nm）。这条系列广告不能把 [T07-C003 第 2 页](../../originals/research/F-3c6de3bbaf88.pdf#page=2)的 405–706 nm 焦移上限改成零。刊次据厂方索引，未逐期核杂志。广告与目录同源。
+
+**同一张表能算出三种差。** 仅作取差方法的反例。[同厂 160 EDF 规格页](https://www.astro-physics.info/products/telescopes/160edf/160edf.htm)在色差栏明写正负号，所链[焦移图](https://www.astro-physics.info/products/telescopes/160edf/160colorcurve3.jpg)上方列范围 0.10652，图内另标 ±0.053 mm。按右栏 SHIFT 印出的三位小数复算，单位为 mm。
+
+|取法|图中波长栏与读数|所得差值（mm）|
+|---|---|---:|
+|两端之差的绝对值|0.7065 处 −0.026，0.4046 处 +0.053|0.079|
+|全表最大值减最小值|0.4046 处 +0.053，0.4650 和 0.4499 处 −0.053|0.106|
+|相对图中零点的最大绝对偏离|全表均在 −0.053 至 +0.053 之间|0.053|
+
+表内已取整，不能据此恢复范围栏的末位。网页标 f/7.5，图内标 F7，差异保留。**180 EDT 的规格没有正负号**，也没有说明沿用了哪一种取法。建议沿用 [SC-096](../decisions/science-changes.csv) 对 99.2 的处理。若分母为 1620 mm，厂方所指的量小于 162 μm。待有本型号的归一化分母、判焦准则、零点或参考波长及取差定义再改。以上两图于 2026-12-27 核读，仅给出处，不转载。
+
+**English**　The ad for the EDT series acknowledges residual colour over a different band. The endpoint difference, range and maximum absolute shift differ even in one manufacturer's table. The example does not define the 180 EDT convention. Keep the catalogue inequality pending review.
+
 ## 在原图上抽查
 
 以仓内 [T07-C003](../../originals/research/F-3c6de3bbaf88.pdf#page=2) 第二页为准。整页灰度图为 1075 × 1532 像素，按页面矩阵将原位图旋转 180°。左上角为 (0, 0)，横轴向右波长递减，纵轴向上焦移增大。横轴 700 至 400 nm 各 50 nm 的刻度中心依次为 233.5、336.5、439.5、542、644.5、746.5、850.5。零线至 0.05% 刻度的行中心依次为 548.5、497.5、446.5、395.5、345.5、294.5。

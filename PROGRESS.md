@@ -1,5 +1,9 @@
 # 续作记录 · Progress
+
+2026-12-27 · BASE-06　[八项独立意见](docs/current-work.md#results)已汇总。#24–28 为审查材料，保留两组续帖核验限制。S-C 与最终编审仍待处理。
 ## 折射镜篇复核 · Refractor review
+
+2026-12-27 · BASE-06 · [REV-0130](review/calculations/edt.md#rev-0130) 对读 180 EDT 广告脚注与目录，用同厂图表区分端点差、极差和最大偏离。保留原不等式，待独立复核。 / The ad and the specification cover different bands. The 180 EDT focus convention remains open.
 
 2026-12-27 · ED-01、ED-04 · [六段短版与 192 组正文行数](review/decisions/copyfit.md)按三种栏宽试排。核 195 个活动正文定位、10 个同一行的相邻定位和九处接页。六段短版在原宽下行数与二稿一致，均待另审。 / Checked the paragraph joins and line counts with both embedded fonts. No change to the list of proposals, manuscript or approvals. Actual regression review awaits an authorised edition.
 
@@ -12,6 +16,8 @@
 2026-12-27 · ED-03 · [图 108 的五幅侧视图](review/figures/180SAW.md)分清镜尾后组和调焦座前的 100 mm 管节，区分两个提手与两项提手尺寸。首发及授权待查。 / Compared five profiles at 25 points with nine sampling settings. Kept the preview separate from the later assembly guide.
 
 2026-12-27 · ED-03 · [图 78 的全幅与网页局部](review/figures/permissions.md#图-78-实际要核哪张照片)分查三版报道和两对文件。图 14 另核两份同版条款。39 条依据均有摘要，图权仍待落实。 / Matched the 640 × 480 photo to the archive and the visible page. Added verifiable source and request information for figures 14 and 78. No clearance inferred.
+
+2026-12-27 · BASE-06 · [REV-0085，CFF 009 与 AP 013 的测试时序](review/decisions/cross-checks.md#rev-0085)。同日先后星测，约 20 分钟见于 AP 记录。CFF 发帖日与测试日分开，未估算退罩节时。 / Matched two accounts of the same session. The 20-minute observation concerns the AP, and the CFF test date remains open.
 
 2026-12-27 · [第 81 页两次调焦](review/calculations/Borg.md)分查 20 点、67 点和英日手册。第一图复算 36.168 步/°C，第二图红点温跨与帖文有异。BFT-001 替代试读 SC-049，后两处不动，待复核。 / Rechecked five posts, two focus plots and both FC-100DZ manuals. The new proposed passage attributes the second count and omits the disputed span.
 
@@ -31,6 +37,8 @@
 
 2026-12-27 · S-C-02 用[四组公开材料](review/S-C.md#先在本地核候选-zip)试验本地收件核对。分开外壳、原路径和改名成员，保留重复次数，按表内主键核同号异文。尚未取得可归属 S-C 的派发或验收记录。 / Tested read-only receipt checks against four re-packed sets. No S-C assignment inferred.
 
+2026-12-27 · BASE-06 · [REV-0019，偏心时两侧的间隙](review/calculations/cross-focus.md#rev-0019)。对读 LW2 设计下移量和 DESI 装座实测中心，补圆心距不变、改变和单侧先接触三例。 / Compared design and measured offsets. Opposing gaps can change equally even when their initial values differ.
+
 2026-12-27 · BASE-06、ED-01 对回[217 处提出方与主责的区别](review/dispatch.md)，逐条核[9 条明列前提](review/decisions/prerequisites.md)。第 81 页分列旧值和替换值的算式，第 82 页区分电机步数、往返行程和卡尺差值。尚待专业复核。 / Trace 217 alias and lead differences, nine explicit prerequisites and separate travel units. No change to original findings.
 
 2026-12-27 · BASE-06、ED-03 补[五帖 21 楼及返厂消息](research/cases/L07-use.md)，对读[振旺开光三图](research/cases/L07-379932.md)的 53 颗星与 18 个留验位置。11 颗与前次发布图重合，未作返修复测。 / Trace the service thread and three ZWO fields, separating quoted counts from retained exposures.
@@ -41,6 +49,8 @@
 
 2026-12-27 · PR-10 同步 [#17 的工作流变更](review/handoff.md)。主线 5b95e3e 的检查成功，与 9ac9327 共有同一版任务总表。工作流、二稿与原始档案均跟随主线。本草稿的最新检查与验收仍须单列。另核[星表两份存本](research/cases/L07-fields.md)的 135 组坐标和自行。 / Synced the upstream checkout update. Verified the identical board and 135 catalogue matches. Draft approval remains open.
 
+2026-12-27 · BASE-06 · [REV-0088，两个 145 的引用](review/calculations/S01-T.md#rev-0088)。按 CAL-T-006 至 013 的来源键核算，增核 2023 年目录跨页表。着色栏的 330 不能移到硬度栏。 / Checked the cited editions against the calculation rows. The 2023 catalog and 24-01 sheet share an expansion coefficient but list different hardness values.
+
 2026-12-27 · BASE-06、ED-03 [70SA 四幅发布图](research/cases/L07-fields.md)。核 135 个 HIP 星点，其中 44 个留验，彗星位置另对 JPL 星历。7 月 27 日两帖的 NGC 6960 与厂站三幅 QHY8L 图分开。第 112 页 CAM-002、003 试读区分标称采样与发布图比例，未写回。 / Measured four plate scales and checked the comet against Horizons. Two readings updated. Camera settings, precise exposure times and rights remain open.
 
 2026-12-27 · ED-03 补核[货号 9895 的两张价表](research/cases/H01-ed80.md#prices)与[9 月号原页](research/cases/H01-issues.md#verify)。第 10 页 HI-006 分开价表署期与实际成交。新增[25 份目录、图件及会刊记录](research/cases/catalog-versions.csv)，含[裕众四款目录](research/cases/L02-clone-wars.md#kuo)。论坛存档增至 20 份、60 楼。未改正文。 / Matched two price lists by product number and checked the September page layout. Added 25 source records and rechecked 60 forum entries. The proposed dates remain qualified.
@@ -50,6 +60,8 @@
 2026-12-27 · ED-01 补核[第 92 至 95 页](review/decisions/priority-options.md)。同货号安装板资料互异，双目组合需按测量端面查表，点列图的四角换算须限定居中。未作选片和编辑裁定。 / Checked mounting plate descriptions, binoviewer focus requirements and the sensor centring assumption. Decisions pending.
 
 2026-12-27 · BASE-06 补核[第 81 页两版系数与图 86](review/calculations/S01-T.md#ohara)。两次存档的 24-01 原单页相同，145 和新版 143 各有依据。补列五份单页和图面核法，保留原意见，未审定。 / Two captures confirm the earlier S-FPL53 value. Figure 86 uses the later edition. Review remains open.
+
+2026-12-27 · BASE-06 · [REV-0036](review/decisions/cross-checks.md#rev-0036) 补 SW1 第 31 楼制罩说明和四张附件定位，建议把激光偏离的参照物写清为遮罩中心孔。待独立复核。 / Located the mask check and four attachments. The optical axis has no independent calibration here.
 
 2026-12-27 · BASE-06　[81.1 与 82.3](review/decisions/cross-checks.md)核三支样品的楼层记录，修订 OBS-006、007、009，分开像散与彗差、激光落点与全照明场。80.4 联读 81.1，旧表这三处须核新摘要。 / Revised three proposed readings at two locations. The linked reading at 80.4 also changed. Original decisions and manuscript retained.
 

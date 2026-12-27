@@ -31,6 +31,23 @@
 
 **REV-0023、REV-0088 补证。** 已按[原网址索引](https://archive.org/wayback/available?url=oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf&timestamp=20241101)取回 24-01 的 [S-FPL53 单页](https://web.archive.org/web/20240526100816if_/https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf)。两次快照内容相同。−30 至 +70 ℃ 的栏值 145 支持旧例的 25.5 μm。图 86 的 14.3 则与 25-04 相符。见[图面与五份单页核对方法](../calculations/S01-T.md#ohara)。[逐段意见](second-pass.md)中“尚未取回”记录的是当时的证据状态。此处补的是版本依据，实际镜座性能和编辑取舍仍待审。
 
+<a id="rev-0085"></a>
+## 81.1 · REV-0085　同一天测两支镜，哪一支提到约 20 分钟？
+
+> 复核范围　独立复核确认两支镜的时序区别。续帖第 26、33 楼未独立核实。
+
+建议沿用 [OBS-006](../screening/science-extra.csv) 的“据收录的2023年12月8日发帖”，删去[二稿第 81 页](../../originals/draft-2.pdf#page=81)把这一天当成测试日的说法。Jeff B 在 [CFF 首楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13117836)说，Paul 带来 CFF 185 f/6.8 **009 号**和 AP 110GTX。[第 20 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13121985)明说同日星测，先 CFF，后 AP。另一篇 [AP 首楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13109388)早在 12 月 4 日就写到 Paul 周六带两支镜来测，点名 AP **013 号**，暂未点名另一支。两帖合读支持测试早于 12 月 8 日。确切日历日仍留空。
+
+|次序|据原作者能确定的时间及对象|
+|---|---|
+|室内上台|[AP 第 2 楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13109501)的约两小时是 AP 上台前的估计，期间还测了另一支镜。CFF 首楼只说退罩后等了一会儿再上台。|
+|CFF 户外星测|CFF 第 20 楼把户外准备的一个多小时与星测的约一小时分开。前一段包括给 AP 做双程自准直及对准 CFF 与人工星。星测初期仍见轻微筒内气流。人与镜筒的照片拍于测试之后。|
+|AP 户外星测|[AP 第 10 楼](https://web.archive.org/web/20250516143334/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/#entry13111379)也记地下室约 66 °F、室外 52 至 55 °F，退罩在外放了一个多小时。星测约 45 分钟。作者判断测到约 20 分钟时已冷却，所指是 AP 013 号。|
+
+两篇都是同一人的记录。没有 CFF 物镜的连续测温或同一支镜保留遮光罩的对照。[第 26 楼](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/page/2/#findComment-13123059)转引第 20 楼，[第 33 楼](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/page/2/#findComment-13126014)另用 015 号与 009 号比图，均未提供这组对照。若有同镜两种罩位、相近初温及同一判稳标准下的测温和星像记录，再估计退罩的影响。
+
+2026-12-27 核 [CFF185 存档](../../research/cases/forum-versions.csv)及 [D110-02](claims.md) 的 [AP 原页回放](https://web.archive.org/web/20250516143334id_/https://www.cloudynights.com/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/)（195582 字节，SHA-256 `362c89f072367910cb094885f2fbd161dcaca13979c8273404de566388582204`）。楼号与评论号对读，发帖日按 UTC。第 26、33 楼据论坛现页。待独立复核。
+
 ## 81.1 与 82.3　三个样品怎样分开读？
 
 2026-12-27 重核[二稿第 161 页第 11 至 13 行](../../originals/draft-2.pdf#page=161)的三处论坛记录。两篇 SW 主题直取返回 403。已从[三份存档](../../research/cases/forum-versions.csv)复看正文、发言时间和楼序。未据此核齐原始试验数据、完整编辑史或拍摄环境。沿用[试读 OBS-006、007、009](../screening/science-extra.csv)，旧建议及两轮意见仍按原版保存。
@@ -42,6 +59,25 @@
 |[CFF 185 f/6.8，009 号](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/)，2023-12-08 开头、光栅说明，12-10 户外星测续帖|退罩越过物镜座，双程自准直用每英寸 133 线光栅。续帖给出地下室约 66 °F、户外约 52 至 55 °F，退罩后在外放了一个多小时，期间还在测另一台镜子和对准人工星。正式星测另用约一小时。|空气温度约 19 ℃ 与 11 至 13 ℃，没有物镜的连续测温或留罩对照。准备和正式星测时间不能相加当成冷却常数。发帖日期不替代试验日期。|
 
 **按评论号复读。** [SW1 第 3 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12674671)与[第 8 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12674920)两处 3 至 4 mm 分别指激光落点和全照明场。[SW2 首楼](https://web.archive.org/web/20250516141645/https://www.cloudynights.com/topic/875910-dpac-test-sw150ed-sample-no2/#entry12691494)机器时间为 2023-05-14 04:46 UTC，回放页的当地显示为 5 月 13 日深夜。第 10 楼又提及第二支彗差的消退。[CFF 第 3 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13117908)说明光栅，[第 20 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13121985)记人工星和两段时间。可按[版本核法](../../research/cases/L02-batches.md#versions)对回。没有把发帖日改记为实验日。
+
+<a id="rev-0036"></a>
+### 82.3 · REV-0036　激光对准的“中心”在哪里？
+
+> 复核范围　第 31、35、50 楼的转罩方法、时间及转引关系仍属整理者记录，独立复核仅确认首帖页与附件。
+
+建议把 [OBS-009](../screening/science-extra.csv) 的“光斑有时居中，有时偏离物镜中心约3至4毫米”限定为“**按 Jeff B 的估计，装夹和紧固方式不同，激光有时对准物镜端遮罩的中心孔，有时偏离约 3 至 4 毫米。**”这个数描述落点，只据作者自述。未改试读表及二稿。
+
+[SW1 第 25 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12678123)追问怎样找中心。[第 31 楼](https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/page/2/#findComment-12678716)引用该问，Jeff B 说遮罩靠物镜压圈内缘的摩擦固定。他会转动遮罩，检查孔相对激光是否移动，若有移动就重做。续帖于 2023-05-07 19:02:28 UTC 发表，19:04:14 编辑。第 35、50 楼转引同一答复。这里说的是制罩和检查方法，未给这支镜每次转动的读数。即便孔位随转动保持不变，仍缺压圈中心与光轴的独立标定。
+
+|SW1 原帖附件|能核到什么|不能据此量什么|
+|---|---|---|
+|第 3 楼 [激光](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-23559100-1683303078.jpg)与[台架](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-48349100-1683303088.jpg)|同一张照片里有两个亮点。作者描述光束穿孔并由双程自准直平面镜反射。|两点间距不能当成两次装夹的位移，也不能从台架照片读出载荷、仰角和调焦管伸出量。|
+|第 8 楼 [通光](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-60793600-1683311954.jpg)|换上准直盖检查通光。此处约 3 至 4 mm 是作者对全照明视场的另一个估计。|单个视点没有离轴照度序列，不能据图反算渐晕百分比。|
+|第 31 楼 [制罩工具](https://www.cloudynights.com/uploads/monthly_05_2023/post-21633-0-19950700-1683486144.jpg)|可见圆规、直尺和画圆的纸。|工具照没有给出中心孔的定位误差。|
+
+2026-12-27 查阅。第 3、8、25 楼据 SW1 存档，第 31、35、50 楼据论坛现页，附件只链接。SW2 首楼描述的是另一支装有 MoonLite 的镜子。若要归因，仍需固定载荷、仰角及伸出量的重复装夹记录和轴线基准，或同一镜筒等光程换座的平场对照。下例只说明通光解释不唯一。
+
+**English**　The author checks the mask by rotating it in the retaining ring. The two spots in one photo do not measure reclamping displacement. Neither the laser offset nor the separate field estimate establishes objective decentring.
 
 **怎样区分两种通光解释？** 设理想薄物镜焦距 $f$、口径 $D$，光阑半径 $a$，光阑在焦前 $z$，且 $0<z<f$。假定同轴、无其他孔径限制。焦面像高 $h$ 的一束光在光阑面上半径为 $Dz/(2f)$，束心距轴为 $|h|(1-z/f)$。两者之和不超过 $a$ 才能全通。取 $D=100$、$f=1000$，以下全用毫米。
 

@@ -97,6 +97,26 @@ def clearance():
     require(gap_change(10, -20, F("14.3")) == 10 * (1 - F(286, MICRO)), "scale")
 
 
+def eccentric_clearance():
+    """REV-0019. Compare opposite edge coordinates with the gap changes in µm."""
+    def gaps(diametral, offset):
+        # Bore centered at zero, lens shifted toward the positive end of this diameter.
+        radius = F(150000, 2)  # Arbitrary reference radius, cancels on subtraction.
+        bore = radius + F(diametral, 2)
+        return bore - (offset + radius), (offset - radius) - (-bore)
+
+    start = gaps(50, 5)
+    require(start == (20, 30) and gaps(20, 0) == (10, 10), "initial and centered gaps")
+    for offset, expected in ((5, (5, 15)), (8, (2, 18)), (10, (0, 20))):
+        end = gaps(20, offset)
+        require(end == expected and sum(end) == 20, "opposing gaps")
+        shift = offset - 5
+        change = tuple(b - a for a, b in zip(start, end, strict=True))
+        require(change == (-15 - shift, -15 + shift), "fixed or changing offset")
+        require((end[0] == 0) == (2 * offset == 20), "one-sided contact")
+    print("PASS REV-0019 opposing gaps at fixed offset, changing offset and first contact")
+
+
 def yoder():
     # Y88, PDF p.8, Eq. (1) and the worked example just below.
     metal, glass = F("13.1") / MICRO, F("3.9") / MICRO  # per degree Fahrenheit
@@ -169,5 +189,6 @@ if __name__ == "__main__":
     fingerprints(parser.parse_args().sources)
     optics()
     clearance()
+    eccentric_clearance()
     yoder()
     print("PASS 205 D claims / 141 locations, paraxial pair, free gap and Y88 example")
