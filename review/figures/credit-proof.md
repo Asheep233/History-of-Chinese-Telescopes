@@ -22,6 +22,8 @@
 
 **另查同一发言的历史页面。** 顺序 20、23 的直取标记仍按当次响应保留。另以旧站的 `/topic/` 地址查得[2013 年供货计划](https://web.archive.org/web/20150630023211/http://www.cloudynights.com:80/topic/402659-apm-apo-delivery-plan-for-the-year-2013/#entry5160248)和[2019 年套装报价](https://web.archive.org/web/20191020034404/https://www.cloudynights.com/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/#entry9593971)的存档正文，分别核到评论号 5160248、9593971。可按[版本表](../../research/cases/forum-versions.csv)的 AP05、AP19 查字节与摘要。[报价复算](APM-tables.md)从 31 笔取其中十笔，图 26 又从十笔选了八笔。历史存档和现址的搜索收录只算同一发言。
 
+**图 30、32、36、37 的备用入口。** 顺序 32 的 [110ED 历史页](https://web.archive.org/web/20260413014608/http://www.sky-rover.com/showproject.asp?ProdNum=57)列 F/7、双分离和 2 英寸双速无齿调焦座。顺序 38 的 [115 APO 历史页](https://web.archive.org/web/20241014075506/http://www.sky-rover.com/showproject.asp?ProdNum=297)已在 2024 年 10 月列 115/805、2.5 英寸双速调焦座、120 mm 延长筒和 M63×1，并说明旋转器随平场镜销售。两张网页按各自时间读，未把抓取日当改版日。顺序 37 的 [2023 年存档](https://web.archive.org/web/20230408094225/https://agenaastro.com/downloads/manuals/meade-series-6000-apo-manual.pdf)和 [Meade 英国站副本](https://www.meadeuk.com/pdf/Meade/Meade_Series_6000_APO_instructions.pdf)均与 [T07-C024](../../originals/research/F-d9d648398c5b.pdf)相同，图 36 左幅取自第一页。按[目录存本](../../research/cases/catalog-versions.csv)的 SER57、SER297、MEA-AR 与 MEA-UK 复核。原校样星号仍标最初直取状态，不用存档代替原址的实时访问结果。
+
 ## 离线复查与校样
 
 ```sh

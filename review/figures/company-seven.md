@@ -37,7 +37,7 @@
 
 ## 公开存档的边界
 
-2026-12-27 以 2010-01-01 为目标日查 Internet Archive 的可用性索引。下表是各地址独立返回的最近记录，时间为 UTC。索引记录不同步，未取得以下历史响应正文或原图。不能把索引的状态字段当作已验图。
+2026-12-27 以 2010-01-01 为目标日查 Internet Archive 的可用性索引。下表是各地址独立返回的最近记录，时间为 UTC。各条时间不同，现已分别取得回放正文与图件。版本核对用[存本索引](../../research/cases/catalog-versions.csv)中的 SHA-256。
 
 |对象|索引所列捕获时间|历史入口|
 |---|---|---|
@@ -46,6 +46,9 @@
 |[小图地址](https://archive.org/wayback/available?url=www.company7.com%2Forion%2Fgraphics%2FOrion80EDFocuser300300.jpg&timestamp=20100101)|2010-09-24 17:10:46|[小图](https://web.archive.org/web/20100924171046/http://company7.com/orion/graphics/Orion80EDFocuser300300.jpg)|
 |[大图地址](https://archive.org/wayback/available?url=www.company7.com%2Forion%2Fgraphics%2FOrion80EDFocuser500476.jpg&timestamp=20100101)|2010-12-29 02:59:25|[大图](https://web.archive.org/web/20101229025925/http://company7.com/orion/graphics/Orion80EDFocuser500476.jpg)|
 
-现行网页和四张 JPEG 的比对不能证明 2010 年的网页已使用同一版本。如需追溯首次使用，仍须查同一时期的存档正文与原图。
+两份 2010 年 HTML 都以同一对调焦座相对路径链接小图与大图。两份 2010 年 JPEG 与本次同名取件逐字节相同。向前再查，得到两道时间界限。
 
-**English** · Both current catalog pages link to the same two focuser images. For each panel of figure 14 we checked both the inline JPEG and the linked enlargement. A 24-pixel white top margin explains the difference in framing. Exact file choice, part interchangeability and publication permission remain open.
+- **图址。** [2003-08-31 的 80ED 页](https://web.archive.org/web/20030831012722/http://www.company7.com:80/orion/telescopes/orion80EDf7.5.html)与 [2004-08-14 的 100ED 页](https://web.archive.org/web/20040814013842/http://company7.com/orion/telescopes/orion100EDf9.html)都已经写入这对调焦座路径。100ED 页还含镜筒两条路径。可说早期页面共用图址，不能据此确定哪天初次上传。
+- **文件。** 2006-05-25 分别取得[镜筒小图](https://web.archive.org/web/20060525033058/http://www.company7.com/orion/graphics/Orion100edota650146.jpg)、[镜筒大图](https://web.archive.org/web/20060525033122/http://www.company7.com/orion/graphics/Orion100edota828187.jpg)、[调焦座小图](https://web.archive.org/web/20060525033133/http://www.company7.com/orion/graphics/Orion80EDFocuser300300.jpg)和[调焦座大图](https://web.archive.org/web/20060525033109/http://www.company7.com/orion/graphics/Orion80EDFocuser500476.jpg)的存档，摘要各与本页上表的 JPEG 一致。日期是存档日，不用 2006 年的字节替 2003、2004 年的页面担保当时所见图像。
+
+**English** · The archived 2003 and 2004 pages share the same focuser image paths. All four JPEG captures from 2006 match current files. For each panel of figure 14 we checked both the inline JPEG and the linked enlargement. A 24-pixel white top margin explains the difference in framing. Exact file choice, part interchangeability and publication permission remain open.

@@ -18,7 +18,7 @@
 <a id="versions"></a>
 ## 现在的楼号和存档对不上，怎样复查？
 
-**2026-12-27 补核。** 保留上表初查的页面楼号。另在[19 页论坛版本表](forum-versions.csv)按存档页的可见序号登记评论号与发言日期。日期取页面的机器时间 UTC。页面上给读者看的当地时间可能跨日。楼号有差异时先找评论号，再看署名、内容和前后楼，不用一组固定偏移量改全帖。
+**2026-12-27 补核。** 保留上表初查的页面楼号。另在[20 页论坛版本表](forum-versions.csv)按存档页的可见序号登记评论号与发言日期。日期取页面的机器时间 UTC。页面上给读者看的当地时间可能跨日。楼号有差异时先找评论号，再看署名、内容和前后楼，不用一组固定偏移量改全帖。
 
 |主题和存档|原调查的定位|本次按网页内容复查|
 |---|---|---|
@@ -33,14 +33,14 @@
 
 ### 怎样对回存档
 
-表中另收 [APM 八页](M01-140.md#dated)及[三份样品记录](../../review/decisions/cross-checks.md)。每行的楼号、评论号和日期按竖线同序相配。存档时间见回放网址中的 14 位 UTC 数字。网页按取回的原响应体计字节，未包含回放工具栏。页内 `entry` 后接评论号。若浏览器未跳到相应位置，展开原始页面搜索评论号。未发布整页、图像或注册信息，未取得转载许可。
+表中另收 [H01 一页](H01-issues.md)、[APM 八页](M01-140.md#dated)及[三份样品记录](../../review/decisions/cross-checks.md)。每行的楼号、评论号和日期按竖线同序相配。存档时间见回放网址中的 14 位 UTC 数字。网页按取回的原响应体计字节，未包含回放工具栏。页内 `entry` 后接评论号。若浏览器未跳到相应位置，展开原始页面搜索评论号。未发布整页、图像或注册信息，未取得转载许可。
 
 ```sh
 python -B -X utf8 tools/check_forum_versions.py
 python -B -X utf8 tools/check_forum_versions.py --sources ../forum-pages
 ```
 
-第一条核 19 行摘要字段与 51 条定位、AP12 的楼号纠正、APM 来源表的版本。第二条另用本地网页，按键名加 `.html` 保存，如 `AT-17.html`。先比文件，再比每一处网页显示的楼号及发言时间，核回引目标，并从 AP19 首帖抽取十项报价与原表比对。重定向回首页或回放模板时，不可拿状态码当作目标页已核。程序不联网。
+第一条核 20 行摘要字段与 60 条定位、AP12 的楼号纠正、APM 来源表的版本。第二条另用本地网页，按键名加 `.html` 保存，如 `AT-17.html`。先比文件，再比每一处网页显示的楼号及发言时间，核回引目标，并从 AP19 首帖抽取十项报价与原表比对。重定向回首页或回放模板时，不可拿状态码当作目标页已核。程序不联网。
 
 **English** · Archived post numbers differ from later displays. Two links point to the same AT130 evaluation in entry 6777265. Ordering, shipment and receipt statements concern different writers. No serial numbers tie a test unit to the retail batch.
 

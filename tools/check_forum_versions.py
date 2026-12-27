@@ -50,7 +50,7 @@ def verify(folder=None):
     pages = read(CASES/"forum-versions.csv")
     sources = {r["证据键"]: r for r in read(CASES/"APM-sources.csv")}
     require({k for k, r in sources.items() if r["读取层级"] == "存档原页"} == APM, "AP versions")
-    require(len({r["键"] for r in pages}) == len(pages) == 19, "forum pages")
+    require(len({r["键"] for r in pages}) == len(pages) == 20, "forum pages")
     marked, ids = {}, set()
     for r in pages:
         key, url, topic = r["键"], r["回放网址"], r["主题"]
@@ -74,7 +74,7 @@ def verify(folder=None):
             body = article(raw, n, uid, day) if folder else None
             marked[key, n] = (uid, body)
 
-    require(len(ids) == 51 and marked["AP12", "6"][0] == "6820846" and
+    require(len(ids) == 60 and marked["AP12", "6"][0] == "6820846" and
             marked["AP12", "10"][0] == "6825096" and "comment=6820846&" in sources["AP12"]["网址"],
             "AP12 reader summary")
     if not folder:
@@ -89,15 +89,18 @@ def verify(folder=None):
         require(token in visible(marked[key, n][1]), (key, n))
     require("/products/Telescope/Apochromatic_Telescope/Apochromatic.html" in
             marked["AT-01", "7"][1], "AT-01 catalog link")
+    detail = unescape(marked["H01-2461", "5"][1])
+    require("detailmain.jsp?itemID=6306&itemType=PRODUCT&iMainCat=4&iSubCat=13&iProductID=6306"
+            in detail, "H01 2461 product URL")
     target = "/topic/511705-first-light-image-at-130-edt/#entry" + marked["AT-TEST", "1"][0]
     for source in [("AT-LINK", "21"), ("AT-17", "415")]:
         require(target in marked[source][1], source)
     offers(marked["AP19", "1"][1])
-    print("PASS 51 posts by id, number and UTC date. Ten selected offers match the opening post.")
+    print("PASS 60 posts by id, number and UTC date. Ten selected offers match the opening post.")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, help="optional directory of raw pages named KEY.html")
     verify(parser.parse_args().sources)
-    print("PASS 19 forum capture records, 51 post anchors. No approvals inferred.")
+    print("PASS 20 forum capture records, 60 post anchors. No approvals inferred.")

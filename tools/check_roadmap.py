@@ -6,7 +6,7 @@ import sys
 
 TOOLS = Path(__file__).resolve().parent
 JOBS = (
-    "check", "review_map", "check_cases", "check_changes", "figure_rights",
+    "check", "review_map", "check_cases", "check_catalog_versions", "check_changes", "figure_rights",
     "recompute_a", "verify_a_independent", "thermal_focus", "recompute_b",
     "verify_b_extra", "recompute_d", "recompute_d_extra", "recompute_archive",
     "verify_supplement", "locate_sc", "check_bibliography", "check_figure_sources",

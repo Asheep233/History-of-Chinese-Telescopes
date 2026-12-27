@@ -22,7 +22,16 @@
 **L02-M6000-R3**　另查 [Meade 说明书，PDF 第 2 页 Specifications](https://www.sirius-optics.com.au/assets/manuals/meade/series_6000_ed_apo_manual.pdf#page=2)，文号 55-09003 Rev3，页尾 08/02/11，版权年 2009。115 与 130 栏分别列 0407-00-05、0507-00-05，805 与 910 mm，均为 f/7、三片、FK61、3 英寸双速 Crayford、带箱。表中列 Series 5000 天顶，第一页图注却写 Series 6000。同版第 1 页 Features 还写 30MM，与第 2 页的 3 英寸（76.2 mm）冲突。115 mm 一栏把直径折成 4 英寸也有疑点。已核[同版两页图面](https://4glaza.ru/external/upload/uf/8e8/hkd3tgi9eh3j807qkcv0jgwmi8x5vcra/meade-ota-6000-apo-80-115-130-crayford-focuser-um-en.pdf)，镜像只计一次。表末另列带支架的 8×50 寻星镜，115 和 130 两栏均为 Yes，80 栏为 No。支持第 11 楼所说的两款大口径寻星镜配置，目镜仍待查，不能从缺列推定未配。此为品牌文件的经销商存本，非逐台检验。
 
 <a id="kuo"></a>
-**L02-KUO-20151017**　六月主题 L02-CN503750 的第 7 楼 Jim7728 另给了[裕众目录总页](http://www.united-optics.com/products/Telescope/Apochromatic_Telescope/Apochromatic.html)，第 8 楼转引同址。原址返回 404。以 20151002 为目标日查询 [Wayback 可用性接口](https://archive.org/wayback/available?url=http%3A%2F%2Fwww.united-optics.com%2Fproducts%2FTelescope%2FApochromatic_Telescope%2FApochromatic.html&timestamp=20151002)，返回[2015-10-17 02:48:58 UTC 的快照索引](https://web.archive.org/web/20151017024858/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/Apochromatic.html)。回放证书校验失败。记录的 200 属于快照元数据，内容仍待核，未把总页当作十月第 6 楼的两个产品页。
+**L02-KUO-20151017**　六月主题 L02-CN503750 的第 7 楼 Jim7728 另给了[裕众目录总页](http://www.united-optics.com/products/Telescope/Apochromatic_Telescope/Apochromatic.html)，第 8 楼转引同址。原址返回 404。以 20151002 为目标日查询 [Wayback 可用性接口](https://archive.org/wayback/available?url=http%3A%2F%2Fwww.united-optics.com%2Fproducts%2FTelescope%2FApochromatic_Telescope%2FApochromatic.html&timestamp=20151002)，返回[2015-10-17 02:48:58 UTC 的快照索引](https://web.archive.org/web/20151017024858/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/Apochromatic.html)。2026-12-27 已由同次存档取回总页，沿页内链接另核四份产品页。5 份文件各有[长度和摘要](catalog-versions.csv)。总页第一幅图片的链接指向 80，旁边写 80 的文字链接实际却到 102。下表按子页自身的标题与型号栏登记。存档日期只说明届时能看到这些文字。
+
+|总页口径|详情页与存档日，UTC|双速 Crayford 调焦座|镜管选项|
+|---|---|---|---|
+|80|[80 mm F-6，10 月 19 日](https://web.archive.org/web/20151019025639/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/80mm_F-6_APO.html)|2 英寸|铝合金或碳纤维|
+|102|[102 mm F-7，10 月 18 日](https://web.archive.org/web/20151018034225/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/102mm_F-7_APO.html)|2 或 3 英寸|铝合金或碳纤维|
+|115|[115 mm F-7，10 月 18 日](https://web.archive.org/web/20151018064318/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/115mm_F-7_APO.html)|3 英寸|铝合金|
+|130|[130 mm F-7，10 月 18 日](https://web.archive.org/web/20151018064344/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/130mm_F-7_APO.html)|3 英寸|铝合金|
+
+**与第 43 至 44 页怎样接读？** 115、130 的详情页都介绍三片物镜、可调镜座、滑动遮光罩，铝箱列作选件。页末说可依要求设计专属样式，未列客户、订单和更改清单。六月的 [AT 预售信息转述](L02-batches.md#versions)却列 2.5 英寸齿条座。两边的差别同时涉及口径和传动形式，足以否定“公布的调焦座规格完全一样”。它既不能排除定制，也不能证明为特定品牌做过定制。这里核到的是从六月链接进入的目录，尚未恢复十月 514014 第 6 楼两个链接的完整属性。
 
 另一本 [Meade 系列说明书第 2 页](https://www.astroshop.es/Produktdownloads/59598_1_Anleitung-EN.pdf#page=2)把双速座列为齿条式，与 Rev3 不同。两版未对应到同批货，故连品牌内部也不能一概而论。
 
@@ -31,6 +40,6 @@
 - **原位置**　B2-P043-L006 的“卖”建议改为“论坛转述的标价为”。B2-P044-L001 的提问沿用六月原帖语境，十月讨论另起一句，避免把两帖当同日。B2-P044-L003 的“已经可以买到”改为“当时报价把一支 130 毫米三片列在 1799 美元”。
 - **建议增文**　“九月，一位试拍者说，Astronomics 送来的 AT130 装着 2.5 英寸齿条调焦座。十月的另一场讨论又把它和 Meade 并排放回价单。两栏写的都是 130 毫米，旧版 Meade 手册列的却是 3 英寸 Crayford。谁给谁供过哪批镜子，还缺工厂一端的记录。”
 - **交 M01**　查客户指定调焦座、旋转器和箱件的变更单，分清外观定制权、选件权、处方权。不同厂共用标准件、同厂按客户换件、外购物镜在不同地点装配均可解释现有观察。
-- **复现与限制**　匿名 HTTP 返回 403，浏览器停在验证页。以主题号限定检索，分次用 Odin Exodus、Max Power、schang、Starhawk 和页 2 的 January 15, 2016 对读索引保留的楼文和引用。表覆盖可见的 1–28 楼，可能遗漏编辑、删除及动态内容。链接按页加浏览器文本定位，若跳转失效按楼号和署名找。空角色表示未从发言判明，编辑列空白只表示未读到标记。用 6777265 与 AT 130 交叉检索，另以系列名、货号查手册。第 6 楼两条 2015 年原目录链接仍待找回。只摘数据与自撰摘要，图文转载权未取得。编辑验收、写回、正文回归均待办。
+- **复现与限制**　匿名 HTTP 返回 403，浏览器停在验证页。以主题号限定检索，分次用 Odin Exodus、Max Power、schang、Starhawk 和页 2 的 January 15, 2016 对读索引保留的楼文和引用。表覆盖可见的 1–28 楼，可能遗漏编辑、删除及动态内容。链接按页加浏览器文本定位，若跳转失效按楼号和署名找。空角色表示未从发言判明，编辑列空白只表示未读到标记。用 6777265 与 AT 130 交叉检索，另以系列名、货号查手册。第 6 楼两条完整地址仍待查，六月链接的四份子页已另核。只摘数据与自撰摘要，图文转载权未取得。编辑验收、写回、正文回归均待办。
 
-**English** · Two price lists lead to a test sample and an earlier Meade specification sheet. Neither identifies a shared supplier for a matched pair of batches. The two forum pages were reconstructed from indexed post text. Live-link verification remains open.
+**English** · The 2015 Kunming catalog lists 3-inch Crayford focusers for its 115 and 130 mm models. An early Astro-Tech announcement relayed by a reader mentions 2.5-inch rack-and-pinion units. Neither identifies a shared supplier for a matched pair of batches. The two forum pages were reconstructed from indexed post text. Live-link verification remains open.

@@ -96,8 +96,8 @@ def sources():
             check(archived == r.get("catalog_exact_match", ""), ("archive", key))
         matches += bool(archived)
     check(sum(r["source_id"] in art for r in travel) == 8, "T07 travel sources")
-    h01 = case("H01-ed80", 13, {"amount_USD"})
-    check(len({(r["source_id"], r["locator"]) for r in h01}) == 13, "listing locator")
+    h01 = case("H01-ed80", 15, {"amount_USD"})
+    check(len({(r["source_id"], r["locator"]) for r in h01}) == 15, "listing locator")
     origins = {r["source_id"]: r["origin"] for r in h01}
     check(origins["T07-C014"] == origins["T07-C018"] == "Trusock", "same reviewer")
     check(origins["H01-ENG"] == origins["H01-CN900"], "same narrative")
@@ -112,7 +112,7 @@ def sources():
         check(split(r["source_sky"]) <= records.keys(), r["field"])
         for s in split(r["source_at"]):
             check(s in records or s in {"H02-AT115", "H02-RED"} and s in article, s)
-    print(f"PASS 13 H01 records, 9 H02 fields, {len(records)} source fingerprints, "
+    print(f"PASS 15 H01 records, 9 H02 fields, {len(records)} source fingerprints, "
           f"{matches} archive matches including 8 T07 items")
     return records
 
