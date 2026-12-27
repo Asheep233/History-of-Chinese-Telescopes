@@ -1,5 +1,7 @@
 # 接手原则 / Agent guidance
 
+**本轮认领 / Active work**　[分工和交付标准](docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
+
 **研究深度与停止条件（所有参与者及持续运行的 Agent）**　当前仅执行 [P0、P1](tasks/BOARD.md#stage)。请避免钻研边际收益已经很低的细节。开查前写明「还缺什么证据，得到后会改哪一句、哪项计算或哪项授权决定」。如果新增材料只会增加转载、采样点、末位小数或措辞版本，且不会改变结论、置信程度或处理决定，就在原任务记下现有依据、局限和重启条件，停止该方向。关键反证、事实错误及权利风险即使未解决也必须显式保留。无可推进项就结束本轮，不自行扩题。
 
 Work only on P0/P1. Stop when more detail cannot change a claim, confidence, calculation or rights decision. Record uncertainty and what would reopen the question. Never infer approval from a stop.
