@@ -20,6 +20,8 @@
 
 ## 图 26 备选　一次报价中哪些项目可直接比较
 
+**2026-12-27 取回[存档第 1 楼](https://web.archive.org/web/20191020034404/https://www.cloudynights.com/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/#entry9593971)。** 31 个报价条目中，原帖第 1–4 项为 UO 的 140、152 毫米，第 11、12 项为 SST 的 107 毫米，末四项为 LZOS 的 152 毫米。下表和[十行记录](../../research/cases/APM-prices.csv)选的是这三组。第 2 楼引述末四项提问，去掉引文，不再加四笔。第 3 楼用原焦比乘减焦倍率来解释 f/6，是读者推算。第 5 楼卖方再称有货，未给出成交单。
+
 下表按接口并列，限定 [AP19 的 2019 年 8 月 24 日帖子](https://www.cloudynights.com/forums/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/)，次日有编辑。德国发货，标价以美元计，运费和目的地进口费用另算。空格用“未列”表示本组材料未给出对应报价。
 
 |系统|调焦座（英寸）|镜箱|M63|M82|

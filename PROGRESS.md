@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · BASE-06、ED-03 补核[19 份论坛存档的 51 处楼文](research/cases/L02-batches.md#versions)。改正 AP12 链接，核到[4 月的 180 mm，早于 8 月样镜](research/cases/M01-140.md#dated)，更新第 58 页 AP-008 试读。2019 年 31 项报价中所选的十笔均相符。 / Checked 51 post anchors and ten selected offers, corrected the reader-summary link and dated the 180 mm statement. No changes to the manuscript.
+
 2026-12-27 · ED-01 补核[第 92 至 95 页](review/decisions/priority-options.md)。同货号安装板资料互异，双目组合需按测量端面查表，点列图的四角换算须限定居中。未作选片和编辑裁定。 / Checked mounting plate descriptions, binoviewer focus requirements and the sensor centring assumption. Decisions pending.
 
 2026-12-27 · BASE-06 补核[第 81 页两版系数与图 86](review/calculations/S01-T.md#ohara)。两次存档的 24-01 原单页相同，145 和新版 143 各有依据。补列五份单页和图面核法，保留原意见，未审定。 / Two captures confirm the earlier S-FPL53 value. Figure 86 uses the later edition. Review remains open.

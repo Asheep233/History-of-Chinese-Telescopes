@@ -8,19 +8,20 @@
 
 ## 同一条猜测怎样被反复引用
 
-1. [L02-CN503750，2015-06-22，第 1、9 楼](https://www.cloudynights.com/forums/topic/503750-new-astro-tech-at80-at115-at130-edts/)中，Etendue645 转述 Astronomics 来信，列 115、130 两款为 $1,299、$1,799，称配 2.5 英寸 10∶1 齿条座与相机转角机构。另有用户自述订了 115。未见原邮件、收据或交货单。
+1. [L02-CN503750，2015-06-22，第 1、9 楼](https://www.cloudynights.com/forums/topic/503750-new-astro-tech-at80-at115-at130-edts/)中，首帖转述 Astronomics 来信（初查显示 Etendue645，2016 年存档显示 coinboy1，均按评论号 6645013 对读），列 115、130 两款为 $1,299、$1,799，称配 2.5 英寸 10∶1 齿条座与相机转角机构。另有用户自述订了 115。未见原邮件、收据或交货单。
 2. [L02-CN514014，2015-10-01 至 10-05，第 1–25 楼](https://www.cloudynights.com/forums/topic/514014-clone-wars/)中，JohnMcF 是拟购者。其 AT 两价与六月相合，未证明独立采价。与 Meade 相减分别差 $700 和 $1,200。币种按帖保留 $，未统一税费、时间或套装，不能作为代工价差。第 3 楼还在等首批消息。
 3. 10 月 2 日第 6 楼 Jon Isaacs 从两条昆明目录及可定制外形的说法推想制造关系。第 7 楼接话，第 17 楼引述第 6 楼又举自用 SVR90T。三处沿一条链，90 mm 和另提的 120ED 都不能为 130 mm 代证。第 11、13 楼补充箱、寻星镜、目镜和调焦座，亲述自用箱仅涉 80 mm。第 12–15 楼提出厂价、汇率、库存时间等解释，无账册。
 4. 第 20、22、25 楼对玻璃类别有争议。第 24 楼以生产安排质疑多处方假说。[第 26–28 楼，2015-10-05 至 2016-01-15](https://www.cloudynights.com/forums/topic/514014-clone-wars/page/2/)中，Scott in NC 提到同曲率也可能分级，明确尚属猜想。Starhawk 在第 24 楼谈 42 mm 像圈，末楼改谈 44–50 mm 画幅，二者测量对象也未统一。仅凭调焦座公称口径无法算出某台镜的无渐晕范围。收录范围内未见贴出两批工单或撤回制造猜测的明确更正。
 
 ## 一条能回查到样机的路径
 
-**L02-CN514014 #16 → L02-CN513701 #21 → L02-CN511705**。第 16 楼缩略地址保留评论号 6777265。同一署名 Jon_Doh 在 [9 月 30 日的另一帖第 21 楼](https://www.cloudynights.com/forums/topic/513701-input-on-the-es-127/)列出[同号完整地址](https://www.cloudynights.com/topic/511705-first-light-image-at-130-edt/?do=findComment&comment=6777265)。这是还原地址的旁证，两次引述只算一条。未从页面直接读取第 16 楼的链接属性，也未独立确认该评论号恰为首楼。
+**L02-CN514014 #16 → L02-CN513701 #21 → L02-CN511705**。第 16 楼缩略地址保留评论号 6777265。同一署名 Jon_Doh 在 [9 月 30 日的另一帖第 21 楼](https://www.cloudynights.com/forums/topic/513701-input-on-the-es-127/)列出[同号完整地址](https://www.cloudynights.com/topic/511705-first-light-image-at-130-edt/?do=findComment&comment=6777265)。这是还原地址的旁证，两次引述只算一条。未从 514014 直接读取第 16 楼的链接属性。2026-12-27 已从[另两帖的链接属性和 511705 存档](L02-batches.md#versions)确认 6777265 是首楼，三条回引没有增加送测数量。
 
 [目标主题 9 月 10 日首帖](https://www.cloudynights.com/forums/topic/511705-first-light-image-at-130-edt/)的 turbo399 自述收到 Astronomics 的评估样机，130/910、f/7，原配 2.5 英寸齿条座，试用 QHY23 和 0.8× 减焦平场镜。910 × 0.8 = 728 mm，与文中工作焦距一致。送测关联需披露。作者对玻璃的等效描述无批次熔单支持。9 月样机和 10 月等货的说法可以并存。
 
 **L02-M6000-R3**　另查 [Meade 说明书，PDF 第 2 页 Specifications](https://www.sirius-optics.com.au/assets/manuals/meade/series_6000_ed_apo_manual.pdf#page=2)，文号 55-09003 Rev3，页尾 08/02/11，版权年 2009。115 与 130 栏分别列 0407-00-05、0507-00-05，805 与 910 mm，均为 f/7、三片、FK61、3 英寸双速 Crayford、带箱。表中列 Series 5000 天顶，第一页图注却写 Series 6000。同版第 1 页 Features 还写 30MM，与第 2 页的 3 英寸（76.2 mm）冲突。115 mm 一栏把直径折成 4 英寸也有疑点。已核[同版两页图面](https://4glaza.ru/external/upload/uf/8e8/hkd3tgi9eh3j807qkcv0jgwmi8x5vcra/meade-ota-6000-apo-80-115-130-crayford-focuser-um-en.pdf)，镜像只计一次。表末另列带支架的 8×50 寻星镜，115 和 130 两栏均为 Yes，80 栏为 No。支持第 11 楼所说的两款大口径寻星镜配置，目镜仍待查，不能从缺列推定未配。此为品牌文件的经销商存本，非逐台检验。
 
+<a id="kuo"></a>
 **L02-KUO-20151017**　六月主题 L02-CN503750 的第 7 楼 Jim7728 另给了[裕众目录总页](http://www.united-optics.com/products/Telescope/Apochromatic_Telescope/Apochromatic.html)，第 8 楼转引同址。原址返回 404。以 20151002 为目标日查询 [Wayback 可用性接口](https://archive.org/wayback/available?url=http%3A%2F%2Fwww.united-optics.com%2Fproducts%2FTelescope%2FApochromatic_Telescope%2FApochromatic.html&timestamp=20151002)，返回[2015-10-17 02:48:58 UTC 的快照索引](https://web.archive.org/web/20151017024858/http://www.united-optics.com:80/Products/Telescope/Apochromatic_Telescope/Apochromatic.html)。回放证书校验失败。记录的 200 属于快照元数据，内容仍待核，未把总页当作十月第 6 楼的两个产品页。
 
 另一本 [Meade 系列说明书第 2 页](https://www.astroshop.es/Produktdownloads/59598_1_Anleitung-EN.pdf#page=2)把双速座列为齿条式，与 Rev3 不同。两版未对应到同批货，故连品牌内部也不能一概而论。

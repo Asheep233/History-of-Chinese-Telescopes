@@ -19,7 +19,7 @@
 | 当时能看到的记录 | 能核实的动作 | 仍缺的证据 |
 |---|---|---|
 | [E/91，2015 年 12 月 4 日公告](https://www.cloudynights.com/forums/topic/520445-new-lunt-engineering-quality-control-introduced/) | Lunt 及经销商所存的 152 ED APO 拟送往德国 APM 检查。原页 36.7、37.1 连读。 | 计划实施到哪一步，运费由谁最终承担，各需收货和结算记录。 |
-| [E/95，2019 年 8 月 24 日套装帖](https://www.cloudynights.com/forums/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/) | 卖家组合镜筒和改正镜，从德国发货，列明若干另计费用。可与[图 25、26 的资料表](../figures/APM-tables.md)互查。 | 发货报价不能证明实际售出、退货费用或利润。 |
+| [E/95，2019 年 8 月 24 日套装帖](https://www.cloudynights.com/forums/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/) | 卖家组合镜筒和改正镜，从德国发货，列明若干另计费用。已另核[原帖存档 AP19](../../research/cases/forum-versions.csv)第 1 楼，费用与[图 25、26 的资料表](../figures/APM-tables.md)互查。 | 发货报价不能证明实际售出、退货费用或利润。 |
 | [T02/A/N06，2016 年 6 月 22 日系列说明](http://www.sky-rover.com/shownew.asp?hqId=793) · [C/C-N20，115 APO F/7 产品页](https://skyroveroptics.com/products/115-apo-f-7-telescope) | 前者说明 ED、ED APO、APO、APO PRO 的区别，后者说明调焦座、平场镜、减焦镜和相机旋转器的搭配。 | 分档和配件说明没有把各市场的退换货、维修和运输责任逐项列明。 |
 | [增查，天虎英文站保修说明](https://skyroveroptics.com/pages/warranty) | 页面自注 2025 年 12 月 1 日生效。国际客户先找原购买渠道，直接购买另列联络办法。寄回前可找厂方或授权经销商。保修期内，寄往厂方与寄还用户的运费分开说明。 | 条款所述限于适用的保修情形。不能推及无条件退货、全部海外购买途径或 2016 年的实际分担。 |
 

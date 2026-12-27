@@ -33,13 +33,15 @@
 
 ## 81.1 与 82.3　三个样品怎样分开读？
 
-2026-12-27 重核[二稿第 161 页第 11 至 13 行](../../originals/draft-2.pdf#page=161)的三处论坛记录。下表依据检索收录的楼层文字。SW 两帖直取返回 403，未核原图、完整编辑史和仪器记录。此次只调整[试读 OBS-006、007、009](../screening/science-extra.csv)，旧建议及两轮意见仍按原版保存。
+2026-12-27 重核[二稿第 161 页第 11 至 13 行](../../originals/draft-2.pdf#page=161)的三处论坛记录。两篇 SW 主题直取返回 403。已从[三份存档](../../research/cases/forum-versions.csv)复看正文、发言时间和楼序。未据此核齐原始试验数据、完整编辑史或拍摄环境。沿用[试读 OBS-006、007、009](../screening/science-extra.csv)，旧建议及两轮意见仍按原版保存。
 
 |实物与位置|作者记述|还不能确定什么|
 |---|---|---|
 |[SW1 第一支 SW150ED](https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/)，2023-05-05 第 3、8 楼|第 3 楼用物镜端的中心孔和 Glatter 激光器看装夹，落点可居中，也可偏约 3 至 4 mm。另谈配两英寸天顶镜时的通光，提到调焦管或主镜筒的光阑。第 8 楼改谈用准直盖看通光，轴上能用足口径，全照明场估计也只有约 3 至 4 mm。|两处数字没有换算关系。光斑落点受夹持影响，不能据此量出物镜偏心。轴上能看全口径也不保证离轴全照明。|
 |[SW2 第二支 SW150ED](https://www.cloudynights.com/forums/topic/875910-dpac-test-sw150ed-sample-no2/)，2023-05-14 首楼编辑版|这支配两英寸 MoonLite。作者把全照明场较大归于调焦座少了内部遮光环，也说组件比原装座加过渡件短。另记螺纹错扣，装正镜座后像散随即消失。其后星测看见的少量彗差过了一段时间才消退。|同一台镜子的前后次序只适用于重装和随后的星测。没有同筒换座平场，也没有在固定镜座姿态下同步记录镜温，不能把两种像差都归于热适应。|
 |[CFF 185 f/6.8，009 号](https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/)，2023-12-08 开头、光栅说明，12-10 户外星测续帖|退罩越过物镜座，双程自准直用每英寸 133 线光栅。续帖给出地下室约 66 °F、户外约 52 至 55 °F，退罩后在外放了一个多小时，期间还在测另一台镜子和对准人工星。正式星测另用约一小时。|空气温度约 19 ℃ 与 11 至 13 ℃，没有物镜的连续测温或留罩对照。准备和正式星测时间不能相加当成冷却常数。发帖日期不替代试验日期。|
+
+**按评论号复读。** [SW1 第 3 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12674671)与[第 8 楼](https://web.archive.org/web/20250516142824/https://www.cloudynights.com/topic/874851-dpac-test-sw150ed/#entry12674920)两处 3 至 4 mm 分别指激光落点和全照明场。[SW2 首楼](https://web.archive.org/web/20250516141645/https://www.cloudynights.com/topic/875910-dpac-test-sw150ed-sample-no2/#entry12691494)机器时间为 2023-05-14 04:46 UTC，回放页的当地显示为 5 月 13 日深夜。第 10 楼又提及第二支彗差的消退。[CFF 第 3 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13117908)说明光栅，[第 20 楼](https://web.archive.org/web/20250516144648/https://www.cloudynights.com/topic/902635-dpac-and-star-test-cff-185-f68/#entry13121985)记人工星和两段时间。可按[版本核法](../../research/cases/L02-batches.md#versions)对回。没有把发帖日改记为实验日。
 
 **怎样区分两种通光解释？** 设理想薄物镜焦距 $f$、口径 $D$，光阑半径 $a$，光阑在焦前 $z$，且 $0<z<f$。假定同轴、无其他孔径限制。焦面像高 $h$ 的一束光在光阑面上半径为 $Dz/(2f)$，束心距轴为 $|h|(1-z/f)$。两者之和不超过 $a$ 才能全通。取 $D=100$、$f=1000$，以下全用毫米。
 

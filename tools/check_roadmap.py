@@ -11,7 +11,7 @@ JOBS = (
     "verify_b_extra", "recompute_d", "recompute_d_extra", "recompute_archive",
     "verify_supplement", "locate_sc", "check_bibliography", "check_figure_sources",
     "check_prices", "verify_visual", "verify_catalog", "check_followup",
-    "check_supply", "check_annex", "check_apm", "check_originals", "check_pdf", "check_plates",
+    "check_supply", "check_annex", "check_apm", "check_forum_versions", "check_originals", "check_pdf", "check_plates",
     "check_pilots", "check_passages", "check_scopes", "check_screening", "check_editions",
     "check_addenda", "check_catalog_proofs", "check_supplement", "check_readings", "check_claim_notes", "check_candidates", "check_paired", "check_reader", "check_components",
     "check_uses", "check_115", "check_charts", "check_manuals", "check_panels", "check_permissions", "check_withdrawals", "check_captions", "check_atlas", "check_rehearsal",

@@ -20,6 +20,8 @@
 2. 顺序 53 的终址只把 `%3A%3A` 写成两个冒号。产品网站的 HTML 可能因会话、语言和更新变化。HTML 摘要相同或不同都不代替[图片版本核对](versions.md)。
 3. 初次直取受限的四项在同日复取成功。顺序 1 的[会刊](https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf)与 T07-C015 相同，8 的 [100ED 页](company-seven.md)已核两组图址，17 的[锐星企业页](https://gb.sharpstar-optics.com/about.html)可查公司自述。59 的[托兰斯报道](https://skyandtelescope.org/astronomy-news/celestron-sold-again/)整页在 `fw_attachment_1719312` 下署摄影 Rick Fienberg，放大图地址与 T07-F0087 一致。页面可读不代表使用获准。天虎五个旧网址保留原协议，先前 HTTP 读数另见[四款短管](short-tubes.csv)和[115 毫米档案](../../research/cases/H02-115.md)。
 
+**另查同一发言的历史页面。** 顺序 20、23 的直取标记仍按当次响应保留。另以旧站的 `/topic/` 地址查得[2013 年供货计划](https://web.archive.org/web/20150630023211/http://www.cloudynights.com:80/topic/402659-apm-apo-delivery-plan-for-the-year-2013/#entry5160248)和[2019 年套装报价](https://web.archive.org/web/20191020034404/https://www.cloudynights.com/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/#entry9593971)的存档正文，分别核到评论号 5160248、9593971。可按[版本表](../../research/cases/forum-versions.csv)的 AP05、AP19 查字节与摘要。[报价复算](APM-tables.md)从 31 笔取其中十笔，图 26 又从十笔选了八笔。历史存档和现址的搜索收录只算同一发言。
+
 ## 离线复查与校样
 
 ```sh

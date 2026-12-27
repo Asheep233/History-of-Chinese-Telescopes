@@ -14,21 +14,21 @@ REPORT = (CASES / "M01-140.md").read_text(encoding="utf-8")
 
 def evidence():
     rows = read(CASES / "APM-sources.csv")
-    require([r["证据键"] for r in rows] == [f"AP{n:02}" for n in range(1, 26)], "AP keys")
+    require([r["证据键"] for r in rows] == [f"AP{n:02}" for n in range(1, 28)], "AP keys")
     index = {r["定位ID"] for r in read(S00)}
     old = {r["模块内键"]: r["原址"] for r in read(SOURCE)}
     matches = {2: 93, 3: 87, 4: 86, 5: 84, 6: 85, 15: 91, 19: 95, 21: 88, 22: 92, 23: 89}
     for n, r in enumerate(rows, 1):
         url = r["网址"]
         require(set(r["定位ID"].split("|")) <= index and url.startswith("https://"), n)
-        require(bool(r["字节"]) == bool(r["SHA256"]) == (r["读取层级"] == "原页或文件"), n)
+        require(bool(r["字节"]) == bool(r["SHA256"]) == (r["读取层级"] in {"原页或文件", "存档原页"}), n)
         if r["SHA256"]:
             require(len(bytes.fromhex(r["SHA256"])) == 32 and int(r["字节"]) > 0, n)
         if n in matches:
             require(url == old[f"E/{matches[n]}"], (n, url))
         if n > 1:
             require(url in REPORT + TEXT, n)
-    require(len({r["网址"] for r in rows}) == 23 and sum(bool(r["字节"]) for r in rows) == 8,
+    require(len({r["网址"] for r in rows}) == 25 and sum(bool(r["字节"]) for r in rows) == 16,
             "document counts")
     require(old["C/C-N24"] == old["E/95"] == old["原/95"], "same post")
     require(len({rows[i - 1]["网址"] for i in (11, 13, 14)}) == 1, "page 3")
@@ -123,7 +123,7 @@ def main():
         require(str(len(raw)) == data[key]["字节"] and
                 sha256(raw).hexdigest() == data[key]["SHA256"], f"{key} version mismatch")
         print(key, "digest matches")
-    print("PASS 25 sources, ten APM prices, four proposed tables and sample arithmetic.")
+    print("PASS 27 sources, ten APM prices, four proposed tables and sample arithmetic.")
 
 
 if __name__ == "__main__":
