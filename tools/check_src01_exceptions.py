@@ -44,7 +44,7 @@ def verify_access(unique):
 
 
 def verify_dates(unique, source, records):
-    original, current = {}, {}
+    original, positions, readings = {}, {}, {}
     for row in unique.values():
         days = row["列表卡片日期"]
         if row["来源键"] not in ("T04/T04-10", "T04/T04-11", "T04/T04-12"):
@@ -62,28 +62,40 @@ def verify_dates(unique, source, records):
         require(len(days) == 6 and days == sorted(days, reverse=True), key)
         for rank, day in enumerate(days, 1):
             date.fromisoformat(day)
-            if day in current:
-                require(day == "2025-08-21" and current[day][0] == key, day)
-            current[day] = key, rank, row["核到内容"]
-    require(len(current) == 17 and len(original) == 9, "six cards per list, one repeated date")
+            positions.setdefault(day, []).append((key, rank))
+        text = row["核到内容"]
+        require(text.endswith("。"), key)
+        readings[key] = [tuple(item.split(" ", 2)) for item in text[:-1].split("，")]
+    # Index by date only where it is unique. The two August cards have separate positions.
+    same_day = "2025-08-21"
+    pair = [("T04-11", 2), ("T04-11", 3)]
+    require(positions.get(same_day) == pair and len(positions) == 17 and len(original) == 9,
+            "six cards per list, one repeated date")
+    current = {day: places[0] for day, places in positions.items() if len(places) == 1}
     same = {d for d in original if d in current and original[d] == current[d][0]}
-    moved = {d: current[d][:2] for d in (original.keys() & current.keys()) - same}
+    moved = {d: current[d] for d in (original.keys() & current.keys()) - same}
     require(len(same) == 6 and original.keys() - current.keys() == {"2024-02-04"}, original)
     require(moved == {"2024-07-15": ("T04-12", 1), "2025-01-10": ("T04-10", 1)}, moved)
 
     events = {r["ID"]: r for r in read(ROOT / "research/editorial/F-101426e4f440.csv")}
     annex = {r["索引键"]: r for r in read(HERE / "annex.csv")}
+    expected = {pair[0]: (same_day, "91F"), pair[1]: (same_day, "60F")}
     for num, rank in [(22, 6), (24, 1), (25, 6), (27, 5), (28, 1), (30, 6), (31, 5)]:
         key = f"T04-E{num}"
         event = events[key]
         day = event["事件日期"]
         old = event["来源键及原件位置"]
         loc = annex[key]["定位ID"]
-        require(annex[key]["对读键"] == old and old.split()[0] == original[day], key)
+        require(annex[key]["对读键"] == old and old.split()[0] == original.get(day), key)
         require(loc.startswith("B2-P125-") and records[loc]["原文合行"].startswith(day + "｜"), loc)
-        require(current[day][1] == rank and day + " " + event["型号"] in current[day][2], key)
-    require(current["2024-03-15"][:2] == ("T04-12", 5) and
-            "2024-03-15 FRA500 回归" in current["2024-03-15"][2], "FRA500")
+        require(day in current and current[day][1] == rank, key)
+        entry = (day, event["型号"])
+        expected[current[day]] = entry + ("增补样片",) if num == 22 else entry
+    require(current.get("2024-03-15") == ("T04-12", 5), "FRA500")
+    expected["T04-12", 5] = ("2024-03-15", "FRA500", "回归")
+    for page, observed in readings.items():
+        cards = [entry for (p, _), entry in sorted(expected.items()) if p == page]
+        require(observed == cards, page + " card dates, full models and notes")
 
     for key, loc, day, model in [
         ("T04-E32", "B2-P125-L022", "2025-09-08", "SQA106"),
