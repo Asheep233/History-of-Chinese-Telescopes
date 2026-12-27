@@ -3,6 +3,10 @@ import argparse
 from hashlib import sha256
 from decimal import Decimal
 from fractions import Fraction
+from html import unescape
+import json
+from pathlib import Path
+import re
 
 from check_bibliography import ROOT, S00, SOURCE, read, require
 
@@ -32,6 +36,97 @@ def provenance():
     ratio = limit / (limit + current)
     require(limit == 60_000 and ratio == Fraction(6, 41), "example")
     print(f"Example only: other sources <= {limit} / {current + limit} = {float(ratio):.2%}")
+
+
+def interfaces(directory=None):
+    rows = read(ROOT / "research/cases/M01-interfaces.csv")
+    table = {r["键"]: r for r in rows}
+    require(len(rows) == len(table) == 12 and set(table) ==
+            {f"MM{i:02}" for i in range(1, 11)} | {"MH95", "MS97"}, "Meade sources")
+    for k, r in table.items():
+        require(all(r.values()) and re.fullmatch("[a-f0-9]{64}", r["SHA256"]) and
+                set(r["定位ID"].split("|")) <= SENTENCES.keys(), k)
+        if k.startswith("MM"):
+            require(r["链接"].startswith("https://web.archive.org/web/" + r["归档UTC或出版年"] + "id_/http://")
+                    and "meade.com:80/" in r["链接"], k)
+    require(table["MM03"]["SHA256"] == table["MM07"]["SHA256"] != table["MM09"]["SHA256"]
+            and len({r["SHA256"] for r in rows}) == 11, "capture reuse")
+    require(Decimal("25.4") * Decimal("1.25") == Decimal("31.75")
+            and Decimal("25.4") * Decimal(".965") == Decimal("24.511"), "two ends")
+    case = (ROOT / "research/cases/M01-interfaces.md").read_text(encoding="utf-8")
+    ad = [line.strip("|").split("|") for line in case.splitlines()
+          if line.startswith(("|左上|", "|右上|", "|中栏|", "|左下|", "|右下|"))]
+    kits = {row[1]: row for row in ad}
+    require(len(ad) == 5 and set(kits) == {"390", "395", "4500", "227", "285"}, "MH95 model list")
+    for model, values in (("390", ("90／1000", "31.8", "7.7", "1,248")),
+                          ("395", ("90／1000", "31.8", "12.3", "1,298")),
+                          ("4500", ("114／910", "31.8", "12.3", "899")),
+                          ("227", ("60／700", "24.5", "3.2", "299")),
+                          ("285", ("60／900", "24.5", "9", "698"))):
+        row = kits[model]
+        require(len(row) == 8 and (row[2], row[4], row[6], row[7]) == values and row[5] == "31.8", model)
+    price = {key: int(value[7].replace(",", "")) for key, value in kits.items()}
+    require(price["395"] - price["390"] == 50 and
+            Decimal(kits["395"][6]) - Decimal(kits["390"][6]) == Decimal("4.6"), "ad differences")
+    pound = Decimal("0.45359237")
+    require(round((27-17)*pound, 2) == Decimal("4.54") and
+            round((40-31)*pound, 2) == Decimal("4.08"), "net and shipping weights")
+    if directory is None:
+        return
+
+    def content(key, suffix):
+        data = (directory / (key + suffix)).read_bytes()
+        row = table[key]
+        require(len(data) == int(row["字节数"]) and sha256(data).hexdigest() == row["SHA256"], key)
+        return data
+
+    # Compare the original response bodies without an archive toolbar.
+    pages = {}
+    for k in table:
+        if k.startswith("MM"):
+            html = content(k, ".html").decode("cp1252")
+            pages[k] = " ".join(unescape(re.sub(r"<[^>]+>", " ", html)).split())
+    blocks = []
+    for key in ("MM03", "MM07", "MM09"):
+        text = pages[key]
+        first = text.index("Specifications of Model 230")
+        last = "Shipping Weight 13 lbs. 30 lbs. 31 lbs. 40 lbs. 40 lbs."
+        block = text[first:text.index(last, first) + len(last)]
+        require(all(t in block for t in ("Model 390 Model 395 Model 4500", "1000mm; f/I1 1000mm; f/11",
+                                         "17 lbs. 27 lbs. 27 lbs.", "230, 285, 390, and 4500"))
+                and block.count("D = 90mm, F = 1000mm, f/11") == 2, key)
+        blocks.append(block)
+    require(len(set(blocks)) == 1 and len(blocks[0]) == 3608, "catalogue segments")
+    for k, model, focal in (("MM01", "285", "900"), ("MM06", "230", "700"), ("MM10", "285", "900")):
+        text = pages[k]
+        require(all(x in text for x in ("Model " + model, "focal length = " + focal + "mm",
+                                        "5 x 24 viewfinder", 'eyepieces (1.25"', 'Hybrid diagonal mirror',
+                                        '.965" focuser', 'accepts 1.25"')), k)
+    for k, model, mount in (("MM02", "390", "Altazimuth"), ("MM04", "395", "German equatorial")):
+        require(all(x in pages[k] for x in ("Model " + model, "Mounting : " + mount, "1000mm; f/11",
+                                            '1.25" rack and pinion', 'Diagonal mirror (1.25"',
+                                            'eyepiece (1.25"', "6 x 30 viewfinder")), k)
+    require(all(x in pages["MM05"] for x in ("Model 4500", "910mm", "114mm", 'eyepiece (1.25"'))
+            and re.search(r"#931.{1,110}230 and 285.{1,25}#928.{1,85}390 and 395", pages["MM08"]),
+            "reflector and optional prisms")
+    sec = json.loads(content("MS97", ".json"))
+    data = sec["filings"]["recent"]
+    entries = [(date, form, end, accession[-6:]) for date, form, end, accession in
+               zip(*(data[k] for k in ("filingDate", "form", "reportDate", "accessionNumber")), strict=True)
+               if "1997-06-26" <= date <= "1998-05-29" and form in ("DEF 14A", "10-K", "10-Q")]
+    require(sec["cik"] == "0001032067" and sorted(entries) == [
+        ("1997-06-27", "DEF 14A", "1997-07-31", "001721"),
+        ("1997-07-15", "10-Q", "1997-05-31", "001830"),
+        ("1997-10-15", "10-Q", "1997-08-31", "002854"),
+        ("1998-01-13", "10-Q", "1997-11-30", "000067"),
+        ("1998-05-29", "10-K", "1998-02-28", "001668")], "MS97 filing and report dates")
+    import pymupdf
+    with pymupdf.open(stream=content("MH95", ".pdf"), filetype="pdf") as doc:
+        images = {r[0]: (r[2], r[3]) for r in doc[1].get_images()}
+        require(not doc.is_repaired and len(doc) == 84 and
+                images == {17: (1230, 500), 18: (1230, 500), 19: (1230, 500), 20: (1230, 252)},
+                "MH95 p.2, check the five ad blocks visually")
+    print("Matched 10 website snapshots, the scanned ad and 5 SEC filing dates.")
 
 
 def original_orders():
@@ -95,9 +190,11 @@ def orders(check_pdf=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pdf", action="store_true", help="check the full original rows with PyMuPDF")
+    parser.add_argument("--interfaces", type=Path, help="verify 12 local records named by source key")
     args = parser.parse_args()
     provenance()
     orders(args.pdf)
+    interfaces(args.interfaces)
     if args.pdf:
         print("Matched all seven entries in T07-C010 including the split sale.")
-    print("PASS 13 references, Meade purchasing example, seven Bosma contracts.")
+    print("PASS 13 Meade references, 12 interface and filing records, purchasing example, seven Bosma contracts.")
