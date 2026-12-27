@@ -20,7 +20,15 @@
 | KU05 | [Justia 79079124](https://trademarks.justia.com/790/79/sky-rover-79079124.html)，International Registrations、Status、Trademark Events | 国际注册号回指 1029400，属同案的美国记录。状态日期 2020-02-03，事件栏另有 2020 年 8 月的通知，不能把通知日改写为中国商标到期日。 |
 | KU06 | [TrademarkElite 88519410](https://www.trademarkelite.com/trademark/trademark-detail/88519410/SR-SKY-ROVER)，Filing Date、Owner、Class 009、事件栏 | 同英文名企业 2019-07-17 另申请 SR SKY ROVER，商品含望远镜。索引列 2019-11-05 公告、2020-06-03 异议程序后申请放弃，无注册号。未见首用日期。此案不能充当早案的续展或转让。 |
 
-**后续核查。** KU01–04 同一份公报，KU05 为衍生索引。KU06 是另一件申请，法律状态仍待 [USPTO TSDR](https://tsdr.uspto.gov/) 核卷。以 5834965 向中国商标公开档案查初审、核准、续展和转让公告，再分别核对两企业登记变更。现有证据不能确定 2009 年的品牌经营事件，也不能证明 2017 年发生权利移转。
+**KU07｜美国官方案卷。** [TTABVUE 延期记录 88519410](https://ttabvue.uspto.gov/ttabvue/v?pno=88519410&pty=EXT) 的 Prosecution History 显示 2019-11-22 提出并获准延长异议期，截止 2020-03-04。此处的 Filing Date 属延期程序，不是商标申请日。沿 Opposition # 进入 [91254458 案卷](https://ttabvue.uspto.gov/ttabvue/v?pno=91254458)，核对当事人为 Jaguar Land Rover Limited 与 Kunming United Optics Corporation，标识 SR SKY ROVER，申请号 88519410。按事件号顺读如下。
+
+* 第 1–3 项，2020-03-04 提出并启动异议程序，答辩截止日列为 04-13。
+* 第 4 项，04-23 列 NOTICE OF DEFAULT。
+* 第 5–6 项，06-03 委员会记录异议成立，同日结案。
+
+官方目录可核异议结果，未读到第 5 项裁决正文。不能把缺席通知直接当成裁判理由，更不能推导中国市场侵权、停产或品牌转移。KU06、KU07 合并计一案。
+
+**后续核查。** KU01–04 同一份公报，KU05 为衍生索引。KU06 是另一件申请，后续商标状态仍待 [USPTO TSDR](https://tsdr.uspto.gov/) 核卷。以 5834965 向中国商标公开档案查初审、核准、续展和转让公告，再分别核对两企业登记变更。现有证据不能确定 2009 年的品牌经营事件，也不能证明 2017 年发生权利移转。
 
 仅提供原创摘要与公开链接，权利归原权利人。
 
@@ -34,10 +42,10 @@ web_access: yes
 pdf_access: indexed WIPO PDF text and INID definitions
 image_or_ocr: not_run
 code_execution: Windows Python
-primary_sources_checked: WIPO Gazette 07/2010, two US database summaries
+primary_sources_checked: WIPO Gazette 07/2010, TTAB docket and two US summaries
 unverified_sources: see table
 evidence_and_result_links: see table
-limitations_and_conflicts: Chinese registration and transfer, US case files pending
+limitations_and_conflicts: Chinese registration and transfer, full TTAB decision pending
 checks: see branch delivery log
 independent_review: pending
 ~~~
