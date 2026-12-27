@@ -1,6 +1,8 @@
 # 续作记录 · Progress
 ## 折射镜篇复核 · Refractor review
 
+2026-12-27 · [第 17 页 Vine 评测](research/cases/V100.md)七版对读。星测段未变，结语从 FS-102 换到 FC-100DL。同场另比的是两支高桥。图 16 两幅照片各对上 62 颗星，另核 HIP 26241。 / Matched six passages across seven 100ED captures, distinguished the two comparisons and checked the M1 and M42 fields. Proposed readings await review.
+
 2026-12-27 · 第 48 页[TS 305 毫米标注](review/figures/ts70.md)核回。TS 侧视图与仓库原件、论坛代理图逐字节相合，德英商品页区分收回 305 与拉出 390 毫米。TSD-001 替代旧试读 SC-019，四种留撤方案仍与图 47、48 分开。 / Matched the archived TS side view to the gallery and forum copy. The new reading preserves both dew shield positions across all four figure choices. It awaits review.
 
 2026-12-27 · ED-01 / K06 · [第 41、42、49 页的 110 毫米镜怎样对号](research/cases/L02-110.md)。WO 目录并列双片 655、三片 770，裕众 2012 年已列两种调焦座。Orion Premium 的玩家归属、EON 的比较与后期换件分查。增 20 份目录或图件等记录与 3 份论坛存档。修正嵌套转引，45 份目录等存本和 23 页 71 楼按原件复查。未认定订单或改稿。 / Two nominal focal lengths can share the same rounded focal ratio. Corrected nested quotations and traced the earlier customer questions. Editorial review pending.

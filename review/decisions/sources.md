@@ -6,6 +6,7 @@
 
 | 键 | 定位入口 | 支持范围 |
 |---|---|---|
+| P1-VINE | [100ED 评测的版次及两幅星图](../../research/cases/V100.md) | 2026-12-27 补核。原有星测与 2018 年增写的比较对象分开。另核图 15、16 和 HIP 26241 |
 | TS70DIM | [图 47、48 与 TS 侧视图](../figures/ts70.md) · [两幅图的公开测评](https://www.webastro.net/forums/topic/78812-test-de-la-lunette-ts-individual-ed-apo-70420mm/#comment-1087897) | 2026-12-27 补核。TS 商品页的两态长度、T07-F0296 标注与天虎图版分开 |
 | A | [S-A](../calculations/S-A.md) · [独立核对](../independent/A-review.md) | 双片与谱线取值、目录版次、材料附录末列 |
 | B | [光学问题](../independent/B-comparison.csv) · [命题](../independent/B-claims.csv) · [原始判读](../independent/B-lock.md) | 按 REV 或命题 ID 查波前、衍射、取样与图表 |
