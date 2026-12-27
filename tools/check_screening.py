@@ -2,8 +2,12 @@
 import argparse
 from collections import Counter, defaultdict
 import csv
+from hashlib import sha256
+from html.parser import HTMLParser
 from io import StringIO
+from pathlib import Path
 import re
+from urllib.parse import urlsplit
 
 from check_bibliography import ROOT, S00, SOURCE, read, require
 from check_passages import IND, DEC, BOARD, board_items
@@ -255,7 +259,78 @@ def encode(table):
     return f.getvalue()
 
 
-def main(view):
+class BuyerPost(HTMLParser):
+    """Extract only the cited Usenet message, away from navigation and other posts."""
+    def __init__(self):
+        super().__init__()
+        self.selected = False
+        self.depth = 0
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        info = dict(attrs)
+        if tag == "section":
+            self.selected = (info.get("data-doc-id") == "gAA_gSfQuV0J" and
+                             info.get("data-author") == "RKBerta")
+        if tag == "div" and self.selected and (self.depth or "ptW7te" in info.get("class", "").split()):
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if tag == "div" and self.depth:
+            self.depth -= 1
+        if tag == "section":
+            self.selected = False
+
+    def handle_data(self, data):
+        if self.depth:
+            self.parts.append(data)
+
+
+def attribution(captures):
+    rows = index(SCR / "attribution-sources.csv", "简号")
+    notes = (SCR / "attribution.md").read_text(encoding="utf8")
+    keys = {r["来源键"] for r in rows.values()}
+    targets = [r for r in read(SCR / "index.csv") if r["处置"] == "无独立命题"
+               and r["类型"] == "正文" and r["核查重点"].startswith("判断。")]
+    require(len(targets) == 8 and len(rows) == 18 and all(
+        set(r["入口与依据"].split("|")) <= keys for r in targets), "interpretive passages")
+    require({k for k, r in rows.items() if not r["SHA256"]} == {"022", "AP15", "AP19", "SKP"},
+            "uncaptured sources")
+    sources = read(SOURCE)
+    posts = []
+    for key, r in rows.items():
+        filename, digest = r["本地核对文件"], r["SHA256"]
+        if r["存档号"]:
+            archive = ROOT / "originals/research" / (r["存档号"] + ".pdf")
+            require(r["存档号"] == "F-" + digest[:12] and sha256(archive.read_bytes()).hexdigest()
+                    == digest and archive.name in notes, key)
+        else:
+            require(r["网址"] in notes, key)
+        if r["来源键"] != "补入":
+            url = urlsplit(r["网址"].split("/m/gAA_gSfQuV0J")[0])
+            require(any((url.netloc, url.path, url.query) == urlsplit(x["原址"])[1:4]
+                        for x in sources if x["模块内键"] == r["来源键"]), key)
+        if not digest:
+            require(not filename and not r["响应字节"], key)
+            continue
+        require(re.fullmatch(r"[0-9a-f]{64}", digest) and int(r["响应字节"]) > 0 and
+                re.fullmatch(r"[A-Za-z0-9]+\.(pdf|html)", filename), key)
+        if captures:
+            raw = (captures / filename).read_bytes()
+            require(len(raw) == int(r["响应字节"]) and sha256(raw).hexdigest() == digest, key)
+            if key in ("RKB", "S08"):
+                post = BuyerPost()
+                post.feed(raw.decode("utf8"))
+                post.close()
+                posts.append(" ".join(" ".join(post.parts).split()))
+    if captures:
+        require(len(posts) == 2 and posts[0] == posts[1] and all(
+            term in posts[0] for term in ("Skywatcher 150", "Synta", "Hands On Optics", "$200")),
+            "buyer attribution")
+        print("PASS 14 captured responses, including one buyer post reached in two ways.")
+
+
+def main(view, captures=None):
     summary, entries, candidates = generate(verify=not view)
     tables = {"batches": summary, "index": entries, "candidates": candidates}
     if view:
@@ -263,6 +338,7 @@ def main(view):
         return
     for name, rows in tables.items():
         require((SCR / (name + ".csv")).read_text(encoding="utf-8") == encode(rows), name)
+    attribution(captures)
     text = BOARD.read_text(encoding="utf-8")
     for i, row in enumerate(summary[1:], 2):
         match, = [line for line in text.splitlines() if line.startswith("- [x] " + row[0] + "　")]
@@ -274,4 +350,6 @@ def main(view):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--emit", choices=("index", "batches", "candidates"))
-    main(parser.parse_args().emit)
+    parser.add_argument("--captures", type=Path, help="optional local responses from attribution-sources.csv")
+    args = parser.parse_args()
+    main(args.emit, args.captures)

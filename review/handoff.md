@@ -13,7 +13,7 @@
 |S-C-02|该项负责人及编辑|有交付包则登记路径、摘要、范围和验收依据。经上一步仍无法确认，由编辑记录是否重派。|
 |BASE-06|各组审定人|在 S-C 处置后，沿[72 处交集](decisions/cross-review.csv)逐条核涉及哪些组、各自依据、分歧去向和审定人。可先查[四处保留意见与审读表](decisions/cross-checks.md)。|
 |ED-01|编辑与独立复核者|前项完成后对[六段 P1](decisions/priority.md)逐段记录决定和理由。旧意见不覆盖新措辞。协调人可先[分开生成独立审读材料](decisions/blind.md)，锁定后再对照[逐段选择与反例](decisions/priority-options.md)。|
-|ED-03|编辑及图权负责人|核史实与科学审定、[逐图来源和许可](figures/permissions.md)、[按保留范围区分的图注](figures/retained.md)，明确可写回版本与范围。撤图也要复查文内指代。[十处图表校样](figures/proofs.md)供核读数和图题。|
+|ED-03|编辑及图权负责人|核史实与科学审定、[逐图来源和许可](figures/permissions.md)、[按保留范围区分的图注](figures/retained.md)，明确可写回版本与范围。另查[八处归因](screening/attribution.md)、[十处图表校样](figures/proofs.md)及[图源链接](figures/credit-proof.md)。撤图也要复查文内指代。|
 |ED-04|实际写回者与复核人|在获准版本上改稿并登记前后版本、复核人和结果。按定位查数字、公式、跨页、图注与链接。[内存试读](decisions/reading.md)只供选读。收到实际新版后可运行[只读 PDF 比对](decisions/regression.md)，再核差异与重新分页。|
 
 ### 哪个版本经过了什么检查
