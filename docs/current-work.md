@@ -1,5 +1,7 @@
 # 折射镜二稿 · 认领与交接
 
+[本轮分工、依赖和合并顺序](parallel-review.md) · 先看对应 Issue 最新回复，历史任务不重复认领。
+
 [阶段范围](../tasks/BOARD.md#stage) · [参与指南](agent-guidelines/README.md) · [交付声明](agent-guidelines/submission.md)
 
 任务表确定范围，Issue 留认领和交接，PR 保存可复核的改动。下表不另记实时状态。旧专题 #1–6 已归档。只处理 P0、P1。
