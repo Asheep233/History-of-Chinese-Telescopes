@@ -6,6 +6,12 @@
 
 Work only on P0/P1. Stop when more detail cannot change a claim, confidence, calculation or rights decision. Record uncertainty and what would reopen the question. Never infer approval from a stop.
 
+**技术复核的停止条件**　先核对型号、参数来源、单位和公式，按原表精度回算。若差异可由舍入解释，且不影响历史叙述、性能评价或读者判断，记录结果后即停止。不得仅为证明焦距反推到整毫米时是否唯一而拆分任务、重复验证或编写专用脚本。正文保留必要的标称、实测或推算说明，省略无关的反演过程。
+
+若发现型号混淆、公式错误，或标称值与实测值的差异可能改变结论，须明确受影响的原文并继续核查。不得把固定的毫米差值当作通用容差。
+
+Check model, source, units and formulas at the table’s precision. Stop at harmless rounding differences. Do not open tasks or write scripts solely to prove a unique whole-millimetre focal length. Investigate model or formula errors and discrepancies that could change the interpretation.
+
 持续运行每轮先核远程主线和原 PR 状态，按[当前阶段](tasks/BOARD.md#stage)交接。旧 PR 合并后的新增工作另开 PR。
 
 **开工前先查[任务总表](tasks/BOARD.md)和关联 Issue 最新认领。** 按子项编号认领，已交内容只补缺口。 / Check the [board](tasks/BOARD.md) and live claims before starting. Claim one ID and link the evidence on delivery.
