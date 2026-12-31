@@ -10,7 +10,7 @@
 
 > 据原厂产品页，Askar FRA400C 口径 72 毫米、焦距 400 毫米，采用五片空气间隔设计，其中两片标作 ED。主镜自带平场设计。搭配 C 版专用 0.7× 减焦镜后，焦距为 280 毫米，焦比约 F3.9。旧款 FRA400 也有同倍率的减焦镜，仍须按主镜版本核对接口和安装距离。
 
-**有一处厂方用语未统一。** [FRA400C 产品页](https://www.sharpstar-optics.com/Products_1/FRA400C.html)的参数表和[配套英文手册第 2 页](https://www.sharpstar-optics.com/npublic/opdfjs/web/viewer.html?file=https%3A%2F%2Fomo-oss-file110.thefastfile.com%2Fportal-saas%2Fpg2024111409483993253%2Fcms%2Ffile%2F%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%89fra400c%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%8B%B1%E6%96%87.pdf#page=2)用 ED，同一手册[第 3 页规格栏](https://www.sharpstar-optics.com/npublic/opdfjs/web/viewer.html?file=https%3A%2F%2Fomo-oss-file110.thefastfile.com%2Fportal-saas%2Fpg2024111409483993253%2Fcms%2Ffile%2F%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%89fra400c%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%8B%B1%E6%96%87.pdf#page=3)用 SD，数量均为两片。建议把“双 ED”明确归于产品页，在资料注保留两种写法。未见玻璃牌号或批次对照，不据此判断换料、另立版本或统一替换术语。
+**有一处厂方用语未统一。** [FRA400C 产品页](https://www.sharpstar-optics.com/Products_1/FRA400C.html)的参数表和[配套英文手册第 2 页](https://www.sharpstar-optics.com/npublic/opdfjs/web/viewer.html?file=https%3A%2F%2Fomo-oss-file110.thefastfile.com%2Fportal-saas%2Fpg2024111409483993253%2Fcms%2Ffile%2F%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%89fra400c%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%8B%B1%E6%96%87.pdf#page=2)用 ED，同一手册[第 3 页规格栏](https://www.sharpstar-optics.com/npublic/opdfjs/web/viewer.html?file=https%3A%2F%2Fomo-oss-file110.thefastfile.com%2Fportal-saas%2Fpg2024111409483993253%2Fcms%2Ffile%2F%EF%BC%88%E5%B7%B2%E5%8E%8B%E7%BC%A9%EF%BC%89fra400c%E8%AF%B4%E6%98%8E%E4%B9%A6%E8%8B%B1%E6%96%87.pdf#page=3)用 SD，数量均为两片。105.4 资料注可写“FRA400C 产品页与英文手册第 2 页标两片 ED，第 3 页规格栏标两片 SD。”减焦后按 400 × 0.7 = 280 毫米、280 ÷ 72 ≈ 3.89 取 F3.9。未见玻璃牌号或批次对照，不据此判断换料、另立版本或统一替换术语。
 
 ## 沿着相机接入的位置读图
 
