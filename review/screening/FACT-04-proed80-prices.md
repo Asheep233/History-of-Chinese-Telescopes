@@ -19,7 +19,7 @@ Sky-Watcher USA 的 [1 月 24 日分类页](https://web.archive.org/web/20160124
 - **649 美元**可直接引前述两份官网记录。[C/C-N47 原址](../../research/editorial/F-9975883fea32.csv#L281)另见[旧站第 1 楼 7020370](https://web.archive.org/web/20160206153930id_/http://www.cloudynights.com:80/topic/525651-choosing-the-right-equipment-on-a-budget/#entry7020370)。2016 年 1 月 26 日 16:55:09 UTC，Seheren 把 ProED 80 放在镜筒备选清单第 3 项，标 649 美元。同帖的 579 在架台清单第 2 项，对应 Bresser Exos-2GT。帖主列新品价格征询意见，未称自己已购入。
 - **579 美元**这一行的论坛依据保留 [C/C-N48](../../research/editorial/F-9975883fea32.csv#L282)（[Q37](price-sources.csv#L38)），去掉 C-N47。沿用 [#52 逐楼表](https://github.com/Asheep233/History-of-Chinese-Telescopes/blob/5cc00478cb594815f5e99c956690f685279ae871/review/screening/FACT-04-forum-prices.csv#L8-L10)与[复核意见](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/52#pullrequestreview-6524210961)。Greyhaven 在 2016 年 2 月 12 日[第 11 楼](https://www.cloudynights.com/forums/topic/513616-sky-watcher-pro-80ed/#findComment-7051508)提及这个促销价。第 8 楼所述退货品自购另计。建议标「2 月回帖提及的促销价」，不要把发帖日填成促销日。
 
-沿用[分母表 2016 行](../../research/topics/F-5cfdb8f6ae98.csv#L5)，美元金额乘 12 除以 SSA 年工资指数 48,642.15，分别为 0.160 和 0.143 个月。后者只解释底表。另一栏按 BEA 年人均可支配收入 42,910 复算是 0.181 和 0.162，不能替换二稿的工资列。未重核统计数据版本、税运或结算币种。
+沿用[分母表 2016 行](../../research/topics/F-5cfdb8f6ae98.csv#L5)，美元金额乘 12 除以 SSA 年工资指数 48,642.15，分别为 0.160 和 0.143 个月。0.143 只用于复算底表按 2016 年回帖登记的 579 美元。若改引下列 2015 年活动，年份和工资分母须一起改用 2015 年。另一栏按 BEA 年人均可支配收入 42,910 复算是 0.181 和 0.162，不能替换二稿的工资列。未重核统计数据版本、税运或结算币种。
 
 ## 促销能核到哪一年
 
