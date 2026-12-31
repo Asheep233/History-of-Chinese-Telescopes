@@ -8,7 +8,7 @@
 
 |年份|记录|美元|约当年 SSA 平均月工资倍数|证据性质|
 |---|---|---:|---:|---|
-|2016|SW ProED 80|649|0.160|厂家官网标价，1、2 月存档|
+|2016|SW ProED 80|649|0.160|厂家官网标价，1、2 月存档。AllView 套装另列|
 
 Sky-Watcher USA 的 [1 月 24 日分类页](https://web.archive.org/web/20160124035726id_/http://skywatcherusa.com/ed-apo-refractors/proed-doublet-apo-refractors.html)和 [2 月 24 日分类页](https://web.archive.org/web/20160224144938id_/http://skywatcherusa.com:80/ed-apo-refractors/proed-doublet-apo-refractors.html)均有四项。第一项为 ProED 80mm Doublet APO Refractor，价签 `product-price-11` 标 649 美元。第四项是带 AllView 架台的套装，`product-price-237` 标 999 美元。两个时点均未在第一项列出 579。**同站的两次留存可以核价，不能据此认定全年价、渠道库存、实际成交额或其他日期从未促销。**
 
