@@ -2,6 +2,8 @@
 
 [#32 认领](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8126391819) · 基线 137b1bdda982c47486eebcd4bb1ad69d519bfcb5 · 2026-12-28 · 未评级资料整理，待独立复核
 
+**修订说明**　[合并前反馈](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/44#issuecomment-8202352613) · [Asheep233 补读记录](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/44#issuecomment-8128125180)。本次据原稿 d833968 和已有记录整理，未独立回读原页。下文直接核读、访问结果和可信程度均沿用原稿，补读记录不作独立验收。 据补读记录，R106 存档 Article 的发布时间折合 UTC 为 2023-12-14 09:45:31，修改时间与页面 time 均为 2023-12-15 03:10:28。第 94、115 页均只写页面标注日期。
+
 建议第 94、115 页把“12 月 15 日”明确为英文页面所示日期。存档的可见日期与修改时间相合，结构化发布字段却早一天。中文帖已在 11 月提到交付。第 93 页可保留 155 发布日，附录第 137 页“上市帖”的限定也应保留。
 
 ## 各阶段最早能说到哪一步
@@ -40,4 +42,4 @@
 - [E/106，EN180](https://skyroveroptics.com/blogs/blog/coming-soon-sky-rover-180apo-pro-astronomical-telescope) · [R106 存档](../originals/research/F-89f23fa6127e.txt)。标题 Coming soon，首段却在说正在向预订客户交付。JSON-LD 的 datePublished 为 2023-12-14 17:45:31 +08:00，dateModified 为 12-15 11:10:28 +08:00。可见日期 December 15, 2023 的 time 元素为 12-15 03:10:28 UTC，折算后恰等于修改时间，晚于发布字段 17 小时 24 分 57 秒。两字段本来就同为 +08:00，差异不能仅凭时区消除。字段名也不能证明页面何时转为公开。沿用 K151 和 REV-0149 的厂称限制，不改动光学结论。
 - [二稿 PDF](../originals/draft-2.pdf#page=93)及上述三份 HTML 存档直接回读。其余仅用[原址表](../research/editorial/F-9975883fea32.csv)、[独立复核](independent/catalog-input.csv)及[既有对照](independent/B-comparison.csv)。A/Px10、E/104、C/R5 共指 [BV16A411M7pn](https://www.bilibili.com/video/BV16A411M7pn/)，不计三份见证。未核视频、Event24 原页、实际订单、展示照片或签收凭据。未扩查 70SA 或 180SAW。
 
-在仓库根目录运行 [python -B tools/check_fact02_apo_pro.py](../tools/check_fact02_apo_pro.py)（需 PyMuPDF），按清单验摘要与字节、比对首楼时间及日期字段、将上表定位回查二稿 PDF。请独立复核人优先对读英文页日期字段和两帖交易措辞。有更早可定位公告、原始签收记录或另版页面时再重开相应节点。未改书稿，编辑验收、写回与回归均待办。
+在仓库根目录运行 [python -B tools/check_fact02_apo_pro.py](../tools/check_fact02_apo_pro.py)（需 PyMuPDF），按清单验摘要与字节、比对首楼时间及日期字段、核对九个定位 ID 的完整集合，再逐项回查二稿 PDF。复核时请分别在副本中删去全部 115.4、将全部 115.4 换成 115.3、保留 115.4 并增列 115.3，三种情况都应报 scope 错误。请独立复核人优先对读英文页日期字段和两帖交易措辞。有更早可定位公告、原始签收记录或另版页面时再重开相应节点。未改书稿，编辑验收、写回与回归均待办。

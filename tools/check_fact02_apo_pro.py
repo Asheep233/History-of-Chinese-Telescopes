@@ -66,6 +66,12 @@ def main():
     print("HTML PASS", pub.isoformat(), mod.isoformat(), stamp)
     passages = {r["定位ID"]: r for r in rows("research/science/F-bddb7fee13b6.csv")}
     ids = set(re.findall(r"B2-P\d{3}-L\d{3}", (ROOT / "review/fact-02-apo-pro.md").read_text(encoding="utf-8-sig")))
+    expected = {
+        "B2-P093-L002", "B2-P093-L003", "B2-P093-L005",
+        "B2-P094-L008", "B2-P114-L003", "B2-P114-L013",
+        "B2-P115-L004", "B2-P137-L016", "B2-P145-L021",
+    }
+    check(ids == expected, "scope")
     draft = ROOT / "originals/draft-2.pdf"
     check(hashlib.sha256(draft.read_bytes()).hexdigest() == next(
         r["sha256"] for r in inventory.values() if r["repo_path"] == "originals/draft-2.pdf"), "draft")
@@ -75,7 +81,6 @@ def main():
         for loc in sorted(ids):
             s = compact(passages[loc]["原文合行"])
             check(s and s in compact(pdf[int(loc[4:7])-1].get_text()), loc)
-    check(len(ids) >= 8, "scope")
     print("PDF PASS", len(ids))
 
 
