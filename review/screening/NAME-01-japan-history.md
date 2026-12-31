@@ -4,7 +4,7 @@
 
 ## 光友社何时可以写成 Vixen
 
-建议把[第 119 页](../../research/science/F-bddb7fee13b6.csv#L1153-L1165)前两处相关主体写作「光友社（Vixen 前身）」「光友社」，1976 和 1984 两行仍用 Vixen。[20.6](../../research/science/F-bddb7fee13b6.csv#L207)首句可拆成两句。
+建议把[第 119 页](../../research/science/F-bddb7fee13b6.csv#L1153-L1165)的 119.7（1957 年）、119.13（1966 年）两处主体依次写作「光友社（Vixen 前身）」「光友社」，119.15（1976 年）和 119.17（1984 年）仍用 Vixen。[20.6](../../research/science/F-bddb7fee13b6.csv#L207)首句可拆成两句。
 
 > 光友社于 1957 年设出口部，1966 年开始制造、销售天文望远镜。1970 年改名为 Vixen 后，公司于 1976 年推出采用压铸工艺的 Polaris 系列，1984 年又推出 Super Polaris。
 
@@ -13,7 +13,7 @@
 ## Carton 的店号、厂名和泰国厂
 
 - **119.12，1964 年。** [日文公司页](https://carton-opt.co.jp/abouts/)的页题是株式会社カートン。查「会社概要」的商号是カートン光学株式会社，另在集团栏列株式会社カートン。沿革从 1930 年加藤六次郎商店创业写起，1941 年改组为株式会社加藤六次郎商店。1964 年行同时列改称カートン光学株式会社、Carton 商标及埼玉县上尾工厂开工。保留 Carton 简称，首次出现时可注当年改称。不能据同年一栏判定先后。
-- **119.19 与 20.7 末句。** [英文厂史 T05-S005](https://www.carton-opt.co.jp/english/company.html)第二段写 Carton Optical (Siam) Co., Ltd.。日文页「海外工場」同序，1988 年行却把 Siam 放在 Optical 之前。年表可用 Carton Optical (Siam)，原引文按各自写法保留。日文沿革明列体视显微镜。
+- **119.19 与 20.7 末句。** [英文厂史 T05-S005](https://www.carton-opt.co.jp/english/company.html)第二段写 Carton Optical (Siam) Co., Ltd.。日文页「海外工場」写 CARTON OPTICAL（SIAM）CO.,LTD.，1988 年沿革行则写 CARTON（SIAM）OPTICAL。年表可用 Carton Optical (Siam)，原引文按各自写法保留。日文沿革明列体视显微镜。
 
 > 1988 年，Carton 在泰国设立 Carton Optical (Siam) 工厂。厂史列出体视显微镜，现有材料没有指明哪款折射镜曾转到这里生产。
 
