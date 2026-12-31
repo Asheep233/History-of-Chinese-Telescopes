@@ -2,7 +2,7 @@
 
 SRC-02 · [#35 认领](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/35#issuecomment-8182707605) · 二稿 S00 · 基线 `eddb3e0cc564fc89d2e5abf3ae1af6e8bc20a977` · 2026-12-29 UTC · 未评级整理，待独立复核与编辑裁定。
 
-**先改来源说明里的“收件章”。** [07067839 封面](https://web.archive.org/web/20210417105642id_/https://www.sec.gov/Archives/edgar/vprr/0706/07067839.pdf#page=1)确有 6 月 21 日的印章，但标作处理。SEC 邮件收件章是 **2007 年 6 月 18 日**。两者都不决定 2005 年星特朗的交割时间。二稿书目 149.6 没写印章日期，题名可保留。
+**先改来源说明里的“收件章”。** [07067839 封面](https://web.archive.org/web/20210417105642id_/https://www.sec.gov/Archives/edgar/vprr/0706/07067839.pdf#page=1)确有 6 月 21 日的印章，但标作处理。SEC 邮件收件章是 **2007 年 6 月 18 日**。两者都不决定 2005 年星特朗的交割时间。二稿书目 149.6 保留题名。来源注改作“07067839 封面，SEC 邮件收件章 2007 年 6 月 18 日，处理章同月 21 日”。
 
 **两条引注建议**　[逐页表](SRC-02-meade-scan-pages.csv)保留原址、读取日、存档时刻、文件与页图校验值。以下为建议稿，不写回共用表。
 
