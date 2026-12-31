@@ -1,5 +1,7 @@
 # 手头有哪些资料？ · Research catalog
 
+[待审材料索引](review-index.md)按问题串联开放提案。引用时请核对主线是否已收录相应版本。
+
 [首页 / Home](../README.md)　›　**成果总目录**　·　[全部 19 章 / Chapters](../manuscript/refractors/chapters/README.md)
 
 **读书选第二稿，查某件事看专题，核对说法再翻证据表。** 早期稿可用来比较观点变化。专题中的“验收”只说明当时那项任务的状态。
