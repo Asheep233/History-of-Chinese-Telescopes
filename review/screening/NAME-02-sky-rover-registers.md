@@ -6,7 +6,7 @@
 
 > 旧产品网页的标题和页脚分别使用昆明裕众和云南天虎的名称。一件带有“天虎”和“SKY ROVER”的商标还留下了登记记录。世界知识产权组织于 2010 年 2 月 2 日将它列入国际注册簿，注册号为 1029400，商品包括望远镜。据国际注册簿 2026 年 7 月 2 日的记录，新持有人为 Yunnan Tianhu Optical Technology Co., Ltd.，原持有人为 Kunming United Optics Corporation。这笔变更能说明一件商标的去向。两家企业的股权和其他资产如何安排，仍待查证。现有资料不足以认定昆明裕众已整体更名或注销。
 
-首句宜明确名单年份为 2024 年。原段 [T02/C/C-N45](https://tm.aliyun.com/detail/5885_93679780_9) 的 93679780 指向“裕众光学 YUZHONG OPTICS”，宜留在底注，与这件国际注册分开。云南天虎的统一社会信用代码仍待核。
+首句宜明确名单年份为 2024 年。原段 [T02/C/C-N45](https://tm.aliyun.com/detail/5885_93679780_9) 的 93679780 指向“裕众光学 YUZHONG OPTICS”，宜留在底注，与这件国际注册分开。与 #70 合用时，61.4 只记一次 1029400 的变更。表第 8、9 行分别记录同一笔 2101659901 的登记和通知，65.5 与 EN05 均回指这笔记录。云南天虎的统一社会信用代码仍待核。
 
 ## 先按注册号复查这笔变更
 
@@ -25,7 +25,7 @@
 
 TMview 输入 SKY ROVER，选“包含”和国际分类 9。核对 220、151、权利人下的申请人名称和公告表，两个商品栏都列“天文学仪器及装置”和“望远镜”。[中国数据接入说明](https://euipo.europa.eu/tunnel-web/secure/webdav/guest/document_library/contentPdfs/about_euipo/press_releases/PR_IPKeyChina-TMview_en.pdf#page=1)交代库源。尚未取得[中国商标网](https://sbj.cnipa.gov.cn/)以上四期公告原页。5834965 的申请号、申请日与 WIPO 的 (821) 一致。这能把中英文材料连到同一申请，不能用国际注册的变更替代两件中国商标各自的变更记录。
 
-- **EN04（126.7）与 30.3、31.2**　国际注册原名保留 Optics Corporation。2026 年 9 月第 27 届光博会[指南第 56 页](https://www.cioe.cn/cioe/2026/Materials-ch/canguanzhinan.pdf#page=56)将昆明裕众光学有限公司与 KUNMING UNITED OPTICS CO., LTD. 排在 1E25 同一条。31.2 所引[原存名录](https://cdn.cioe.cn/images/zsml.pdf)印页 53 则有 OPTICAL TECHNOLOGY CORPORATION。三个拼法按出处保留，勿将 T02企3 多“科技”的中文近名并入。
+- **EN04（126.7）与 30.3、31.2**　国际注册原名保留 Optics Corporation。2026 年 9 月第 27 届光博会[指南第 56 页](https://www.cioe.cn/cioe/2026/Materials-ch/canguanzhinan.pdf#page=56)将昆明裕众光学有限公司与 KUNMING UNITED OPTICS CO., LTD. 排在 1E25 同一条。31.2 所引[原存名录](https://cdn.cioe.cn/images/zsml.pdf)印页 53 的 1E56 条目则有 OPTICAL TECHNOLOGY CORPORATION（据 #70 表第 4 行，7E52 属下一家昆山上善）。三个拼法按出处保留，勿将 T02企3 多“科技”的中文近名并入。
 - **EN05（126.8）**　[同届指南第 61 页](https://www.cioe.cn/cioe/2026/Materials-ch/canguanzhinan.pdf#page=61)把云南天虎光学科技有限公司和 SKY ROVER OPTICS CORPORATION 排在 3E56，下一条 3C39 是翟柯公司。原存名录印页 59 记 3E55，[展商页](https://exhibitors.cioe.cn/jtycn/zs71451.html)记 3E59。三处各按来源标注，暂不判断实际展位。可将附录第三栏写作“品牌早于公司自述的成立年。国际注册 1029400 于 2026 年变更持有人，英文名见 61 页”。美国登记人拼法与展名相合，WIPO 新持有人另有英文写法。中文法人与两种英文署名的登记对应仍待查。
 
 ## 同名记录的边界
