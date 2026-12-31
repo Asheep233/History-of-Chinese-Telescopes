@@ -1,5 +1,7 @@
 # 手头有哪些资料？ · Research catalog
 
+[八项核查记录](review-index.md#filed) · [T01–T04 十二篇旧笔记与勘误](../research/cases/gaps-20261227/handoff.md) · [其他待审材料](review-index.md)。请按各条的版本与证据范围引用。
+
 [首页 / Home](../README.md)　›　**成果总目录**　·　[全部 19 章 / Chapters](../manuscript/refractors/chapters/README.md)
 
 **读书选第二稿，查某件事看专题，核对说法再翻证据表。** 早期稿可用来比较观点变化。专题中的“验收”只说明当时那项任务的状态。
