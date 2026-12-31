@@ -21,7 +21,7 @@ NAME-02 · [#34 认领](https://github.com/Keith-JIANG-SUSTech/History-of-Chines
 
 ## 第 61、65、66 页怎么写
 
-**61.4**　原句“另有裕众名义商标申请索引”紧接两个公司名和网站署名，容易被读成关于天虎品牌的权利记录。建议只替换这一小段，若同时采用 [#82](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/82)，以下一句移作底注，61.4 的持有人变更只按该案列一次。
+**61.4**　原句“另有裕众名义商标申请索引”紧接两个公司名和网站署名，容易被读成关于天虎品牌的权利记录。93679780 与国际注册分列。正文采用 [#82](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/82)，以下一句移作底注，61.4 的持有人变更只按该案列一次。
 
 > 商业索引另列昆明裕众光学有限公司申请的“裕众光学 YUZHONG OPTICS”（93679780，第9类）。这条记录不能确定 SKY ROVER 的商标归属。
 
