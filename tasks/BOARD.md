@@ -1,5 +1,7 @@
 # 协作任务总表 · Task board
 
+[按子项查已有提案](../docs/review-index.md) · 同一问题的多份材料沿用原任务编号。
+
 [多人并行分工与合并顺序](../docs/parallel-review.md) · 子项沿用原 Issue，不另计入 309 项。
 
 **本轮认领 / Active work**　[分工和交付标准](../docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
