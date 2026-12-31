@@ -1,5 +1,6 @@
 """Check the scope of the FRA400 Japan dates and prices against the draft. Offline."""
 import argparse
+from urllib.parse import parse_qs, urlsplit
 
 from check_bibliography import OUT, ROOT, S00, SOURCE, read, require
 from pdf_layers import groups, open_book, page_links, tables, text_lines
@@ -31,6 +32,14 @@ DATES = {
     "报道": ("10-20", "press", "报道刊日", ("回顾 10 月 9 日开售",)),
     "预估价": ("10-06", "pr", "发布方预估", ("预估约 135000 日元", "约 30000 日元", "未税")),
     "店铺标价": ("10-09", "release", "当日挂牌", ("标价 133000 日元", "未税")),
+}
+
+# Thread, displayed post number, permalink ID, forum date and evidence. No original HTML is bundled.
+POSTS = {
+    "答价现文": ("153.4", 4, 10114956, "04-15", ("现文为 995 美元",)),
+    "回引异文": ("153.4", 21, 10218128, "05-27", ("1099 美元", "content_commentid=10114956")),
+    "原链落点": ("153.4", 23, 10220567, "05-28", ("comment=10220567", "44 mm")),
+    "六月回引": ("153.7", 2, 10240979, "06-05", ("comment=10220567", "第 23 楼")),
 }
 
 
@@ -67,15 +76,37 @@ def baseline():
         require(b["网址"] == r["原址"], ref)
         links[loc(mark)] = b["网址"]
     require(links[loc("153.12")].partition("?")[0] == links[loc("153.4")], "same topic")
+    require(parse_qs(urlsplit(links[loc("153.12")]).query).get("comment") == ["10220567"], "153.12")
     return source, links
+
+
+def check_post(row, notes, source, links):
+    key = row["事项"]
+    topic, number, post, day, evidence = POSTS[key]
+    url = f"{links[loc(topic)]}#findComment-{post}"
+    require(row["原始证据"] == url and f"]({url})" in notes, key)
+    require(f"第 {number} 楼 {post}" in row["原件定位"] and row["日期"] == "2020-" + day, key)
+    require(all(x in row["证据支持范围"] for x in evidence), key)
+    require([row[x] for x in FIELDS[-3:]] == ["2026-12-31", "", ""], key)
+    if key == "六月回引":
+        marks, refs = ["61.5", "153.7"], "DAT-001|T04/C/C-N60"
+    else:
+        marks = ["153.12", "124.23"] if key == "原链落点" else ["66.6", "124.23", "153.12"]
+        refs = "T04-E14|T04/T04-05"
+    require(row["依据键"] == refs and row["原文定位"].split("|") == list(map(loc, marks)), key)
+    require(row["原文主张"] in source[loc(marks[0])]["原文合行"], key)
 
 
 def validate(rows, notes):
     source, links = baseline()
-    require(len(rows) == len(DATES) and {r["事项"] for r in rows} == set(DATES), "events")
+    keys = set(DATES) | set(POSTS)
+    require(len(rows) == len(keys) and {r["事项"] for r in rows} == keys, "events")
     for r in rows:
         key = r["事项"]
-        require(list(r) == FIELDS and all(s and s.strip() for s in r.values()), key)
+        require(list(r) == FIELDS and all(r[x] and r[x].strip() for x in FIELDS[:-2]), key)
+        if key in POSTS:
+            check_post(r, notes, source, links)
+            continue
         day, page, role, evidence = DATES[key]
         url, at, size, digest = PAGES[page]
         require([r[f] for f in FIELDS[-3:]] == [at, size, digest], key)
@@ -91,7 +122,8 @@ def validate(rows, notes):
         require(f"]({url})" in notes, url)
     for x in ("8 月 9 日发表，10 日修改", "从海外订购 FRA400", "已接受预订，9 日宣布开售",
               "全球何时首售", "T04-E15", "Sharpstar 61EDPH II", "995 美元", "未税约 135,000 日元",
-              "未税 133,000 日元", "实际成交未明", "没有 FRA400 逐件发货单"):
+              "未税 133,000 日元", "1,099 美元", "content_commentid=10114956",
+              "实际成交未明", "没有 FRA400 逐件发货单"):
         require(x in notes, x)
     return source, links
 
@@ -123,4 +155,4 @@ if __name__ == "__main__":
     result = validate(data, STEM.with_suffix(".md").read_text(encoding="utf-8"))
     if args.pdf:
         check_pdf(*result)
-    print(f"PASS {len(data)} FRA400 Japan readings, {len(PAGES)} source records, PDF={args.pdf}.")
+    print(f"PASS {len(data)} FRA400 readings, {len(PAGES)} Japan pages, {len(POSTS)} forum posts, PDF={args.pdf}.")
