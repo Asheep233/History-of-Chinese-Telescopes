@@ -41,6 +41,17 @@ READINGS = {
     "旧页转介": ("aug", "32.12 122.24", "AL106", "AL-106、AL-106-II"),
     "系列目录": ("sep", "32.12 33.1", "AL106", "SHARPSTAR AL-106-II、AL-106"),
     "登记日期": ("corp", "32.8 122.25", "嘉兴锐星", "嘉兴锐星光学仪器有限公司"),
+    "买家调焦座": ("thread", "32.12 33.1", "106毫米镜筒", '2.5" r&p focuser'),
+    "筒尾字样": ("thread", "32.12 33.1", "ShapstarAL106", "SHARPSTAR"),
+    "压圈字样": ("thread", "32.12 33.1", "ShapstarAL106", "AL-106"),
+    "光学转述": ("thread", "33.1", "AT106", "AT106"),
+}
+# Post number, permalink ID and original attachment name. Reading the images is manual.
+POSTS = {
+    "买家调焦座": (1, 3996138, "post-159574-14073306736442.jpg"),
+    "筒尾字样": (2, 3996142, "post-159574-14073306736889.jpg"),
+    "压圈字样": (3, 3996143, "post-159574-14073306737719.jpg"),
+    "光学转述": (13, 3997734, None),
 }
 
 
@@ -93,6 +104,17 @@ def validate(rows, notes):
             target = f"https://web.archive.org/web/{stamp}id_/{url}"
             period = f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]} 存档"
             method = "存档 HTML，CP932"
+        elif doc == "thread":
+            number, post, image = POSTS[key]
+            stamp = size = digest = ""
+            target = f"{links[group[1]]}#findComment-{post}"
+            period = "2011-02-14 收镜帖" if image else "2011-02-15 回帖"
+            method = "浏览器原楼及附图" if image else "浏览器回帖"
+            read_at = "2026-12-31"
+            prefix = f"第 {number} 楼"
+            require(r["原件定位"].startswith(prefix) and f"[{prefix}]({target})" in notes, key)
+            if image:
+                require(image in r["原件定位"], key)
         else:
             stamp = size = digest = ""
             target = links[group[1]]
@@ -155,7 +177,10 @@ def local_html(doc, data):
         at(276 if a else 290, "al106")
         if not a:
             at(28, "即納")
+            at(69, "2インチクレイフォード接眼部が標準装備")
     elif doc == "jul":
+        at(31, "2.5インチサイズの精密なラックピニオン接眼部が標準装備")
+        at(45, "光学系をそのままに")
         at(386, "SHARPSTAR AL-106-II")
         at(395, "106mm / 690mm F6.5")
         at(431, "2.5インチ「ラックピニオン」")
