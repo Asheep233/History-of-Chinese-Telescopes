@@ -19,6 +19,19 @@
 - [2 月 17 日](https://web.archive.org/web/20260217034503id_/https://agenaastro.com/sky-watcher-evostar-80-apo-refractor-s11100.html)和 [4 月 10 日](https://web.archive.org/web/20260410214710id_/https://agenaastro.com/sky-watcher-evostar-80-apo-refractor-s11100.html)是同一美国商店同页的两次留存。商店编号为 T-ZZSW-S11100，制造商号看 Mfg # 栏。主报价 599.99 美元，划线价 1,080 美元。商品数据分别标明美元、新品和有货，销售标记为清仓，限寄美国。正文另有查询库存的提示。两个时点之间是否持续有货、此前曾否按划线价卖出，都不能从页面确定。
 - 年末还有一个反例。[Astroworld](https://astroworldtelescopes.com/products/sky-watcher-evostar-80ed-apo)在 12 月 29 日也列 S11100、1,080 美元，页面报价数据标新品、有货。其到货提醒按钮在静态页面中隐藏。不能把它当作第二家低价商店，也不能用一家商店的清仓价代表全美。当日另见[官网二手页](https://www.skywatcherusa.com/products/used-evostar-80ed-apo-refractor)的 639.97 美元，货号为 **SU11100**，不计入两行。Astronomics 的 699 美元仅见搜索收录，[商品原址](https://astronomics.com/products/sky-watcher-evostar-80ed-80mm-f-7-5-ed-doublet-apochromatic-refractor)本次返回 404，未用。
 
+### 复读官网时先辨币种
+
+2026-12-31 09:24:44 UTC 重读[停产页](FACT-04-evostar-2026.csv#L7)和[二手页](FACT-04-evostar-2026.csv#L9)。两个网址各有两种市场显示。先看 `Shopify.country` 与 `Shopify.currency.active`，再对读本款货号、可见价签和 `Product` 报价。四份响应的 `priceCurrency` 都写 USD，**其中两份页面的启用币种却是 HKD**。单看 `$` 或报价字段会误收港币数字。
+
+|货号|市场与币种|本款价签|响应字节|SHA-256|
+|---|---|---:|---:|---|
+|S11100|US / USD|`$1,080.00`|288523|`4376c6c33574b9a38a0b01b22cc01056705447a8db71dcfd8ddb6d2316ee8435`|
+|S11100|HK / HKD|`$8,597.00`|288546|`801827cf8f55e9c4a611a9942bf4f69ad51d3423043c16613c5590c551b6dc9b`|
+|SU11100|US / USD|`$639.97`|290654|`e2924beed68f75af608a16d5569805f0dd156cc57eaeecb36f0a00f93cf09183`|
+|SU11100|HK / HKD|`$5,095.00`|290684|`ed01320becd20081dde7cbc83bfcb20ab250ea3dc80e1079fd527d64633fedb0`|
+
+1 月 6 日留存页为 US / USD，`--copies` 会同时核这两个字段。12 月的美国目录价可与 C-N55、Q39 及上表第一行对读。8,597 和 5,095 不进美元栏，也不据此推算调价。二手页只用于排除近似货号。四份均标缺货。若市场、币种或价签对不上，先保留异文，待核同一市场的带日期存档。
+
 ### 附件和倍率有一处对不上
 
 两次 Agena 存档均列 80 毫米口径、600 毫米焦距，附 8×50 寻星镜、2 英寸天顶镜、抱箍、V 型板、两枚目镜及箱。美国官网也列这些附件。Agena 在同一规格栏写 25 和 5 毫米、30 和 120 倍，Astroworld 也有这组数字。按标称焦距，600 ÷ 25 = 24，600 ÷ 5 = 120。30 倍对应 20 毫米。美国官网正文写 5 与 25 毫米。建议只说附两枚目镜，保留倍率冲突，不反推当批装入哪一枚。两家用语相近，不算两次实物检查。

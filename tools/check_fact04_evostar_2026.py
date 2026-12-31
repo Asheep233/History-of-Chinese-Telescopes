@@ -149,6 +149,9 @@ def local_html(raw, row):
     require(offer["priceCurrency"] == "USD" and Decimal(str(offer["price"])) == Decimal(row["标价USD"]), key)
     require(offer["availability"].split("/")[-1] == row["状态"].split()[-1], key)
     if key == "一月官网":
+        # Some localized pages label the offer USD even when the storefront uses HKD.
+        require('Shopify.country = "US"' in doc and 'Shopify.currency = {"active":"USD"' in doc,
+                (key, "US storefront currency"))
         require(product["sku"] == "S11100" and product["name"] == "EvoStar 80ED Apo Refractor", key)
         require("5mm and 25mm" in product["description"] and "600mm focal length" in doc, key)
         return
