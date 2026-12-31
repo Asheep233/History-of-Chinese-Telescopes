@@ -198,6 +198,7 @@ def pdf_check(pages, locators, targets):
 def check(pdf):
     records = {r["定位ID"]: r for r in read(S00)}
     stats, targets, locators = Counter(), defaultdict(set), set()
+    samples = set()
     report = read(REPORT)
     require(len(report) == 38 and list(report[0]) == HEAD, "rows/header")
     for field in ("网页键", "原址", "原响应"):
@@ -214,7 +215,11 @@ def check(pdf):
             p, n = map(int, point.split("."))
             loc = f"B2-P{p:03d}-L{n:03d}"
             require(token and token in records[loc]["原文合行"], (key, tag))
-            locators.add(loc)
+            require((key, loc) not in samples, (key, loc))
+            samples.add((key, loc))
+    points = {loc for _, loc in samples}
+    require(len(samples) == 67 and len(points) == 57, "sample links and distinct passages")
+    locators.update(points)
     locators.update(targets)
     require(len(locators) == 57 + 13 + 68 and locators <= records.keys(), "draft locators")
     require(stats == dict(zip(FIELDS, (38, 19, 7)), 全址=27, 相对址=11, 帖内名=4, 无直址=9), stats)
