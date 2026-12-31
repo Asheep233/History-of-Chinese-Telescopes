@@ -6,7 +6,7 @@
 
 ## 供编辑选用
 
-**17.5**　2006 年 7 月 18 日（UTC，北京时间 19 日），Covey32 在论坛说，九月号《Sky & Telescope》已有两则 Orion 广告提到 120 ED。他报的价格是 1999.95 美元，打电话询问时却没能订到。7 月 22 日（UTC），Paul78703 把该期广告中的镜筒价写成 1999.00 美元。7 月 26 日，Clive Gibbons 说加拿大经销商的 Sky-Watcher Pro ED120 约售 2200 加元，带 9×50 寻星镜、抱箍、铝箱和两枚目镜。在他看来，约 2000 美元的 Orion 裸筒未必划算。
+**17.5**　2006 年 7 月 18 日（UTC，北京时间 19 日），Covey32 在论坛说，九月号《Sky & Telescope》已有两则 Orion 广告提到 120 ED。他报的价格是 1999.95 美元，打电话询问时却没能订到。7 月 22 日（UTC），Paul78703 把该期广告中的镜筒价写成 1999.00 美元。7 月 26 日，Clive Gibbons 说加拿大经销商的 Sky-Watcher Pro ED120 约售 2200 加元，带 9×50 寻星镜、抱箍、铝箱和两枚目镜。他据此质疑约 2000 美元的 Orion 裸筒是否划算。两地报价的币种和附件不同，不能直接相减。
 
 **15.4**　2004 年 12 月参加比较时，BarrySimon615 的 Orion ED100 已有约五个月。他在 2021 年回忆，入手时价格超过 1000 美元。2006 年 7 月，两位读者都提到，Orion 的 100ED 起初卖 999 美元，后来降到 899 美元。另有读者报 899 美元，运费另计。
 
@@ -16,7 +16,7 @@
 | --- | --- | --- |
 | 第 1 页 · OLD120 | [1 楼 Covey32](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/#findComment-915501) 报两则广告和一个价格。[22 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/#findComment-916699) 本人重申价格，[25 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/#findComment-916734) 分隔线前复现 22 楼。 | 1 楼时间戳为 `2006-07-18T21:29:58Z`，加八小时为 19 日 05 时 29 分 58 秒。22 楼已是 UTC 19 日。可解释 [E-S08](../../research/editorial/F-9975883fea32.csv#L694) 与 [VIS-086](../independent/visual-input.csv#L87) 的日期差，原整理者取日依据未明。 |
 | 第 2 页 · E/21、原/21、T01/S31 | [28 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/page/2/#findComment-917106) 引文框署 Covey32，含两则广告、1999.95 及电话问答。 | [142.25](../../originals/draft-2.pdf#page=142) 和 [149.23](../../originals/draft-2.pdf#page=149) 原链均能找到这段。建议注中补首帖及 74 楼，保留原链。 |
-| 第 3 页 · OLD999 | [53 楼 Paul78703](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/page/3/#findComment-919915) 引首帖后问是否含架，用整数 1999。[74 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/page/3/#findComment-921239) 引文框外，才是他写的 1999.00 美元及镜筒。 | 相差 0.95 美元。两人同指九月号，后者已读过前者。不能判定差在四舍五入、广告版面或附件。 |
+| 第 3 页 · OLD999 | [53 楼 Paul78703](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/page/3/#findComment-919915) 引首帖后问是否含架，用整数 1999。[74 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/page/3/#findComment-921239) 引文框外，才是他写的 1999.00 美元及镜筒。 | 相差 0.95 美元。两人同指九月号，后者已读过前者。1999.95 美元按整美元四舍五入为 2000 美元，无法据此解释 1999.00 美元的写法。差异原因待查广告原件。 |
 
 [71400 首帖](https://www.cloudynights.com/forums/topic/71400-orion-120ed/#findComment-925937)只说当时看见网站广告。[第 16 楼](https://www.cloudynights.com/forums/topic/71400-orion-120ed/#findComment-926719)写明加拿大套装的两枚目镜分别为 9 和 20 毫米。约合 1935 美元是发言者自己的换算，2000 美元是他拿来比较的 Orion 裸筒价。他另列的抱箍和寻星镜价格、对铝箱及目镜的估值，都不能当作 Orion 的装箱单或实付总额。
 
