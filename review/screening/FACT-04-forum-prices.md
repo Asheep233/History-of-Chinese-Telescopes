@@ -13,7 +13,7 @@
 | 谁在报什么价 | 可回查的内容 | 用在书里 |
 | --- | --- | --- |
 | [第 8 楼](https://www.cloudynights.com/forums/topic/513616-sky-watcher-pro-80ed/#findComment-7050957) · Greyhaven 的购价 | 上一年从 Amazon Warehouse Deals 买退货品，386 美元，带箱及附件，免运费。按发帖年推为 2015 年，确日未载。 | 单支退货品，有保修顾虑。不可填作 2016 新货。 |
-| [第 11 楼](https://www.cloudynights.com/forums/topic/513616-sky-watcher-pro-80ed/#findComment-7051508) · 同一作者的行情说法 | 常规 649、促销 579 美元，另说自己的退货品节省超过 260。 | 沿用 PRC-014，建议表述为“2016 年 2 月，玩家报常规价 649 美元，另提促销价 579 美元”。 |
+| [第 11 楼](https://www.cloudynights.com/forums/topic/513616-sky-watcher-pro-80ed/#findComment-7051508) · 同一作者的行情说法 | 常规 649、促销 579 美元，另说自己的退货品节省超过 260。 | PRC-014 的论坛注写作“2016 年 2 月，玩家报常规价 649 美元，另提促销价 579 美元”。68.11 的 649 美元只列一次，厂价依据见 #74。 |
 | [第 12 楼](https://www.cloudynights.com/forums/topic/513616-sky-watcher-pro-80ed/#findComment-7052359) · Thwin Oo 的引用 | 引用框回指 7051508。 | 同一段报价只计一次。 |
 
 649 − 386 = 263，与“超过 260”相容。579 − 386 = 193。该比较只核叙述是否相容，不推定上一年的新品价、实际节省基准或保修状态。750 出自另一人，不能拿 750 − 649 当运费。原楼没有逐项证明三种价格都对应相同配置、地区和税运条件。
