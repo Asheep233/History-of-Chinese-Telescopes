@@ -11,7 +11,7 @@
 |---|---|
 | 阅读折射镜篇 | [全书目录](manuscript/refractors/chapters/README.md) · [第二稿 PDF](originals/draft-2.pdf) |
 | 查找资料 | [成果总目录](docs/library.md) · [按来源查找](research/origins.csv) · [原件索引](inventory/originals.csv) |
-| 参与复核 | [待审材料索引](docs/review-index.md) · [当前分工](docs/current-work.md) · [任务总表](tasks/BOARD.md#stage) |
+| 参与复核 | [研究成果索引](docs/review-index.md) · [当前分工](docs/current-work.md) · [任务总表](tasks/BOARD.md#stage) |
 
 ## [从第一章开始读](manuscript/refractors/chapters/01.md)　·　[看全书目录](manuscript/refractors/chapters/README.md)
 
