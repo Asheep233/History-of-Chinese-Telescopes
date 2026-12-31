@@ -17,7 +17,9 @@
 - [T05-S059 日本站说明](https://www.ricoh-imaging.co.jp/japan/products/telescope/normal/index.html)下的[停售产品页](https://www.ricoh-imaging.co.jp/japan/products/telescope/normal/others.html)先列普通天文望远镜系统，150SDP、150SD 都在这个标题下，之后才是大型天文望远镜系统。网页分组对象是系统，公告所说的是镜筒。仅凭按单生产或栏目位置，均不能判定泛称是否涵盖 150SD。
 - [23.13](../../research/science/F-bddb7fee13b6.csv#L242) 及 [122.10、122.11、122.15](../../research/science/F-bddb7fee13b6.csv#L1237-L1242) 可保留公告、停产与各自库存售完的区别。官网追述 2009 年 1 月结束生产，另称日本国内销售已结束，未逐款列明售罄日。[T05-E061](annex.csv#L85) 的「150SD 末批」仍待明确记载生产日期的末批记录。最后交付日还需另查。
 
-## 为什么每套相差 188,000 日元
+## 同款两种组合的税前价差
+
+24.11 表注可写“同一型号的目录组合价比官网组合价高 188,000 日元。跨型号比较时，镜筒相差 200,000 日元，照片组合相差 232,000 日元。”188,000 日元的差额与官网另列的 AD-3 电源标价相同，目录和官网对电源的列法见下。
 
 在 150SDP 规格页点「カタログ」进入的是[2008 年 6 月版](https://www.ricoh-imaging.co.jp/japan/products/catalog/pdf/telescope.pdf#page=7)。[Q13](price-sources.csv#L14)、[T05-S070](../../research/editorial/F-9975883fea32.csv#L1136) 引的是[同年 12 月版](https://www.ricoh-imaging.co.jp/japan/support/catalog/pdf/telescope200812.pdf#page=7)。月份读两份 PDF 末页右下角。两版有关价目相同。**官网规格页没有标出报价日期，不能把网页和目录排成涨价或降价的先后顺序。**
 
