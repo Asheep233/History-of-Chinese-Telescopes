@@ -24,13 +24,13 @@
 
 ### 澳大利亚有商标和经销两条记录
 
-- IP Australia 的[申请公布](https://search.ipaustralia.gov.au/trademarks/search/view-publication?markId=2159442&historyId=000000000000000000000047427388)、[接受公告](https://search.ipaustralia.gov.au/trademarks/search/view-publication?markId=2159442&historyId=000000000000000000000053877832)和[注册公告](https://search.ipaustralia.gov.au/trademarks/search/view-publication?markId=2159442&historyId=000000000000000000000056323681)在 (730) 栏均列 Testar Australia Pty Ltd。各页抬头日期依次为 2 月 28 日、7 月 29 日和 10 月 7 日。三页 (220) 都是 2 月 28 日。登记页分别列 Registered from 和 Entered on Register，前者为 2 月 28 日，后者为 10 月 7 日。
+- IP Australia 的[申请公布](https://search.ipaustralia.gov.au/trademarks/search/view-publication?markId=2159442&historyId=000000000000000000000047427388)、[接受公告](https://search.ipaustralia.gov.au/trademarks/search/view-publication?markId=2159442&historyId=000000000000000000000053877832)和[注册公告](https://search.ipaustralia.gov.au/trademarks/search/view-publication?markId=2159442&historyId=000000000000000000000056323681)在 (730) 栏均列 Testar Australia Pty Ltd。各页抬头日期依次为 2 月 28 日、7 月 29 日和 10 月 7 日。三页 (220) 都是 2 月 28 日。登记页的 Acceptance 为 2021 年 5 月 14 日，7 月 29 日是接受公告日。登记页分别列 Registered from 和 Entered on Register，前者为 2 月 28 日，后者为 10 月 7 日。
 - [原局详情](https://search.ipaustralia.gov.au/trademarks/search/view/2159442/details)可核当前名称。[TMview 澳大利亚条目](https://www.tmdn.org/tmview/#/tmview/detail/AU500000002159442)另列 2023 年 12 月 18 日的名称资料更新。回读原局登记页 History and Publications，该事件前后的名称显示相同，未见足以认定转让的文字。
 - [厂方经销商页](https://gb.sharpstar-optics.com/Contact_1.html)与[英文页](https://www.sharpstar-optics.com/Contact_1.html)在澳大利亚项下列出 Testar Australia Pty Ltd。两种语言及重复栏目合并为一条厂方自述，页面未署期。66.7 和 EN08（126.11）仍可按[公司介绍](https://gb.sharpstar-optics.com/about.html)与[英文另址](https://www.sharpstar-optics.com/about.html)称 Sharpstar、Askar 为锐星旗下品牌。涉及商标时分别注明登记地。没有授权合同，不判断经销起始日、独家范围或生产分工。
 
 ### 加拿大的图样在哪里
 
-[加拿大商标公报第 71 卷第 3630 期，第 1310 页](https://publications.gc.ca/collections/collection_2024/opic-cipo/RG42-2-71-3630-eng.pdf#page=1310)并列申请人、图样和第 9 类商品。若先出现存档说明，点 Continue to publication，按印刷页码找 2,224,910。中加两图都能看到 Askar 的 k 旁有星、r 上有鸟形。这是目视比对，不能据此断定两图完全相同或跨地区权利相同。T04-07 的登记卡第 1 页可核编号和登记人，第 2 页可核公告期号。图样另见[加拿大登记网页](https://ised-isde.canada.ca/cipo/trademark-search/2224910)。
+[加拿大商标公报第 71 卷第 3630 期，第 1310 页](https://publications.gc.ca/collections/collection_2024/opic-cipo/RG42-2-71-3630-eng.pdf#page=1310)并列申请人、图样和第 9 类商品。若先出现存档说明，点 Continue to publication，按印刷页码找 2,224,910。中加两图都能看到 Askar 的 k 旁有星、r 上有鸟形。这是目视比对，不能据此断定两图完全相同或跨地区权利相同。中国申请人和加拿大登记人分别照录，二者的法人对应关系仍须工商材料确认。T04-07 的登记卡第 1 页可核编号和登记人，第 2 页可核公告期号。图样另见[加拿大登记网页](https://ised-isde.canada.ca/cipo/trademark-search/2224910)。
 
 ## 如何复核
 
