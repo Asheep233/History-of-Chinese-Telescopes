@@ -16,7 +16,7 @@ FACT-02 · [#32 认领](https://github.com/Keith-JIANG-SUSTech/History-of-Chines
 | --- | --- | --- | --- |
 | 取镜日未详 | Craig Stark | ES 127 ED 到货检查 | 机械与人工星检查，2010 年 9 月已有存档 |
 
-> 此段已见于2010年9月19日留存的 ES 网站评测第1页，取镜和首发日期未详。
+> 两版第 1 页的开箱段相同。ES 旧站 v1 最迟在 2010 年 9 月 19 日已有存档，Hotech 版可核的存档日期为 2016 年 2 月 7 日。取镜日和评测首发日均未详。
 
 [逐项表](FACT-02-stark-es127-review.csv)一行一个判断。65.3 仅核据以辨认评测的部件和规格，沿用 [#62](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/62) 对现行版别的区分。不据相同参数认定同一支镜子。年表 [底表第 167 行](../../research/editorial/F-101426e4f440.csv#L167) 和 [附录索引](annex.csv#L167)未改。
 
