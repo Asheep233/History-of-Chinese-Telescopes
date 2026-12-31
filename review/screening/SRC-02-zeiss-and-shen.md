@@ -30,7 +30,7 @@
 [149.11](../../originals/draft-2.pdf#page=149) 的 [T01/S19](../../research/editorial/F-9975883fea32.csv#L944) [原址](https://www.consumerlawgroup.ca/pdf/0/5/5/1/Statement-of-Claim.pdf)直取返回 403。按该网址查到的存档路径一致，协议是 HTTP，主机名不带 `www`。没有从原址取得可比文件，故下列 33 页 PDF 只列为**异址对读本**。沿用[全书 25、S419](../../research/editorial/F-868cd35d8e9a.csv#L32)的文种和范围。
 
 - [第 1 页](https://web.archive.org/web/20250802132400id_/http://consumerlawgroup.ca/pdf/0/5/5/1/Statement-of-Claim.pdf#page=1)右上角案号 `CV-20-00084692-00CP`，左侧电子签发日期 2020 年 10 月 13 日，法院为安大略省高等法院，标题为起诉状。
-- [第 7 页](https://web.archive.org/web/20250802132400id_/http://consumerlawgroup.ca/pdf/0/5/5/1/Statement-of-Claim.pdf#page=7)页眉再列案号和日期。A. Synta 小节第 5 段第 2 句末写 **Dazhong/Dar Tson “David” Shen**。书目可补这一定位，只用于说明诉方将这些英文写法并列。
+- [第 7 页](https://web.archive.org/web/20250802132400id_/http://consumerlawgroup.ca/pdf/0/5/5/1/Statement-of-Claim.pdf#page=7)页眉再列案号和日期。A. Synta 小节第 5 段第 2 句末写 **Dazhong/Dar Tson “David” Shen**。28.2 英文名注可写“安大略省高等法院案 CV-20-00084692-00CP 起诉状，第 7 页 A. Synta 第 5 段第 2 句，英文异写据诉方表述”。
 
 [28.2](../../originals/draft-2.pdf#page=28) 的中文名、任职年限和工种仍按 [CAND-P028-L002](candidate-checks.csv#L28) 分引 T01/S02、T01/S03。诉状这一段未列中文姓名，也不能用来认定履历、年龄、股权或集团关系。
 
