@@ -20,8 +20,16 @@
 | 原写法 | 页段 | 建议名或处理 | 有效时期与限制 | 来源 | 例外 |
 |---|---|---|---|---|---|
 | 苏州信达光电有限公司 | B2-P061-L009、B2-P063-L002 | 两处均按侨办报道原称，注明出处 | 2014-07-08 见称 | T01-30，T01/S18 | 两处同源。Sky-Watcher 为产品品牌，报道只支持当地生产联系 |
-| Suzhou Synta Optical Technology Co., Ltd. | B2-P061-L009 | 暂标“二稿所列英文写法”，删弱“常作”的频率判断 | 全称见称年代待核 | 同段 CAND-P061-L009；对照 B2-P122-L012、T01-25 | 2009 年设备报道索引仅列 Suzhou Synta，不能据以补全法定英文名 |
+| Suzhou Synta Optical Technology Co., Ltd. | B2-P061-L009 | 建议写“至少在 2006 年，《国际商标公报》已将 SynScan 持有人列为 Suzhou Synta Optical Technology Co., Ltd.” | 2006 年见称，首次使用、频率与登记效力待核 | [WIPO 2006 年第 18 期](https://www.wipo.int/edocs/madgdocs/en/2006/madrid_g_2006_18.pdf#page=132)印页 125，SynScan 第 882016 号 (732)；CAND-P061-L009；对照 B2-P122-L012、T01-25 | 2009 年设备报道索引仅列 Suzhou Synta，不能据以补全法定英文名 |
 | 信达、Synta | 第 29 页图 19 后 Carlino、Trusock 评测段（05.md 第 96–98 行） | 保留评测的制造方称呼，Orion 单列为进口方 | 2003 年末至 2004 年 2 月 | SYNTA-020，T01-20、T01/S10、S11 | 未定位具体制造法人或车间 |
+
+## 文献用名与登记关系
+
+本次据 Asheep233 对 [cf7be40 的补读记录](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/37#issuecomment-8127815486)及[合并前反馈](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/37#issuecomment-8202298292)修订。以下原件读数转述自该记录，整理人未独立查验原页，仍待复核。
+
+- **英文名**　2006 年公报 PDF 第 132 页左下，(732) 持有人全称原为大写，表中调整大小写。玉山路 65 号见 (750) 通信地址，参看[栏码说明](https://www.wipo.int/edocs/madgdocs/en/2006/madrid_g_2006_18.pdf#page=20)。[2009 年第 35 期](https://www.wipo.int/edocs/madgdocs/en/2009/madrid_g_2009_35.pdf#page=63)印页 56，SYNTA 第 1009653 号 (732) 同列英文全称与 No.65 Yushan Road。两条仅供校名，不能推定 Sky-Watcher 权属。
+- **苏州信达**　[S05](https://www.tendata.com/en/buyer/suzhou-synta-optical-technology-co-ltd-CHNb397d328d2cf06f9dcdeb6ab9a359cb4.html) 的日期仍按商业汇编处理。[S09](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/137b1bdda982c47486eebcd4bb1ad69d519bfcb5/originals/research/F-9fd91d3b1366.pdf#page=1)、[S17](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/blob/137b1bdda982c47486eebcd4bb1ad69d519bfcb5/originals/research/F-94c621b91163.pdf#page=1) 首页 (73) 均有“科技”和玉山路 65 号。[苏府〔2013〕270 号附件第 102 项](https://www.suzhou.gov.cn/szsrmzf/zfwj/201312/T1L12FLIETYDZP5C8TWCMWT8A5OHWFUV.shtml)将“SKYWATCHER及图”（6869122，第 9 类）与含“科技”的全称并列。[S18](https://tzb.suzhou.gov.cn/tzb/gatqw/201407/bb406b0e0a234c89aff118894a172304.shtml) 首段省“科技”，末段作“信达光电”“Sky—Watcher”，与 A/R70 同址，不能互证。尚缺同一登记号下变更前后的名称记录。
+- **台湾幸达**　[S01](https://www.findcompany.com.tw/SYNTA%20TECHNOLOGY%20CORPORATION) 的 1988-09-05 对应进出口栏原始登记日。[E/26](https://www.sec.gov/Archives/edgar/data/1032067/000104746908007465/a2186363z10-k.htm) 截至 2008-02-29 财年年报印页 9 Competition 的交易主语为 SW Technology Corporation。台湾 Synta 是关联供货方，下段供应商泛称不能改指苏州法人。
 
 ## 复核与交接
 
