@@ -1,15 +1,5 @@
 # 中国望远镜往事
 
-**本轮认领 / Active work**　[分工和交付标准](docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
-
-[当前阶段与持续任务交接](tasks/BOARD.md#stage) · [开工前查任务与认领 · Task board](tasks/BOARD.md) · [逐段复核清单](tasks/REVIEW.md)
-
-**原件下载 · Source files**　[第二稿 PDF](originals/draft-2.pdf) · [全部 1,479 份原件索引](inventory/originals.csv) · [图像版权与授权状态](originals/research/F-ef53ac2209e9.csv) · [按来源查找](research/origins.csv)
-
-在索引中搜索原文件名或文件编号，按 repo_path 打开原件。相同内容只存一份，原归档路径和 SHA-256 见索引。整库下载可用 Code → Download ZIP。公开查阅不代表第三方图片已获转载授权。S-C 独立交付包仍待定位。
-
-[Draft two PDF](originals/draft-2.pdf) · Search the [source index](inventory/originals.csv) by filename or ID and follow repo_path. Third-party rights remain with their owners.
-
 [第一次来？从一支老望远镜查起 · Reader’s guide](docs/wiki/Home.md)
 **History of Chinese Telescopes** · [English](#en)
 
@@ -17,10 +7,11 @@
 
 我们把旧广告、产品目录、实物记录和玩家回忆放在一起，写成了折射镜篇 **《从 80ED 到 180SAW》**。第二稿共 **5 篇、19 章、166 页**，正在科学审校。这里可以读到全部 19 章的文字，图表和公式仍需对照原稿。
 
-
-## 研究辅助工具 / Research utility
-
-[HRE 0.1.0a10 历史资料采集与复核工具 / Historical Research Engine](tools/hre/README.md)：Python 源码、使用说明、离线测试；仅用于发现和整理候选资料，须独立核查后才能成为项目证据。 / Source, instructions and offline tests; harvested candidates require independent review before use as historical evidence.
+| 想做什么 | 从这里开始 |
+|---|---|
+| 阅读折射镜篇 | [全书目录](manuscript/refractors/chapters/README.md) · [第二稿 PDF](originals/draft-2.pdf) |
+| 查找资料 | [成果总目录](docs/library.md) · [按来源查找](research/origins.csv) · [原件索引](inventory/originals.csv) |
+| 参与复核 | [待审材料索引](docs/review-index.md) · [当前分工](docs/current-work.md) · [任务总表](tasks/BOARD.md#stage) |
 
 ## [从第一章开始读](manuscript/refractors/chapters/01.md)　·　[看全书目录](manuscript/refractors/chapters/README.md)
 
@@ -46,7 +37,19 @@
 
 1,479 份去重资料中，有 719 份可在线阅读。其余 760 份提供索引。专题稿保留当时的判断，审校建议仍需复核。请按[使用条件](research/README.md)引用。
 
+## 查原件与授权
+
+**原件下载 · Source files**　[第二稿 PDF](originals/draft-2.pdf) · [全部 1,479 份原件索引](inventory/originals.csv) · [图像版权与授权状态](originals/research/F-ef53ac2209e9.csv) · [按来源查找](research/origins.csv)
+
+在索引中搜索原文件名或文件编号，按 repo_path 打开原件。相同内容只存一份，原归档路径和 SHA-256 见索引。整库下载可用 Code → Download ZIP。公开查阅不代表第三方图片已获转载授权。S-C 独立交付包仍待定位。
+
+[Draft two PDF](originals/draft-2.pdf) · Search the [source index](inventory/originals.csv) by filename or ID and follow repo_path. Third-party rights remain with their owners.
+
 ## 目前最想请你帮忙的三件事
+
+**本轮认领 / Active work**　[分工和交付标准](docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
+
+[当前阶段与持续任务交接](tasks/BOARD.md#stage) · [开工前查任务与认领 · Task board](tasks/BOARD.md) · [逐段复核清单](tasks/REVIEW.md)
 
 [第一次参与？复制认领模板、查看真实案例或转发项目介绍](docs/participate.md)
 
@@ -57,6 +60,10 @@
 - [海外玩家当年如何追查制造商？](tasks/L02.md)
 - [中文论坛里还能找到哪些首发、到货和改版记录？](tasks/L07.md)
 - [一支镜子的光学和机械设计，究竟由谁决定？](tasks/M01.md)
+
+## 研究辅助工具 / Research utility
+
+[HRE 0.1.0a10 历史资料采集与复核工具 / Historical Research Engine](tools/hre/README.md)：Python 源码、使用说明、离线测试；仅用于发现和整理候选资料，须独立核查后才能成为项目证据。 / Source, instructions and offline tests; harvested candidates require independent review before use as historical evidence.
 
 [项目计划](ROADMAP.md) · [进度](PROGRESS.md) · [协作方法](CONTRIBUTING.md) · [引用信息](CITATION.cff) · [版权说明](LICENSE-NOTES.md)
 
