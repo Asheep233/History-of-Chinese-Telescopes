@@ -1,6 +1,6 @@
 # 手头有哪些资料？ · Research catalog
 
-[八项核查记录](review-index.md#filed) · [T01–T04 十二篇旧笔记与勘误](../research/cases/gaps-20261227/handoff.md) · [其他待审材料](review-index.md)。请按各条的版本与证据范围引用。
+[八项核查记录](review-index.md#filed) · [T01–T04 十二篇旧笔记与勘误](../research/cases/gaps-20261227/handoff.md) · [本批 29 项研究成果](review-index.md)。请按各条的版本与证据范围引用。
 
 [首页 / Home](../README.md)　›　**成果总目录**　·　[全部 19 章 / Chapters](../manuscript/refractors/chapters/README.md)
 
