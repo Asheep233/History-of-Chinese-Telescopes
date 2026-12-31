@@ -1,5 +1,7 @@
 # 协作任务总表 · Task board
 
+[已收录的八项核查记录](../docs/review-index.md#filed)与[旧笔记交接](../research/cases/gaps-20261227/handoff.md)沿用原任务。复核人请回到对应原件，任务勾选保持不变。
+
 [按子项查已有提案](../docs/review-index.md) · 同一问题的多份材料沿用原任务编号。
 
 [多人并行分工与合并顺序](../docs/parallel-review.md) · 子项沿用原 Issue，不另计入 309 项。

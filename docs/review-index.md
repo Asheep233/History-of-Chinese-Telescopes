@@ -2,11 +2,11 @@
 
 [成果总目录](library.md) · [认领与交接](current-work.md) · [合并顺序](parallel-review.md) · [实时 PR 列表](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pulls)
 
-2026-12-31 整理时共有 37 项开放提案。下面按查证问题排列，标题概括投稿内容。是否已合入、是否仍需复核，请打开对应 PR 查看最新讨论。子项链接指向投稿中引用的任务留言。未给留言链接时，回到对应 Issue。提交列固定到整理时的版本。
+2026-12-31 初录 37 项提案。其中八项修订记录已[单列在下方](#filed)，其余 29 项按问题分组。标题概括投稿内容。是否已合入、是否仍需复核，请打开对应 PR 查看最新讨论。子项链接指向投稿中引用的任务留言。未给留言链接时，回到对应 Issue。提交列固定到整理时的版本。
 
 这份索引沿用[任务总表](../tasks/BOARD.md#stage)的 P0、P1 范围。认领前先查原任务，已有交付的条目优先补原件定位、反证或独立复算。
 
-[企业、展商与商标（8）](#group1) · [产品版本与发售时间（9）](#group2) · [报价、附件与折算（9）](#group3) · [生产、交易与公司史（5）](#group4) · [书目、网页与图片（4）](#group5) · [光学计算（2）](#group6)
+[企业、展商与商标（6）](#group1) · [产品版本与发售时间（7）](#group2) · [报价、附件与折算（9）](#group3) · [生产、交易与公司史（3）](#group4) · [书目、网页与图片（4）](#group5) · [光学计算（已收录）](#group6)
 
 <a id="group1"></a>
 
@@ -16,8 +16,6 @@
 
 | 讨论 | 子项 | 核对内容 | 提交 |
 |---|---|---|---|
-| [#37](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/37) | [NAME-01](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34) | 第 5、9 章台湾幸达与苏州信达名称对照（待独立复核） | [cf7be40](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/cf7be4079deed3b455c67de4ac9b55b3dd5ae324) |
-| [#38](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/38) | [NAME-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34) | 晶华、Meade Europe、ES 与 Bresser 的股权、分销和制造边界 | [618eb33](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/618eb334a501b7e66eee16faa43f9d0c1d5b4006) |
 | [#66](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/66) | [FACT-01](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8178475475) | 核对广州晶华成立与投产、1999 年 Bresser 收购及分销期间 | [594e2ed](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/594e2ed7b38804f2ccd66dd71f0691ddb1848490) |
 | [#61](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/61) | [NAME-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34#issuecomment-8175598598) | 区分 Sky-Watcher 品牌推出与商标申请，核对加拿大两次转让 | [992013f](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/992013f9cb24d441b28a37567acd4fcc7d58b22a) |
 | [#70](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/70) | [NAME-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34#issuecomment-8181678493) | 分列天虎品牌与裕众商标，校正展商名录的展位对应 | [8ec53ef](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/8ec53ef167129c81a25dd597d24d986207378e2a) |
@@ -33,13 +31,11 @@ FRA400 先按 [#64](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Te
 
 | 讨论 | 子项 | 核对内容 | 提交 |
 |---|---|---|---|
-| [#39](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/39) | [NAME-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34) | 80ED 跨品牌称谓与 Equinox 500 mm 图注反例 | [1f110ca](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/1f110ca15206a0b31e76e0e270ebfec8e56f5802) |
 | [#62](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/62) | [NAME-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34#issuecomment-8175869923) | 对读 K02–K18，补图 65 的第二台双筒和 150DX 共用图说明 | [98cc297](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/98cc297aa7cc1020c2b6b114b6730a8db5bd2a26) |
 | [#79](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/79) | [NAME-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34#issuecomment-8186871849) | 对读日本国際光器的 AL-106 和 AL-106-II，保留收镜帖异写 | [f3daf3b](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/f3daf3b6b81428b0c0daa5c379f4035534057d59) |
 | [#64](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/64) | [NAME-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34#issuecomment-8176972600) | 分清 FRA400 与 FRA400C 的减焦镜，保留厂方手册 ED 和 SD 异文 | [571a324](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/571a324af0535ea8f56ce507fe752250514eabdb) |
 | [#60](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/60) | [FACT-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8175208706) | 补回年表 22 行的产品指向，分清日方开售、转载与商家介绍日期 | [009b532](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/009b53228eb03440d8aa966a3e7cfd98268d37ce) |
 | [#80](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/80) | [FACT-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8187287123) | 补 FRA400 在日本的预订与开售记录，区分 8 月个人进口 | [d0c0102](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/d0c01028acf9026082979150b9ceafcfa77685a4) |
-| [#44](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/44) | [FACT-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32) | 天虎 155、180 APO PRO 的上市帖、交付陈述与英文页面日期 | [d833968](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/d833968ee1a7700607945df401598312ab776c89) |
 | [#67](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/67) | [FACT-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8179055953) | 对读 United Trading 三款广告与 Unitron 馆藏，区分广告刊期和开售 | [d58c4a5](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/d58c4a5cb19011b7b7347eb33955f1687576078d) |
 | [#71](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/71) | [FACT-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8182183835) | 核到 2010 年 ES 127 ED 评测存档，区分领取、发布与两种版本 | [42b05bd](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/42b05bdbc26dfbfb21c00b4ac07216d7f7d123fd) |
 
@@ -69,8 +65,6 @@ FRA400 先按 [#64](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Te
 
 | 讨论 | 子项 | 核对内容 | 提交 |
 |---|---|---|---|
-| [#42](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/42) | [FACT-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32) | 回读博冠说明书，核对三家主体分工、委外生产与合同归属 | [c51f06b](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/c51f06b14b49a18efd0e6d0e47749a50cc7da1b5) |
-| [#45](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/45) | [FACT-01](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32) | Meade 欧洲交易与 2013 年合并的签约、公告及完成日期 | [444c241](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/444c24115d14d9022b613ef30ca2338efb8a7773) |
 | [#65](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/65) | [FACT-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32#issuecomment-8178022851) | 核对 Meade 年表九行，分开低价镜与台湾厂份额、换约与采购限制 | [5191e5e](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/5191e5ea90545c12d45a037e3f301d31b6b94511) |
 | [#72](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/72) | [SRC-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/35#issuecomment-8182707605) | 复核米德两份年报扫描页，区分 SEC 收件章与处理章 | [0c2b380](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/0c2b38005be7e74aed8fa8004e618e8c318652ec) |
 | [#73](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/73) | [SRC-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/35#issuecomment-8183180306) | 补蔡司业务重组的实施时段，核安大略诉状的英文名页位 | [48a7097](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/48a70970c7df49d7a75e4aa2807c89e7ed8075b2) |
@@ -94,10 +88,24 @@ FRA400 先按 [#64](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Te
 
 按[技术复核停止条件](../AGENTS.md)判断差异是否影响性能评价。仅由舍入引起的末位差异不另开题。
 
-| 讨论 | 子项 | 核对内容 | 提交 |
+第 100、101 页按表中焦距正算，16 行五项显示值均相符。保留名义值与推算标注，实测样本另列。详见下表最后两项。
+
+<a id="filed"></a>
+
+## 已收录的核查记录
+
+以下链接指向核查材料。收录不改变二稿、证据等级或原任务验收状态。涉及历史原件的条目仍须按文内限制独立复核。
+
+| 讨论 | 主线材料 | 原任务 | 修订提交 |
 |---|---|---|---|
-| [#59](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/59) | [CALC-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/33#issuecomment-8137694715) | 第100页九行五列反解均有唯一整毫米焦距 | [f0dc8c8](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/f0dc8c8db5ce1eaeabce0d88de63354dc7a97ed8) |
-| [#57](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/57) | [CALC-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/33#issuecomment-8132612661) | 第101页五列反解焦距，三行存在整毫米歧义 | [a396da6](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/a396da684bd10422d86963f723c48ced338acfd2) |
+| [#37](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/37) | [苏州信达英文名与通信地址](../review/name-01.md) | [NAME-01](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34) | [16f2d1b](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/16f2d1baa43a0d0d607c8fff7d04d3bb2a210bc1) |
+| [#38](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/38) | [分销期间、股权及标识转让](../review/name-02-joc.md) | [NAME-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34) | [d32f6ae](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/d32f6ae6445c0ae50eebed6e3d2edab5dc867981) |
+| [#39](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/39) | [评测署期、回帖日期与图注](../review/name-03-k01.md) | [NAME-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/34) | [5931f82](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/5931f82d089e14c0d902b1854f29a5fdb85c9299) |
+| [#42](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/42) | [采购通则与逐单合同](../review/fact-03-bosma.md) | [FACT-03](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32) | [b15e5b5](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/b15e5b58d173ab65e7593aa6983ce2bab7133ba1) |
+| [#44](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/44) | [天虎上市和交付陈述的九处定位](../review/fact-02-apo-pro.md) | [FACT-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32) | [8395f73](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/8395f73fe3d226ae7724c2a881c6863c078d5107) |
+| [#45](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/45) | [米德交易日期与收款方异文](../review/fact-01-meade.md) | [FACT-01](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/32) | [abb0d4c](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/abb0d4cda127f58fd3c8af16ca9c1b57b62e6d81) |
+| [#57](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/57) | [101.2–8 七行原精度复算](../review/calculations/calc02-joint.md) | [CALC-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/33#issuecomment-8132612661) | [236dd4f](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/236dd4f8af677b7bc73ca1ace60f968c6175d1ab) |
+| [#59](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/59) | [100.10–18 九行复算与 SQA130 样本边界](../review/calculations/calc02-p100.md) | [CALC-02](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/33#issuecomment-8137694715) | [f57b762](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/commit/f57b7628ce8254754875a428de279b4a0956a695) |
 
 ## 复核后怎么交接
 

@@ -1,6 +1,6 @@
 # 手头有哪些资料？ · Research catalog
 
-[待审材料索引](review-index.md)按问题串联开放提案。引用时请核对主线是否已收录相应版本。
+[八项核查记录](review-index.md#filed) · [T01–T04 十二篇旧笔记与勘误](../research/cases/gaps-20261227/handoff.md) · [其他待审材料](review-index.md)。请按各条的版本与证据范围引用。
 
 [首页 / Home](../README.md)　›　**成果总目录**　·　[全部 19 章 / Chapters](../manuscript/refractors/chapters/README.md)
 
