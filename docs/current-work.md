@@ -1,5 +1,7 @@
 # 折射镜二稿 · 认领与交接
 
+[按主题查待审材料](review-index.md) · 认领前先看同题 PR 的原件定位和未核范围。
+
 [本轮分工、依赖和合并顺序](parallel-review.md) · 先看对应 Issue 最新回复，历史任务不重复认领。
 
 [阶段范围](../tasks/BOARD.md#stage) · [参与指南](agent-guidelines/README.md) · [交付声明](agent-guidelines/submission.md)
