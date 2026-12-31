@@ -6,7 +6,7 @@
 
 ## 供编辑选用
 
-**17.5**　2006 年 7 月 18 日（UTC，北京时间 19 日），Covey32 在论坛说，九月号《Sky & Telescope》已有两则 Orion 广告提到 120 ED。他报的价格是 1999.95 美元，打电话询问时却没能订到。四天后，Paul78703 把该期广告中的镜筒价写成 1999.00 美元。7 月 26 日，Clive Gibbons 说加拿大经销商的 Sky-Watcher Pro ED120 约售 2200 加元，带 9×50 寻星镜、抱箍、铝箱和两枚目镜。在他看来，约 2000 美元的 Orion 裸筒未必划算。
+**17.5**　2006 年 7 月 18 日（UTC，北京时间 19 日），Covey32 在论坛说，九月号《Sky & Telescope》已有两则 Orion 广告提到 120 ED。他报的价格是 1999.95 美元，打电话询问时却没能订到。7 月 22 日（UTC），Paul78703 把该期广告中的镜筒价写成 1999.00 美元。7 月 26 日，Clive Gibbons 说加拿大经销商的 Sky-Watcher Pro ED120 约售 2200 加元，带 9×50 寻星镜、抱箍、铝箱和两枚目镜。在他看来，约 2000 美元的 Orion 裸筒未必划算。
 
 **15.4**　2004 年 12 月参加比较时，BarrySimon615 的 Orion ED100 已有约五个月。他在 2021 年回忆，入手时价格超过 1000 美元。2006 年 7 月，两位读者都提到，Orion 的 100ED 起初卖 999 美元，后来降到 899 美元。另有读者报 899 美元，运费另计。
 
@@ -26,7 +26,7 @@
 
 [800036 首帖](https://www.cloudynights.com/forums/topic/800036-round-2-orion-ed100-skywatcher-vs-takahashi/#findComment-11522876)明确回顾的是 2004 年 12 月的比较。镜龄约五个月，未给订货日。文中说的是入手时价格，建议用“入手时价格超过 1000 美元”替换“付了上千美元”。页面标示 2021 年 11 月 26 日编辑，只读到现版。
 
-- [70619 第 21 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/#findComment-916692)回忆 ED-80、ED-100 初价 499、999 美元，差 500，999 ÷ 499 ≈ 2.00。标题“贵了一倍”可注明这一组。
+- [70619 第 21 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/#findComment-916692)回忆 ED-80、ED-100 初价 499、999 美元，差 500，999 ÷ 499 ≈ 2.00。标题“贵了一倍”只适用于该楼回忆的这组美元初价。尚无同日、同配置的价单可供核对，镜主回忆的价格和加拿大套装报价都不参与计算。
 - [同帖第 58 楼](https://www.cloudynights.com/forums/topic/70619-orion-vaporware/page/3/#findComment-920033)却记 80ED 从 449 涨至 499，100ED 从 999 降至 899。按该楼发言时的报价，899 ÷ 499 ≈ 1.80。两楼对 80ED 初价有异，沿用 VIS-065 的限定，不改判其他早期报价。
 - [71400 第 16 楼](https://www.cloudynights.com/forums/topic/71400-orion-120ed/#findComment-926719)也回忆 100ED 从 999 降至 899。[第 6 楼](https://www.cloudynights.com/forums/topic/71400-orion-120ed/#findComment-926167)把 899 与运费分列，并说自己没买 100ED。两位发言者可同据一份价单，不能由此恢复调价日、税费或个人结账金额。
 
