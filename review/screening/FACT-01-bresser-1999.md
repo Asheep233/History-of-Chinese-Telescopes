@@ -50,7 +50,7 @@ Asheep233，2026-12-29 UTC，Codex / GPT-6 辅助。未评级资料整理，基�
 
 [2013 年 5 月 17 日新闻稿 C-N14](https://www.sec.gov/Archives/edgar/data/1032067/000119312513226285/d540411dex993.htm)从日期行起数第 3 段，主语为 Meade Instruments Europe GmbH & Co. KG，概括其在 1999 至 2009 年间的从属关系。按买方年报的收购日到 [2009 年 8-K T03-01](https://www.sec.gov/Archives/edgar/data/1032067/000110465909005696/a09-4168_18k.htm)第 2 页 Item 1.01 所列出售协议日 1 月 27 日，约九年五个月。Item 2.01 回指 1.01。这是两个已披露日期的间隔，未分别核定两端交割时刻。
 
-2009 年文件中，卖方 MIEC 向 Bresser GmbH 售出其持有的 Meade Europe 全部权益。文件同时说明该德国业务的品牌销售及分销角色。由此可以把两种业务写到转让时，不能从从属年份或售后至少一年的安排推出十年间逐年连续、独家分销。
+2009 年文件中，卖方 MIEC 向 Bresser GmbH 售出其持有的 Meade Europe 全部权益。文件同时说明该德国业务的品牌销售及分销角色。年表可写“2009 年转让时，Meade Europe 在欧洲销售 Bresser 品牌产品并分销 Meade 产品”。持股期间与售后安排均不足以证明十年间逐年连续、独家分销。
 
 沿用 [CAND-P026-L005、CAND-P031-L005 和 CAND-P066-L010](candidate-checks.csv) 关于厂方自述、渠道与产地的边界。卖方与买方区分见 [#38](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/38)，协议与公告日期见 [#45](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/pull/45)。如取得权益购买协议及修订本的签字页、直接持股变更记录或逐年分销资料，再分别重开姓名、公司承接关系或连续期间。未补做 2009 年后交易、生产分工或订单调查。
 
