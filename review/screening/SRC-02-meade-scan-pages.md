@@ -53,7 +53,7 @@ SRC-02 · [#35 认领](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese
 | [`research/industry/F-2ec638fefcb0.csv` 第 15 行](../../research/industry/F-2ec638fefcb0.csv#L15) | 发表或版本 | T01 的 S14 |
 | [`research/industry/F-992933a2b4dc.csv` 第 24 行](../../research/industry/F-992933a2b4dc.csv#L24) | 发表日期 | T01-23，另见下游 SYNTA-023 |
 
-另有 [SYNTA-023](../../data/synta.csv#L24) 的 publication，来源字段指 F-992933a2b4dc。去掉首尾标识后与对应行一致。[原总编导航](../../originals/research/F-f2b01833c9c4.html)也有两处。合计 24 个文件、25 处字样。清单用于定点复查，不批量替换，不把这些副本当作 25 个独立错误。
+另有 [SYNTA-023](../../data/synta.csv#L24) 的 publication，来源字段指 F-992933a2b4dc。去掉首尾标识后与对应行一致。[原总编导航](../../originals/research/F-f2b01833c9c4.html)也有两处。按这串原文计，11 份工作表与 11 份归档表各命中一次，另加下游表 1 处和导航 2 处，合计 24 个文件、25 处字样。此数不覆盖改写或日期格式不同的记录。清单用于定点复查，不批量替换，不把这些副本当作 25 个独立错误。
 
 ## 复现与边界
 
