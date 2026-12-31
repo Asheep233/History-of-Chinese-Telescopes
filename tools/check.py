@@ -30,8 +30,15 @@ for f in root.rglob('*'):
   check(h==public and key=='F-'+original[:12] and f.stat().st_size==expected[key],rel)
   if rel.parts[0]=='originals':continue
  if rel.as_posix() in {'originals/来源映射.csv','originals/同名异版.csv','originals/输入清单.csv'}:continue
- check(all(re.fullmatch(r'[A-Za-z0-9_.-]+',p) and not p.lower().startswith(('.env','private','archive')) for p in rel.parts),rel)
- check(f.suffix.lower() in ['.py','.csv','.md','.yml','.cff','.txt'] or f.name in ['.gitignore','.gitattributes'],rel)
+ # HRE is source code, not a historical archive. Exact source/fixture exceptions only.
+ # No runtime data, private directories, raw archives or arbitrary HTML are allowed.
+ hre_assets = {
+  'tools/hre/HRE.cmd', 'tools/hre/pyproject.toml',
+  'tools/hre/hre/demo_data/index.html', 'tools/hre/hre/demo_data/thread.html',
+  'tools/hre/hre/demo_data/catalog.html', 'tools/hre/hre/demo_data/config.json',
+ }
+ check(all(re.fullmatch(r'[A-Za-z0-9_.-]+',part) and (not part.lower().startswith(('.env','private','archive')) or (rel.as_posix() == 'tools/hre/hre/archive.py' and part == 'archive.py')) for part in rel.parts),rel)
+ check(f.suffix.lower() in ['.py','.csv','.md','.yml','.cff','.txt'] or f.name in ['.gitignore','.gitattributes'] or rel.as_posix() in hre_assets,rel)
  check(f.stat().st_size<5*1024**2,rel)
  if f.suffix=='.md':
   for ref in re.findall(r'!?\[[^\]]*\]\(([^)]+)\)',f.read_text(encoding='utf8')):

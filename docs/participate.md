@@ -1,16 +1,14 @@
 # 从一条线索开始 / Start with one source
 
+**本轮认领 / Active work**　[分工和交付标准](../docs/current-work.md) · [P0 主线交接](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/19) · [P0 原分派追溯](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/20) · [P1 四处复核](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/21) · [P1 存量候选](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/22)
+
 有旧目录、购镜记录或勘误？在[已有任务](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues)回复，写明型号、年份、公开链接、页码或楼号及你亲自看到的内容。找不到对应任务可[选择投稿表单](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/new/choose)。只发有权公开的材料，遮住姓名、地址、订单号等私人信息。普通投稿无需评测或 Git。
 
 Have a catalog, purchase record or correction? Reply to a matching issue or use the submission forms above. Include the model, year, public link, page or post number and what you observed. Redact private details and share only authorized material. Human contributors need no model test or Git.
 
 ## 认领一个问题 / Claim one question
 
-| 先读任务卡 / Read | 到这里留言 / Comment here | 可从这里开始 / Example |
-|---|---|---|
-| [L02](../tasks/L02.md) | [#4](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/4) | 区分亲历与代工推测 / Separate observations from OEM guesses |
-| [L07](../tasks/L07.md) | [#5](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/5) | 分列到货日和发帖日 / Compare delivery and posting dates |
-| [M01](../tasks/M01.md) | [#6](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/6) | 整理一次改版的目录差异 / List catalog changes for one revision |
+按上方入口选择一项。旧案例 #4、#5、#6 仅供查阅，勿在旧帖认领。
 
 先读全部留言，即使没有 Assignee 也可能有人在做。重叠时缩小年份、型号或材料范围，或先商量分工。复制下文，在对应 Issue 留言后保存评论链接。无法发帖时把草稿交给有权限的人代发，发布前标记为草稿。
 
